@@ -23,9 +23,9 @@ import { pageMetadata } from "@/lib/seo/meta";
  * Google it was a copy of the homepage.
  */
 // Absolute: the layout's title template does not apply to the root page itself.
-const TITLE = "We Buy Houses in Boise, Idaho | Boise Property Group";
+const TITLE = "We Buy Houses for Cash in Boise, Idaho | Boise Property Group";
 const DESCRIPTION =
-  "We buy houses, land and commercial property in Boise and across Ada County with our own capital. Any condition, and you choose the closing date.";
+  "Cash home buyer in Boise and Ada County. We buy houses as-is, plus land and commercial property, with our own capital. You choose the closing date.";
 export const metadata: Metadata = {
   ...pageMetadata({ path: "/", title: TITLE, description: DESCRIPTION }),
   title: { absolute: TITLE },

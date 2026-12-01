@@ -106,7 +106,12 @@ function resolve(slug: string) {
   return {
     kind: "place" as const,
     name: place.name,
-    title: `We Buy Houses for Cash in ${place.name}, Idaho`,
+    // Boise's H1 differs from the other cities': the homepage owns "we buy
+    // houses for cash in Boise" (2026-12-01), so the Boise page takes the
+    // "sell my house fast" phrasing its search title already carries.
+    title: slug === "sell-my-house-fast-boise-id"
+      ? "Sell Your House Fast in Boise, Idaho"
+      : `We Buy Houses for Cash in ${place.name}, Idaho`,
     eyebrow: `${place.name} · Ada County, Idaho`,
     content,
     links: [...linksForPlace(place), ...knowledgeLinksForPlace(place)],

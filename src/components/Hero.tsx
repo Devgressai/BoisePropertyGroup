@@ -32,11 +32,11 @@ export default function Hero() {
         <div className="max-w-[40rem]">
           <p className="eyebrow text-[var(--bpg-warm)]">Direct property buyer &middot; Boise, Idaho</p>
           <h1 className="display-xl mt-5 text-[var(--bpg-ink)] [text-wrap:balance]">
-            We buy property in Ada County. You see the arithmetic.
+            We buy houses for cash in Boise and Ada County.
           </h1>
           <p className="lede mt-6 max-w-[36rem] text-[var(--bpg-muted)]">
-            Houses, land, small rentals, multifamily and commercial property, bought with our own
-            capital. Every offer arrives with the figures behind it, so you can check them.
+            Houses, land, small rentals, multifamily and commercial property, bought as-is with our
+            own capital. Every cash offer arrives with the arithmetic behind it, so you can check it.
           </p>
 
           <div id="offer" data-offer-form className="mt-8 max-w-[36rem] scroll-mt-28">
