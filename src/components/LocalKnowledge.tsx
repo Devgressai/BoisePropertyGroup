@@ -29,9 +29,9 @@ const FACTS = [
     cite: "Ada County irrigation districts map",
   },
   {
-    fact: "Selling doesn't release you from the tenant's deposit.",
+    fact: "A tenant's deposit follows the house to the new owner.",
     detail:
-      "When an Idaho rental changes hands during a tenancy, the new owner becomes liable for refunding the deposits. It matters to both sides of the table.",
+      "When an Idaho rental changes hands during a tenancy, the new owner becomes liable for refunding the deposits. So the deposits need to be accounted for at closing, which matters to both sides of the table.",
     cite: "Idaho Code § 6-321(3)",
   },
 ];

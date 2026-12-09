@@ -70,7 +70,7 @@ export const guides: Guide[] = [
     title: "Idaho Tax Deed vs Foreclosure: 3 Years vs 120 Days",
     h1: "Two different clocks: foreclosure and tax delinquency in Idaho",
     description:
-      "Unpaid Idaho property taxes lead to a county tax deed after three years. A trustee's sale needs only 120 days' notice. Both clocks, and the redemption rules.",
+      "Unpaid Idaho property taxes can lead to a county tax deed after three years; a trustee's sale needs only 120 days' notice. Here is which clock you are on.",
     cluster: "distress",
     published: "2026-09-10",
     updated: "2026-11-26",
@@ -132,10 +132,10 @@ export const guides: Guide[] = [
   },
   {
     slug: "selling-a-house-during-a-divorce-in-idaho",
-    title: "Who Must Sign to Sell a House in an Idaho Divorce",
+    title: "Who Must Sign to Sell a House in an Idaho Divorce?",
     h1: "Selling a house during a divorce in Idaho: who has to sign",
     description:
-      "What Idaho's community property statutes say about who must sign a sale, how temporary orders and injunctions fit in, and how a divorce decree divides a house.",
+      "Short answer: if the house is community property, Idaho Code 32-912 requires both spouses to sign. How temporary orders, injunctions and the decree fit in.",
     cluster: "divorce",
     published: "2026-11-12",
     updated: "2026-11-26",
@@ -235,7 +235,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "idaho-foreclosure-timeline",
-    title: "Idaho Foreclosure Timeline, Step by Step",
+    title: "Idaho Foreclosure Timeline: 120-Day Notice to Sale",
     h1: "The Idaho foreclosure timeline, from the first missed payment to the trustee's deed",
     description:
       "Each step of an Idaho deed of trust foreclosure, who must act, and the minimum days between steps, quoted from Idaho Code and federal rules.",
@@ -318,7 +318,7 @@ export const guides: Guide[] = [
       "What federal law and the U.S. Courts say a bankruptcy filing does to a pending Idaho trustee's sale: the automatic stay, chapter 7, chapter 13, selling.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-08",
     sell: ["sell-house-before-foreclosure-idaho"],
   },
   {

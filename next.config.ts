@@ -23,6 +23,13 @@ const nextConfig: NextConfig = {
         destination: "https://boisepropertygroup.com/:path*",
         permanent: true,
       },
+      {
+        // 2026-12-08 audit: zero impressions and overlapped the avoid-foreclosure
+        // guide (keep-vs-sell routes) and the foreclosure sell page.
+        source: "/sell-or-keep-house-facing-foreclosure-idaho",
+        destination: "/guides/how-to-avoid-foreclosure-in-idaho",
+        permanent: true,
+      },
     ];
   },
   async headers() {

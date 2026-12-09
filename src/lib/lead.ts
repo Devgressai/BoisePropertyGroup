@@ -88,13 +88,15 @@ const oneOf = (v: unknown, list: { value: string }[]) =>
 /**
  * Consent wording (TCPA). The EXACT text the seller ticked is copied into the
  * lead email with a timestamp, so there is a record of what they agreed to.
- * Contact consent is required to send the form. It covers Boise Property
+ * Contact consent is OPTIONAL (owner decision 2026-12-08: consent is not a
+ * condition of an offer). Unticked, we still reply about the request the seller
+ * made, but no automated calls or marketing texts. It covers Boise Property
  * Group only: on the owner's decision (2026-11-13) there is no marketing-partner
  * consent and no lead goes to any partner. Adding one needs a new consent box,
  * the partners named on /privacy-policy, and attorney review first.
  */
 export const CONSENT_CONTACT =
-  "I agree that Boise Property Group may contact me about this property by phone call or text message at the number I gave, including by automated means. Message and data rates may apply. Reply STOP to opt out of texts.";
+  "I agree that Boise Property Group may contact me about this property by phone call or text message at the number I gave, including by automated means. Consent is not a condition of any offer. Message and data rates may apply. You can opt out at any time by replying STOP, by telling us on a call, or by any other reasonable means.";
 
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 /** US numbers: 10 digits, optionally a leading 1. */
@@ -134,7 +136,6 @@ export function parseDetails(body: Record<string, unknown>): { ok: true; lead: L
   if (!rawPhone) return { ok: false, error: "Please add a phone number." };
   if (!phone) return { ok: false, error: "That phone number doesn't look complete." };
   if (email && !EMAIL_RE.test(email)) return { ok: false, error: "That email address doesn't look right." };
-  if (body.consentContact !== true) return { ok: false, error: "Please tick the box agreeing that we may call or text you." };
   return {
     ok: true,
     lead: {
@@ -150,7 +151,7 @@ export function parseDetails(body: Record<string, unknown>): { ok: true; lead: L
       role: oneOf(body.role, ROLES),
       notes: clip(body.notes, 2000),
       page: clip(body.page, 200).replace(/[^\w\-/.]/g, ""),
-      consentContact: true,
+      consentContact: body.consentContact === true,
     },
   };
 }

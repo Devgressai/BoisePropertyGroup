@@ -140,7 +140,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <p className="serif mt-3 text-[1.5rem] font-semibold leading-snug text-white">{sellPage.h1}</p>
               <p className="mt-2 leading-relaxed">{sellPage.description}</p>
               <Link href={`/${sellPage.slug}`} className="btn btn-brass mt-6">
-                How a direct sale works for this <span aria-hidden="true">→</span>
+                Get a cash offer for your house <span aria-hidden="true">→</span>
               </Link>
             </div>
           )}
@@ -161,14 +161,17 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <LinkList
               heading="Other guides"
               cols={1}
+              // Capped: listing every guide on every guide spread link weight
+              // thinly and pulled it away from the sell pages (12-08 audit).
               items={guides
                 .filter((o) => o.slug !== g.slug && o.cluster !== g.cluster && guideContentFor(o.slug))
+                .slice(0, 6)
                 .map((o) => ({ href: `/guides/${o.slug}`, label: o.h1 }))}
             />
             <LinkList
               heading="Where this applies in Ada County"
               cols={2}
-              items={relatedPlaces.map((l) => ({ href: l.href, label: `Selling property in ${l.label}` }))}
+              items={relatedPlaces.map((l) => ({ href: l.href, label: `Sell your house fast in ${l.label}` }))}
             />
           </div>
         </ArticleBody>

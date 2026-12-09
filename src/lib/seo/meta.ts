@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/data/site";
 
 /** Google shows roughly 60 characters of a title and ~160 of a description. */
-export const TITLE_MAX = 65;
+export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 160;
 const SUFFIX = ` | ${site.name}`;
 

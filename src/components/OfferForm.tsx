@@ -162,17 +162,20 @@ export default function OfferForm({
     if (!d.phone.trim()) return fail("phone", "Please add a phone number.");
     if (!normalizePhone(d.phone)) return fail("phone", "That phone number doesn't look complete. Use ten digits.");
     if (d.email && !EMAIL_RE.test(d.email.trim())) return fail("email", "That email address doesn't look right.");
-    if (!consentContact) return fail("consent", "Please tick the box agreeing that we may call or text you.");
     setBadField("");
     setBusy(true);
     setError("");
     try {
       const r = await post({ step: 2, leadId, address, ...d, consentContact });
-      if (!r.ok) throw new Error(r.error);
+      // Only the server's own message is shown. A network failure or timeout
+      // surfaces as a raw browser string ("Failed to fetch"), so it gets ours.
+      if (!r.ok) {
+        setError(typeof r.error === "string" && r.error ? r.error : SEND_FAILED);
+        return;
+      }
       setStep(3);
-    } catch (err) {
-      const msg = err instanceof Error && err.message ? err.message : "";
-      setError(msg || SEND_FAILED);
+    } catch {
+      setError(SEND_FAILED);
     } finally {
       setBusy(false);
     }
@@ -311,8 +314,8 @@ export default function OfferForm({
 
         <div className="mt-5 grid gap-3">
           <label className="flex items-start gap-3 text-[0.82rem] leading-relaxed text-[var(--bpg-muted)]">
-            <input id={`${uid}-consent`} type="checkbox" className="mt-0.5 h-5 w-5 flex-none accent-[var(--bpg-ink)]" aria-invalid={badField === "consent" || undefined} checked={consentContact} onChange={(e) => setConsentContact(e.target.checked)} required aria-required="true" />
-            <span>{CONSENT_CONTACT} <span className="text-[var(--bpg-ink)]">(required)</span></span>
+            <input id={`${uid}-consent`} type="checkbox" className="mt-0.5 h-5 w-5 flex-none accent-[var(--bpg-ink)]" aria-invalid={badField === "consent" || undefined} checked={consentContact} onChange={(e) => setConsentContact(e.target.checked)} />
+            <span>{CONSENT_CONTACT} <span className="text-[var(--bpg-ink)]">(optional)</span></span>
           </label>
           <p className="text-xs leading-relaxed text-[var(--bpg-muted)]">
             How we use your details:{" "}

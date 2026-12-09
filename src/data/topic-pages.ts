@@ -436,7 +436,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Behind on payments in Boise or Ada County? We buy before the trustee's sale, the loan is paid off at closing, and you pick the date. Any condition.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-08",
     guides: ["how-to-avoid-foreclosure-in-idaho", "idaho-foreclosure-timeline", "short-sale-vs-deed-in-lieu-in-idaho", "after-a-foreclosure-sale-in-idaho", "foreclosure-rescue-scams-in-idaho", "bankruptcy-and-foreclosure-in-idaho", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "If a house in Boise or elsewhere in Ada County is heading toward a trustee's sale, selling it before the sale date is one option the owner still has. If the property is worth more than what is owed, it is the option that can leave the difference with the owner rather than at the auction. Idaho requires notice of a trustee's sale at least 120 days before the sale, so the clock is real but not instant.",
@@ -468,7 +468,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "The payoff figure is not your balance",
         body: [
-          "Any sale pays the loan off at closing, so the number that matters is the payoff, which the CFPB says includes interest through the payoff day and may include unpaid fees. Weighing that figure against keeping the house is the subject of [sell or keep a house facing foreclosure](/sell-or-keep-house-facing-foreclosure-idaho).",
+          "Any sale pays the loan off at closing, so the number that matters is the payoff, which the CFPB says includes interest through the payoff day and may include unpaid fees. Weighing that figure against keeping the house is covered in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho).",
         ],
         claims: ["sk-cfpb-payoff-differs-from-balance"],
       },
@@ -497,7 +497,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "What we can do, and what we cannot",
         body: [
-          "We cannot stop a foreclosure, negotiate with your lender, or promise any outcome but our own purchase. The routes for keeping the house are in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho), and [sell or keep](/sell-or-keep-house-facing-foreclosure-idaho) weighs a sale against them. Bankruptcy changes the picture in its own way; see [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho) and talk to a bankruptcy attorney.",
+          "We cannot stop a foreclosure, negotiate with your lender, or promise any outcome but our own purchase. The routes for keeping the house, and how a sale compares with them, are in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho). Bankruptcy changes the picture in its own way; see [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho) and talk to a bankruptcy attorney.",
           "Be wary of anyone who asks for money up front, asks you to sign over the title, or tells you to stop paying your lender. Those are among the warning signs the CFPB lists for foreclosure rescue scams, and our guide to [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho) covers the rest. A HUD-approved housing counselor provides foreclosure prevention counseling free of charge, though no counselor can promise you will keep the home.",
         ],
         claims: ["fs-cfpb-scam-warning-signs", "af-cfpb-housing-counselor-what-they-do"],
@@ -526,7 +526,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy raw land, acreage, rural parcels and infill lots across Ada County. What we look at first — water, access, irrigation and who governs the parcel.",
     published: "2026-11-12",
-    updated: "2026-11-26",
+    updated: "2026-12-08",
     guides: ["selling-land-or-acreage-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county"],
     intro: [
       "We buy land across Ada County — raw ground, rural acreage with a well and septic, infill lots and parcels with access, easement, water or floodplain complications. Size matters less than four things: whether the parcel has water, legal access, irrigation rights, and which government decides what can be built on it. This page is about selling the parcel to us. What each of those rules says, with the statutes, is in our guide to [what decides what Ada County land can become](/guides/selling-land-or-acreage-in-ada-county).",
@@ -567,7 +567,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Do unpaid irrigation district assessments follow the land?",
         body: [
-          "Idaho Code 43-706 makes an irrigation district's assessments a lien on the assessed property from the first Monday in March of each year. The statute calls it a first lien, superior to any mortgage or deed of trust, and it stays until the assessments are paid, the property is sold for payment, or they are cancelled. The section adds that on any sale of the property, the purchaser at that sale takes it subject to any annual district assessment still unpaid.",
+          "Idaho Code 43-706 makes an irrigation district's assessments a lien on the assessed property from the first Monday in March of each year. The statute calls it a first lien, superior to any mortgage or deed of trust, and it stays until the assessments are paid, the property is sold for payment, or they are cancelled. How that lien applies to a particular sale, and who ends up paying it, is a question for the title company or an attorney; in practice an unpaid assessment is normally settled at closing.",
           "That statute covers irrigation districts. The 27 irrigation entities on Ada County's map also include ditch companies and lateral associations, which 43-706 does not address. If you have an assessment bill, send it with the parcel number so the entity can be identified.",
         ],
         claims: ["ld2-irrigation-district-assessment-first-lien", "ada-27-irrigation-entities"],
@@ -809,7 +809,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy Boise and Ada County houses with judgment, tax, HOA or mechanic's liens on title. How each lien is paid at closing and what the title search shows.",
     published: "2026-11-13",
-    updated: "2026-11-18",
+    updated: "2026-12-08",
     guides: ["liens-and-judgments-when-selling-in-idaho", "how-a-property-sale-closes-in-idaho"],
     intro: [
       "Yes, we buy houses in Boise and across Ada County that have liens or judgments recorded against them. A lien is a claim against the property for a debt. In a sale it is paid out of the price at closing, so the first question is whether the price covers what is owed. Older problems, such as a loan paid off but never released, are covered in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho). We buy with our own capital, the purchase closes through a local title company, and you choose the date.",
@@ -857,7 +857,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Tax, irrigation and utility charges that stay with the land",
         body: [
           "Idaho property taxes are a first and prior lien on the property, discharged only by payment or cancellation, so unpaid tax is settled ahead of everything else. If the tax has gone delinquent, a separate three-year clock is running; our page on [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho) covers it.",
-          "Irrigation district assessments are also a first lien, superior to a mortgage, and a buyer takes the property subject to any annual assessment unpaid at the time of sale. [In Meridian](/sell-my-house-fast-meridian-id), debt for city utility services is the property owner's responsibility regardless of who used them. Charges like these show up in the arithmetic even when nothing is recorded under your name.",
+          "Irrigation district assessments are also a first lien, superior to a mortgage, until they are paid, so an unpaid assessment is normally settled at closing. [In Meridian](/sell-my-house-fast-meridian-id), debt for city utility services is the property owner's responsibility regardless of who used them. Charges like these show up in the arithmetic even when nothing is recorded under your name.",
         ],
         claims: ["ln-property-tax-first-lien-perpetual", "id-tax-deed-three-year-delinquency", "id-irrigation-assessment-lien-survives-sale", "meridian-utility-debt-stays-with-property"],
       },
@@ -1537,141 +1537,6 @@ export const TOPIC_PAGES: TopicPage[] = [
         ],
         "claims": [
           "vb-cfpa-written-notice-required"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "sell-or-keep-house-facing-foreclosure-idaho",
-    "kind": "decision",
-    "title": "Should You Sell or Keep a House in Foreclosure in Idaho?",
-    "h1": "Should you sell your house to avoid foreclosure in Idaho, or keep it?",
-    "eyebrow": "Before you sign",
-    "description": "When selling an Idaho house before a trustee's sale works, when curing the default is the better route, and when a sale needs the lender's agreement.",
-    "published": "2026-11-13",
-    "updated": "2026-11-13",
-    "guides": ["how-to-avoid-foreclosure-in-idaho", "idaho-foreclosure-timeline", "short-sale-vs-deed-in-lieu-in-idaho", "after-a-foreclosure-sale-in-idaho", "foreclosure-rescue-scams-in-idaho", "bankruptcy-and-foreclosure-in-idaho", "idaho-foreclosure-vs-property-tax-delinquency"],
-    "intro": [
-      "Selling works when the sale will pay the loan in full and can close before the trustee's sale. Keeping the house works when you can pay the amount Idaho Code 45-1506(12) requires to cure the default, or when your servicer approves a plan you can afford. If you owe more than the house will sell for, a sale needs the lender's agreement, and that is a short sale.",
-      "This page describes what Idaho statutes, federal mortgage rules and federal consumer pages say. It is not legal or tax advice and it is not applied to your situation. We cannot stop a foreclosure or negotiate with a lender. An Idaho attorney or a HUD-approved housing counselor should look at your notices and your loan before you decide."
-    ],
-    "sections": [
-      {
-        "heading": "Start with the payoff figure, not the loan balance",
-        "body": [
-          "Both routes start with one number from your servicer. The Consumer Financial Protection Bureau describes the payoff amount as how much you will have to pay to satisfy the terms of the loan and completely pay off the debt. It says the payoff amount is different from the current balance. It includes interest due through the day of payoff and may include fees that have been charged and not yet paid.",
-          "A federal rule, 12 CFR 1026.36(c)(3), covers consumer loans secured by a dwelling. It requires the creditor, assignee or servicer to provide an accurate statement of the total balance required to pay the obligation in full as of a specified date. The statement must be sent within a reasonable time, and in no case more than seven business days, after a written request from the consumer or a person acting for the consumer.",
-          "The same paragraph has an exception that matters here. When the statement cannot be provided within seven business days because the loan is in bankruptcy or foreclosure, it must be provided within a reasonable time. Make the request in writing and make it early.",
-          "Ask in the same letter for the amount needed to cure the default. The payoff is what a sale has to cover. The cure amount is what keeping the house costs today."
-        ],
-        "claims": [
-          "sk-cfpb-payoff-differs-from-balance",
-          "sk-payoff-statement-seven-business-days"
-        ]
-      },
-      {
-        "heading": "When selling works: the sale pays the loan in full",
-        "body": [
-          "A sale solves the problem when the price covers the payoff, any other liens on the property, and the costs of selling. Idaho Code 55-613 defines encumbrances to include taxes, assessments and all liens on real property, so the first loan may not be the only figure to check. Our guide to [liens and judgments when selling](/guides/liens-and-judgments-when-selling-in-idaho) covers the others.",
-          "Idaho Code 45-1514 says what happens to the deed of trust once the loan is paid. Upon performance of the obligation the deed of trust secures, the trustee, upon written request of the beneficiary, shall reconvey the property to the grantor. A beneficiary who refuses to make the request, or a trustee who refuses to reconvey, is liable as provided by law for refusing to discharge a mortgage.",
-          "Title 45, chapter 12 adds a backstop for the title company. Under Idaho Code 45-1202, a title insurer or title agent that has fully paid the obligation, or holds satisfactory evidence of payment in full, may reconvey the deed of trust itself. Under 45-1203 it may send the beneficiary or servicer a notice of intent not less than 30 days after payment in full, and it may record the reconveyance if no objection has arrived when 60 days have elapsed. The recorded release of the old deed of trust can therefore follow the closing.",
-          "Money left after the payoff, the other liens and the costs of sale goes to the seller. That is the equity a sale before the trustee's date is meant to keep. Compare routes on what you would clear, as set out in [direct sale or listing](/cash-offer-vs-listing-idaho)."
-        ],
-        "claims": [
-          "cl-encumbrances-include-taxes-liens",
-          "sk-reconveyance-on-performance",
-          "sk-title-agent-may-reconvey",
-          "sk-title-agent-reconveyance-30-and-60-days"
-        ]
-      },
-      {
-        "heading": "When keeping the house is the better route",
-        "body": [
-          "Idaho law lets a borrower end a trustee's sale by paying what is past due. Under Idaho Code 45-1506(12), the grantor, a successor in interest, or a holder of a subordinate lien of record may pay the beneficiary the entire amount then due, other than the portion of principal that would not be due had no default occurred. The payment may be made at any time within 115 days of the recording of the notice of default.",
-          "The amount includes costs and expenses actually incurred in enforcing the obligation, a reasonable trustee's fee, and attorney's fees as the promissory note provides. On payment the default is cured, the proceedings are dismissed or discontinued, and the deed of trust is reinstated as if no acceleration had occurred.",
-          "An owner who can pay that amount, can afford the regular payment afterward, and wants to stay keeps the house and the equity in it by curing. A sale gives up the house.",
-          "The second route runs through the servicer. 12 CFR 1024.41 sets procedures for loss mitigation applications. If a servicer receives a complete application more than 37 days before a foreclosure sale, it must, within 30 days, evaluate the borrower for all loss mitigation options available and give written notice of which options, if any, it will offer.",
-          "Paragraph (g) of the same rule covers a complete application submitted after the first foreclosure notice or filing and more than 37 days before the sale. The servicer may not conduct the sale unless one of three things has happened. It has sent notice that the borrower is not eligible for any option and no appeal remains. The borrower has rejected every option offered. Or the borrower has failed to perform under a loss mitigation agreement.",
-          "The rule has limits. It states that nothing in it imposes a duty on a servicer to provide any borrower with any specific loss mitigation option, and it applies a narrower set of requirements to small servicers. It sets a procedure and promises no result. A housing counselor or an attorney can tell you whether it covers your loan."
-        ],
-        "claims": [
-          "sk-cure-right-115-days",
-          "sk-loss-mit-evaluation-37-and-30-days",
-          "sk-loss-mit-sale-prohibition",
-          "sk-loss-mit-no-duty-specific-option"
-        ]
-      },
-      {
-        "heading": "When a sale needs the lender's agreement",
-        "body": [
-          "If the payoff and the other liens add up to more than the house will sell for, an ordinary sale does not pay the loan in full. The CFPB defines a short sale as a sale of your home for less than what you owe on your mortgage, and classes it as a type of loss mitigation. If the lender or servicer agrees to it, you may be able to sell the home to pay off the mortgage even if the price or proceeds are less than the remaining balance. The CFPB adds that in a state where the borrower is responsible for a deficiency, the borrower will want to ask the lender to waive it before going through with a short sale, and to get any waiver in writing. Whether and how a deficiency applies to an Idaho loan is a question for an Idaho attorney. The detail is in [short sale vs deed in lieu in Idaho](/guides/short-sale-vs-deed-in-lieu-in-idaho).",
-          "The agreement is the lender's to give. We cannot negotiate with your lender or obtain that agreement for you, and no buyer can promise it."
-        ],
-        "claims": [
-          "sk-cfpb-short-sale-definition",
-          "sk-cfpb-short-sale-deficiency-waiver"
-        ]
-      },
-      {
-        "heading": "How the time a sale takes compares with the notice period",
-        "body": [
-          "Idaho Code 45-1506 requires notice of a trustee's sale to be given at least 120 days before the day fixed for the sale. The notice must also be published once a week for four successive weeks, with the last publication at least 30 days before the sale. Those are statutory minimums. The date that governs your decision is the sale date printed on your own notice. Every step and day count is in the [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline).",
-          "Three shorter clocks run inside that period. The cure right in 45-1506(12) runs for 115 days from the recording of the notice of default, which is a different starting point from the notice of sale. A payoff statement can take up to seven business days after a written request, or a reasonable time when the loan is in foreclosure. Under Idaho Code 45-1603, no funds and no interest in the property may transfer until the five-day cancellation period on a contract signed during the foreclosure period has passed.",
-          "A sale to a buyer who needs a loan depends on finding that buyer and on the buyer's lender. A sale to a direct buyer depends on the buyer's funds and on the title work. We buy with our own capital and close through a local title company, and a three-week close is realistic. None of that changes the trustee's date.",
-          "Under 45-1506(8), the sale is held on the date in the notice unless it is postponed. The trustee may postpone it upon request of the beneficiary, to a date not more than 30 days after the date from which it is postponed, and a postponed sale may be postponed again in the same manner. The subsection gives that request to the beneficiary. It names no right for an owner or a buyer to postpone the sale. A sale of the house that has not closed by the trustee's date does not pay off the loan. [Selling a house before foreclosure](/sell-house-before-foreclosure-idaho) covers the practical steps."
-        ],
-        "claims": [
-          "id-trustee-sale-120-day-notice",
-          "id-trustee-sale-publication",
-          "sk-cure-right-115-days",
-          "sk-payoff-statement-seven-business-days",
-          "vb-cfpa-five-business-day-rescission",
-          "sk-trustee-sale-postponement-beneficiary-request"
-        ]
-      },
-      {
-        "heading": "A contract signed during foreclosure can be cancelled within five business days, ours included",
-        "body": [
-          "Idaho's Consumer Foreclosure Protection Act applies to contracts made during the foreclosure period. Under Idaho Code 45-1602, a contract with the owner of record that involves the transfer of an interest in residential property subject to foreclosure must be in writing. It must come with a statutory notice in at least 12-point boldface type. The notice warns that a plan to rescue a home from foreclosure may cost the owner valuable equity, and tells the owner to consult an attorney or financial professional.",
-          "Idaho Code 45-1603 gives a person whose property is in foreclosure the right to cancel any contract relating to the property, made during the foreclosure period, within five business days of entering into it. Cancellation happens when the owner gives written notice to all other parties. The notice needs no particular form. It is effective if it shows the intention not to be bound.",
-          "The wording of the statutory notice says five days. The operative section, 45-1603, says five business days. The notice of default that the trustee must mail under Idaho Code 45-1505 carries a similar warning and adds this sentence: \"Do not delay seeking advice, because the longer you wait, the fewer options you may have.\"",
-          "The Act excludes regulated lenders, banks and similar chartered institutions, licensed mortgage lenders and brokers, and family members of the owner. We are none of those. A purchase agreement you sign with us during the foreclosure period must carry the written notice, and you may cancel it within five business days by telling us in writing. A violation of the Act exposes the violator to penalties and damages under the Idaho Consumer Protection Act. [How to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho) lists the other checks to run on any buyer."
-        ],
-        "claims": [
-          "vb-cfpa-written-notice-required",
-          "vb-cfpa-five-business-day-rescission",
-          "sk-notice-of-default-recorded-and-warning",
-          "vb-cfpa-exclusions",
-          "vb-cfpa-penalties-title-48"
-        ]
-      },
-      {
-        "heading": "Free help before you decide",
-        "body": [
-          "The CFPB says a housing counselor at a HUD-approved agency is trained and certified by the government to help you assess your financial situation and evaluate your options when you are having trouble paying your mortgage. HUD-approved housing counseling agencies provide foreclosure prevention counseling free of charge. They can also help you talk to your servicer and understand any options the servicer has offered. The routes for keeping the house are set out in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho).",
-          "The CFPB is also plain about the limits. A housing counselor cannot promise that you will get to keep your home. If you are facing imminent foreclosure or have been served with legal papers, the CFPB says you may also need to consult an attorney.",
-          "The CFPB lists two phone routes to a counselor: the HOPE Hotline at (888) 995-4673, open 24 hours a day, and the CFPB's own line at (855) 411-2372. Idaho's statutory notice under 45-1602 also tells owners that HUD maintains a list of approved housing counselors who can provide free information.",
-          "Talk to a counselor before you talk price with any buyer. The Federal Trade Commission describes equity-skimming schemes in which a homeowner is tricked into selling for cash for much less than similar homes nearby. Check any offer, ours included, against what similar homes have sold for."
-        ],
-        "claims": [
-          "sk-cfpb-hud-counselor-free",
-          "sk-cfpb-counselor-cannot-promise",
-          "vb-cfpa-written-notice-required",
-          "vb-ftc-equity-skimming"
-        ]
-      },
-      {
-        "heading": "Where we fit, and where we do not",
-        "body": [
-          "We cannot stop a foreclosure, negotiate with your lender, or give legal or tax advice. What we do is buy houses in any condition with our own capital. Our purchases close through a local title company, you choose the closing date, and a three-week close is realistic.",
-          "Do not sell to us if you can cure the default, can afford the payments afterward, and want to stay. Do not sell to us while your servicer is reviewing a complete loss mitigation application, or after it has offered a plan you can carry. Do not sell to us if you owe more than the house will sell for, unless your lender has agreed to the sale in writing. Do not sell to us if the house is in good condition and your sale date leaves time to list it. A listing with a licensed Idaho agent puts the house in front of more buyers than one offer from us does.",
-          "A sale to us fits a narrower case: the price covers the payoff, the trustee's date is close, and the condition of the house or the time left makes a listing unrealistic. Before you sign with us or with anyone else, talk to a HUD-approved housing counselor or an Idaho attorney."
-        ],
-        "claims": [
-          "sk-cure-right-115-days",
-          "sk-loss-mit-sale-prohibition",
-          "sk-cfpb-short-sale-definition",
-          "sk-cfpb-hud-counselor-free"
         ]
       }
     ]

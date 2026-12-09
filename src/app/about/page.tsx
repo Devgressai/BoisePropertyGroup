@@ -106,8 +106,8 @@ export default function About() {
               <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
                 <p className="leading-relaxed">
                   {hasLegalEntity ? site.legalEntity : "Boise Property Group"} buys in Ada County
-                  and, selectively, wider across the Treasure Valley. We are early, and we would
-                  rather say that than manufacture a track record.
+                  and, selectively, wider across the Treasure Valley, and is buying now. We would
+                  rather show you the arithmetic than manufacture a track record.
                 </p>
                 <p className="leading-relaxed">
                   What we will not do is claim transactions we have not closed, reviews nobody
@@ -127,9 +127,9 @@ export default function About() {
                   </p>
                 )}
                 <p className="leading-relaxed">
-                  The offer form on this site comes to our own inbox and goes nowhere else. We do
+                  The offer form on this site comes to our own inbox. We do
                   not pass enquiries to other buyers or to marketing companies; the{" "}
-                  <a href="/privacy-policy">privacy policy</a> sets out exactly what is collected.
+                  <a href="/privacy-policy">privacy policy</a> sets out exactly what is collected and which services carry it.
                 </p>
                 <p className="leading-relaxed">
                   Checking a buyer before you sign anything is sensible, and Idaho gives you the

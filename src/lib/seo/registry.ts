@@ -48,14 +48,16 @@ export interface PageEntry {
 const PLACE_CONTENT_UPDATED = "2026-09-12";
 /** Place pages whose substance changed after PLACE_CONTENT_UPDATED. */
 const PLACE_UPDATED: Record<string, string> = {
-  "sell-my-house-fast-kuna-id": "2026-11-18",
-  "sell-my-house-fast-boise-id": "2026-11-18",
-  "sell-my-house-fast-meridian-id": "2026-11-18",
-  "sell-my-house-fast-eagle-id": "2026-11-18",
-  "sell-my-house-fast-garden-city-id": "2026-11-18",
+  "sell-my-house-fast-kuna-id": "2026-12-08",
+  "sell-my-house-fast-boise-id": "2026-12-08",
+  "sell-my-house-fast-meridian-id": "2026-12-08",
+  "sell-my-house-fast-eagle-id": "2026-11-26",
+  "sell-my-house-fast-garden-city-id": "2026-11-26",
+  "sell-my-house-fast-star-id": "2026-11-26",
+  "sell-my-house-fast-ada-county": "2026-11-26",
 };
 const placeUpdated = (slug: string) => PLACE_UPDATED[slug] ?? PLACE_CONTENT_UPDATED;
-const COMMERCIAL_CONTENT_UPDATED = "2026-09-12";
+const COMMERCIAL_CONTENT_UPDATED = "2026-11-26";
 
 /** Place pages that have earned an index — the SAME gate the route uses. */
 export function publishedPlaces() {
@@ -92,15 +94,15 @@ const commercialStage = (kind: "asset" | "explainer"): Stage => (kind === "expla
 
 export function registry(): PageEntry[] {
   const out: PageEntry[] = [
-    { path: "/", label: "Home", kind: "home", stage: "bofu", parent: null, updated: "2026-11-11" },
+    { path: "/", label: "Home", kind: "home", stage: "bofu", parent: null, updated: "2026-12-08" },
     { path: "/how-it-works", label: "How it works", kind: "process", stage: "mofu", parent: "/", updated: "2026-11-18" },
     { path: "/about", label: "About", kind: "trust", stage: "mofu", parent: "/", updated: "2026-11-18" },
     { path: "/what-we-buy", label: "What we buy", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-11-11" },
-    { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-11-11" },
-    { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-11-13" },
+    { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-08" },
+    { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-08" },
     { path: "/locations", label: "Areas we buy in", kind: "hub", stage: "bofu", parent: "/", updated: "2026-11-18" },
-    { path: "/guides", label: "Guides", kind: "hub", stage: "tofu", parent: "/", updated: "2026-09-16" },
-    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-11-18" },
+    { path: "/guides", label: "Guides", kind: "hub", stage: "tofu", parent: "/", updated: "2026-11-26" },
+    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-11-26" },
   ];
 
   if (contentFor(county.slug)) {

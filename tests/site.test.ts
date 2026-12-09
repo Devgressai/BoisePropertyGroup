@@ -100,11 +100,11 @@ describe("lead form step 2 (lib/lead.ts)", () => {
     expect(parseDetails({ ...ok, email: "pat@example.com" })).toMatchObject({ ok: true });
   });
 
-  it("requires call/text consent", () => {
+  it("treats call/text consent as optional and records only a real tick", () => {
     const ok = { ...base, phone: "208 555 0134" };
-    expect(parseDetails({ ...ok, consentContact: false })).toMatchObject({ ok: false, error: /call or text/ });
-    expect(parseDetails({ ...ok, consentContact: "true" })).toMatchObject({ ok: false });
-    expect(parseDetails({ ...ok, consentContact: true })).toMatchObject({ ok: true });
+    expect(parseDetails({ ...ok, consentContact: false })).toMatchObject({ ok: true, lead: { consentContact: false } });
+    expect(parseDetails({ ...ok, consentContact: "true" })).toMatchObject({ ok: true, lead: { consentContact: false } });
+    expect(parseDetails({ ...ok, consentContact: true })).toMatchObject({ ok: true, lead: { consentContact: true } });
   });
 
   it("rejects a malformed phone or email rather than delivering a dead lead", () => {

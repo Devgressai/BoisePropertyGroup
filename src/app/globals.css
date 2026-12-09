@@ -104,6 +104,11 @@ body {
   outline-offset: 3px;
   border-radius: 4px;
 }
+/* On navy the accent ring is ~1.8:1 (WCAG 1.4.11 wants 3:1); brass is 8.35:1. */
+[class*="bg-[var(--bpg-navy)]"] :focus-visible,
+footer :focus-visible {
+  outline-color: var(--bpg-brass);
+}
 ::selection { background: var(--bpg-navy); color: #fff; }
 
 /* ── Display scale ──────────────────────────────────────────────────────────

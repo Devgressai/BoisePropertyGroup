@@ -20,7 +20,7 @@ const POINTS = [
     d: "We purchase with our own capital. Your enquiry is not passed to another company to bid on.",
   },
   {
-    t: "We are early, and we say so",
+    t: "Judge us on the offer",
     d: "You will find no reviews, sold counts or awards on this site, because we will not invent them. Judge us on the offer and its arithmetic.",
   },
   {
@@ -29,7 +29,7 @@ const POINTS = [
   },
   {
     t: "Your details stay here",
-    d: "The form goes to our inbox and nowhere else. No marketing partners, no tracking scripts.",
+    d: "The form comes to us, not to other buyers. No marketing partners, no tracking scripts; the privacy policy names the services that carry it.",
   },
 ];
 
