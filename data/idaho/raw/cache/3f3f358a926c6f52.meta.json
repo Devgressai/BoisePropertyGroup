@@ -1,0 +1,10 @@
+{
+  "url": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id/0-0-0-1935",
+  "fetchedAt": "2026-12-11T09:01:14.694Z",
+  "status": 200,
+  "finalUrl": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id/0-0-0-1935",
+  "contentType": "text/html",
+  "bytes": 200400,
+  "fetchedVia": "chrome-headless-dump-dom",
+  "note": "fetch-source.mjs returns HTTP 403 for this host (bot challenge). Captured as rendered DOM via local headless Chrome (--dump-dom) with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

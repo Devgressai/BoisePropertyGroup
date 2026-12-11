@@ -1,0 +1,136 @@
+{
+  "guide": {
+    "slug": "how-to-estimate-a-house-value-in-idaho",
+    "title": "How to Estimate a House Value in Idaho",
+    "h1": "How to estimate what an Idaho house is worth",
+    "description": "The price is not a required part of an Idaho deed. What the assessor's value, an agent's opinion, a broker price opinion and an appraisal each tell you.",
+    "cluster": "closing",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "sell": [
+      "sell-house-as-is-idaho"
+    ],
+    "handoff": "If you would rather weigh a direct offer than build a value yourself, our offer page sets out the arithmetic behind the number, line by line."
+  },
+  "content": {
+    "intro": [
+      "In Idaho you estimate a house's value by combining sources, because the sale price is not a required element of a recorded deed. The usual ones are the assessor's market value on your annual notice, an agent's opinion of price, a broker price opinion and a licensed appraisal. A broker price opinion must say that it is not an appraisal, and the assessor's figure is an estimate of market value as of January 1, not a price anyone paid.",
+      "This page describes what Idaho statutes, Ada County and federal agencies say. It is not legal advice and it is not a valuation of any property. A question about a particular sale is one for an Idaho attorney or a licensed appraiser."
+    ],
+    "sections": [
+      {
+        "heading": "Why can't you look up what the house next door sold for?",
+        "body": [
+          "You can see who owns it and what was recorded. Whether you can see a price depends on the documents, because Idaho does not make the price a required part of a deed. Idaho Code 31-2419 opens every book of record, map, survey and other paper in a county recorder's office to inspection by anyone, without charge. Idaho Code 55-601, which says what a conveyance must contain, requires a signed writing and the buyer's name and complete mailing address. The price is not among those elements.",
+          "County assessors describe the consequence themselves. One Idaho assessor calls Idaho a non-disclosure state and says its office depends heavily on the public to provide sales information. The Ada County Assessor says the sales information it uses is gathered from the Multiple Listing Service, property owners, realtors, builders, developers and independent appraisers.",
+          "Licensees are one route to the prices that are known. Idaho's brokerage agency law says information generally disseminated in the marketplace is not confidential client information, and that a \"sold\" price of real property is not confidential client information either. That is a statement about an agent's duty of confidentiality. It does not oblige anyone to give you a list of sales."
+        ],
+        "claims": [
+          "cl-recorder-records-open-without-charge",
+          "cl-deed-writing-subscribed-grantee-address",
+          "idaho-deed-content-requirement-omits-price",
+          "cl-idaho-non-disclosure-state",
+          "hv-ada-sales-information-sources",
+          "hv-sold-price-not-confidential"
+        ]
+      },
+      {
+        "heading": "How close is the assessor's value to what a house would sell for?",
+        "body": [
+          "It is meant to be market value, within a tolerance the law itself sets. Idaho Code 63-205 requires taxable property to be assessed every year at market value for assessment purposes as of 12:01 a.m. on January 1. The Ada County Assessor says that value comes from an appraisal process that includes analyzing construction costs, reviewing recent sales data, and may require a personal visit to the property. The Assessor also says it does not set a value: it estimates what a typical buyer would reasonably pay on January 1.",
+          "The Assessor's glossary defines market value as the most probable price, as of a specified date, for which the property should sell after reasonable exposure in a competitive market, with buyer and seller each acting prudently and knowledgeably and neither under undue duress.",
+          "Two statutes explain why the result is an estimate. Idaho Code 63-208 requires the median ratio of assessed value to market value, for each category of property tested, to fall within 90% to 110% of market value. That is a test of a whole category, so one house can sit outside it while the county complies. Idaho Code 63-314 requires each property to be appraised at least once every five years, and in the years between, property not appraised is indexed to current market value using market transactions."
+        ],
+        "claims": [
+          "pt-assessment-as-of-jan-1",
+          "hv-ada-assessed-value-method",
+          "ada-assessor-does-not-set-value",
+          "hv-ada-glossary-market-value",
+          "idaho-assessment-ratio-band-90-110",
+          "idaho-appraisal-cycle-five-years"
+        ]
+      },
+      {
+        "heading": "What does your Ada County assessment notice tell you about value?",
+        "body": [
+          "It gives three years of the county's opinion of your own parcel. Idaho Code 63-308 requires the notice to be mailed by the first Monday in June, stating the current year's market value for assessment purposes and the right to appeal, together with the previous two years' values. The Ada County Assessor says owners can view and download their notices from its online property records.",
+          "If you think the figure is higher than the house would probably sell for, the Assessor encourages you to submit market information and says the appraiser assigned to the property will consider it. It lists the typical kinds: a realtor's comparative market analysis, copies of independent appraisals done for sales or refinance, and repair estimates.",
+          "The formal route is the county Board of Equalization. Under Idaho Code 63-501A, an appeal of a value on the property roll must be filed by the end of normal business hours on the fourth Monday of June, and the Ada County Assessor says the appeal addresses only market value, not taxes. The burden of proof, the tax bill and what an appeal means in the year of a sale are in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "pt-assessment-notice-first-monday-june",
+          "pt-ada-notices-online",
+          "hv-ada-market-evidence-types",
+          "pt-appeal-deadline-fourth-monday-june",
+          "pt-ada-appeal-filed-with-commissioners"
+        ]
+      },
+      {
+        "heading": "What the FHFA House Price Index says about the Boise area",
+        "body": [
+          "It tells you how prices have moved, not what one house is worth. The Federal Housing Finance Agency describes its House Price Index as a broad measure of the movement of single-family house prices. It is a weighted, repeat-sales index: it measures average price changes in repeat sales or refinancings of the same properties, using single-family mortgages bought or securitized by Fannie Mae or Freddie Mac since January 1975.",
+          "FHFA says it publishes indexes for every metropolitan statistical area in the United States, and its all-transactions metro file carries a series labelled \"Boise City, ID\". The type of index matters. FHFA's flagship index leaves out non-conforming and non-conventional mortgages, and its sample excludes condominiums, cooperatives, multi-unit properties and planned unit developments. The all-transactions index adds appraisal values from refinance mortgages to that purchase data.",
+          "The index is an average across many properties, so it is not a measure of any one house, its condition or the work done to it. This page quotes no index figures. Read them from FHFA directly, for the series and the quarters you need."
+        ],
+        "claims": [
+          "hv-fhfa-hpi-broad-measure-repeat-sales",
+          "hv-fhfa-every-msa",
+          "hv-fhfa-boise-city-series",
+          "hv-fhfa-purchase-only-exclusions",
+          "hv-fhfa-all-transactions-adds-appraisals"
+        ]
+      },
+      {
+        "heading": "What is a licensed appraisal in Idaho?",
+        "body": [
+          "It is an opinion or conclusion of value of identified real estate, which is how Idaho's Real Estate Appraisers Act defines an appraisal. Idaho Code 54-4103 makes it unlawful to appraise, to hold oneself out as an appraiser, or to perform an appraisal of real estate in Idaho, without first being licensed or certified by the Real Estate Appraiser Board, subject to exceptions in 54-4105 that the next two sections cover. The Act describes an appraisal assignment as one in which the appraiser acts as a disinterested third party rendering an unbiased opinion of value.",
+          "The credential sets the scope. A state certified residential appraiser may appraise residential property of four or fewer units without regard to transaction value or complexity. A state licensed residential appraiser is limited to one to four noncomplex units with a transaction value under $1,000,000, and complex one to four units under $250,000. The Board's page on the Division of Occupational and Professional Licenses site links to a license search.",
+          "An appraisal can also arrive through the buyer's lender. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. When that appraisal comes in below the sale price, the CFPB tells the buyer the lower value can often be used to negotiate a price reduction, and that the buyer may want to cancel if the seller will not reduce, depending on the contract."
+        ],
+        "claims": [
+          "hv-appraisal-definition-and-assignment",
+          "hv-appraisal-license-required",
+          "hv-appraiser-credential-scope",
+          "hv-dopl-appraiser-license-search",
+          "dc-cfpb-lender-appraisal-and-repairs",
+          "dc-cfpb-low-appraisal-renegotiate-or-cancel"
+        ]
+      },
+      {
+        "heading": "How is a broker price opinion different from an agent's pricing advice?",
+        "body": [
+          "Both come from real estate licensees, and Idaho treats them differently. The Appraisers Act does not apply to a licensed broker, associate broker or salesperson who, in the ordinary course of business, gives an opinion of the price of real estate for the purpose of a prospective listing or sale, as long as they do not present themselves as a licensed or certified appraiser. That is the price advice an agent gives before taking a listing.",
+          "A broker price opinion is defined separately. Idaho Code 54-2004 calls it a written price opinion of the estimated price for identified real property, prepared by an actively licensed broker or associate broker for a purpose other than a prospective listing or sale. Under 54-4105 the broker may charge a fee for one, and it must be in writing and contain set items: its intended purpose, a description of the property, the basis of reasoning including the market data used, any assumptions, any interest the broker has, and the broker's name, signature and date.",
+          "It must also carry two disclaimers. One says that, unless the broker is licensed under the Appraisers Act, it is not intended to meet the uniform standards of professional appraisal practice. The other says it is not an appraisal of market value, and that a licensed or certified appraiser should be used if an appraisal is wanted. A broker price opinion may not be used as an appraisal, or in place of one, in a federally related transaction."
+        ],
+        "claims": [
+          "hv-licensee-listing-price-opinion-exempt",
+          "hv-bpo-definition",
+          "hv-bpo-contents-and-limits"
+        ]
+      },
+      {
+        "heading": "Can you put your own number on your house?",
+        "body": [
+          "Yes. The Appraisers Act says it does not prohibit a property owner from expressing a personal opinion of the value of the owner's own property. The same subsection lets a lender form and express an opinion of collateral value in the ordinary course of business, as long as it is not presented as an appraisal of market value.",
+          "Whoever makes the estimate, the methods are the same family. The Ada County Assessor's glossary names three common approaches to value for real property: cost, income and market, and describes the market approach as comparison to similar properties that have sold in the open market. The State Tax Commission's rules say all three are considered for all property. For a house, the market approach depends on knowing what similar houses sold for, which is where the public record is thinnest, as the first section of this page explains."
+        ],
+        "claims": [
+          "hv-owner-and-lender-opinions",
+          "hv-ada-glossary-approaches",
+          "idaho-three-approaches-considered-for-all-property"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We make offers, not valuations. Our number is what we would pay for the house as it stands, and the method behind it is set out on [how we calculate an offer](/how-we-calculate-an-offer). It is not an appraisal or an opinion of what the house would bring on the open market. We buy in any condition with our own capital, purchases close through a local title company, you choose the closing date, and a three-week close is realistic.",
+          "If you need an independent opinion of value, that is what the Appraisers Act calls an appraisal assignment, and it is work for a licensed or certified appraiser. If the house is in good shape and you have time, listing it will often bring more than a direct sale, and a licensee's opinion of price is the usual starting point. [Direct sale or listing](/cash-offer-vs-listing-idaho) sets the two routes side by side."
+        ],
+        "claims": [
+          "hv-appraisal-definition-and-assignment"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "claims": [
+    {
+      "id": "ds-irs-pub504-transfer-incident-no-gain",
+      "claim": "IRS Publication 504 (2025) says that generally no gain or loss is recognized on a transfer of property to a spouse, or to a former spouse only if the transfer is incident to the divorce, and that this applies even if the transfer was in exchange for cash, the release of marital rights, the assumption of liabilities or other consideration; the rule does not apply where the spouse or former spouse is a nonresident alien, among other exceptions.",
+      "quotedLanguage": "Generally, no gain or loss is recognized on a transfer of property from you to (or in trust for the benefit of): Your spouse, or Your former spouse, but only if the transfer is incident to your divorce. This rule applies even if the transfer was in exchange for cash, the release of marital rights, the assumption of liabilities, or other consideration. ... This rule doesn’t apply in the following situations. Your spouse or former spouse is a nonresident alien.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "buyout"
+      ],
+      "sourceIds": [
+        "irs-pub-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Pub 504 is the 2025 edition ('For use in preparing 2025 Returns'; page last reviewed 30-Apr-2026). This is the IRC section 1041 rule as the IRS states it; the page does not quote the Code. Always say 'generally' and name the nonresident-alien exception. Two other listed exceptions (certain transfers in trust, certain stock redemptions) are not relevant to a house and are not described in prose."
+    },
+    {
+      "id": "ds-irs-pub504-incident-to-divorce-defined",
+      "claim": "IRS Publication 504 (2025) says a property transfer is incident to a divorce if it occurs within 1 year after the marriage ends or is related to the end of the marriage, and that it is related if it is made under the original or modified divorce or separation instrument and occurs within 6 years after the marriage ends; otherwise it is presumed not related, subject to rebuttal.",
+      "quotedLanguage": "A property transfer is incident to your divorce if the transfer: Occurs within 1 year after the date your marriage ends, or Is related to the end of your marriage. ... A property transfer is related to the end of your marriage if both of the following conditions apply. The transfer is made under your original or modified divorce or separation instrument. The transfer occurs within 6 years after the date your marriage ends. Unless these conditions are met, the transfer is presumed not to be related to the end of your marriage.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "buyout"
+      ],
+      "sourceIds": [
+        "irs-pub-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The presumption can be rebutted (the publication gives the business-or-legal-factors example); do not present six years as an absolute cutoff. Never tell a reader whether their transfer qualifies."
+    },
+    {
+      "id": "ds-irs-pub504-basis-carries-over",
+      "claim": "IRS Publication 504 (2025) says the basis of property received from a spouse, or from a former spouse if incident to the divorce, is the same as the transferring spouse's adjusted basis, whether that basis is less than, equal to or greater than the property's value or any consideration paid, and gives the example of a jointly owned home where the receiving spouse's total basis becomes the joint adjusted basis.",
+      "quotedLanguage": "Your basis in property received from your spouse (or former spouse, if incident to your divorce) is the same as your spouse’s adjusted basis. This applies for determining either gain or loss when you later dispose of the property. It applies whether the property’s adjusted basis is less than, equal to, or greater than either its value at the time of the transfer or any consideration you paid. ... You and your former spouse owned your home jointly. You transferred your interest in the home to your former spouse when you divorced last year. Your former spouse’s basis in the interest they received from you is your adjusted basis in the home. Your former spouse’s total basis in the home is the joint adjusted basis.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "basis",
+        "buyout"
+      ],
+      "sourceIds": [
+        "irs-pub-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Applies to property received after July 18, 1984 (the publication's own limit). Practical point allowed in prose: the spouse who keeps the house keeps its old basis. Do not compute any figure."
+    },
+    {
+      "id": "ds-irs-pub504-joint-sale-share-state-law",
+      "claim": "IRS Publication 504 (2025) says that when spouses sell property they own jointly, each must report their share of the recognized gain or loss for the year of the sale, and that the share is determined by the state law governing ownership of property.",
+      "quotedLanguage": "If you sell property that you and your spouse own jointly, you must report your share of the recognized gain or loss on your income tax return for the year of the sale. Your share of the gain or loss is determined by your state law governing ownership of property.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "sale"
+      ],
+      "sourceIds": [
+        "irs-pub-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'Recognized' gain: the home-sale exclusion (Pub 523) can reduce what is recognized. Pub 504 itself points to Pub 523 for main-home sales. Do not say how Idaho community property law sets the share."
+    },
+    {
+      "id": "ds-irs-pub523-transfer-to-spouse-nothing-to-report",
+      "claim": "IRS Publication 523 (2025) says that a person who transferred a home, or a share of a jointly owned home, to a spouse or ex-spouse as part of a divorce settlement is generally considered to have no gain or loss and has nothing to report from the transfer, unless the spouse or ex-spouse is a nonresident alien.",
+      "quotedLanguage": "Generally, if you transferred your home (or share of a jointly owned home) to a spouse or ex-spouse as part of a divorce settlement, you are considered to have no gain or loss. You have nothing to report from the transfer and this entire publication doesn’t apply to you. However, if your spouse or ex-spouse is a nonresident alien, then you likely will have a gain or loss from the transfer and the tests in this publication apply.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "buyout",
+        "home-sale-exclusion"
+      ],
+      "sourceIds": [
+        "irs-pub-523"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "2025 edition. 'Generally'. Pair with ds-irs-pub504-transfer-incident-no-gain and the basis carry-over claim: the transferring spouse reports nothing, and the receiving spouse inherits the basis."
+    },
+    {
+      "id": "ds-irs-pub523-former-spouse-use",
+      "claim": "IRS Publication 523 (2025) says a seller who was separated or divorced before the sale can treat the home as their residence if they are a sole or joint owner and the spouse or former spouse is allowed to live in the home under a divorce or separation instrument and uses it as their main home, and defines the instrument to include a decree of divorce or separate maintenance, a written instrument incident to such a decree, or a written separation agreement.",
+      "quotedLanguage": "If you were separated or divorced prior to the sale of the home, you can treat the home as your residence if: You are a sole or joint owner, and Your spouse or former spouse is allowed to live in the home under a divorce or separation instrument and uses the home as his or her main home. ... A decree of divorce or separate maintenance or a written instrument incident to such a decree; (b). A written separation agreement; or (c). A decree not described in (a) that requires a spouse to make payments for the support or maintenance of the other spouse.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "home-sale-exclusion"
+      ],
+      "sourceIds": [
+        "irs-pub-523"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "An informal arrangement is not an 'instrument'. The publication lists three kinds; prose may name the first two and say 'among others'. Never tell a reader they qualify."
+    },
+    {
+      "id": "ds-irs-pub523-divorce-unforeseeable-event",
+      "claim": "IRS Publication 523 (2025) lists, among the unforeseeable events that can support a partial exclusion, that the seller, the seller's spouse, a co-owner of the home or anyone else for whom the home was their residence died or became divorced or legally separated.",
+      "quotedLanguage": "You, your spouse, a co-owner of the home, or anyone else for whom the home was their residence: Died; Became divorced or legally separated or were issued a separate decree to pay maintenance (support) to the other spouse;",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "home-sale-exclusion"
+      ],
+      "sourceIds": [
+        "irs-pub-523"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The event must occur during the time the seller owned and lived in the home (the list's lead-in). A partial exclusion is a reduced amount, not the full one. Pair with cg-irs-partial-exclusion."
+    },
+    {
+      "id": "ds-1099s-spouses-single-transferor",
+      "claim": "The IRS instructions for Form 1099-S require a separate Form 1099-S for each of multiple transferors of the same real estate, but say that transferors who were spouses at the time of closing and held the property as joint tenants, tenants by the entirety, tenants in common or community property are treated as a single transferor, with only one Form 1099-S showing either spouse required.",
+      "quotedLanguage": "For multiple transferors of the same real estate, you must file a separate Form 1099-S for each transferor. ... If the transferors were spouses at the time of closing who held the property as joint tenants, tenants by the entirety, tenants in common, or as community property, treat them as a single transferor. Only one Form 1099-S showing either spouse as the transferor is required.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "federal-tax",
+        "closing"
+      ],
+      "sourceIds": [
+        "irs-i1099s"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Instructions for Form 1099-S (12/2026 revision per registry). The status that matters is 'at the time of closing'. Prose may note that sellers who are no longer spouses on the closing date fall under the multiple-transferor rule; do not go further (allocation detail lives in the co-owner guide, co-1099s-multiple-transferors-allocation)."
+    },
+    {
+      "id": "ds-garn-divorce-decree-transfer-exempt",
+      "claim": "Under 12 U.S.C. 1701j-3(d)(7), for a loan secured by residential real property containing less than five dwelling units, a lender may not exercise a due-on-sale clause upon a transfer resulting from a decree of dissolution of marriage, a legal separation agreement or an incidental property settlement agreement by which the spouse of the borrower becomes an owner of the property.",
+      "quotedLanguage": "(7) a transfer resulting from a decree of a dissolution of marriage, legal separation agreement, or from an incidental property settlement agreement, by which the spouse of the borrower becomes an owner of the property;",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "lending",
+        "buyout"
+      ],
+      "sourceIds": [
+        "usc-12-1701j-3"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Same traps as im-garn-exempt-transfers-on-death: it stops acceleration BECAUSE OF THE TRANSFER only; it does not release the departing spouse from the note, require the lender to approve an assumption, or prevent foreclosure for default. The lead-in ('less than five dwelling units') is quoted in im-garn-exempt-transfers-on-death on the same source."
+    },
+    {
+      "id": "ds-cfpb-release-requires-assumption",
+      "claim": "A CFPB issue spotlight says that a homeowner who wants the original borrower released from liability on the mortgage, as courts often order in divorces, will generally need to assume liability for the mortgage after meeting the lender or investor's underwriting standards, and that such homeowners generally do not need to refinance to remove the original borrower's name if they are willing to assume liability and can pass the investor's underwriting criteria for assumptions.",
+      "quotedLanguage": "If the homeowner wants to have the original borrower released from liability on the mortgage, as courts often order in divorces, the homeowner will generally need to assume liability for the mortgage after meeting the lender or investor’s underwriting standards. ... If homeowners wish to modify the loan, to change the payment terms or remove the original borrower’s name from the mortgage, homeowners do not generally need to refinance to do so, provided they are willing to assume liability on the loan and can pass the investor’s underwriting criteria for assumptions.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "lending",
+        "buyout"
+      ],
+      "sourceIds": [
+        "cfpb-issue-spotlight-successor-homeowners"
+      ],
+      "confidence": "MEDIUM",
+      "jurisdiction": "United States",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Issue spotlight (December 2024 per im-cfpb-spotlight-act-quickly-on-payments), a report not a rule. Say 'the CFPB says' and 'generally'. It does NOT say a quitclaim leaves the departing spouse liable in so many words; the page may say release is a separate step from the deed, attributed to the CFPB, and nothing stronger."
+    },
+    {
+      "id": "ds-irflp-506-persons-bound",
+      "claim": "Under Idaho Rule of Family Law Procedure 506(d)(2), an injunction or restraining order binds only those who receive actual notice of it by personal service or otherwise: the parties; the parties' officers, agents, servants, employees and attorneys; and other persons in active concert or participation with them.",
+      "quotedLanguage": "(2) Persons Bound. The order binds only the following who receive actual notice of it by personal service or otherwise: (A) the parties; (B) the parties’ officers, agents, servants, employees, and attorneys; and (C) other persons who are in active concert or participation with anyone described in subsections (A) or (B).",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "court-orders"
+      ],
+      "sourceIds": [
+        "irflp-rule-506"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Never say a buyer or title company is or is not bound in a given case; that is a legal question. The page uses it only to explain why an order should be shown to the title company early."
+    },
+    {
+      "id": "ds-irflp-504-assets-available-to-sell",
+      "claim": "Idaho Rule of Family Law Procedure 504(a)(2) requires a motion for a temporary order to exclude a party from a residence, divide community property or order payment of debts to give, where reasonable monthly expenses exceed the parties' combined net income, the identity of each community asset, with a statement of its fair market value, that is available to sell or borrow against to meet the reasonable needs of the parties and their child.",
+      "quotedLanguage": "(D) if reasonable monthly expenses exceed the parties’ combined net income, the identity of each and every community asset, including a statement of its fair market value, which is available to sell or borrow against in order to meet the reasonable needs of the parties and their child.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "divorce",
+        "court-orders"
+      ],
+      "sourceIds": [
+        "irflp-rule-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Subparagraph (D) of the information list in Rule 504(a)(2). The lead-in that ties the list to these motions is quoted in dv-irflp-temporary-order-divide-property. It is a disclosure requirement inside a motion, not a power to order a sale."
+    }
+  ]
+}

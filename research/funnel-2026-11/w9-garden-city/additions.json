@@ -1,0 +1,72 @@
+{
+  "page": "sell-my-house-fast-garden-city-id",
+  "file": "place-content.ts",
+  "currentWords": 1109,
+  "wordsAdded": 999,
+  "sections": [
+    {
+      "insertAfter": "The 50 percent rule in the flood hazard area",
+      "heading": "Two floods in ten years can count as substantial damage",
+      "body": [
+        "In Garden City, a house can cross the flood code's damage line without one large loss. Garden City Code counts flood damage on two separate occasions within ten years as substantial damage when the repairs at each event average 25 percent or more of the structure's market value before the damage. A legal nonconforming house in the flood hazard area may stay as it is until it has substantial damage or becomes a substantial improvement.",
+        "Market value in this part of the code means the building alone, without the land, outbuildings or other improvements on the lot. The code allows it to be set by an independent certified appraisal, by depreciated replacement cost or by tax assessed values, and it does not say which one the city uses on a given permit. Once the line is crossed, a rebuilt or substantially improved house must have its lowest floor, basement included, at least two feet above the base flood elevation.",
+        "The paperwork matters as much as the floor height. The code presumes a structure without its finished construction elevation certificate to be in violation until that documentation is provided. The city keeps elevation certificates on file and gives copies at no charge to residents, insurance agents, real estate agents and mortgage lenders, so the one for your address is worth requesting before a buyer's lender does. The city counts roughly 1,700 properties in its regulatory floodplain, and on average the Boise River reaches flood stage at the Glenwood Bridge, 7,000 cubic feet per second, once every five years."
+      ],
+      "claims": [
+        "gc2-flood-substantial-damage-repeat-25-percent",
+        "gc2-flood-market-value-building-only",
+        "gc2-flood-residential-floor-two-feet",
+        "gc2-flood-no-elevation-certificate-presumed-violation",
+        "gc2-elevation-certificates-free-copies",
+        "gc2-1700-properties-regulatory-floodplain"
+      ]
+    },
+    {
+      "insertAfter": "Water and sewer are a city system",
+      "heading": "The service lines on a Garden City lot belong to the owner",
+      "body": [
+        "Garden City Code puts the pipes on private ground on the owner. A water customer pays to maintain the line from the house to the connection at the meter yoke. The property owner maintains the sewer service pipes on the lot at their own expense, and the code says so expressly for a house the owner rents or leases to someone else.",
+        "Two more rules travel with the house. Each separate building must connect to the water main through its own service line and meter unless the city council allows a shared one. A utility service connection also binds the owner and every later owner to the city's water rules, both current ones and any the council adopts later.",
+        "A house still on septic is the narrower case. Where a city sewer is adjacent, the code declares a septic tank within city limits a nuisance for the council to abate, requires connection within 90 days of written notice that connection is required, and makes occupying a building in violation a misdemeanor. The 90 days start with the city's written notice."
+      ],
+      "claims": [
+        "gc2-owner-maintains-service-lines",
+        "gc2-meter-per-building-and-connection-binds-owners",
+        "gc2-septic-nuisance-connect-90-days"
+      ]
+    },
+    {
+      "insertAfter": "Zoning, and an overlay worth checking",
+      "heading": "A grandfathered use in Garden City lapses after twelve months",
+      "body": [
+        "A use that predates a zoning change can continue in Garden City, but it can be lost by standing empty. Under Garden City Code 8-1B-3, a nonconforming use that stops for twelve consecutive months is deemed abandoned unless the owner has declared an intent to continue it, as Idaho Code 67-6538 and the city's procedures describe. After ten consecutive years it is abandoned whatever was declared. Starting another use, opening utility service for another use or getting approval to change the use ends it too.",
+        "That matters most for an estate or a rental left vacant, such as an older duplex in a district that no longer allows one. Damage is the second risk. A nonconforming building that is destroyed or substantially damaged must meet the current code when it is rebuilt, while lesser damage can be restored to the old condition if work starts within twelve months.",
+        "The city adds that a use which existed but was never lawfully permitted is not a legal nonconforming use. Proof can include a permit naming the use, tax records, rent receipts and utility statements showing the time and amount of use, and the city reviews it through a Non-Conforming Status Determination Application. Whether a particular use qualifies is the city's call. Companies asking about a property can also request a zoning certification letter, and the city asks them to send their specific questions with the request.",
+        "Lot size has a rule of its own. A lot on a plat recorded before August 9, 1988 counts as conforming even if it is smaller than today's minimum, while unplatted parcels in multiple ownerships get no entitlement until a subdivision is approved and recorded."
+      ],
+      "claims": [
+        "gc2-nonconforming-use-lapses-twelve-months",
+        "gc2-nonconforming-structure-rebuild-twelve-months",
+        "gc2-nonconforming-proof-and-determination",
+        "gc2-zoning-certification-letter",
+        "gc2-pre-1988-plat-lots-conforming"
+      ]
+    },
+    {
+      "insertAfter": "Roads belong to the highway district",
+      "heading": "Riverfront lots: the River Zone and the Greenbelt fence line",
+      "body": [
+        "On a lot along the Boise River, Garden City's newest river rules decide what can be added near the water. The Boise River Natural Resource article, adopted by Ordinance 1057-25 on July 28, 2025, applies to all property within 70 feet of the river's ordinary high-water mark, or containing a wetland, tributary, side channel or habitat. Existing legal nonconforming structures can stay unless they are unsafe or the property is substantially improved.",
+        "Closest to the water is the River Zone: the land between the Greenbelt or Nature Path and the river, or 25 feet from the ordinary high-water mark, or the mapped floodway, whichever is greater. Nonpublic structures, fencing included, are not allowed there. Improved access to the river needs a conditional use permit or a council designation, and it is granted only for public use, not for the private use of an individual or a subdivision.",
+        "The Greenbelt sets a fence line of its own. Fences and retaining walls are prohibited within five feet of the Greenbelt or Nature Path travel way. Between five and 15 feet, a fence is limited to three and one-half feet. The exception is a fence of six feet or less that is either screened from the path with landscaping or built see-through with landscaping in front of it. Private steps down to the water, or a tall fence against the path, are not things a buyer of a riverfront lot can count on adding."
+      ],
+      "claims": [
+        "gc2-river-article-applies-within-70-feet",
+        "gc2-river-zone-definition",
+        "gc2-river-zone-no-private-structures-or-access",
+        "gc2-greenbelt-fence-limits"
+      ]
+    }
+  ],
+  "introAddition": null
+}

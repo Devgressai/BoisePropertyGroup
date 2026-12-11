@@ -1,0 +1,262 @@
+{
+  "sources": [
+    {
+      "id": "idcode-54-2083",
+      "title": "Idaho Code § 54-2083 — Definitions (brokerage representation)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2083/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2008",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-customer-and-ministerial-acts-defined"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2084",
+      "title": "Idaho Code § 54-2084 — Brokerage agency relationships — Creation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2084/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2004",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-representation-only-by-separate-writing"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2085",
+      "title": "Idaho Code § 54-2085 — Disclosure and writing requirements — Agency disclosure brochure and representation confirmation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2085/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "contracts"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2021",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-relationship-set-before-purchase-agreement"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2086",
+      "title": "Idaho Code § 54-2086 — Duties to a customer",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2086/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2007",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-nonagent-duties-to-customer",
+        "fs2-separate-fee-per-service-duties-mandatory",
+        "fs2-nonagent-no-duty-to-check-buyer-finances"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-9-505",
+      "title": "Idaho Code § 9-505 — Certain agreements to be in writing",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title9/t9ch5/sect9-505/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "contracts",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1996",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-sale-agreement-in-writing-9-505"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-67-5909",
+      "title": "Idaho Code § 67-5909 — Acts prohibited (Idaho Human Rights Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch59/sect67-5909/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-idaho-hra-owner-real-estate-acts"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-67-5910",
+      "title": "Idaho Code § 67-5910 — Limitations (Idaho Human Rights Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch59/sect67-5910/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-idaho-hra-subsection-8-rental-limits"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "usc-42-3603",
+      "title": "42 U.S.C. § 3603 — Effective dates of certain prohibitions (Fair Housing Act exemptions)",
+      "publisher": "U.S. Government Publishing Office (United States Code, 2024 edition)",
+      "organizationType": "federal-government",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap45-subchapI-sec3603.htm",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official U.S. Code text published by GPO on govinfo, raw HTML cached. Subsection (b)(1) unchanged since enactment of the 1968 Act's proviso dates.",
+      "stalenessRisk": "LOW — federal statute; re-check the current edition annually.",
+      "claimsSupported": [
+        "fs2-fha-single-family-owner-exemption"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "usc-42-3604",
+      "title": "42 U.S.C. § 3604 — Discrimination in the sale or rental of housing and other prohibited practices",
+      "publisher": "U.S. Government Publishing Office (United States Code, 2024 edition)",
+      "organizationType": "federal-government",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap45-subchapI-sec3604.htm",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official U.S. Code text published by GPO on govinfo, raw HTML cached.",
+      "stalenessRisk": "LOW — federal statute; re-check the current edition annually.",
+      "claimsSupported": [
+        "fs2-fha-3604c-advertising"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ic3-psa-180712-bec",
+      "title": "FBI IC3 Public Service Announcement I-071218-PSA — Business E-mail Compromise: The 12 Billion Dollar Scam",
+      "publisher": "Federal Bureau of Investigation, Internet Crime Complaint Center",
+      "organizationType": "federal-government",
+      "url": "https://www.ic3.gov/PSA/2018/PSA180712",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "fraud"
+      ],
+      "publicationDate": "2018-07-12",
+      "updatedDate": "2018-07-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FBI IC3 public service announcement, raw HTML cached. Contains a dedicated 'Real Estate Sector Targets' section naming sellers among victims and giving verification and recall steps.",
+      "stalenessRisk": "MEDIUM — dated 2018; the protective steps are stable, but its statistics are dated and must not be quoted.",
+      "claimsSupported": [
+        "fs2-ic3-real-estate-participants-targeted",
+        "fs2-ic3-listing-sites-and-check-to-wire",
+        "fs2-ic3-verify-changes-second-channel",
+        "fs2-ic3-recall-funds-and-report"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

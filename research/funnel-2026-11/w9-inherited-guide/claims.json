@@ -1,0 +1,267 @@
+{
+  "claims": [
+    {
+      "id": "ig-renunciation-written-instrument",
+      "claim": "Idaho Code 15-2-801 lets an heir or devisee, among others, renounce in whole or in part by filing a written instrument that describes the property or interest renounced, is signed by the person renouncing, and declares the renunciation and its extent.",
+      "quotedLanguage": "A person or the representative of an incapacitated or unascertained person who is an heir, devisee, person succeeding to a renounced interest, donee, beneficiary under a testamentary or nontestamentary instrument ... may renounce, in whole or in part, powers, future interests, specific parts, fractional shares or assets thereof by filing a written instrument within the time and at the place hereinafter provided. (b) The instrument shall: (i) Describe the property or interest renounced; (ii) Be signed by the person renouncing; and (iii) Declare the renunciation and the extent thereof.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation"
+      ],
+      "sourceIds": [
+        "idcode-15-2-801"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[15-2-801, added 1978, ch. 173, sec. 2, p. 395; am. 2000, ch. 182, sec. 1, p. 451; am. 2011, ch. 106, sec. 1, p. 271; am. 2023, ch. 218, sec. 3, p. 607.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "TRAP: Idaho's section is titled 'Renunciation', not the Uniform Disclaimer of Property Interests Act; the page must use Idaho's word. No tax effect is stated in the statute; never say a renunciation is tax-free or a 'qualified disclaimer'. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-renunciation-nine-months-where-filed",
+      "claim": "Under Idaho Code 15-2-801(2), the renunciation must be filed within nine months after the transfer or the decedent's death, whichever is later, in the court of the county where the estate proceedings are pending or would be pending; where an interest in real estate is renounced a copy may also be recorded with the recorder of the county where the land lies, and a copy must be delivered in person or mailed by registered or certified mail to the personal representative.",
+      "quotedLanguage": "the writing specified in subsection (1) of this section must be filed within nine (9) months after the transfer or the death of the decedent, or donee of the power, whichever is the later ... The writing must be filed in the court of the county where proceedings concerning the decedent's estate are pending, or where they would be pending if commenced. If an interest in real estate is renounced, a copy of the writing may also be recorded in the office of the recorder in the county in which said real estate lies. A copy of the writing also shall be delivered in person or mailed by registered or certified mail to the personal representative of the decedent",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation",
+        "recording"
+      ],
+      "sourceIds": [
+        "idcode-15-2-801"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[15-2-801, added 1978, ch. 173, sec. 2, p. 395; am. 2000, ch. 182, sec. 1, p. 451; am. 2011, ch. 106, sec. 1, p. 271; am. 2023, ch. 218, sec. 3, p. 607.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Keep 'whichever is the later'. There is a separate clock for a taker not yet ascertained, and subsection (9) is a 2010-deaths transition rule; neither is used on the page. Recording is 'may', delivery to the PR is 'shall'. TRAP: Idaho's section is titled 'Renunciation', not the Uniform Disclaimer of Property Interests Act; the page must use Idaho's word. No tax effect is stated in the statute; never say a renunciation is tax-free or a 'qualified disclaimer'. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-renunciation-passes-as-if-predeceased",
+      "claim": "Under Idaho Code 15-2-801(3), unless the decedent indicated otherwise, renounced property passes as if the person renouncing had predeceased the decedent, and the renunciation relates back for all purposes to the date of death.",
+      "quotedLanguage": "Unless the decedent or donee of the power has otherwise indicated, the property or interest renounced passes as if the person renouncing had predeceased the decedent ... In every case, the renunciation relates back for all purposes to the date of death of the decedent or the donee, as the case may be.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation"
+      ],
+      "sourceIds": [
+        "idcode-15-2-801"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[15-2-801, added 1978, ch. 173, sec. 2, p. 395; am. 2000, ch. 182, sec. 1, p. 451; am. 2011, ch. 106, sec. 1, p. 271; am. 2023, ch. 218, sec. 3, p. 607.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The page must not say who takes next in any given family: that depends on the will or intestacy rules. TRAP: Idaho's section is titled 'Renunciation', not the Uniform Disclaimer of Property Interests Act; the page must use Idaho's word. No tax effect is stated in the statute; never say a renunciation is tax-free or a 'qualified disclaimer'. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-renunciation-barred-by-transfer-or-contract",
+      "claim": "Idaho Code 15-2-801(4) bars the right to renounce by an assignment, conveyance, encumbrance, pledge or transfer of the property or any contract for it, by a written waiver of the right to renounce, or by a sale under judicial process before the renunciation is effective; a renunciation or waiver binds the person and all persons claiming through them.",
+      "quotedLanguage": "The right to renounce property or an interest therein is barred by: (a) Assignment, conveyance, encumbrance, pledge or transfer of property therein or any contract therefor; (b) Written waiver of the right to renounce; or (c) Sale or other disposition of property pursuant to judicial process made before the renunciation is effective. ... The renunciation or the written waiver of the right to renounce is binding upon the person renouncing or person waiving and all persons claiming through or under him.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation"
+      ],
+      "sourceIds": [
+        "idcode-15-2-801"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[15-2-801, added 1978, ch. 173, sec. 2, p. 395; am. 2000, ch. 182, sec. 1, p. 451; am. 2011, ch. 106, sec. 1, p. 271; am. 2023, ch. 218, sec. 3, p. 607.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Most transaction-relevant item: 'any contract therefor'. State what the statute lists; never tell a reader that a particular document they signed did or did not bar them. TRAP: Idaho's section is titled 'Renunciation', not the Uniform Disclaimer of Property Interests Act; the page must use Idaho's word. No tax effect is stated in the statute; never say a renunciation is tax-free or a 'qualified disclaimer'. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-medicaid-recovery-age-55-after-both-deaths",
+      "claim": "Idaho Code 56-218(1) allows Idaho to recover medical assistance paid for an individual who was 55 or older when receiving it from the individual's estate and the spouse's estate, except where exempted or waived under federal law, with no adjustment or recovery until after the death of both the individual and any spouse, and only when there is no surviving child under 21 or blind or permanently and totally disabled.",
+      "quotedLanguage": "Except where exempted or waived in accordance with federal law medical assistance pursuant to this chapter paid on behalf of an individual who was fifty-five (55) years of age or older when the individual received such assistance may be recovered from the individual's estate, and the estate of the spouse, if any, for such aid paid to either or both: (a) There shall be no adjustment or recovery until after the death of both the individual and the spouse, if any, and only at a time when the individual has no surviving child who is under twenty-one (21) years of age or is blind or permanently and totally disabled as defined in 42 U.S.C. 1382c.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery",
+        "inherited-property"
+      ],
+      "sourceIds": [
+        "idcode-56-218"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[56-218, added 1988, ch. 49, sec. 1, p. 73; am. 1994, ch. 329, sec. 1, p. 1059; am. 1995, ch. 105, sec. 1, p. 336; am. 1997, ch. 205, sec. 2, p. 612; am. 1998, ch. 9, sec. 1, p. 106; am. 2004, ch. 216, sec. 1, p. 650; am. 2005, ch. 304, sec. 1, p. 951; am. 2006, ch. 179, sec. 2, p. 554; am. 2008, ch. 182, sec. 7, p. 552.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'May be recovered', not 'will be'. Always carry the spouse and child limits. Never estimate a claim amount. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-medicaid-estate-includes-nonprobate-transfers",
+      "claim": "For Medicaid estate recovery, Idaho Code 56-218(4) defines the estate to include the probate estate and any other property in which the individual had legal title or interest at death, to the extent of that interest, including assets conveyed to a survivor, heir or assign through joint tenancy, tenancy in common, survivorship, life estate, living trust or other arrangement.",
+      "quotedLanguage": "For purposes of this section, the term \"estate\" shall include: (a) All real and personal property and other assets included within the individual's estate, as defined for purposes of state probate law; and (b) Any other real and personal property and other assets in which the individual had any legal title or interest at the time of death, to the extent of such interest, including such assets conveyed to a survivor, heir, or assign of the deceased individual through joint tenancy, tenancy in common, survivorship, life estate, living trust or other arrangement.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery",
+        "inherited-property",
+        "trusts"
+      ],
+      "sourceIds": [
+        "idcode-56-218"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[56-218, added 1988, ch. 49, sec. 1, p. 73; am. 1994, ch. 329, sec. 1, p. 1059; am. 1995, ch. 105, sec. 1, p. 336; am. 1997, ch. 205, sec. 2, p. 612; am. 1998, ch. 9, sec. 1, p. 106; am. 2004, ch. 216, sec. 1, p. 650; am. 2005, ch. 304, sec. 1, p. 951; am. 2006, ch. 179, sec. 2, p. 554; am. 2008, ch. 182, sec. 7, p. 552.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Key point for heirs: a house that passed outside probate can still be within the recovery 'estate'. 'To the extent of such interest'. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-medicaid-claim-preference-transfer-voidable-pr-notice",
+      "claim": "Idaho Code 56-218(5) classifies Medicaid recovery claims as a debt with preference under 15-3-805(5), makes any distribution or transfer of the estate before the claim is satisfied voidable by district court action, and requires the personal representative of every estate subject to a claim to give the director written notice of appointment within 30 days of appointment.",
+      "quotedLanguage": "Claims made pursuant to this section shall be classified and paid as a debt with preference as defined in section 15-3-805 ... Any distribution or transfer of the estate prior to satisfying such claim is voidable and may be set aside by an action in the district court. The personal representative of every estate subject to a claim under this section must, within thirty (30) days of the appointment, give notice in writing to the director of his or her appointment to administer the estate.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery",
+        "probate"
+      ],
+      "sourceIds": [
+        "idcode-56-218"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[56-218, added 1988, ch. 49, sec. 1, p. 73; am. 1994, ch. 329, sec. 1, p. 1059; am. 1995, ch. 105, sec. 1, p. 336; am. 1997, ch. 205, sec. 2, p. 612; am. 1998, ch. 9, sec. 1, p. 106; am. 2004, ch. 216, sec. 1, p. 650; am. 2005, ch. 304, sec. 1, p. 951; am. 2006, ch. 179, sec. 2, p. 554; am. 2008, ch. 182, sec. 7, p. 552.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "ATTORNEY REVIEW: how 'voidable' here interacts with the purchaser protections in 15-3-714 and 15-3-910 was not researched; the page says so and does not resolve it. 15-3-805 priority order itself was not read. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-medicaid-lien-and-foreclosure-without-probate",
+      "claim": "Idaho Code 56-218(6) lets the Department of Health and Welfare file a notice of lien against estate property subject to a recovery claim, release it to permit administration by a court-appointed personal representative, and foreclose it without probate where no personal representative is appointed one year after the death of the survivor, the property is abandoned by the heirs, real property taxes have gone unpaid for two years and the heirs fail to act after demand, or all interested parties consent.",
+      "quotedLanguage": "The department may file a notice of lien against the property of any estate subject to a claim under this section. ... (b) The department may release the lien in whole or in part to permit the estate property to be administered by a court-appointed personal representative. (c) The department may foreclose its lien, without probate, in any of the following circumstances: (i) Where no personal representative has been appointed after one (1) year from the date of death of the survivor of both the individual and spouse, if any; (ii) Where the property has been abandoned by the decedent's heirs or successors, if any; (iii) Where the real property taxes that are due and payable have remained unpaid for two (2) years and, after demand by the department, the heirs or successors, if any, have failed to seek appointment or pay the property taxes; or (iv) Where all parties interested in the estate consent to foreclosure of the lien.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery",
+        "liens"
+      ],
+      "sourceIds": [
+        "idcode-56-218"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[56-218, added 1988, ch. 49, sec. 1, p. 73; am. 1994, ch. 329, sec. 1, p. 1059; am. 1995, ch. 105, sec. 1, p. 336; am. 1997, ch. 205, sec. 2, p. 612; am. 1998, ch. 9, sec. 1, p. 106; am. 2004, ch. 216, sec. 1, p. 650; am. 2005, ch. 304, sec. 1, p. 951; am. 2006, ch. 179, sec. 2, p. 554; am. 2008, ch. 182, sec. 7, p. 552.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Notice of lien is filed with the Secretary of State under 45-1904 per (6)(a); (6)(a) also says failure to file does not affect the claim. The page does not describe the (6)(a) deadlines. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-medicaid-undue-hardship-waiver-rules",
+      "claim": "Idaho Code 56-218(7) directs the director to adopt rules including undue hardship waivers where the estate is income-producing property that is the primary source of support for other family members, the estate is below a value set in the rules, or recovery would make the heirs eligible for public assistance.",
+      "quotedLanguage": "The director shall promulgate rules reasonably necessary to implement this section including, but not limited to, rules establishing undue hardship waivers for the following circumstances: (a) The estate subject to recovery is income-producing property that provides the primary source of support for other family members; or (b) The estate has a value below an amount specified in the rules; or (c) Recovery by the department will cause the heirs of the deceased individual to be eligible for public assistance.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "sourceIds": [
+        "idcode-56-218"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[56-218, added 1988, ch. 49, sec. 1, p. 73; am. 1994, ch. 329, sec. 1, p. 1059; am. 1995, ch. 105, sec. 1, p. 336; am. 1997, ch. 205, sec. 2, p. 612; am. 1998, ch. 9, sec. 1, p. 106; am. 2004, ch. 216, sec. 1, p. 650; am. 2005, ch. 304, sec. 1, p. 951; am. 2006, ch. 179, sec. 2, p. 554; am. 2008, ch. 182, sec. 7, p. 552.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The IDAPA rules themselves (value threshold, application deadline) were NOT read; give no number or deadline for a waiver. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ig-idhw-estate-recovery-who-and-what",
+      "claim": "The Idaho Department of Health and Welfare says Medicaid estate recovery affects members 55 or over and members who were permanently institutionalized regardless of age, and that recovery may cover medical care paid by Medicaid, including nursing home and community based in-home care services and related hospital and prescription drug services.",
+      "quotedLanguage": "Medicaid estate recovery is the process through which each state recovers the costs of medical services it's paid from the estate of a person who received those services. ... The estate recovery program may collect money from the estate of a deceased Medicaid member as repayment for any medical care services that were provided to the member and paid for by Medicaid, while the member was over 55, or permanently institutionalized, regardless of age. Medical care includes a wide range of services, including nursing home and community based in-home care services. It also includes any hospital and prescription drug services the member received while in a nursing home, or while receiving in-home care.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "sourceIds": [
+        "idhw-medicaid-elderly-adults-disabilities"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Agency guidance. Its 'over 55' wording differs from the statute's '55 years of age or older'; use the statute for the age and the agency page for the institutionalized group and the kinds of care. The page also lists capitation payments; not used."
+    },
+    {
+      "id": "ig-idhw-estate-recovery-exemptions",
+      "claim": "The Idaho Department of Health and Welfare says states may not pursue Medicaid estate recovery during the lifetime of the surviving spouse, or from a surviving child under 21 or a child of any age who is blind or permanently disabled, and that Idaho exempts property owned by an American Indian or Alaskan Native within the boundaries of a tribal reservation.",
+      "quotedLanguage": "states are not allowed to pursue Medicaid estate recovery under the following circumstances: During the lifetime of the surviving spouse, regardless of where he or she lives. From a surviving child under 21, or a child of any age that is blind or permanently disabled (based on Social Security criteria), regardless of where he or she lives. Idaho Medicaid Estate Recovery will exempt all property, whether held in trust or not, if the property is owned by an American Indian or Alaskan Native and located within the boundaries of a tribal reservation.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "sourceIds": [
+        "idhw-medicaid-elderly-adults-disabilities"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Agency guidance; the page refers readers with questions to the Estate Recovery Office (866-849-3843). The tribal-reservation exemption is from the same page."
+    }
+  ]
+}

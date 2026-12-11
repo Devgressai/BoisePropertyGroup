@@ -118,6 +118,16 @@ export const guideContent: Record<string, GuideContent> = {
         claims: ["id-pr-power-over-title", "id-pr-powers-limited-by-will"],
       },
       {
+        heading: "Can an heir turn down an inherited house?",
+        body: [
+          "Yes. Idaho calls it renunciation, and Idaho Code 15-2-801 sets the form and the clock. An heir or devisee \"may renounce, in whole or in part,\" by filing a written instrument that must describe the property or interest renounced, be signed by the person renouncing, and declare the renunciation and its extent.",
+          "The writing \"must be filed within nine (9) months after the transfer or the death of the decedent,\" whichever is later, in the court of the county where the estate proceedings are pending, or would be if commenced. Where an interest in real estate is renounced, a copy \"may also be recorded\" with the recorder of the county where the land lies, and a copy must be delivered in person or sent by registered or certified mail to the personal representative.",
+          "Unless the person who died indicated otherwise, the renounced share \"passes as if the person renouncing had predeceased the decedent,\" and the renunciation relates back to the date of death. Who takes it next depends on the will or Idaho's intestacy rules.",
+          "Order matters. The statute bars the right to renounce after an \"Assignment, conveyance, encumbrance, pledge or transfer of property therein or any contract therefor,\" after a written waiver, or after a sale under judicial process. An heir weighing renunciation should talk to an attorney, and to a tax adviser about its effect, before signing anything that transfers or contracts to transfer the property.",
+        ],
+        claims: ["ig-renunciation-written-instrument", "ig-renunciation-nine-months-where-filed", "ig-renunciation-passes-as-if-predeceased", "ig-renunciation-barred-by-transfer-or-contract"],
+      },
+      {
         heading: "The deed of distribution is the heir's evidence of title",
         body: [
           "When the estate hands the house to an heir rather than selling it, Idaho Code 15-3-907 sets the paperwork: \"If distribution in kind is made, the personal representative shall execute an instrument or deed of distribution assigning, transferring or releasing the assets to the distributee as evidence of the distributee's title to the property.\"",
@@ -150,6 +160,16 @@ export const guideContent: Record<string, GuideContent> = {
           "Where no one steps forward, the Ada County Treasurer serves as ex officio public administrator for estates \"without a person to administer the estate\"; how that office fits into probate is set out in [the probate guide](/guides/selling-a-house-in-probate-in-idaho).",
         ],
         claims: ["ada-treasurer-ex-officio-public-administrator"],
+      },
+      {
+        heading: "Can Idaho Medicaid make a claim against an inherited house?",
+        body: [
+          "It can, if the person who died received Medicaid at 55 or older. Idaho Code 56-218 lets the state recover that medical assistance from the person's estate and the spouse's estate, but \"There shall be no adjustment or recovery until after the death of both the individual and the spouse, if any,\" and only when there is no surviving child under 21 or a child who is blind or permanently and totally disabled. The Idaho Department of Health and Welfare adds members who were permanently institutionalized, at any age, and says the care covered includes nursing home and in-home care services. Its page also says Idaho exempts property owned by an American Indian or Alaskan Native and located within the boundaries of a tribal reservation.",
+          "The house does not escape the claim by passing outside probate. For recovery, 56-218 defines the estate to include property the person had an interest in at death, \"including such assets conveyed to a survivor, heir, or assign of the deceased individual through joint tenancy, tenancy in common, survivorship, life estate, living trust or other arrangement.\"",
+          "Three provisions bear directly on a sale. The claim is paid as a debt with preference, and \"Any distribution or transfer of the estate prior to satisfying such claim is voidable and may be set aside by an action in the district court.\" The personal representative of an estate subject to a claim must give the department's director written notice of appointment within 30 days of appointment. And the department may file a notice of lien against estate property, and may foreclose it without probate in four listed cases, including where all interested parties consent.",
+          "The statute also directs the department to adopt undue hardship waivers, including where the property is income-producing and the primary support of other family members. How a Medicaid claim interacts with the buyer protection in 15-3-910 is not something this page resolves. Ask the estate's attorney, or the department's Estate Recovery Office, before the house is distributed or sold.",
+        ],
+        claims: ["ig-medicaid-recovery-age-55-after-both-deaths", "ig-idhw-estate-recovery-who-and-what", "ig-idhw-estate-recovery-exemptions", "ig-medicaid-estate-includes-nonprobate-transfers", "ig-medicaid-claim-preference-transfer-voidable-pr-notice", "ig-medicaid-lien-and-foreclosure-without-probate", "ig-medicaid-undue-hardship-waiver-rules"],
       },
       {
         heading: "The homeowner's exemption carries over, then resets",
@@ -227,6 +247,49 @@ export const guideContent: Record<string, GuideContent> = {
           "That last point is the sharpest contrast with a mortgage. A trustee's sale ends the owner's rights within months of the notice; a tax deed takes years to arrive, and even then the former owner keeps a claim to the leftover proceeds.",
         ],
         claims: ["ada-treasurer-tax-deed-steps"],
+      },
+      {
+        heading: "Which comes first, the property tax lien or the deed of trust?",
+        body: [
+          "The property tax lien does. Idaho Code 63-206 makes property taxes on real property \"a first and prior lien\" on that property, discharged only by payment or cancellation of the taxes, and makes the lien perpetual. Idaho Code 63-1003 adds that a delinquency on real property taxes is a perpetual lien in favour of the county for the taxes, late charges and interest, and entitles the county to a tax deed.",
+          "The trustee's sale statutes do not mention property tax. Idaho Code 45-1507 directs the trustee to pay the sale proceeds to the expenses of the sale, then the loan secured by the trust deed, then later recorded liens, then any surplus to the grantor. No statute read for this page says that a trustee's sale discharges a property tax lien, and 63-206 names payment or cancellation as the only ways it ends. Whether unpaid tax survives a particular sale is a question for a title company or an Idaho attorney.",
+        ],
+        claims: ["ln-property-tax-first-lien-perpetual", "fvt-delinquency-perpetual-lien-entitles-tax-deed", "as-proceeds-order-and-surplus"],
+      },
+      {
+        heading: "What happens to the deed of trust if the county takes a tax deed?",
+        body: [
+          "Idaho Code 63-1009 says the title a tax deed conveys is free of any recorded purchase contract, mortgage, deed of trust, security interest, lien or lease, as long as notice was sent to the party in interest. So the tax clock reaches the lender's security as well as the owner's title.",
+          "Section 63-201(17) defines a party in interest as a person who holds a recorded purchase contract, mortgage, deed of trust, security interest, lien or lease on the property. Under 63-1005, the notice of pending issue of tax deed must be served on the record owner and on parties in interest of record. A party in interest may also file a written request for the notice with the county tax collector, stating the interest it holds and the date that interest expires.",
+          "A party in interest can act on that notice. Under 63-1007, a party in interest may redeem after the tax deed issues on the same terms as the owner, until the county contracts to sell or transfers the property, and no later than 14 months after the deed. The statutes set out the lender's rights. They do not say what a particular lender will do with them.",
+        ],
+        claims: ["fvt-tax-deed-free-of-recorded-deed-of-trust", "fvt-party-in-interest-defined", "id-tax-deed-notice-service", "fvt-party-in-interest-may-request-notice", "id-tax-deed-redemption-fourteen-months"],
+      },
+      {
+        heading: "If the county sells after a tax deed, who is paid from the excess?",
+        body: [
+          "Parties in interest are paid before the former owner. Idaho Code 31-808 says that when a county sells property it acquired by tax deed, the proceeds go first to all delinquent taxes, late charges, interest and costs, including the cost of maintaining the property. The county commissioners then apportion what is left to parties in interest as defined in 63-201, and after that to the owners of record at the time the tax deed issued.",
+          "The statute sets a claims timetable. Within 30 days of the sale the commissioners must notify all parties in interest of the sale and the amount of excess proceeds. Parties in interest then have 60 days from receiving that notice to claim, and responses postmarked or received after the sixtieth day are not accepted. Payment follows the priority of the liens, and the funds left after that go back to the owners of record, less the county's costs of following the section. The Ada County Treasurer's auction page states the same 60-day claim deadline.",
+          "Both procedures pay lienholders before the former owner. The trustee's sale order under 45-1507 is set out in [after a foreclosure sale in Idaho](/guides/after-a-foreclosure-sale-in-idaho).",
+        ],
+        claims: ["fvt-tax-deed-sale-proceeds-order", "fvt-excess-proceeds-notice-and-claims", "fvt-ada-excess-claims-sixty-days", "as-proceeds-order-and-surplus"],
+      },
+      {
+        heading: "Does the lender pay the property tax when the loan has an escrow account?",
+        body: [
+          "Federal rules say the servicer must, as long as the borrower's payment is no more than 30 days overdue. Under Regulation X, 12 CFR 1024.17(k), if a federally related mortgage loan requires payments into an escrow account, the servicer must pay the disbursements on or before the deadline to avoid a penalty, within that 30-day condition. The servicer must advance its own funds to do so on the same condition, and may then seek repayment of the shortfall from the borrower. Section 1024.34(a) repeats the duty for taxes paid from escrow and points back to 1024.17(k).",
+          "The rule ties the duty to that 30-day condition. It does not say what a servicer must do with a tax bill once a payment is later than that. The deed of trust and the servicer are the places to ask, and a HUD-approved housing counselor or an Idaho attorney can go through the answer with you.",
+        ],
+        claims: ["fvt-respa-escrow-timely-and-advances-30-days", "fvt-respa-timely-escrow-disbursements", "af-cfpb-housing-counselor-what-they-do"],
+      },
+      {
+        heading: "Can a property tax deferral cover back taxes when there is also a mortgage?",
+        body: [
+          "It can include back taxes, but only where there is enough equity. Under Idaho Code 63-714, a qualified claimant may elect to defer any property tax due, including delinquencies, interest, late charges, costs and fees. For an owner who owes for one or more years, the deferral includes the whole outstanding balance. An application that includes delinquencies for more than two tax years must be submitted by the September deadline, which 63-715 sets as the first Monday in September.",
+          "No deferral is granted without sufficient equity. Idaho Code 63-713 defines it in two parts. The property must not secure a reverse mortgage, a home equity loan or line of credit, or any similar loan. And all encumbrances superior to the deferral lien, plus any tax and interest already deferred, must not exceed 80% of the current year's market value for assessment purposes. The deferral lien itself is not a first and prior lien; it takes its priority from the date and time its notice is filed.",
+          "Eligibility starts from the property tax reduction rules, and 63-713 extends it to some owners above that program's income limits, up to a separate household income cap. Interest accrues on the deferred amount at the annual rate set under Idaho Code 63-3045. The Ada County Assessor says the owner's fire and casualty policy must show the State Tax Commission as a loss payee. A sale ends a deferral, as [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) explains.",
+        ],
+        claims: ["fvt-deferral-may-include-delinquencies", "fvt-deferral-sufficient-equity", "pt-deferral-recorded-lien", "fvt-deferral-qualified-claimant-income", "fvt-deferral-interest-rate-63-3045", "fvt-ada-deferral-insurance-loss-payee", "pt-deferral-ends-on-sale-180-days"],
       },
       {
         heading: "Does a pre-foreclosure sale still need the disclosure form?",
@@ -906,6 +969,24 @@ export const guideContent: Record<string, GuideContent> = {
         claims: ["vb-broker-definition-acting-for-others", "vb-license-required-single-act"],
       },
       {
+        heading: "Can you pay an agent for part of the job and still sell it yourself?",
+        body: [
+          "Idaho's license law allows it, on terms the statute sets. The law says no license is needed for an owner to dispose of its own property, though that exception may not be used to evade the chapter. A seller is not represented by a brokerage unless the two agree to representation in a separate written document, and no representation can be assumed or created orally or by implication.",
+          "The statute's word for a seller without that agreement is \"customer\", and the brokerage helping is a nonagent. Idaho Code 54-2086 still gives that seller duties: to perform ministerial acts to assist the sale, with honesty, good faith, reasonable skill and care; to account properly for money or property placed with the brokerage; and to disclose to the seller all adverse material facts the licensee actually knew or reasonably should have known. The statute defines ministerial acts as the reasonably necessary and customary acts licensees perform in assisting a transaction to its closing. Those duties are mandatory and cannot be waived by agreement.",
+          "The same section says nothing in it prohibits a brokerage from charging a separate fee or commission for each service it provides. It also says a nonagent brokerage owes the seller no duty to investigate the buyer's financial condition, so that check stays with you. The Real Estate Commission's License Lookup confirms that a licensee is licensed in Idaho and shows formal disciplinary actions from the last five years.",
+        ],
+        claims: ["vb-own-account-exception-no-evasion", "fs2-representation-only-by-separate-writing", "fs2-nonagent-duties-to-customer", "fs2-customer-and-ministerial-acts-defined", "fs2-separate-fee-per-service-duties-mandatory", "fs2-nonagent-no-duty-to-check-buyer-finances", "vb-irec-license-lookup"],
+      },
+      {
+        heading: "Who writes the purchase agreement when there is no agent?",
+        body: [
+          "Idaho law requires the agreement to be in writing and signed, and it does not require a license for an owner selling its own property. Under Idaho Code 9-505, an agreement for the sale of real property is invalid unless it, or a note or memorandum of it, is in writing and subscribed by the party charged or that party's agent. If an agent signs, the agent's authority must also be in writing, signed by the party being charged.",
+          "If a brokerage is helping either side, its own rules attach to the paperwork. Idaho Code 54-2085 requires the brokerage's relationship with the buyer and the seller to be settled, and every necessary agreement signed, no later than the preparation of a purchase and sale agreement. It also requires the agreement, or an attachment to it, to carry a representation confirmation.",
+          "Once signed, the agreement is enforced in court, not by the Real Estate Commission. The Commission says it cannot enforce, modify, rescind or cancel purchase and sale agreements, and it treats earnest money disputes as civil matters it cannot decide. A question about what your agreement should say, or what it means, is one for an Idaho attorney before you sign.",
+        ],
+        claims: ["fs2-sale-agreement-in-writing-9-505", "vb-own-account-exception-no-evasion", "fs2-relationship-set-before-purchase-agreement", "vb-irec-investigates-unlicensed-practice", "vb-irec-earnest-money-disputes-civil"],
+      },
+      {
         heading: "What disclosure does an Idaho owner have to give?",
         body: [
           "Selling without an agent does not change the disclosure rule. Idaho requires a seller of residential property with one to four dwelling units, including a rental the owner does not live in, to complete a property condition disclosure form. The form records what the seller actually knows. It is not a warranty and not a substitute for an inspection.",
@@ -921,10 +1002,19 @@ export const guideContent: Record<string, GuideContent> = {
         claims: ["fed-lead-paint-pre-1978-seller-disclosure", "fed-lead-paint-ten-day-evaluation"],
       },
       {
-        heading: "How do you price it when Idaho does not publish sale prices?",
+        heading: "Does fair housing law apply when you sell your own house?",
+        body: [
+          "Part of it applies whatever exemption you meet. The federal Fair Housing Act, at 42 U.S.C. 3603(b), takes most of section 3604 off a single-family house sold by a private individual owner who owns no more than three such houses at a time. The exemption has conditions. An owner who was not living in the house at the sale, and was not its most recent resident, gets it for only one such sale in any twenty-four month period. It holds only if the house is sold without the sales facilities or services of any real estate broker, agent or salesman, and without any advertisement or notice that violates section 3604(c). Attorneys, escrow agents, title companies and similar help needed to transfer title do not count against it.",
+          "Section 3604(c) is the part the exemption never removes. It makes it unlawful to make, print or publish any notice, statement or advertisement about the sale of a dwelling that indicates any preference, limitation or discrimination based on race, color, religion, sex, handicap, familial status or national origin, or an intention to make one.",
+          "Idaho has its own statute, with its own list. The Idaho Human Rights Act makes it a prohibited act for an owner or any other person engaging in a real estate transaction to discriminate because of race, color, religion, sex, national origin or disability. That includes refusing to engage in a real estate transaction with a person, and publishing a statement, advertisement or sign that indicates an intent to discriminate. The exceptions the Act lists for that subsection, in Idaho Code 67-5910, cover certain rentals where the owner or a family member lives in the building. None is written for an individual owner selling a house. Whether either law reaches a particular sale is a question for an Idaho attorney.",
+        ],
+        claims: ["fs2-fha-single-family-owner-exemption", "fs2-fha-3604c-advertising", "fs2-idaho-hra-owner-real-estate-acts", "fs2-idaho-hra-subsection-8-rental-limits"],
+      },
+      {
+        heading: "How do you price it when sale prices are not on the deed?",
         body: [
           "This is the step an owner selling alone finds hardest. An Idaho county assessor describes Idaho as a non-disclosure state and says its office depends heavily on the public to provide sales information. And the statute that sets out what a deed must contain does not list the sale price among its elements.",
-          "So recorded deeds show who bought, not what they paid, and the sold prices an agent quotes come from listing data rather than public records. An owner pricing without that data is working from asking prices and an appraisal, if they pay for one.",
+          "So recorded deeds show who bought, not what they paid, and the sold prices an agent quotes come from listing data rather than public records. An owner pricing without that data is working from asking prices and an appraisal, if they pay for one. What each of those sources is, and what an assessor's value, a broker price opinion and a licensed appraisal can tell you, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
         ],
         claims: ["cl-idaho-non-disclosure-state", "cl-deed-writing-subscribed-grantee-address"],
       },
@@ -935,6 +1025,15 @@ export const guideContent: Record<string, GuideContent> = {
           "A title company also has to search the title before it can insure it: Idaho bars a title policy until the insurer or its agent has searched and examined the title. For an owner selling alone, opening escrow with a title company is the practical way to get earnest money held, the title checked and the closing run by someone licensed to do it.",
         ],
         claims: ["cl-title-business-includes-escrow-closing", "vb-escrow-exempt-title-agents", "vb-earnest-money-at-title-not-entrusted", "cl-title-search-before-policy"],
+      },
+      {
+        heading: "How do you keep closing money from being wired to a fraudster?",
+        body: [
+          "Check every change to payment instructions through a second channel you set up yourself. A 2018 alert from the FBI's Internet Crime Complaint Center says victims at all levels of a real estate transaction have reported email compromise schemes, and it names title companies, law firms, real estate agents, buyers and sellers. Victims most often report a spoofed email, sent or received in the name of one of those participants, telling the recipient to change the payment type or location to a fraudulent account. The Idaho Real Estate Commission warns about the same last-minute wiring instructions.",
+          "The alert says the actors use information publicly available on real estate listing sites, which may include homes for sale and the progress of a sale, such as \"under contract\". It adds that they often ask for a payment planned as a check to be sent by wire instead. Its advice is to verify all requests for a change in payment type or location, to be wary of any communication that happens only by email, and to set up a second way to confirm.",
+          "If money has gone to the wrong account, the alert says time is of the essence. First ask your financial institution to recall the funds. Then report the transfer to your local FBI office, and file a complaint at ic3.gov whatever the amount.",
+        ],
+        claims: ["fs2-ic3-real-estate-participants-targeted", "vb-irec-wire-diversion-warning", "fs2-ic3-listing-sites-and-check-to-wire", "fs2-ic3-verify-changes-second-channel", "fs2-ic3-recall-funds-and-report"],
       },
       {
         heading: "What has to be on the deed, and where is it recorded?",
@@ -1015,6 +1114,42 @@ export const guideContent: Record<string, GuideContent> = {
           "Every renter must complete a Renters Agreement and pay a security deposit, so a rental sold with a tenant in place has an account arrangement to carry over as well as a lease. More on the city is on our [Garden City page](/sell-my-house-fast-garden-city-id).",
         ],
         claims: ["gardencity-city-water-and-sewer-system", "gardencity-utility-debt-stays-transfer-at-closing", "gardencity-renters-agreement-deposit"],
+      },
+      {
+        heading: "Irrigation district assessments: a charge on the land, not a utility bill",
+        body: [
+          "An irrigation district assessment is billed by the district, not the city, and it is tied to the land. Under Idaho Code 43-701 the secretary of the district's board acts as its assessor. By August 1 each year the secretary prepares an assessment book listing all the district's land and the people who own, claim or control it. Nampa & Meridian Irrigation District says its assessment is for the water right allocated to the land, not for water used, and that the owner is ultimately responsible for paying it whether or not a mortgage company does.",
+          "Idaho Code 43-706 makes district assessments a lien on the property from the first Monday in March. The lien is a first lien, ahead of any mortgage or deed of trust whether earlier or not. It stays until the assessments are paid, the property is sold for their payment, or they are cancelled under the statute. How a current or unpaid assessment is handled in a particular sale is a question for the title company or an attorney.",
+          "For residential tracts of one acre or less, a district board may assess a flat rate. It may certify that assessment to the county for collection like other municipal taxes, or collect it itself. The district's own office can say which it does. These rules are written for irrigation districts. Many of the county's irrigation entities are ditch companies or lateral associations, and the statute does not speak to them.",
+        ],
+        claims: ["ut-idcode-43-701-assessment-book", "nmid-assessment-on-water-right-owner-liable", "ld2-irrigation-district-assessment-first-lien", "id-irrigation-flat-rate-on-county-roll", "ada-27-irrigation-entities"],
+      },
+      {
+        heading: "When irrigation assessments fall due: two district calendars",
+        body: [
+          "Each district runs its own calendar, and the two largest in western Ada County publish different ones. Idaho Code 43-707 sets the default: unless a district has an earlier federal payment contract, the year's assessments become delinquent after 5 p.m. on December 20. A landowner who pays half by then has until 5 p.m. on June 20 for the rest. Nampa & Meridian Irrigation District follows that split, taking the first half or the full amount by December 20 and the second half by June 20.",
+          "Settlers Irrigation District, which serves parts of West Boise, Meridian and South Eagle, publishes a different schedule. It mails assessments in January, they are due by April 15, and unpaid accounts become delinquent on June 20, when a tax lien is filed on the property. A 2% penalty is added, interest runs at 1% a month, and a redemption fee covers recording the lien's removal. By the fourth Monday of July the district files its delinquency list with the Ada County Recorder. When the full amount is paid, a redemption certificate goes to the Recorder, who removes the lien.",
+          "Settlers also says land inside the district still owes the assessment even without access to irrigation water. Leaving the district by exclusion requires paying all current and past-due assessments first. Its advice to anyone buying a home is to ask about irrigation water.",
+        ],
+        claims: ["ut-idcode-43-707-december-and-june", "ut-nmid-first-half-december-20", "settlers-district-coverage", "ut-settlers-calendar-and-lien", "ut-settlers-delinquency-list-recorder", "ut-settlers-no-water-still-owes"],
+      },
+      {
+        heading: "Who bills trash, city by city",
+        body: [
+          "Trash changes hands at each city limit too. In Boise, city utility billing bills residential sewer, trash, recycling and compost. Republic Services collects, and the city's terms list Republic as the contact for starting and stopping trash and recycling service. Meridian contracts with Republic Services for all residential trash collection, and the bill comes from the city's Utility Billing Division.",
+          "Meridian's code lets an owner send the water, sewer and solid waste bill to a tenant or manager, but the owner stays primarily responsible and unpaid charges are a lien on the property. When a tenant leaves, the account goes back into the owner's name by default.",
+          "Garden City makes residential trash service mandatory through the city's designated contractor and credits a utility payment to sanitation first, then sewer, then water. Kuna bills trash through its Utility Billing office, with J&M Sanitation collecting. Eagle's provider, as noted above, is Hardin Sanitation. The City of Star lists Republic Services for trash and recycling.",
+        ],
+        claims: ["ut-boise-city-bills-trash", "ut-boise-republic-start-stop", "ut-meridian-republic-city-bill", "ut-meridian-owner-primarily-responsible-lien", "ut-gardencity-trash-mandatory-payment-order", "kuna-city-bills-water-sewer-trash-irrigation", "eagle-utilities-from-four-providers", "ut-star-republic-trash"],
+      },
+      {
+        heading: "Power and gas: Idaho Power and Intermountain Gas",
+        body: [
+          "Electricity and natural gas come from two companies, not from the cities. Eagle tells new residents that Idaho Power provides electric service and Intermountain Gas provides natural gas, and Star's utilities page lists the same two.",
+          "Neither company's pages mention a sale, a closing or a title company. The account holder arranges the change. Idaho Power's FAQ says there is no fee to stop service and that the final bill goes to the address on file. Service is disconnected on the requested date unless a new customer asks for it to be transferred into their name that day. If a landlord has a continuous service agreement on the property, service goes back into the landlord's name without interruption.",
+          "Intermountain Gas takes online requests to start, stop or transfer service from registered customers, and asks anyone who needs service within two business days to call. It also offers landlords a free Continuous Service Agreement. The agreement keeps gas on in the owner's name when a tenant moves out, which the company says avoids a shut-off and damage such as winter freeze-up. Owners can remove a property from the agreement and stop its service through the company's portal.",
+        ],
+        claims: ["ut-eagle-idaho-power-intermountain-gas", "ut-star-republic-trash", "ut-idaho-power-stop-service", "ut-intgas-online-start-stop-transfer", "ut-intgas-continuous-service-agreement"],
       },
     ],
   },
@@ -3849,7 +3984,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Boise: the city's residential building code says construction in flood hazard areas, including substantial improvement and repair of substantial damage, must follow the Flood Hazard regulations of the Boise Development Code. We did not locate Boise's threshold, so this page states none. Ask Boise Planning and Development Services.",
           "Unincorporated Ada County: any development in the floodplain needs a Floodplain Development Permit. The county says the lowest floor, including basements and crawlspaces, generally must stay at least one foot above the base flood elevation. In the floodway, an Idaho-licensed professional engineer must show the work will not raise the flood elevation. We did not locate the county's improvement threshold.",
           "Meridian and Kuna: we did not locate a threshold for either city. Ask the city's floodplain staff.",
-          "These rules matter to a seller because they shape what a buyer can do with the house after closing. None of the sources say how a city measures a building's value, so this page does not calculate a threshold for any property."
+          "These rules matter to a seller because they shape what a buyer can do with the house after closing. Garden City's code is the one that defines how the building's value is measured, and its page sets that out in [selling in Garden City](/sell-my-house-fast-garden-city-id). This page does not calculate a threshold for any property."
         ],
         "claims": [
           "gardencity-floodplain-50-percent-improvement-rule",
@@ -3874,6 +4009,394 @@ export const guideContent: Record<string, GuideContent> = {
           "fz-nfip-policy-transfers-to-buyer",
           "fz-usc-4012a-regulated-lenders"
         ]
+      }
+    ]
+  },
+
+  "selling-a-house-with-a-co-owner-in-idaho": {
+    "intro": [
+      "When every co-owner agrees, an Idaho house is sold the ordinary way, with each owner signing. When one co-owner will not sell, Idaho Code 6-501 lets one or more co-owners who hold and are in possession of the property bring a partition action, and under 6-512 the court divides the property or, if it cannot be divided without great prejudice to the owners, may order it sold. A court-ordered sale is made by referees at public auction to the highest bidder under 6-524.",
+      "This page describes what Idaho statutes and IRS instructions say. It is not legal or tax advice, and none of it is applied to your house. Whether you can force a sale, what your share is worth, and what a court would order are questions for an Idaho attorney who has read your deed."
+    ],
+    "sections": [
+      {
+        "heading": "How can two or more people own one Idaho house?",
+        "body": [
+          "Idaho treats shared ownership as a tenancy in common unless the deed says otherwise. Idaho Code 55-508 says every interest in real estate granted or devised to two or more persons, other than executors or trustees as such, is a tenancy in common unless the grant or devise expressly declares otherwise. Idaho Code 55-104 makes an interest held by several persons an interest in common unless it was acquired in partnership, declared a joint interest when it was created, or acquired as community property.",
+          "Married owners have a further option. Idaho Code 15-6-401 provides for community property with right of survivorship, which exists only where the deed expressly declares it and passes the house to the surviving spouse on a death. Under 15-6-402, a divorce or annulment, unless the court orders otherwise, turns those interests into tenancies in common. That is how former spouses who kept a survivorship deed can become ordinary co-owners.",
+          "The deed shows which form you hold. A title company or an attorney reading it is the place to start, because everything below depends on it."
+        ],
+        "claims": [
+          "sv-cointerests-in-common-unless-declared",
+          "sv-interest-in-common-unless-declared-joint",
+          "sv-cpwros-transfers-to-surviving-spouse",
+          "sv-cpwros-termination-affidavit-and-divorce"
+        ]
+      },
+      {
+        "heading": "Does every co-owner have to sign to sell the whole house?",
+        "body": [
+          "Each owner's interest passes by that owner's own signature or an authorized agent's. Idaho Code 55-601 says a conveyance of an estate in real property may be made by an instrument in writing subscribed by the party disposing of it, or by an agent authorized in writing. A buyer of the whole house therefore needs every owner's interest conveyed.",
+          "Spouses face a stricter rule for community real estate. Idaho Code 32-912 says neither spouse may sell, convey or encumber it unless the other joins in the sale agreement and the deed. Our guide to [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho) covers that rule and the court orders that can surround it.",
+          "Several sellers also means several tax forms. The IRS instructions for Form 1099-S require a separate form for each of multiple transferors, and require the filer, at or before closing, to ask the transferors how the gross proceeds are allocated among them. The request and the answer do not have to be in writing. If no allocation comes back, or the co-owners give conflicting ones, each owner's form reports the total unallocated gross proceeds. Agreeing the split before closing avoids that."
+        ],
+        "claims": [
+          "cl-deed-writing-subscribed-grantee-address",
+          "dv-both-spouses-join-community-real-estate",
+          "co-1099s-multiple-transferors-allocation"
+        ]
+      },
+      {
+        "heading": "Can one co-owner buy the others out, or sell only their own share?",
+        "body": [
+          "Idaho statutes treat a co-owner's share as something that can be dealt with on its own. The partition chapter speaks of a person having a conveyance of the property \"or of some part of it\" in 6-503, and in 6-518 of a lien on \"an undivided interest\" of one owner, which after a partition becomes a charge only on the share assigned to that owner.",
+          "A buyout between co-owners is one of the transfers Idaho exempts from the seller property disclosure form. Idaho Code 55-2505 lists \"A transfer from one (1) co-owner to one (1) or more other co-owners\". A sale of the whole house to an outside buyer is a different transfer, and the ordinary disclosure rules in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) apply to it.",
+          "What a buyer of a single share can do afterwards, and what that share is worth, are outside what these statutes say. Ask an attorney before anyone signs a deed for one share."
+        ],
+        "claims": [
+          "co-lienholders-of-record-parties",
+          "co-lien-on-undivided-interest",
+          "id-disclosure-sixteen-exemptions"
+        ]
+      },
+      {
+        "heading": "What is a partition action, and who can file one in Idaho?",
+        "body": [
+          "A partition action is a lawsuit asking a court to divide co-owned real property or to sell it. Idaho Code 6-501 says that when several cotenants hold and are in possession of real property as parceners, joint tenants or tenants in common, an action may be brought by \"one (1) or more of such persons\" for a partition according to their respective rights, and for a sale of the property if partition cannot be made without great prejudice to the owners.",
+          "The complaint must set out the interests of all persons in the property, known or unknown, as specifically as the plaintiff knows them, under 6-502. Recorded interests come into the case. Section 6-503 says a person with a conveyance or lien need not be made a party unless it appears of record, and under 6-510 a court that learns of unpaid liens of record must either bring those lienholders in or appoint a referee to find out what is still owed.",
+          "Filing also reaches the county record. Under 6-504 the plaintiff must, immediately after filing, file with the recorder of each county where the property sits a copy of the complaint or a notice of the pending action describing the property. From the time of that filing it is deemed notice to all persons."
+        ],
+        "claims": [
+          "co-partition-who-may-file",
+          "co-complaint-sets-out-interests",
+          "co-lienholders-of-record-parties",
+          "co-unpaid-liens-referee",
+          "co-lis-pendens-notice"
+        ]
+      },
+      {
+        "heading": "Will the court divide the property or order the house sold?",
+        "body": [
+          "The statute starts from division. Idaho Code 6-512 says that if it is established to the court's satisfaction that the property, or any part of it, is so situated that partition cannot be made without great prejudice to the owners, the court may order a sale. Otherwise the court must order a partition according to the parties' rights and appoint three referees to carry it out. With the parties' consent, 6-546 lets the court appoint a single referee instead of three.",
+          "A division does not have to come out exactly even. Where it cannot be made equal, 6-541 lets the court order one party to pay another compensation for the difference, and gives the court power in all cases to make compensatory adjustments between the parties according to the ordinary principles of equity.",
+          "Whether a particular house can be divided without great prejudice is decided on the evidence in that case. This page cannot predict it."
+        ],
+        "claims": [
+          "co-sale-if-great-prejudice-three-referees",
+          "co-single-referee-consent",
+          "co-unequal-partition-compensation"
+        ]
+      },
+      {
+        "heading": "How does a court-ordered partition sale work?",
+        "body": [
+          "It is a public auction. Idaho Code 6-524 says all sales of real property by referees under the partition chapter must be made at public auction to the highest bidder, after notice published as for a sale on execution. The notice must state the terms of sale and any prior estate, charge or lien the property will stay subject to.",
+          "The referees cannot buy. Under 6-532, neither referee, nor anyone acting for their benefit, can be interested in a purchase, and a sale contrary to that section is void. A co-owner can bid. Section 6-535 says that when a party entitled to a share becomes the purchaser, the referees may take that party's receipt for the part of the proceeds that belongs to them.",
+          "The sale needs the court's confirmation. Under 6-534, if the court confirms it, an order directs the referees to execute the conveyances. Section 6-536 then requires those conveyances to be recorded in the county where the property sits, and makes them a bar against the named parties, unknown parties served by publication, anyone claiming under them, and anyone holding an unrecorded deed or lien when the action began."
+        ],
+        "claims": [
+          "co-referee-sale-public-auction",
+          "co-referees-cannot-buy",
+          "co-party-may-purchase-receipt",
+          "co-confirmation-conveyance",
+          "co-conveyance-recorded-bar"
+        ]
+      },
+      {
+        "heading": "Who pays the costs of a partition, and how is the money divided?",
+        "body": [
+          "Idaho Code 6-520 sets the order for the proceeds of a sale of encumbered property: first its share of the general costs of the action, then the costs of the reference, then the liens in order of priority, and the remainder among the owners according to their respective shares. Under 6-522 the referees distribute the proceeds as the court directs, and if no direction is given the money is paid into court or deposited as the court directs.",
+          "The costs are shared as well. Idaho Code 6-545 says the costs of partition, including reasonable counsel fees spent by any party for the common benefit, referees' fees and other disbursements, are paid by the parties in proportion to their interests. They may be written into the judgment, and then they are a lien on each share. Where the litigation is between only some of the parties, the court may make those parties bear its expense.",
+          "In a court sale, then, liens of record are paid before any owner, and the costs of the action and of the referees come out before the owners' shares are figured."
+        ],
+        "claims": [
+          "co-proceeds-application-order",
+          "co-proceeds-distribution",
+          "co-costs-apportioned"
+        ]
+      },
+      {
+        "heading": "What about rent, upkeep and damage between co-owners?",
+        "body": [
+          "We did not find an Idaho statute that sets out how co-owners account to each other for rent collected or expenses paid outside a partition case. Inside one, 6-541 gives the court power to make compensatory adjustments between the parties under the ordinary principles of equity. The statute does not list what those adjustments cover.",
+          "One statute does speak to co-owners directly. Idaho Code 6-201 says that if a joint tenant or tenant in common commits waste on the property, any person aggrieved by the waste may bring an action, and the judgment may be for treble damages. The statute does not define waste. Whether anything that has happened to your house counts is a question for your attorney."
+        ],
+        "claims": [
+          "co-unequal-partition-compensation",
+          "co-waste-treble-damages"
+        ]
+      },
+      {
+        "heading": "Does Idaho have a separate partition law for inherited property?",
+        "body": [
+          "We found no enacted version. In 2023, Senate Bill 1090 proposed adding the Uniform Partition of Heirs Property Act to the Idaho Code as a new chapter 16 of Title 15. The Legislature's current list of Title 15 chapters ends at chapter 15, and the partition chapter, Title 6, chapter 5, has no heirs property sections.",
+          "Where a will leaves a house to two or more people, 55-508 makes them tenants in common unless the will expressly declares otherwise. How an heir receives a deed in the first place, and why a buyer from an heir is protected, are covered in [selling an inherited house in Idaho](/guides/selling-an-inherited-house-in-idaho)."
+        ],
+        "claims": [
+          "co-uphpa-2023-bill-not-in-code",
+          "sv-cointerests-in-common-unless-declared"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We buy a house when every owner on title is ready to sign, in any condition, with our own capital. The purchase closes through a local title company on a date the sellers choose, and three weeks is realistic. We also buy from trustees and co-trustees, and with an occupant still living in the house.",
+          "We cannot make a co-owner sign, and a sale to us does not replace a partition action or an attorney. If the owners can agree and the house is in good shape, listing it on the open market will usually net more, and we would rather say so. A buyout between the co-owners is another route worth raising with your attorney before anyone sells."
+        ]
+      }
+    ]
+  },
+
+  "how-to-estimate-a-house-value-in-idaho": {
+    "intro": [
+      "In Idaho you estimate a house's value by combining sources, because the sale price is not a required element of a recorded deed. The usual ones are the assessor's market value on your annual notice, an agent's opinion of price, a broker price opinion and a licensed appraisal. A broker price opinion must say that it is not an appraisal, and the assessor's figure is an estimate of market value as of January 1, not a price anyone paid.",
+      "This page describes what Idaho statutes, Ada County and federal agencies say. It is not legal advice and it is not a valuation of any property. A question about a particular sale is one for an Idaho attorney or a licensed appraiser."
+    ],
+    "sections": [
+      {
+        "heading": "Why can't you look up what the house next door sold for?",
+        "body": [
+          "You can see who owns it and what was recorded. Whether you can see a price depends on the documents, because Idaho does not make the price a required part of a deed. Idaho Code 31-2419 opens every book of record, map, survey and other paper in a county recorder's office to inspection by anyone, without charge. Idaho Code 55-601, which says what a conveyance must contain, requires a signed writing and the buyer's name and complete mailing address. The price is not among those elements.",
+          "County assessors describe the consequence themselves. One Idaho assessor calls Idaho a non-disclosure state and says its office depends heavily on the public to provide sales information. The Ada County Assessor says the sales information it uses is gathered from the Multiple Listing Service, property owners, realtors, builders, developers and independent appraisers.",
+          "Licensees are one route to the prices that are known. Idaho's brokerage agency law says information generally disseminated in the marketplace is not confidential client information, and that a \"sold\" price of real property is not confidential client information either. That is a statement about an agent's duty of confidentiality. It does not oblige anyone to give you a list of sales."
+        ],
+        "claims": [
+          "cl-recorder-records-open-without-charge",
+          "cl-deed-writing-subscribed-grantee-address",
+          "idaho-deed-content-requirement-omits-price",
+          "cl-idaho-non-disclosure-state",
+          "hv-ada-sales-information-sources",
+          "hv-sold-price-not-confidential"
+        ]
+      },
+      {
+        "heading": "How close is the assessor's value to what a house would sell for?",
+        "body": [
+          "It is meant to be market value, within a tolerance the law itself sets. Idaho Code 63-205 requires taxable property to be assessed every year at market value for assessment purposes as of 12:01 a.m. on January 1. The Ada County Assessor says that value comes from an appraisal process that includes analyzing construction costs, reviewing recent sales data, and may require a personal visit to the property. The Assessor also says it does not set a value: it estimates what a typical buyer would reasonably pay on January 1.",
+          "The Assessor's glossary defines market value as the most probable price, as of a specified date, for which the property should sell after reasonable exposure in a competitive market, with buyer and seller each acting prudently and knowledgeably and neither under undue duress.",
+          "Two statutes explain why the result is an estimate. Idaho Code 63-208 requires the median ratio of assessed value to market value, for each category of property tested, to fall within 90% to 110% of market value. That is a test of a whole category, so one house can sit outside it while the county complies. Idaho Code 63-314 requires each property to be appraised at least once every five years, and in the years between, property not appraised is indexed to current market value using market transactions."
+        ],
+        "claims": [
+          "pt-assessment-as-of-jan-1",
+          "hv-ada-assessed-value-method",
+          "ada-assessor-does-not-set-value",
+          "hv-ada-glossary-market-value",
+          "idaho-assessment-ratio-band-90-110",
+          "idaho-appraisal-cycle-five-years"
+        ]
+      },
+      {
+        "heading": "What does your Ada County assessment notice tell you about value?",
+        "body": [
+          "It gives three years of the county's opinion of your own parcel. Idaho Code 63-308 requires the notice to be mailed by the first Monday in June, stating the current year's market value for assessment purposes and the right to appeal, together with the previous two years' values. The Ada County Assessor says owners can view and download their notices from its online property records.",
+          "If you think the figure is higher than the house would probably sell for, the Assessor encourages you to submit market information and says the appraiser assigned to the property will consider it. It lists the typical kinds: a realtor's comparative market analysis, copies of independent appraisals done for sales or refinance, and repair estimates.",
+          "The formal route is the county Board of Equalization. Under Idaho Code 63-501A, an appeal of a value on the property roll must be filed by the end of normal business hours on the fourth Monday of June, and the Ada County Assessor says the appeal addresses only market value, not taxes. The burden of proof, the tax bill and what an appeal means in the year of a sale are in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "pt-assessment-notice-first-monday-june",
+          "pt-ada-notices-online",
+          "hv-ada-market-evidence-types",
+          "pt-appeal-deadline-fourth-monday-june",
+          "pt-ada-appeal-filed-with-commissioners"
+        ]
+      },
+      {
+        "heading": "What the FHFA House Price Index says about the Boise area",
+        "body": [
+          "It tells you how prices have moved, not what one house is worth. The Federal Housing Finance Agency describes its House Price Index as a broad measure of the movement of single-family house prices. It is a weighted, repeat-sales index: it measures average price changes in repeat sales or refinancings of the same properties, using single-family mortgages bought or securitized by Fannie Mae or Freddie Mac since January 1975.",
+          "FHFA says it publishes indexes for every metropolitan statistical area in the United States, and its all-transactions metro file carries a series labelled \"Boise City, ID\". The type of index matters. FHFA's flagship index leaves out non-conforming and non-conventional mortgages, and its sample excludes condominiums, cooperatives, multi-unit properties and planned unit developments. The all-transactions index adds appraisal values from refinance mortgages to that purchase data.",
+          "The index is an average across many properties, so it is not a measure of any one house, its condition or the work done to it. This page quotes no index figures. Read them from FHFA directly, for the series and the quarters you need."
+        ],
+        "claims": [
+          "hv-fhfa-hpi-broad-measure-repeat-sales",
+          "hv-fhfa-every-msa",
+          "hv-fhfa-boise-city-series",
+          "hv-fhfa-purchase-only-exclusions",
+          "hv-fhfa-all-transactions-adds-appraisals"
+        ]
+      },
+      {
+        "heading": "What is a licensed appraisal in Idaho?",
+        "body": [
+          "It is an opinion or conclusion of value of identified real estate, which is how Idaho's Real Estate Appraisers Act defines an appraisal. Idaho Code 54-4103 makes it unlawful to appraise, to hold oneself out as an appraiser, or to perform an appraisal of real estate in Idaho, without first being licensed or certified by the Real Estate Appraiser Board, subject to exceptions in 54-4105 that the next two sections cover. The Act describes an appraisal assignment as one in which the appraiser acts as a disinterested third party rendering an unbiased opinion of value.",
+          "The credential sets the scope. A state certified residential appraiser may appraise residential property of four or fewer units without regard to transaction value or complexity. A state licensed residential appraiser is limited to one to four noncomplex units with a transaction value under $1,000,000, and complex one to four units under $250,000. The Board's page on the Division of Occupational and Professional Licenses site links to a license search.",
+          "An appraisal can also arrive through the buyer's lender. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. When that appraisal comes in below the sale price, the CFPB tells the buyer the lower value can often be used to negotiate a price reduction, and that the buyer may want to cancel if the seller will not reduce, depending on the contract."
+        ],
+        "claims": [
+          "hv-appraisal-definition-and-assignment",
+          "hv-appraisal-license-required",
+          "hv-appraiser-credential-scope",
+          "hv-dopl-appraiser-license-search",
+          "dc-cfpb-lender-appraisal-and-repairs",
+          "dc-cfpb-low-appraisal-renegotiate-or-cancel"
+        ]
+      },
+      {
+        "heading": "How is a broker price opinion different from an agent's pricing advice?",
+        "body": [
+          "Both come from real estate licensees, and Idaho treats them differently. The Appraisers Act does not apply to a licensed broker, associate broker or salesperson who, in the ordinary course of business, gives an opinion of the price of real estate for the purpose of a prospective listing or sale, as long as they do not present themselves as a licensed or certified appraiser. That is the price advice an agent gives before taking a listing.",
+          "A broker price opinion is defined separately. Idaho Code 54-2004 calls it a written price opinion of the estimated price for identified real property, prepared by an actively licensed broker or associate broker for a purpose other than a prospective listing or sale. Under 54-4105 the broker may charge a fee for one, and it must be in writing and contain set items: its intended purpose, a description of the property, the basis of reasoning including the market data used, any assumptions, any interest the broker has, and the broker's name, signature and date.",
+          "It must also carry two disclaimers. One says that, unless the broker is licensed under the Appraisers Act, it is not intended to meet the uniform standards of professional appraisal practice. The other says it is not an appraisal of market value, and that a licensed or certified appraiser should be used if an appraisal is wanted. A broker price opinion may not be used as an appraisal, or in place of one, in a federally related transaction."
+        ],
+        "claims": [
+          "hv-licensee-listing-price-opinion-exempt",
+          "hv-bpo-definition",
+          "hv-bpo-contents-and-limits"
+        ]
+      },
+      {
+        "heading": "Can you put your own number on your house?",
+        "body": [
+          "Yes. The Appraisers Act says it does not prohibit a property owner from expressing a personal opinion of the value of the owner's own property. The same subsection lets a lender form and express an opinion of collateral value in the ordinary course of business, as long as it is not presented as an appraisal of market value.",
+          "Whoever makes the estimate, the methods are the same family. The Ada County Assessor's glossary names three common approaches to value for real property: cost, income and market, and describes the market approach as comparison to similar properties that have sold in the open market. The State Tax Commission's rules say all three are considered for all property. For a house, the market approach depends on knowing what similar houses sold for, which is where the public record is thinnest, as the first section of this page explains."
+        ],
+        "claims": [
+          "hv-owner-and-lender-opinions",
+          "hv-ada-glossary-approaches",
+          "idaho-three-approaches-considered-for-all-property"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We make offers, not valuations. Our number is what we would pay for the house as it stands, and the method behind it is set out on [how we calculate an offer](/how-we-calculate-an-offer). It is not an appraisal or an opinion of what the house would bring on the open market. We buy in any condition with our own capital, purchases close through a local title company, you choose the closing date, and a three-week close is realistic.",
+          "If you need an independent opinion of value, that is what the Appraisers Act calls an appraisal assignment, and it is work for a licensed or certified appraiser. If the house is in good shape and you have time, listing it will often bring more than a direct sale, and a licensee's opinion of price is the usual starting point. [Direct sale or listing](/cash-offer-vs-listing-idaho) sets the two routes side by side."
+        ],
+        "claims": [
+          "hv-appraisal-definition-and-assignment"
+        ]
+      }
+    ]
+  },
+
+  "seller-closing-costs-in-idaho": {
+    "intro": [
+      "An Idaho seller's closing costs are a short list of line items, and each one is set in a different place: the mortgage payoff by the servicer, the fee to record the release of the deed of trust by Idaho Code 31-3205, title insurance by rates filed with the Idaho Department of Insurance, any commission by the written listing agreement, and the property tax, HOA and utility balances by the county, the association and the city. When the buyer is borrowing, federal rules require the settlement agent to give the seller a disclosure of the seller's side of the transaction no later than the day of closing.",
+      "This page describes what Idaho statutes, Ada County, the CFPB and federal regulations say. It is not legal or tax advice and it is not applied to your sale. No statute read for this page decides who pays most of these costs in a particular sale; the purchase contract and the closing instructions do, and an Idaho attorney or the title company can explain yours."
+    ],
+    "sections": [
+      {
+        "heading": "Where will I see my closing costs listed?",
+        "body": [
+          "On the settlement statement the closing agent prepares. When the buyer is financing the purchase with a closed-end consumer loan secured by the property, 12 CFR 1026.19(f)(4) requires the settlement agent to give the seller the Closing Disclosure items that relate to the seller's transaction, reflecting its actual terms, no later than the day of consummation. If something in the 30 days after closing makes that disclosure wrong and changes the amount the seller actually paid, the settlement agent must send a corrected one within 30 days of learning of it.",
+          "The same rule puts a ceiling on each charge. The amount imposed on the seller for any settlement service may not exceed the amount the service provider actually received for it, except as the regulation itself provides.",
+          "That rule is written for a sale where the buyer has that kind of loan. In a sale without one, the document is the settlement statement the title company prepares, and it is worth asking for a draft before the closing day.",
+          "The settlement agent named on the statement is also the person the IRS instructions make responsible for reporting the sale on Form 1099-S, which is why the closing agent asks for your taxpayer identification number. That reporting step, and the exception for some home sales, are covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho)."
+        ],
+        "claims": [
+          "scc-ecfr-1026-19-seller-closing-disclosure",
+          "scc-ecfr-1026-19-seller-charge-cap",
+          "cl-1099s-reports-real-estate-sales",
+          "cl-1099s-tin-requested-at-closing"
+        ]
+      },
+      {
+        "heading": "What does it cost to pay off the mortgage at closing?",
+        "body": [
+          "Usually a different figure from the balance on your last statement. The CFPB says the payoff amount is what it takes to satisfy the loan and pay off the debt completely, that it differs from the current balance, that it includes interest due through the day the loan is paid off, and that it may include fees charged and not yet paid.",
+          "For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time, and no more than seven business days after a written request from the borrower or someone acting on the borrower's behalf. The rule allows longer, within a reasonable time, for listed cases such as a loan in bankruptcy or foreclosure.",
+          "Some loans add a prepayment penalty. The CFPB says it is a fee some lenders charge when a borrower pays off all or part of a mortgage early, that a borrower who has one agreed to it at closing, and that not all mortgages have one. It says a penalty typically applies only when the whole balance is paid off within a specific number of years, for example because the home is sold or refinanced. The loan documents say whether yours has one."
+        ],
+        "claims": [
+          "sk-cfpb-payoff-differs-from-balance",
+          "sk-payoff-statement-seven-business-days",
+          "scc-cfpb-prepayment-penalty"
+        ]
+      },
+      {
+        "heading": "What does it cost to release the deed of trust?",
+        "body": [
+          "A recording fee for the reconveyance, plus the steps that produce it. Idaho Code 45-1514 says that once the obligation secured by a deed of trust is performed, the trustee, on the beneficiary's written request, shall reconvey the property to the grantor. If that does not happen, Idaho Code 45-1202 and 45-1203 let a title insurer or title agent that has paid the loan in full, or holds satisfactory evidence of payment, record a reconveyance itself. It waits at least 30 days after payment, sends the beneficiary or servicer a notice of intent, and may record if no objection arrives within the 60 days that follow.",
+          "Idaho Code 31-3205 sets the county recorder's fee for a reconveyance of a trust deed, or a release of a mortgage, at $15.00 for an instrument of 30 pages or less, with $3.00 for each page beyond 30. The statute says recorder's fees are paid by the party procuring the recorder's services. It does not say whether that is the seller, the buyer or the title company in a given sale. Ada County's fee schedule lists the same $15.00 for a deed of reconveyance, including a partial reconveyance."
+        ],
+        "claims": [
+          "sk-reconveyance-on-performance",
+          "sk-title-agent-may-reconvey",
+          "sk-title-agent-reconveyance-30-and-60-days",
+          "scc-idcode-31-3205-reconveyance-poa-fees",
+          "scc-idcode-31-3205-paid-by-party-procuring",
+          "scc-ada-reconveyance-poa-fees"
+        ]
+      },
+      {
+        "heading": "What do the other documents in a sale cost to record?",
+        "body": [
+          "Each has its own line in Ada County's fee schedule. The county charges $15.00 to record a deed of up to 30 pages, and two other documents bring fees of their own when a sale needs them.",
+          "If an agent signs the deed for the seller under a power of attorney, Idaho Code 55-806 says the deed must not be recorded until the power of attorney is filed for record in the same office. Both Idaho Code 31-3205 and Ada County set the fee for recording a power of attorney at $25.00 for up to 30 pages.",
+          "A substitution of trustee recorded as its own document is $10.00. A reconveyance that includes the substitution in the same instrument falls in the $15.00 reconveyance category instead.",
+          "Ada County also says a document that cannot take a recording label needs a cover sheet, and that this may increase the recording fee."
+        ],
+        "claims": [
+          "cl-ada-deed-recording-fee",
+          "os-poa-must-be-recorded-before-deed",
+          "scc-idcode-31-3205-reconveyance-poa-fees",
+          "scc-ada-reconveyance-poa-fees",
+          "ada-recorder-deed-ink-and-cover-sheet"
+        ]
+      },
+      {
+        "heading": "Who pays for title insurance in Idaho?",
+        "body": [
+          "No Idaho statute read for this page says. What the law does set is whether it is required and how it is priced. The Idaho Department of Insurance says title insurance is not required in Idaho, though a lender may require a lender's policy. It describes an owner's policy as protecting against losses from ownership problems that arose before the purchase and were not known at the time.",
+          "The price is filed with the state. Under Idaho Code 41-2707, every title insurer files its schedule of rates, its policy classifications and its rules with the Director of the Department of Insurance, and a filing is available for public inspection for 30 days after it is filed. Idaho Code 41-2708(3) bars a title company or title agent from quoting or charging anyone less than the currently filed rate. The only discount the section allows is for a bona fide employee's residence.",
+          "Closing and escrow charges sit under the same section. It reads Idaho's ban on rebates and illegal inducements to include underwriting premium, agent's commission, abstracting charges, title examination fees, closing charges, escrow fees, trustee fees and foreclosure fees. Anyone giving or receiving a rebate, an illegal inducement or a reduction in rate in violation of the section is liable for three times its amount. Idaho also treats a title company's escrow and closing work as part of the business of title insurance."
+        ],
+        "claims": [
+          "vb-doi-find-title-agent",
+          "tp-doi-title-insurance-protects-buyer-pre-purchase",
+          "scc-idcode-41-2707-filing-public-inspection",
+          "cl-title-filed-rate-floor",
+          "scc-idcode-41-2708-rebate-scope",
+          "cl-title-business-includes-escrow-closing"
+        ]
+      },
+      {
+        "heading": "Is the real estate commission set by Idaho law?",
+        "body": [
+          "No. Idaho Code 54-2050 requires every brokerage representation agreement to be in writing. A seller's agreement must contain conspicuous and definite beginning and expiration dates, the price and terms, and all fees or commissions. The section requires the commission to be written into the agreement. It does not set a rate, and this page does not state a typical one.",
+          "A buyer's agent works under an agreement of its own. The same section requires each buyer representation agreement to state all of the buyer's financial obligations, including fees or commissions, and the manner in which any fee or commission will be paid to the broker. Whether a seller pays any part of a buyer's broker fee is not something the section decides.",
+          "In a sale to a direct buyer with no agent on either side, there is no representation agreement, so there is no commission line from one."
+        ],
+        "claims": [
+          "dc-listing-agreement-in-writing",
+          "dc-listing-agreement-fees-element",
+          "scc-idcode-54-2050-buyer-agreement-fees"
+        ]
+      },
+      {
+        "heading": "How is property tax handled when an Idaho house sells mid-year?",
+        "body": [
+          "The year's tax attaches early and is billed late. The Ada County Assessor gives January 1 as the lien date for real property. Under Idaho Code 63-903, the tax is due in full by December 20 of the year it is levied, or in two halves, the first by December 20 and the second by June 20, if the first half is paid in full on time.",
+          "Ada County's Treasurer adds the detail that matters at a closing: both installments pay for the same tax year. Its table for the 2025 tax year shows the December 20, 2025 installment covering the first half of 2025, January to June, and the June 20, 2026 installment covering the second half, July to December 2025. A house that sells in the spring can close with last year's second half still open and the current year's tax not yet billed.",
+          "The Treasurer says a missed December installment draws a 2% late charge plus interest at 1% per month from the following January 1. No statute read for this page divides the year between seller and buyer; the purchase contract does. The exemption, the billing calendar and delinquent taxes are covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "pt-ada-lien-date-jan-1",
+          "pt-taxes-due-dec-20-two-halves",
+          "scc-ada-installments-same-tax-year",
+          "pt-ada-late-charge-and-interest-rates"
+        ]
+      },
+      {
+        "heading": "Which HOA and city utility balances come out of the proceeds?",
+        "body": [
+          "Any the association or the city is owed. An Idaho homeowner's association must give a member, or the member's agent, a free statement of the member's assessment account within five business days of a written request. The statement lists outstanding assessments, charges and fees, including any transfer fee, and the association is bound by the amounts in it. An HOA may charge a transfer fee only if its declaration of covenants expressly authorizes one. [Selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers liens and fines.",
+          "City utility balances can stay with the house as well. Meridian says any debt at the property for city services is the owner's, whoever used the services. Garden City says utility debts stay with the property, and that the title company gives the city the new owner's name and the closing date so it can report any outstanding balance. Other cities and districts in Ada County set their own rules."
+        ],
+        "claims": [
+          "ln-hoa-statement-of-account",
+          "hoa-transfer-fee-only-if-ccrs-authorize",
+          "meridian-utility-debt-stays-with-property",
+          "gardencity-utility-debt-stays-transfer-at-closing"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We are a direct buyer of property in Ada County. We buy with our own capital and in any condition, so a sale to us has no buyer's lender, no lender's appraisal and no listing agent. The purchase closes through a local title company on the date you choose, and a three-week close is realistic. Any closing costs that fall to you in a sale to us are stated in the written offer, so you can set them beside the line items above.",
+          "If the house is in good order, a buyer's lender would accept it as it stands, and you have a few months, listing it will usually net more, even after the commission and the costs on this page. [Cash offer vs listing](/cash-offer-vs-listing-idaho) shows that arithmetic. We cannot tell you which costs a contract should put on you, check a payoff figure, or tell you what tax you will owe on the sale. An Idaho attorney, the title company and a tax professional can."
+        ],
+        "claims": []
       }
     ]
   },

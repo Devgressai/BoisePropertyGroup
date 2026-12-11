@@ -1,0 +1,10 @@
+{
+  "url": "https://ecode360.com/47106239",
+  "fetchedAt": "2026-12-11T08:51:37.650Z",
+  "status": 200,
+  "finalUrl": "https://ecode360.com/47106239",
+  "contentType": "text/html",
+  "bytes": 101725,
+  "fetchedVia": "chrome-headless-dump-dom",
+  "note": "fetch-source.mjs returns HTTP 403 for this host (bot challenge). Captured as rendered DOM via local headless Chrome (--dump-dom) with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

@@ -1,0 +1,63 @@
+{
+  "page": "sell-house-with-liens-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 1116,
+  "wordsAdded": 698,
+  "sections": [
+    {
+      "insertAfter": "What the title search shows, and when",
+      "heading": "Which liens are filed with the Secretary of State instead of the county?",
+      "body": [
+        "Liens filed by three state agencies. The Idaho Secretary of State receives state liens under Title 45, chapter 19 of the Idaho Code from the Department of Labor, the Department of Health and Welfare and the State Tax Commission. It says Health and Welfare's liens are generally to recover unpaid child support, to recover Medicaid, or for estate recovery. The Tax Commission says its notice of lien is recorded at the Secretary of State's office and attaches to all property the debtor owns in Idaho, including land and a house.",
+        "Those filings can be searched online at sosbiz.idaho.gov, separately from the Ada County record. A federal tax lien on real property is handled differently: Idaho Code 45-202 has notices of federal liens on real property, and the certificates affecting them, recorded with the recorder of the county where the property sits. The two separate tracks for child-support liens are in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho). If you know of a state agency debt, say so at the start, so the payoff can be requested in time."
+      ],
+      "claims": [
+        "ls-sos-state-liens-three-agencies",
+        "ls-istc-lien-filed-with-sos-attaches-to-house",
+        "ls-federal-lien-real-property-county-recorder"
+      ]
+    },
+    {
+      "insertAfter": "Judgment liens",
+      "heading": "What if a judgment creditor cannot be found to sign a release?",
+      "body": [
+        "Idaho Code 10-1115 gives another way to satisfy a money judgment. Anyone against whom the judgment exists, or anyone interested in property on which it is a lien, may pay the amount due to the clerk of the court that rendered it. The clerk then releases and satisfies the judgment on the records of that court and the county, and the money goes to whoever the court determines is entitled to it.",
+        "If the judgment was also recorded in another county, a certified copy of the release can be recorded there. The statute does not say how the amount due is calculated, and that is a question for an Idaho attorney before closing."
+      ],
+      "claims": [
+        "ls-judgment-satisfied-by-paying-court-clerk"
+      ]
+    },
+    {
+      "insertAfter": "Tax, irrigation and utility charges that stay with the land",
+      "heading": "How is an Idaho state tax lien cleared when the house sells?",
+      "body": [
+        "By payment, then a release filed with the Secretary of State. The State Tax Commission says that to sell or refinance, the owner must pay off the tax lien to get a clear title, and that when a lien is satisfied it records a Release of State Lien at the Secretary of State's office. Idaho Code 45-1908 gives the filing agency thirty days after satisfaction to file that release. The same thirty days applies to Health and Welfare once a child-support delinquency is satisfied.",
+        "Full payment is not the only route the statute allows. Idaho Code 63-3055 lets the Tax Commission release all or any portion of the property from an income tax lien where, among other grounds, all or part of the tax has been paid, and its certificate of release is conclusive evidence of the release. Whether it will do that for a given sale is the Commission's decision.",
+        "Two more points from the Commission. A tax lien is valid for five years unless a continuation is filed before it expires, and the continuation adds another five. When a married couple's tax debt is a joint liability, it records a lien against both spouses, and paying the one debt releases both."
+      ],
+      "claims": [
+        "ls-istc-lien-filed-with-sos-attaches-to-house",
+        "ls-istc-lien-five-years-and-release",
+        "ls-state-lien-release-thirty-days",
+        "ls-istc-partial-release-income-tax-lien",
+        "ls-istc-joint-liability-both-spouses"
+      ]
+    },
+    {
+      "insertAfter": "Federal tax liens need lead time",
+      "heading": "What the IRS asks to see before it discharges a lien for a sale",
+      "body": [
+        "The sale itself, on paper. Publication 783's instructions for Form 14135 ask whether the proposed sales contract or purchase agreement, a title report and the proposed closing statement are attached, and ask for an appraisal by a disinterested third party. Without a title report, the applicant lists the encumbrances that have priority over the federal lien. Without a closing statement, the applicant itemizes the proposed costs, commissions and expenses of the sale.",
+        "If the application is approved, the applicant receives a conditional commitment letter. Where part of the tax is to be paid from the sale, the publication says not to send payment with the application. The certificate then issues after the IRS receives the agreed payment, proof that the taxpayer has been divested of title, and a copy of the final settlement statement. Under Idaho Code 45-202, certificates affecting a federal lien on real property are recorded with the county recorder."
+      ],
+      "claims": [
+        "ls-irs-discharge-application-attachments",
+        "ls-irs-conditional-commitment-and-certificate",
+        "ln-irs-discharge-partial-payment-or-no-value",
+        "ls-federal-lien-real-property-county-recorder"
+      ]
+    }
+  ],
+  "introAddition": null
+}

@@ -269,6 +269,31 @@ if (warnings.length) { console.log(`\nWARNINGS (${warnings.length}):`); for (con
   }
 }
 
+/**
+ * 11. Every residential source's url (or retrievalUrl) must be a page we actually
+ * cached. verify-quotes searches the whole cache, so a source registered under a
+ * mistyped URL still "verifies" against the page fetched under the right one.
+ * Wave 9 (2026-12-10) shipped two such sources (t6ch501, t56ch218: chapter
+ * written as the section number). Legacy datasets without a cached page are listed.
+ */
+{
+  const UNCACHED_OK = new Set([
+    "census-place-county-2020", "census-pep-sub-2024", "census-pep-county-2024",
+    "ada-irrigation-districts-map", "ada-compass-demographics", "meridian-building-permits-aug-2025",
+  ]);
+  const CACHE_DIR = "data/idaho/raw/cache";
+  const cached = new Set();
+  for (const f of readdirSync(CACHE_DIR).filter((x) => x.endsWith(".meta.json"))) {
+    const m = JSON.parse(readFileSync(`${CACHE_DIR}/${f}`, "utf8"));
+    for (const u of [m.url, m.finalUrl]) if (u) cached.add(u);
+  }
+  for (const s of sources) {
+    if (UNCACHED_OK.has(s.id)) continue;
+    if (!cached.has(s.url) && !cached.has(s.retrievalUrl))
+      E(`source ${s.id} url ${s.url} matches no cached page — mistyped URL, or the fetch was never committed`);
+  }
+}
+
 if (errors.length) { console.log(`\nERRORS (${errors.length}):`); for (const e of errors) console.log(`  ✗ ${e}`); process.exit(1); }
 
 console.log("\nEVIDENCE INTEGRITY: PASS");

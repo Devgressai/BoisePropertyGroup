@@ -1,0 +1,237 @@
+{
+  "claims": [
+    {
+      "id": "ps-conflict-sale-to-pr-voidable",
+      "claim": "Under Idaho Code 15-3-713, a sale or encumbrance to the personal representative, the representative's spouse, agent or attorney, or a corporation or trust in which the representative has a substantial beneficial interest, or any transaction affected by a substantial conflict of interest, is voidable by any interested person except one who consented after fair disclosure, unless the will or a contract entered into by the decedent expressly authorized it, or the court approved it after notice to interested persons.",
+      "quotedLanguage": "Any sale or encumbrance to the personal representative, his spouse, agent or attorney, or any corporation or trust in which he has a substantial beneficial interest, or any transaction which is affected by a substantial conflict of interest on the part of the personal representative, is voidable by any person interested in the estate except one (1) who has consented after fair disclosure, unless: (a) the will or a contract entered into by the decedent expressly authorized the transaction; or (b) the transaction is approved by the court after notice to interested persons.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "conflict-of-interest"
+      ],
+      "sourceIds": [
+        "idcode-15-3-713"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-713, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'Voidable', not 'void' or 'prohibited'. Keep all three exits (consent after fair disclosure; will or decedent's contract; court approval after notice). Never tell a reader which applies to them. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-improper-exercise-liability",
+      "claim": "Under Idaho Code 15-3-712, if a personal representative's exercise of power is improper, the representative is liable to interested persons for resulting damage or loss to the same extent as a trustee of an express trust, and the rights of purchasers and others dealing with the representative are determined under 15-3-713 and 15-3-714.",
+      "quotedLanguage": "If the exercise of power concerning the estate is improper, the personal representative is liable to interested persons for damage or loss resulting from breach of his fiduciary duty to the same extent as a trustee of an express trust. The rights of purchasers and others dealing with a personal representative shall be determined as provided in sections 15-3-713 and 15-3-714 of this Part.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "fiduciary-duty"
+      ],
+      "sourceIds": [
+        "idcode-15-3-712"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-712, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Pair with pb-good-faith-buyer-protected for the buyer side. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-pr-fiduciary-trustee-standard",
+      "claim": "Idaho Code 15-3-703 makes a personal representative a fiduciary who must observe the standards of care applicable to trustees under 15-7-302, settle and distribute the estate as expeditiously and efficiently as is consistent with the best interests of the estate, and use the representative's authority for the best interests of successors to the estate.",
+      "quotedLanguage": "A personal representative is a fiduciary who shall observe the standards of care applicable to trustees as described by section 15-7-302 of this code. A personal representative is under a duty to settle and distribute the estate of the decedent in accordance with the terms of any probated and effective will and this code, and as expeditiously and efficiently as is consistent with the best interests of the estate. He shall use the authority conferred upon him by this code, the terms of the will, if any, and any order in proceedings to which he is party for the best interests of successors to the estate.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "fiduciary-duty"
+      ],
+      "sourceIds": [
+        "idcode-15-3-703"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-703, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Subsection (a) only. The statute sets a standard; it does not say any sale must reach a particular price, require an appraisal or require listing. Never imply it does. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-trustee-prudent-man-standard",
+      "claim": "Idaho Code 15-7-302 requires a trustee, except as the trust terms provide otherwise, to observe the standards that a prudent man dealing with the property of another would observe, and to use any special skills the trustee has or was named for.",
+      "quotedLanguage": "Except as otherwise provided by the terms of the trust, the trustee shall observe the standards in dealing with the trust assets that would be observed by a prudent man dealing with the property of another, and if the trustee has special skills or is named trustee on the basis of representations of special skills or expertise, he is under a duty to use those skills.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "trusts",
+        "fiduciary-duty"
+      ],
+      "sourceIds": [
+        "idcode-15-7-302"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-7-302, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Reached through 15-3-703 for personal representatives. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-corepresentatives-majority",
+      "claim": "Under Idaho Code 15-3-717, where two or more personal representatives are appointed and the will does not provide otherwise, the concurrence of a majority is required on all acts connected with administration and distribution, with exceptions for receipting property due the estate, emergency action to preserve the estate when all cannot readily concur, and a corepresentative delegated to act for the others.",
+      "quotedLanguage": "If two (2) or more persons are appointed corepresentatives and unless the will provides otherwise, the concurrence of a majority is required on all acts connected with the administration and distribution of the estate. This restriction does not apply when any corepresentative receives and receipts for property due the estate, when the concurrence of all cannot readily be obtained in the time reasonably available for emergency action necessary to preserve the estate, or when a corepresentative has been delegated to act for the others.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "co-representatives"
+      ],
+      "sourceIds": [
+        "idcode-15-3-717"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-717, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "TRAP: Idaho's text says 'a majority', where the model Uniform Probate Code says all. Quote Idaho's word. 'Unless the will provides otherwise' must be kept. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-corepresentative-dealer-protected",
+      "claim": "Idaho Code 15-3-717 protects persons dealing with a corepresentative who are actually unaware that another was appointed to serve, or who are advised by that representative that he has authority to act alone for one of the section's reasons, as fully as if the representative were the sole personal representative.",
+      "quotedLanguage": "Persons dealing with a corepresentative if actually unaware that another has been appointed to serve with him or if advised by the personal representative with whom they deal that he has authority to act alone for any of the reasons mentioned herein, are as fully protected as if the person with whom they dealt had been the sole personal representative.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "co-representatives",
+        "title"
+      ],
+      "sourceIds": [
+        "idcode-15-3-717"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-717, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Buyer protection, narrow: 'actually unaware' or advised of authority to act alone for a listed reason. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-supervised-when-ordered",
+      "claim": "Under Idaho Code 15-3-502, any interested person or a personal representative may petition for supervised administration at any time; after notice the court shall order it if the will directs it (unless circumstances have changed and there is no necessity), shall order it despite a will directing unsupervised administration only on a finding that it is necessary to protect persons interested in the estate, and in other cases if it finds supervised administration necessary.",
+      "quotedLanguage": "A petition for supervised administration may be filed by any interested person or by a personal representative at any time ... After notice to interested persons, the court shall order supervised administration of a decedent's estate: (1) if the decedent's will directs supervised administration, it shall be ordered unless the court finds that circumstances bearing on the need for supervised administration have changed since the execution of the will and that there is no necessity for supervised administration; (2) if the decedent's will directs unsupervised administration, supervised administration shall be ordered only upon a finding that it is necessary for protection of persons interested in the estate; or (3) in other cases if the court finds that supervised administration is necessary under the circumstances.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "supervised-administration"
+      ],
+      "sourceIds": [
+        "idcode-15-3-502"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-502, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Pair with pb-supervised-administration (15-3-501). Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-supervised-powers-and-endorsed-restrictions",
+      "claim": "Under Idaho Code 15-3-504, unless restricted by the court a supervised personal representative has all the powers of a personal representative without interim orders, but may not make any distribution without prior court order; any other court-ordered restriction must be indorsed on the letters of appointment and, unless indorsed, is ineffective as to persons dealing in good faith with the representative.",
+      "quotedLanguage": "Unless restricted by the court, a supervised personal representative has, without interim orders approving exercise of a power, all powers of personal representatives under this code, but he shall not exercise his power to make any distribution of the estate without prior order of the court. Any other restriction on the power of a personal representative which may be ordered by the court must be indorsed on his letters of appointment and, unless so indorsed, is ineffective as to persons dealing in good faith with the personal representative.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "supervised-administration",
+        "title"
+      ],
+      "sourceIds": [
+        "idcode-15-3-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-504, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The statute spells it 'indorsed'; 15-3-714 spells it 'endorsed'. Quote each as written. Does NOT say a supervised PR needs a court order to sell: the bar is on distribution. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-restraining-order-on-pr",
+      "claim": "Under Idaho Code 15-3-607, on petition of a person who appears to have an interest in the estate, the court may by temporary order restrain a personal representative from specified acts or powers if the representative may otherwise act to jeopardize unreasonably an interested person's interest; persons with whom the representative may transact business may be made parties, and the matter is set for hearing within ten days unless the parties agree otherwise.",
+      "quotedLanguage": "On petition of any person who appears to have an interest in the estate, the court by temporary order may restrain a personal representative from performing specified acts of administration, disbursement, or distribution, or exercise of any powers or discharge of any duties of his office, or make any other order to secure proper performance of his duty, if it appears to the court that the personal representative otherwise may take some action which would jeopardize unreasonably the interest of the applicant or of some other interested person. Persons with whom the personal representative may transact business may be made parties. (b) The matter shall be set for hearing within ten (10) days unless the parties otherwise agree.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "disputes"
+      ],
+      "sourceIds": [
+        "idcode-15-3-607"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-607, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'May'. Ten days is the hearing setting, not a decision deadline. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ps-removal-petition-limits-pr-acts",
+      "claim": "Under Idaho Code 15-3-611, an interested person may petition at any time for removal of a personal representative for cause; except as otherwise ordered under 15-3-607, after receiving notice of removal proceedings the representative shall not act except to account, to correct maladministration or to preserve the estate.",
+      "quotedLanguage": "A person interested in the estate may petition for removal of a personal representative for cause at any time. ... Except as otherwise ordered as provided in section 15-3-607 of this Part, after receipt of notice of removal proceedings, the personal representative shall not act except to account, to correct maladministration or preserve the estate.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "disputes"
+      ],
+      "sourceIds": [
+        "idcode-15-3-611"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-611, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Whether completing a particular sale falls within 'preserve the estate' is a legal question: never answer it on the page. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    }
+  ]
+}

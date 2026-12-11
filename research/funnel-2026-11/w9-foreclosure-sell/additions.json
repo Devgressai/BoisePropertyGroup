@@ -1,0 +1,64 @@
+{
+  "page": "sell-house-before-foreclosure-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 972,
+  "wordsAdded": 749,
+  "sections": [
+    {
+      "insertAfter": "What the notice of sale tells you",
+      "heading": "Why a purchase contract signed now comes with an Idaho notice",
+      "body": [
+        "Idaho Code 45-1602 covers any contract with the owner of record that transfers an interest in a home during the foreclosure period. The contract must be in writing, and it must come with a printed notice in at least 12-point boldface type. A purchase agreement is that kind of contract, and that includes one with us.",
+        "The notice is headed \"NOTICE REQUIRED BY IDAHO LAW\". It warns that some individuals or businesses may say they can \"save\" a home from foreclosure, and that a plan to \"rescue\" the owner may cost valuable equity. It tells the owner to consult an attorney or financial professional, and it points to HUD's list of approved housing counselors.",
+        "Section 45-1604 excludes regulated lenders, banks and credit unions, licensed mortgage lenders and brokers, and the owner's family from the Act. We are none of those, and we hold no mortgage lender or broker license. Under 45-1603 the owner may cancel within five business days of signing, by written notice in any form. Neither funds nor an interest in the property may be transferred until those days have passed. The rest of the Act is in [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho)."
+      ],
+      "claims": [
+        "vb-cfpa-written-notice-required",
+        "fs-cfpa-notice-heading-and-rescission-line",
+        "vb-cfpa-exclusions",
+        "vb-cfpa-five-business-day-rescission"
+      ]
+    },
+    {
+      "insertAfter": "The payoff figure is not your balance",
+      "heading": "How do I get the payoff figure for a closing date?",
+      "body": [
+        "Ask the servicer in writing for a payoff statement as of the planned closing date. Under Regulation Z, 12 CFR 1026.36(c)(3), the servicer of a loan secured by a dwelling must give an accurate statement of the total needed to pay the loan in full as of a specified date. It is due within a reasonable time and no more than seven business days after a written request. A request from any person acting on your behalf counts too.",
+        "The same rule relaxes that limit in foreclosure. If the servicer cannot provide the statement within seven business days because the loan is in foreclosure, it must provide it within a reasonable time. Make the request as soon as a closing date is in view.",
+        "The payoff and the amount to cure are different figures. Idaho Code 45-1506(12) lets an owner cure within 115 days of the recording of the notice of default by paying the entire amount then due, with costs, a trustee's fee and attorney's fees as the note provides. The cure leaves out principal that would not yet be due without the default. The supplemental notice Idaho Code 45-1506C requires for some home loans states the amount needed to bring the loan current as of a stated date. A sale pays off the whole loan, so the figure the price has to cover is the payoff."
+      ],
+      "claims": [
+        "sk-payoff-statement-seven-business-days",
+        "sk-cure-right-115-days",
+        "ft-loan-mod-form-thirty-days"
+      ]
+    },
+    {
+      "insertAfter": "The payoff figure is not your balance",
+      "heading": "How the closing date has to fit before the sale date",
+      "body": [
+        "Work back from the date in the notice of sale. Under Idaho Code 45-1506(8) a postponement happens only at the beneficiary's request, for no more than 30 days at a time, so an owner or a buyer cannot count on one. The [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) has the full rule.",
+        "Three steps then have to fit in front of that date. The purchase contract is signed, and Idaho's five business days pass before any money or title can move. The servicer sends its payoff statement, and the federal rule lets that take longer than seven business days when a loan is in foreclosure. Then the title company closes the sale and pays the loan from the price.",
+        "You choose the closing date with us, and a three-week close is realistic. If the date in the notice is closer than that, say so first. The honest answer may be that a direct sale cannot fit, and another route has to come first."
+      ],
+      "claims": [
+        "ft-postponement-thirty-days",
+        "vb-cfpa-five-business-day-rescission",
+        "sk-payoff-statement-seven-business-days"
+      ]
+    },
+    {
+      "insertAfter": "The payoff figure is not your balance",
+      "heading": "What happens to the escrow balance and the deed of trust after the payoff?",
+      "body": [
+        "Any balance left in an escrow account comes back from the servicer. Regulation X, 12 CFR 1024.34(b), requires a servicer to return to the borrower any amount remaining in an escrow account within its control within 20 days of the loan being paid in full. Legal public holidays, Saturdays and Sundays do not count toward the 20 days. The duty sits with the servicer, so ask it where the refund will be sent once you have moved.",
+        "Paying the loan also starts the release of the deed of trust. Idaho Code 45-1514 has the trustee reconvey it on the beneficiary's written request. What to do if that never happens is in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho)."
+      ],
+      "claims": [
+        "fx-escrow-balance-returned-20-days",
+        "sk-reconveyance-on-performance"
+      ]
+    }
+  ],
+  "introAddition": null
+}

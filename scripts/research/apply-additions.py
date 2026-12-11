@@ -5,7 +5,7 @@ d = f"research/funnel-2026-11/{sys.argv[1]}"
 a = json.load(open(f"{d}/additions.json"))
 p = f"src/data/{a['file']}"
 s = open(p).read()
-key = f'  {J(a["page"])}: {{\n' if a["file"] == "guide-content.ts" else f'slug: {J(a["page"])},'
+key = f'  {J(a["page"])}: {{\n' if a["file"] in ("guide-content.ts", "place-content.ts") else f'slug: {J(a["page"])},'
 start = s.index(key)
 nxt = min([x for x in (s.find('\n  "', start + 10), s.find('\n  {\n    slug: "', start + 10)) if x > 0] or [len(s)])
 def render(sec):

@@ -225,7 +225,10 @@
         "pt-homestead-double-claim-penalty",
         "pt-homestead-death-carryover",
         "lt-homestead-trust-proof-affidavit",
-        "os-homestead-requires-primary-dwelling"
+        "os-homestead-requires-primary-dwelling",
+        "vs-homestead-recovery-seven-years",
+        "vs-homestead-recovery-lien",
+        "vs-602g-borrows-only-occupied-definition"
       ],
       "entitiesSupported": [
         "state:id"
@@ -255,7 +258,8 @@
         "pt-homestead-exemption-cap-in-force-2026",
         "pt-ada-new-owner-must-apply",
         "lt-ada-assessor-reapply-trust-transfer",
-        "os-ada-exemption-one-home"
+        "os-ada-exemption-one-home",
+        "vs-ada-exemption-not-removed-current-year"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -322,7 +326,8 @@
         "id-homestead-one-acre-limit",
         "pt-circuit-breaker-claimant-categories",
         "lt-homestead-owner-includes-trust-beneficiary",
-        "mh2-manufactured-home-may-be-homestead"
+        "mh2-manufactured-home-may-be-homestead",
+        "vs-property-tax-reduction-care-facility"
       ],
       "entitiesSupported": [
         "state:id"
@@ -631,7 +636,8 @@
         "sp-rec-ada-notary-and-deed-category",
         "ada-recorder-deed-ink-and-cover-sheet",
         "sv-ada-recorder-lists-affidavits-in-lieu-of-probate",
-        "lt-ada-recorder-trust-document-types"
+        "lt-ada-recorder-trust-document-types",
+        "scc-ada-reconveyance-poa-fees"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -1095,7 +1101,9 @@
       "authorityNotes": "Official statute text, read directly with raw HTML cached. Amendment history present on the page; no future-dated amendment displayed.",
       "claimsSupported": [
         "id-tax-deed-three-year-delinquency",
-        "id-tax-deed-notice-service"
+        "id-tax-deed-notice-service",
+        "tx-tax-deed-costs-and-itemized-notice",
+        "fvt-party-in-interest-may-request-notice"
       ],
       "entitiesSupported": [
         "state:id"
@@ -1120,7 +1128,8 @@
       "freshnessClass": "STATUTORY",
       "authorityNotes": "Official statute text, read directly with raw HTML cached. Amendment history present on the page; no future-dated amendment displayed.",
       "claimsSupported": [
-        "id-tax-deed-redemption-fourteen-months"
+        "id-tax-deed-redemption-fourteen-months",
+        "tx-redemption-deed-and-later-taxes"
       ],
       "entitiesSupported": [
         "state:id"
@@ -1507,7 +1516,8 @@
       "authorityNotes": "The City of Star's resident information page listing which provider serves each utility.",
       "stalenessRisk": "MEDIUM — departmental page, can be rewritten without notice.",
       "claimsSupported": [
-        "star-water-sewer-separate-district"
+        "star-water-sewer-separate-district",
+        "ut-star-republic-trash"
       ],
       "status": "VERIFIED"
     },
@@ -2044,7 +2054,8 @@
       "authorityNotes": "TIER 2 — the city Utility Billing rules for tenant billing and for who owes a property's utility debt. Captured through Chrome over the DevTools protocol because meridiancity.org returns HTTP 403 to automated fetches; the cached artifact records fetchedVia chrome-cdp.",
       "stalenessRisk": "MEDIUM — departmental page, can be rewritten without notice.",
       "claimsSupported": [
-        "meridian-utility-debt-stays-with-property"
+        "meridian-utility-debt-stays-with-property",
+        "ut-meridian-owner-primarily-responsible-lien"
       ],
       "status": "VERIFIED"
     },
@@ -2783,7 +2794,8 @@
       "authorityNotes": "TIER 1 — the Idaho Supreme Court's official text of I.R.F.L.P. Rule 504, read from the court's printer-friendly rule page with raw HTML cached (the full rules index page https://isc.idaho.gov/irflp was also cached and searched). Rule footer reads '(Adopted March 29, 2021, effective July 1, 2021.)' with no later amendment shown.",
       "stalenessRisk": "LOW — court rule; changes only by Supreme Court order. Re-check the rule's adoption/amendment line before relying on it.",
       "claimsSupported": [
-        "dv-irflp-temporary-order-divide-property"
+        "dv-irflp-temporary-order-divide-property",
+        "ds-irflp-504-assets-available-to-sell"
       ],
       "entitiesSupported": [
         "state:id"
@@ -2810,7 +2822,8 @@
       "authorityNotes": "TIER 1 — the Idaho Supreme Court's official text of I.R.F.L.P. Rule 506, read from the court's printer-friendly rule page with raw HTML cached (the full rules index page https://isc.idaho.gov/irflp was also cached and searched). Rule footer reads '(Adopted March 29, 2021, effective July 1, 2021.)' with no later amendment shown.",
       "stalenessRisk": "LOW — court rule; changes only by Supreme Court order. Re-check the rule's adoption/amendment line before relying on it.",
       "claimsSupported": [
-        "dv-irflp-injunction-dispose-property"
+        "dv-irflp-injunction-dispose-property",
+        "ds-irflp-506-persons-bound"
       ],
       "entitiesSupported": [
         "state:id"
@@ -3267,7 +3280,9 @@
       "stalenessRisk": "MEDIUM — IRS guidance and publication revisions change without legislative notice; re-check the current revision before relying on it.",
       "claimsSupported": [
         "ln-irs-discharge-apply-45-days",
-        "ln-irs-discharge-partial-payment-or-no-value"
+        "ln-irs-discharge-partial-payment-or-no-value",
+        "ls-irs-discharge-application-attachments",
+        "ls-irs-conditional-commitment-and-certificate"
       ],
       "entitiesSupported": [
         "state:id"
@@ -4397,7 +4412,8 @@
       "authorityNotes": "Official statute text, read directly with raw HTML cached. Compiler's history note copied verbatim; no future-dated version shown on the section page or chapter index.",
       "stalenessRisk": "LOW — changes only by amendment; site updated each July 1.",
       "claimsSupported": [
-        "cl-title-filed-rate-floor"
+        "cl-title-filed-rate-floor",
+        "scc-idcode-41-2707-filing-public-inspection"
       ],
       "entitiesSupported": [
         "state:id"
@@ -4424,7 +4440,8 @@
       "claimsSupported": [
         "cl-title-search-before-policy",
         "cl-title-filed-rate-floor",
-        "tp-title-policy-must-show-recorded-liens"
+        "tp-title-policy-must-show-recorded-liens",
+        "scc-idcode-41-2708-rebate-scope"
       ],
       "entitiesSupported": [
         "state:id"
@@ -4505,7 +4522,11 @@
       "claimsSupported": [
         "cl-1099s-reports-real-estate-sales",
         "cl-1099s-principal-residence-certification",
-        "cl-1099s-tin-requested-at-closing"
+        "cl-1099s-tin-requested-at-closing",
+        "ih-1099s-multiple-transferors-allocation",
+        "ih-1099s-unallocated-proceeds-each-form",
+        "ds-1099s-spouses-single-transferor",
+        "co-1099s-multiple-transferors-allocation"
       ],
       "entitiesSupported": [
         "state:id"
@@ -5076,7 +5097,8 @@
       "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
       "claimsSupported": [
         "vb-broker-definition-acting-for-others",
-        "vb-dealer-in-options-definition"
+        "vb-dealer-in-options-definition",
+        "hv-bpo-definition"
       ],
       "entitiesSupported": [
         "state:id"
@@ -5605,7 +5627,8 @@
       "stalenessRisk": "LOW — re-check after each legislative session (the Legislature posts statutes July 1 following the session).",
       "claimsSupported": [
         "pt-taxes-due-dec-20-two-halves",
-        "pt-late-charges-if-half-unpaid"
+        "pt-late-charges-if-half-unpaid",
+        "tx-current-payment-does-not-stop-collection"
       ],
       "entitiesSupported": [
         "state:id"
@@ -5781,7 +5804,8 @@
       "authorityNotes": "Official statute text, read directly (raw HTML cached 2026-11-12). Compiler's history note copied verbatim into each claim's amendmentHistory. No [EFFECTIVE …] alternate version displayed on 2026-11-12.",
       "stalenessRisk": "LOW — re-check after each legislative session (the Legislature posts statutes July 1 following the session).",
       "claimsSupported": [
-        "pt-deferral-recorded-lien"
+        "pt-deferral-recorded-lien",
+        "fvt-deferral-interest-rate-63-3045"
       ],
       "entitiesSupported": [
         "state:id"
@@ -5944,7 +5968,8 @@
       "claimsSupported": [
         "pt-ada-billed-november-due-december",
         "pt-ada-late-charge-and-interest-rates",
-        "pt-ada-faq-bill-shows-exemption"
+        "pt-ada-faq-bill-shows-exemption",
+        "scc-ada-installments-same-tax-year"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -5970,7 +5995,8 @@
       "authorityNotes": "Official county page, raw HTML cached 2026-11-12. Month-by-month calendar. ⚠️ Its February line ('This bill is for the assessment of property from the date of an ownership change to December 31st') describes the missed roll in terms that may pre-date the 2026 removal of exemption proration; it is NOT used and should not be.",
       "stalenessRisk": "LOW — calendar tracks statute.",
       "claimsSupported": [
-        "pt-ada-billed-november-due-december"
+        "pt-ada-billed-november-due-december",
+        "tx-ada-delinquent-notices-and-june-interest"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -5998,7 +6024,10 @@
       "stalenessRisk": "LOW.",
       "claimsSupported": [
         "pt-ada-appeal-filed-with-commissioners",
-        "pt-ada-notices-online"
+        "pt-ada-notices-online",
+        "hv-ada-sales-information-sources",
+        "hv-ada-assessed-value-method",
+        "hv-ada-market-evidence-types"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -7628,7 +7657,8 @@
         "im-garn-due-on-sale-clause-defined",
         "im-garn-due-on-sale-enforceable-by-contract",
         "im-garn-exempt-transfers-on-death",
-        "im-garn-assumption-encouraged-not-required"
+        "im-garn-assumption-encouraged-not-required",
+        "ds-garn-divorce-decree-transfer-exempt"
       ],
       "entitiesSupported": [
         "state:id"
@@ -7798,7 +7828,8 @@
       "status": "VERIFIED",
       "claimsSupported": [
         "im-cfpb-spotlight-act-quickly-on-payments",
-        "im-cfpb-spotlight-refinance-pressure-reports"
+        "im-cfpb-spotlight-refinance-pressure-reports",
+        "ds-cfpb-release-requires-assumption"
       ]
     },
     {
@@ -8311,7 +8342,10 @@
         "cg-irs-inherited-home-basis-pub523",
         "sv-irs-pub523-surviving-spouse-500k-conditions",
         "sv-irs-pub523-surviving-spouse-tacking",
-        "sv-irs-pub523-jointly-owned-basis"
+        "sv-irs-pub523-jointly-owned-basis",
+        "ds-irs-pub523-transfer-to-spouse-nothing-to-report",
+        "ds-irs-pub523-former-spouse-use",
+        "ds-irs-pub523-divorce-unforeseeable-event"
       ],
       "entitiesSupported": [
         "state:id"
@@ -9298,7 +9332,8 @@
       "authorityNotes": "TIER 2 — the city's own description of what Code Compliance enforces, read directly with raw HTML cached.",
       "stalenessRisk": "MEDIUM — departmental page, can be rewritten without notice.",
       "claimsSupported": [
-        "cv-boise-code-compliance-scope"
+        "cv-boise-code-compliance-scope",
+        "vs-boise-compliance-weeds-dry-vegetation"
       ],
       "entitiesSupported": [
         "city:boise-city"
@@ -10110,7 +10145,8 @@
       "authorityNotes": "TIER 2 — the terms printed on Boise city utility bills.",
       "stalenessRisk": "MEDIUM — page can be rewritten without notice.",
       "claimsSupported": [
-        "boise-sewer-billed-on-winter-water-use"
+        "boise-sewer-billed-on-winter-water-use",
+        "ut-boise-republic-start-stop"
       ],
       "entitiesSupported": [
         "city:boise-city"
@@ -10318,7 +10354,8 @@
       "authorityNotes": "TIER 2 — the district's own FAQ. An irrigation district is a public body under Idaho Code Title 43.",
       "stalenessRisk": "MEDIUM — page can be rewritten without notice.",
       "claimsSupported": [
-        "nmid-assessment-on-water-right-owner-liable"
+        "nmid-assessment-on-water-right-owner-liable",
+        "ut-nmid-first-half-december-20"
       ],
       "entitiesSupported": [
         "city:meridian"
@@ -10394,7 +10431,8 @@
       "authorityNotes": "TIER 2 — the city's overview of who provides which utility in Eagle. ⚠️ Gives ~3,400 city water households where /419 gives ~3,800; neither figure is used from this page.",
       "stalenessRisk": "MEDIUM — page can be rewritten without notice.",
       "claimsSupported": [
-        "eagle-utilities-from-four-providers"
+        "eagle-utilities-from-four-providers",
+        "ut-eagle-idaho-power-intermountain-gas"
       ],
       "entitiesSupported": [
         "city:eagle"
@@ -10656,7 +10694,8 @@
       "claimsSupported": [
         "sp-tx-ada-january-review-partial-payments",
         "sp-tx-ada-hearing-and-evidence",
-        "sp-tx-ada-auction-and-excess-proceeds"
+        "sp-tx-ada-auction-and-excess-proceeds",
+        "fvt-ada-excess-claims-sixty-days"
       ],
       "entitiesSupported": [
         "county:ada"
@@ -11451,7 +11490,8 @@
       "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
       "claimsSupported": [
         "dc-listing-agreement-in-writing",
-        "dc-listing-agreement-fees-element"
+        "dc-listing-agreement-fees-element",
+        "scc-idcode-54-2050-buyer-agreement-fees"
       ],
       "entitiesSupported": [
         "state:id"
@@ -13961,7 +14001,8 @@
         "rt2-ag-month-to-month-one-month-notice",
         "rt2-ag-entry-set-by-lease",
         "rt2-ag-holdover-tenant",
-        "rt2-ag-discriminatory-termination"
+        "rt2-ag-discriminatory-termination",
+        "rs-ag-lease-contact-and-deposit-bank"
       ],
       "entitiesSupported": [
         "state:id"
@@ -14720,7 +14761,8 @@
       "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 8-08-02; amd. Ord. 36-23, 9-12-2023, eff. 10-1-2023; Ord. 13-24, 5-14-2024). codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs, so the rendered page was captured with local headless Chrome (--dump-dom, desktop user agent) and written to the cache path fetch-source.mjs uses; the cache meta records fetchedVia. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
       "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
       "claimsSupported": [
-        "cv2-boise-nuisance-notice-ten-days"
+        "cv2-boise-nuisance-notice-ten-days",
+        "vs-boise-unoccupied-nonresident-certified-mail"
       ],
       "entitiesSupported": [
         "city:boise-city"
@@ -14803,7 +14845,8 @@
       "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
       "claimsSupported": [
         "cv2-eagle-vacant-owner-of-record-presumed",
-        "cv2-eagle-abatement-assessment-lien"
+        "cv2-eagle-abatement-assessment-lien",
+        "vs-eagle-noxious-weeds-reported-to-county"
       ],
       "entitiesSupported": [
         "city:eagle"
@@ -14858,7 +14901,8 @@
       "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
       "claimsSupported": [
         "cv2-gardencity-abatement-costs-assessed",
-        "cv2-gardencity-chronic-nuisance-lien"
+        "cv2-gardencity-chronic-nuisance-lien",
+        "vs-gardencity-unoccupied-nonresident-mail"
       ],
       "entitiesSupported": [
         "city:garden-city"
@@ -14884,7 +14928,9 @@
       "authorityNotes": "TIER 2 — city-published brochure (PDF) from Meridian's own media host, cached via fetch-source.mjs and extracted with extract-pdf-text.mjs. Undated. Its own disclaimer says it is for general informational purposes and subject to change. The Meridian City Code itself (Municode) was not read.",
       "stalenessRisk": "MEDIUM — undated brochure; fee amount may change. Re-check before republishing.",
       "claimsSupported": [
-        "cv2-meridian-weed-abatement-billed"
+        "cv2-meridian-weed-abatement-billed",
+        "vs-meridian-weeds-eight-inches",
+        "vs-meridian-weeds-notice-by-mail"
       ],
       "entitiesSupported": [
         "city:meridian"
@@ -14966,6 +15012,3713 @@
       "entitiesSupported": [
         "county:ada",
         "area:unincorporated-ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1024-34",
+      "title": "12 CFR § 1024.34 Timely escrow payments and treatment of escrow account balances (Regulation X)",
+      "publisher": "Office of the Federal Register, Electronic Code of Federal Regulations",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-C/section-1024.34",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "foreclosure",
+        "closing",
+        "escrow"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2017-01-01",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Current eCFR text of Regulation X, read directly with raw HTML cached. eCFR versioner API checked 2026-12-10: latest version of this section dated 2017-01-01, no future-dated version listed.",
+      "stalenessRisk": "LOW. Federal regulation; re-check eCFR for amendments before relying on it.",
+      "claimsSupported": [
+        "fx-escrow-balance-returned-20-days",
+        "fvt-respa-timely-escrow-disbursements"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-201",
+      "title": "Idaho Code § 63-201 Definitions",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch2/sect63-201/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. History note ends with am. 2026, ch. 153; only one version displayed, no future-dated amendment.",
+      "stalenessRisk": "LOW. Definitions section amended often; re-check before relying on subsection numbers, which have shifted with past amendments.",
+      "claimsSupported": [
+        "tx-late-charge-two-percent-of-delinquency",
+        "fvt-party-in-interest-defined"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-1001",
+      "title": "Idaho Code § 63-1001 Effect of delinquency, interest rate",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1001/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-deed"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Unamended since 1996; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "tx-interest-one-percent-not-on-collection-costs"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-1002",
+      "title": "Idaho Code § 63-1002 Payment of delinquency, order, receipt",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1002/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-deed"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2018, ch. 70; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "tx-costs-defined-oldest-delinquency-first",
+        "tx-current-payment-does-not-stop-collection"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-1010",
+      "title": "Idaho Code § 63-1010 Deeds upon redemption",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1010/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-deed",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Unamended since 1996; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "tx-redemption-deed-voids-tax-deed"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-711",
+      "title": "Idaho Code § 63-711 Cancellation of taxes, hardship and casualty losses",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch7/sect63-711/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2001, ch. 69; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "tx-hardship-cancellation-discretionary",
+        "tx-hardship-appeal-thirty-days",
+        "fsl-idcode-63-711-casualty-cancellation"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-treasurer-late-payment-calculator",
+      "title": "Late Payment Calculator, Ada County Treasurer",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://apps.adacounty.id.gov/latepaymentcalculator",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-taxes",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. The Ada County Treasurer's own late payment calculator; the cached copy is the explanatory gate page shown before the calculator, which states the late charge and interest rules and cites Idaho Code 63-903 and 63-1001. County guidance; the statutes are the rule.",
+      "stalenessRisk": "LOW. Rates are set by statute; contact methods may change.",
+      "claimsSupported": [
+        "tx-ada-late-charge-each-half-daily-interest",
+        "tx-ada-current-amount-ask-the-office"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-hardship-application-2024",
+      "title": "Individual Property Tax Hardship Application (10/2024), Ada County",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/clerk/wp-content/uploads/sites/9/2024/12/Individual-Property-Tax-Hardship-Application-2024.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": "2024-10",
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Ada County's own application form, linked from the Ada County Treasurer's Forms & Instructions page as 'Property Tax Hardship Application'. PDF cached and text extracted to data/idaho/raw/extracted/4d45d598bfc81afd.txt. The form is the county's process under Idaho Code 63-711.",
+      "stalenessRisk": "MEDIUM. Form version dated 10/2024; the county may revise it or move it.",
+      "claimsSupported": [
+        "tx-ada-hardship-application-form"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-1003",
+      "title": "Idaho Code § 63-1003 Lien and effect of delinquency",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1003/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "liens",
+        "tax-deed"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Unamended since 1996; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "fvt-delinquency-perpetual-lien-entitles-tax-deed"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-1009",
+      "title": "Idaho Code § 63-1009 Effect of tax deed as conveyance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1009/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-deed",
+        "foreclosure",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2020, ch. 273; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "fvt-tax-deed-free-of-recorded-deed-of-trust"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-31-808",
+      "title": "Idaho Code § 31-808 Sale of county property, sale of property acquired through tax deed",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title31/t31ch8/sect31-808/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-deed"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2024, ch. 22; no future-dated amendment displayed. The Ada County Treasurer's auction page cites this section for its excess-proceeds claims.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "fvt-tax-deed-sale-proceeds-order",
+        "fvt-excess-proceeds-notice-and-claims"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1024-17",
+      "title": "12 CFR § 1024.17 Escrow accounts (Regulation X)",
+      "publisher": "Office of the Federal Register, Electronic Code of Federal Regulations",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-B/section-1024.17",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "foreclosure",
+        "property-taxes",
+        "escrow"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2017-10-19",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Current eCFR text of Regulation X, read directly with raw HTML cached. eCFR versioner API checked 2026-12-10: latest version of this section dated 2017-10-19, no future-dated version listed.",
+      "stalenessRisk": "LOW. Federal regulation; re-check eCFR for amendments before relying on it.",
+      "claimsSupported": [
+        "fvt-respa-escrow-timely-and-advances-30-days"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-713",
+      "title": "Idaho Code § 63-713 Definitions (Property Tax Deferral Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch7/sect63-713/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2021, ch. 238; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW. The income cap in (1)(b) is indexed annually; the statute states only the 2021 base.",
+      "claimsSupported": [
+        "fvt-deferral-sufficient-equity",
+        "fvt-deferral-qualified-claimant-income"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-714",
+      "title": "Idaho Code § 63-714 Application, deferral of property tax",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch7/sect63-714/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2025, ch. 299; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "fvt-deferral-may-include-delinquencies",
+        "fvt-deferral-sufficient-equity"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-715",
+      "title": "Idaho Code § 63-715 Procedures, appeals (Property Tax Deferral Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch7/sect63-715/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Last amended 2021, ch. 360; no future-dated amendment displayed.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "fvt-deferral-may-include-delinquencies"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-property-tax-deferral",
+      "title": "Property Tax Deferral Program, Ada County Assessor",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/tax-relief-programs/property-tax-deferral-program/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-taxes",
+        "tax-relief"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. The Ada County Assessor's own program page, linked from the Treasurer's Forms & Instructions page. County guidance; the statutes (63-712 to 63-721) are the rule. The page gives the application window two ways ('by the first Monday of September' and 'between January 1 and September 5'); only the statutory deadline is used in prose.",
+      "stalenessRisk": "MEDIUM. Dates and contact details on the page change; the interest rate is stated without a statute cite.",
+      "claimsSupported": [
+        "fvt-ada-deferral-insurance-loss-payee"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-911",
+      "title": "Idaho Code § 15-3-911: Partition for purpose of distribution",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-911/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ih-partition-for-distribution"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-501",
+      "title": "Idaho Code § 6-501: When partition may be had",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-501/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "co-ownership",
+        "partition",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Pre-1971 compiled section; history note lists no later amendment. Wave 9 agent 3 (co-owner guide) may register the same URL; reuse one id on merge.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ih-cotenant-partition-action",
+        "co-partition-who-may-file"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-713",
+      "title": "Idaho Code § 15-3-713: Sale, encumbrance or transaction involving conflict of interest: Voidable: Exceptions",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-713/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "conflict-of-interest"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-conflict-sale-to-pr-voidable"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-712",
+      "title": "Idaho Code § 15-3-712: Improper exercise of power: Breach of fiduciary duty",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-712/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "fiduciary-duty"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-improper-exercise-liability"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-703",
+      "title": "Idaho Code § 15-3-703: General duties: Relation and liability to persons interested in estate: Standing to sue",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-703/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "fiduciary-duty"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-pr-fiduciary-trustee-standard"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-7-302",
+      "title": "Idaho Code § 15-7-302: Trustee's standard of care and performance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch7/sect15-7-302/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "trusts",
+        "fiduciary-duty"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-trustee-prudent-man-standard"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-717",
+      "title": "Idaho Code § 15-3-717: Corepresentatives: When joint action required",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-717/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "co-representatives"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-corepresentatives-majority",
+        "ps-corepresentative-dealer-protected"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-502",
+      "title": "Idaho Code § 15-3-502: Supervised administration: Petition: Order",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-502/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "supervised-administration"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-supervised-when-ordered"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-504",
+      "title": "Idaho Code § 15-3-504: Supervised administration: Powers of personal representative",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-504/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "supervised-administration"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-supervised-powers-and-endorsed-restrictions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-607",
+      "title": "Idaho Code § 15-3-607: Order restraining personal representative",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-607/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "disputes"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-restraining-order-on-pr"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-3-611",
+      "title": "Idaho Code § 15-3-611: Termination of appointment by removal: Cause: Procedure",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-611/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "disputes"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ps-removal-petition-limits-pr-acts"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-15-2-801",
+      "title": "Idaho Code § 15-2-801: Renunciation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-801/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2023",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Last amended 2023 (ch. 218). Idaho's section is titled 'Renunciation'; Idaho has not codified the Uniform Disclaimer of Property Interests Act at this section.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ig-renunciation-written-instrument",
+        "ig-renunciation-nine-months-where-filed",
+        "ig-renunciation-passes-as-if-predeceased",
+        "ig-renunciation-barred-by-transfer-or-contract"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-56-218",
+      "title": "Idaho Code § 56-218: Recovery of certain medical assistance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title56/t56ch2/sect56-218/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2008",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Last amended 2008 (ch. 182).",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ig-medicaid-recovery-age-55-after-both-deaths",
+        "ig-medicaid-estate-includes-nonprobate-transfers",
+        "ig-medicaid-claim-preference-transfer-voidable-pr-notice",
+        "ig-medicaid-lien-and-foreclosure-without-probate",
+        "ig-medicaid-undue-hardship-waiver-rules"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idhw-medicaid-elderly-adults-disabilities",
+      "title": "About Medicaid for Elderly or Adults with Disabilities (Estate recovery process)",
+      "publisher": "Idaho Department of Health and Welfare",
+      "organizationType": "state-government",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-elderly-or-adults-disabilities",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official IDHW program page, raw HTML cached via fetch-source.mjs. The 'Estate recovery process' section is agency guidance; the statute is Idaho Code 56-218. The same section appears on IDHW's 'About Medicaid for Adults' page.",
+      "stalenessRisk": "MEDIUM: agency web page; re-read before republishing.",
+      "claimsSupported": [
+        "ig-idhw-estate-recovery-who-and-what",
+        "ig-idhw-estate-recovery-exemptions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-pub-504",
+      "title": "Publication 504 (2025), Divorced or Separated Individuals",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p504",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "divorce",
+        "property-transfers",
+        "basis"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "IRS's own publication, raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/54189ba5b31aa932.html). This is the 2025 edition, 'For use in preparing 2025 Returns'; page reads 'Page Last Reviewed or Updated: 30-Apr-2026'. It states the IRC section 1041 nonrecognition rule in plain language; the Code section itself was not read.",
+      "stalenessRisk": "MEDIUM. Reissued each year; re-read when the 2026 edition is published.",
+      "claimsSupported": [
+        "ds-irs-pub504-transfer-incident-no-gain",
+        "ds-irs-pub504-incident-to-divorce-defined",
+        "ds-irs-pub504-basis-carries-over",
+        "ds-irs-pub504-joint-sale-share-state-law"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-22-2407",
+      "title": "Idaho Code § 22-2407 — Landowner and citizen duties (noxious weeds)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title22/t22ch24/sect22-2407/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "weeds",
+        "vacant-property",
+        "nuisance"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2006",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "vs-idcode-22-2407-landowner-noxious-weeds"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-4-1-1",
+      "title": "Boise City Code § 4-1-1 — Nuisance defined",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-4505",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "nuisance",
+        "weeds",
+        "code-enforcement",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Boise City Code Title 4, Chapter 1; 4-1-1 amd. Ord. 36-23 and Ord. 13-24). codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs, so the rendered page was captured with local headless Chrome (--dump-dom, desktop user agent) and written to the cache path fetch-source.mjs uses; the cache meta records fetchedVia. The page renders the whole of Chapter 1. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by council and the online code can lag adoption; re-check before relying on it.",
+      "claimsSupported": [
+        "vs-boise-nuisance-grow-accumulate",
+        "fsl-boise-nuisance-fire-menace"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-4-1-1",
+      "title": "Eagle City Code § 4-1-1 — Nuisances, definitions",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-1136",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "nuisance",
+        "weeds",
+        "code-enforcement",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2017",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Eagle City Code Title 4, Chapter 1; Ord. 784, 9-26-2017). Captured with local headless Chrome (--dump-dom, desktop user agent) because codelibrary.amlegal.com returns 403 to fetch-source.mjs; cache meta records fetchedVia. Distinct URL from the existing eagle-code-4-1-3 source (node 0-0-0-1169), which renders the same chapter; this id is minted so that 4-1-1 claims cite the definitions section itself.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by council and the online code can lag adoption.",
+      "claimsSupported": [
+        "vs-eagle-nuisance-weeds-eight-inches",
+        "vs-eagle-dilapidated-building-nuisance"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-4-4",
+      "title": "Garden City Code Chapter 4-4 — Weeds (§§ 4-4-1 and 4-4-2)",
+      "publisher": "City of Garden City (hosted by eCode360 / General Code)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47106239",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "weeds",
+        "nuisance",
+        "liens",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 901-08; eCode360 code date 2026-07-13). eCode360 renders with JavaScript; captured with local headless Chrome (--dump-dom, desktop user agent) into the fetch-source.mjs cache path; cache meta records fetchedVia. The guid was taken from the data-next-guid attribute of the existing Chapter 4-3 capture (ecode360.com/47106154).",
+      "stalenessRisk": "MEDIUM — ordinances are amended by council; re-check before relying on it.",
+      "claimsSupported": [
+        "vs-gardencity-weeds-continuous-cutting",
+        "vs-gardencity-weeds-certified-mail-ten-days"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-code-5-9-4",
+      "title": "Ada County Code § 5-9-4 — Ada County Nuisance Ordinance, definitions",
+      "publisher": "Ada County (hosted by American Legal Publishing)",
+      "organizationType": "county-government",
+      "url": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id/0-0-0-1935",
+      "sourceTier": 1,
+      "jurisdiction": "Unincorporated Ada County, Idaho",
+      "topic": [
+        "nuisance",
+        "weeds",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ada County Code Title 5, Chapter 9). Captured with local headless Chrome (--dump-dom, desktop user agent) because codelibrary.amlegal.com returns 403 to fetch-source.mjs; cache meta records fetchedVia. Distinct node from the existing ada-code-5-9-6 source (0-0-0-1946), which renders the same chapter; minted so the definition claim cites 5-9-4 itself. Scope: unincorporated Ada County except rural area districts (5-9-3).",
+      "stalenessRisk": "MEDIUM — the Board amends the code (5-9-3 amended Ord. 1014, 1-20-2026); re-check before relying on it.",
+      "claimsSupported": [
+        "vs-ada-weeds-over-one-foot",
+        "fsl-ada-public-nuisance-fire-hazard"
+      ],
+      "entitiesSupported": [
+        "area:unincorporated-ada",
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-6-2",
+      "title": "Boise City Code §§ 9-6-1 and 9-6-2 — Uniform Housing Code adopted and amended (H-201, H-401)",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10259",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "building-code",
+        "nuisance",
+        "code-enforcement",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Boise City Code Title 9, Chapter 6). 9-6-1 adopts the 1976 Uniform Housing Code; 9-6-2 amends its sections H-201, H-203, H-204, H-401 and H-503. Only the amended text is online; the unamended 1976 model code is not, and was not read. Captured with local headless Chrome (--dump-dom, desktop user agent); cache meta records fetchedVia.",
+      "stalenessRisk": "MEDIUM — re-check the chapter before relying on it.",
+      "claimsSupported": [
+        "vs-boise-housing-code-unoccupied-entry",
+        "vs-boise-attractive-nuisance-unoccupied-lot"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-11",
+      "title": "Boise City Code Chapter 9-11 (§§ 9-11-1 to 9-11-4) — Dangerous Buildings Code: purpose, adoption, violations and appeals",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10909",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "building-code",
+        "code-enforcement",
+        "vacant-property"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2019",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text. The URL is the 9-11-3 node; the page renders 9-11-1 through 9-11-4 (and the chapter table of contents). Chapter adopts the 1997 Uniform Code for the Abatement of Dangerous Buildings, whose unamended text is not online. Complements the existing boise-code-9-11-8 source (cost recovery). Captured with local headless Chrome (--dump-dom, desktop user agent); cache meta records fetchedVia.",
+      "stalenessRisk": "MEDIUM — re-check before relying on it.",
+      "claimsSupported": [
+        "vs-boise-dangerous-buildings-repair-vacate-demolish"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-like-kind-real-estate-tips",
+      "title": "Like-kind exchanges — Real estate tax tips (IRS)",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/like-kind-exchanges-real-estate-tax-tips",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "like-kind-exchange",
+        "rentals"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-01",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1 — IRS guidance page ('Page Last Reviewed or Updated: 01-May-2026'), cached via fetch-source.mjs. Agency guidance summarising IRC section 1031; not the statute or regulations.",
+      "stalenessRisk": "MEDIUM — IRS pages are revised without notice; re-check the review date before relying on it.",
+      "claimsSupported": [
+        "rs-irs-like-kind-exchange-defined",
+        "rs-irs-1031-real-property-only"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-pub-544",
+      "title": "IRS Publication 544 (2025), Sales and Other Dispositions of Assets",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p544",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "like-kind-exchange",
+        "depreciation",
+        "rentals"
+      ],
+      "publicationDate": "2025",
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1 — IRS publication for 2025 returns, HTML edition ('Page Last Reviewed or Updated: 30-Apr-2026'), cached via fetch-source.mjs. Chapter 1 covers like-kind and deferred exchanges; chapter 3 covers section 1231 and depreciation recapture.",
+      "stalenessRisk": "MEDIUM — revised annually; the next edition may change figures or wording.",
+      "claimsSupported": [
+        "rs-pub544-45-and-180-days",
+        "rs-pub544-receipt-of-money-ends-exchange",
+        "rs-pub544-section-1250-recapture",
+        "rs-pub544-recapture-records"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-pub-925",
+      "title": "IRS Publication 925, Passive Activity and At-Risk Rules (for 2025 returns)",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p925",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "passive-losses",
+        "rentals"
+      ],
+      "publicationDate": "2025",
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1 — IRS publication, HTML edition marked 'For use in preparing 2025 Returns' ('Page Last Reviewed or Updated: 30-Apr-2026'), cached via fetch-source.mjs.",
+      "stalenessRisk": "MEDIUM — revised annually.",
+      "claimsSupported": [
+        "rs-pub925-losses-allowed-on-full-disposition"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-pub-527",
+      "title": "IRS Publication 527 (2025), Residential Rental Property",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p527",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "rentals"
+      ],
+      "publicationDate": "2025",
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1 — IRS publication for 2025 returns, HTML edition ('Page Last Reviewed or Updated: 30-Apr-2026'), cached via fetch-source.mjs.",
+      "stalenessRisk": "MEDIUM — revised annually.",
+      "claimsSupported": [
+        "rs-pub527-vacant-while-listed"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-43-701",
+      "title": "Idaho Code § 43-701 — Preparation of assessment book, levy of assessments (irrigation districts)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title43/t43ch7/sect43-701/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "irrigation",
+        "assessments"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1989",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ut-idcode-43-701-assessment-book"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-43-707",
+      "title": "Idaho Code § 43-707 — Payment of assessments, when delinquent (irrigation districts)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title43/t43ch7/sect43-707/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "irrigation",
+        "assessments"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2016",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ut-idcode-43-707-december-and-june"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "settlers-levy-assessment",
+      "title": "Levy, Collection & Assessment — Settlers Irrigation District",
+      "publisher": "Settlers Irrigation District",
+      "organizationType": "irrigation-district",
+      "url": "https://settlersirrigation.org/levy-collection-assessment",
+      "sourceTier": 2,
+      "jurisdiction": "western Ada County, Idaho",
+      "topic": [
+        "irrigation",
+        "assessments",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The district's own page on its assessment calendar, delinquency and redemption, cached via fetch-source.mjs. A special district's administrative description, not its resolutions. The district's own calendar differs from the December/June default in Idaho Code 43-707; the page does not explain why.",
+      "stalenessRisk": "MEDIUM — district practice can change by board action; re-check each season.",
+      "claimsSupported": [
+        "ut-settlers-calendar-and-lien",
+        "ut-settlers-delinquency-list-recorder"
+      ],
+      "entitiesSupported": [
+        "city:boise-city",
+        "city:meridian",
+        "city:eagle",
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "settlers-homeowners",
+      "title": "Homeowners — Settlers Irrigation District",
+      "publisher": "Settlers Irrigation District",
+      "organizationType": "irrigation-district",
+      "url": "https://settlersirrigation.org/homeowners",
+      "sourceTier": 2,
+      "jurisdiction": "western Ada County, Idaho",
+      "topic": [
+        "irrigation",
+        "assessments"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The district's homeowner FAQ page, cached via fetch-source.mjs.",
+      "stalenessRisk": "MEDIUM — district practice can change by board action.",
+      "claimsSupported": [
+        "ut-settlers-no-water-still-owes"
+      ],
+      "entitiesSupported": [
+        "city:boise-city",
+        "city:meridian",
+        "city:eagle",
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-ub-residential-page",
+      "title": "Utility Billing Services: Residential — City of Boise",
+      "publisher": "City of Boise",
+      "organizationType": "municipal-government",
+      "url": "https://www.cityofboise.org/departments/public-works/utility-billing-ub-appointments/utility-billing-residential/",
+      "sourceTier": 2,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "utilities",
+        "trash"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "City utility billing division's residential page, cached via fetch-source.mjs. Parent page of the existing boise-ub-vacancy-page source.",
+      "stalenessRisk": "MEDIUM — services and billing arrangements can change by contract.",
+      "claimsSupported": [
+        "ut-boise-city-bills-trash"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "meridian-trash-page",
+      "title": "Trash — City of Meridian Public Works",
+      "publisher": "City of Meridian",
+      "organizationType": "municipal-government",
+      "url": "https://meridiancity.org/trash/",
+      "sourceTier": 2,
+      "jurisdiction": "Meridian, Idaho",
+      "topic": [
+        "utilities",
+        "trash"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "City page on trash collection, cached via fetch-source.mjs.",
+      "stalenessRisk": "MEDIUM — the hauler is under a city contract that can change.",
+      "claimsSupported": [
+        "ut-meridian-republic-city-bill"
+      ],
+      "entitiesSupported": [
+        "city:meridian"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-4-2",
+      "title": "Garden City Code Chapter 4-2 — Municipal Refuse Collection (§§ 4-2-3 and 4-2-6)",
+      "publisher": "City of Garden City (hosted by eCode360 / General Code)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47106136",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "utilities",
+        "trash"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 1036-23, 4-24-2023; eCode360 code date 2026-07-13). eCode360 renders with JavaScript; captured with local headless Chrome (--dump-dom, desktop user agent) into the fetch-source.mjs cache path; cache meta records fetchedVia. Guid taken from the data-previous-guid attribute of the existing Chapter 4-3 capture.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by council.",
+      "claimsSupported": [
+        "ut-gardencity-trash-mandatory-payment-order"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idaho-power-start-stop-faq",
+      "title": "Start, Stop, Move: Frequently Asked Questions — Idaho Power",
+      "publisher": "Idaho Power Company",
+      "organizationType": "utility",
+      "url": "https://www.idahopower.com/accounts-service/service-changes-requests/frequently-asked-questions/",
+      "sourceTier": 2,
+      "jurisdiction": "Idaho Power service area (Idaho and eastern Oregon)",
+      "topic": [
+        "utilities"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The utility's own customer FAQ, cached via fetch-source.mjs. A customer-service page, not the IPUC-approved tariff; fees and rules are ultimately set by tariff. Two guessed Idaho Power URLs returned a 200-status 'Page not found' page and were trashed from the cache.",
+      "stalenessRisk": "MEDIUM — customer-service pages change without notice.",
+      "claimsSupported": [
+        "ut-idaho-power-stop-service"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "intgas-property-owners-landlords",
+      "title": "Property Owners and Landlords (Continuous Service Agreement) — Intermountain Gas Company",
+      "publisher": "Intermountain Gas Company",
+      "organizationType": "utility",
+      "url": "https://www.intgas.com/customer-service/property-owners-and-landlords/",
+      "sourceTier": 2,
+      "jurisdiction": "Intermountain Gas service area, Idaho",
+      "topic": [
+        "utilities",
+        "rentals"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The utility's own program page, cached via fetch-source.mjs. Not a tariff.",
+      "stalenessRisk": "MEDIUM — program terms can change.",
+      "claimsSupported": [
+        "ut-intgas-continuous-service-agreement"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "intgas-start-stop-transfer",
+      "title": "Start, Stop, or Transfer Service — Intermountain Gas Company",
+      "publisher": "Intermountain Gas Company",
+      "organizationType": "utility",
+      "url": "https://www.intgas.com/residential/start-stop-or-transfer-service/",
+      "sourceTier": 2,
+      "jurisdiction": "Intermountain Gas service area, Idaho",
+      "topic": [
+        "utilities"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The utility's own customer page, cached via fetch-source.mjs.",
+      "stalenessRisk": "MEDIUM — customer-service pages change without notice.",
+      "claimsSupported": [
+        "ut-intgas-online-start-stop-transfer"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "hud-handbook-4000-1",
+      "title": "HUD Handbook 4000.1, FHA Single Family Housing Policy Handbook (Update 18, issued August 12, 2026)",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "organizationType": "federal-government",
+      "url": "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "fha",
+        "lender-property-standards",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-08-12",
+      "updatedDate": "2026-08-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1: HUD's own consolidated FHA policy handbook, the primary source for FHA's rules. Linked as the 'Currently Published Version' from hud.gov/hudclips/handbooks/housing (checked 2026-12-10). PDF cached (c16c441317d3fca2.pdf) and extracted with pdftotext -layout to data/idaho/raw/extracted/c16c441317d3fca2.txt. Each subsection carries its own effective date in parentheses; Property Acceptability Criteria for Title II forward mortgages shows (11/10/2026).",
+      "stalenessRisk": "HIGH: HUD issues handbook updates several times a year; re-check the currently published version and the subsection effective dates before relying on it.",
+      "claimsSupported": [
+        "ai-fha-mpr-safe-sound-secure",
+        "ai-fha-reject-or-correct-before-approval",
+        "ai-fha-defective-conditions-defined",
+        "ai-fha-203k-after-repairs",
+        "ms-fha-title-ii-manufactured-eligibility",
+        "ms-fha-pre-1976-ineligible",
+        "ms-fha-foundation-certification",
+        "ms-fha-missing-label-ibts",
+        "ms-fha-title-i-home-only-loan",
+        "ms-fha-title-i-site-lease"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "va-pamphlet-26-7-ch12",
+      "title": "VA Pamphlet 26-7 (VA Lenders Handbook), Chapter 12: Minimum Property Requirements (effective after May 1, 2026)",
+      "publisher": "U.S. Department of Veterans Affairs",
+      "organizationType": "federal-government",
+      "url": "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000314692/VA-Pamphlet-VAP26-7-Chapter-12-Minimum-Property-Requirement-Overview-Effective-after-May-1-2026",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "va-loans",
+        "lender-property-standards",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-08-12",
+      "updatedDate": "2026-02-27",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1: VA's own lender handbook chapter, hosted on VA's KnowVA system and linked from VA's 2026-06-25 news release on MPR changes (news.va.gov/147642). The page renders client-side and returns 404 to fetch-source.mjs, so the rendered DOM was captured with local headless Chrome (--dump-dom, desktop UA) and written to the fetch-source cache path (184260688d4f5d51.html) with a meta.json marking fetchedVia chrome-headless-dump-dom. Page shows 'Published on: August 12, 2026'; Topic 1 change date February 27, 2026; Topics 21, 40, 43 change dates 2019.",
+      "stalenessRisk": "HIGH: VA revised Chapter 12 in 2026 (Change 46) and continues to revise MPRs; re-check topic change dates before relying on it.",
+      "claimsSupported": [
+        "ai-va-mprs-before-guaranty",
+        "ai-va-defective-conditions-unacceptable",
+        "ai-va-no-cosmetic-repairs",
+        "ai-va-waiver-of-mpr-repairs",
+        "ms-va-manufactured-real-estate-foundation-size"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b4-1-3-06",
+      "title": "Fannie Mae Selling Guide B4-1.3-06, Property Condition and Quality of Construction of the Improvements (06/04/2025)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b4-1.3-06/property-condition-and-quality-construction-improvements",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "lender-property-standards"
+      ],
+      "publicationDate": "2025-06-04",
+      "updatedDate": "2025-06-04",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own eligibility rules: the Selling Guide is the contract document Fannie Mae publishes for lenders. It governs which loans Fannie Mae will buy, not what any buyer may do. HTML cached via fetch-source.mjs (7bd989236892c3fe.html). Guide published December 09 2026 per page footer.",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ai-fnm-c6-repair-to-c5",
+        "ai-fnm-c6-definition",
+        "ai-fnm-c1-to-c5-eligible-as-is"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idsos-ucc-other-lien-filings-faq",
+      "title": "Idaho Secretary of State: UCC Frequently Asked Questions, Other Lien Filings (Federal, State, Medical)",
+      "publisher": "Idaho Secretary of State",
+      "organizationType": "state-government",
+      "url": "https://sos.idaho.gov/uniform-commercial-code/ucc-frequently-asked-questions-other-lien-filings-federal-state-medical",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "child-support-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1: the filing office's own description of which liens it receives and from which agencies. HTML cached via fetch-source.mjs (6a16f25de262f1be.html).",
+      "stalenessRisk": "LOW: describes filing roles set by statute (Title 45 ch. 19); contact numbers may change.",
+      "claimsSupported": [
+        "ls-sos-state-liens-three-agencies"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "istc-liens",
+      "title": "Idaho State Tax Commission: Liens",
+      "publisher": "Idaho State Tax Commission",
+      "organizationType": "state-government",
+      "url": "https://tax.idaho.gov/online-services/compliance-audits/liens/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-29",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1: the Tax Commission's own page on its liens. HTML cached via fetch-source.mjs (70fe85d6bea11ecc.html); footer 'last updated: July 29, 2026'. The page carries a general-guidance disclaimer that current tax law governs any conflict.",
+      "stalenessRisk": "MEDIUM: agency guidance page; re-check before relying on it.",
+      "claimsSupported": [
+        "ls-istc-lien-filed-with-sos-attaches-to-house",
+        "ls-istc-lien-five-years-and-release",
+        "ls-istc-joint-liability-both-spouses"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-45-1908",
+      "title": "Idaho Code § 45-1908: Duty of filing agency to release upon satisfaction",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title45/t45ch19/sect45-1908/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "child-support-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1997",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-state-lien-release-thirty-days"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-3055",
+      "title": "Idaho Code § 63-3055: Release or subordination of income tax lien",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3055/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1994",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-istc-partial-release-income-tax-lien"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-45-202",
+      "title": "Idaho Code § 45-202: Place of filing (federal liens)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title45/t45ch2/sect45-202/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "federal-tax-lien",
+        "liens",
+        "recording"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1992",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-federal-lien-real-property-county-recorder"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-10-1115",
+      "title": "Idaho Code § 10-1115: Additional procedure for satisfaction of judgment, disposition of money",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title10/t10ch11/sect10-1115/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "judgment-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1955",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-judgment-satisfied-by-paying-court-clerk"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b5-2-02",
+      "title": "Fannie Mae Selling Guide B5-2-02, Manufactured Housing Loan Eligibility (12/10/2025)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b5-2-02/manufactured-housing-loan-eligibility",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2025-12-10",
+      "updatedDate": "2025-12-10",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own eligibility rules. HTML cached via fetch-source.mjs (a106f351121a7d3e.html).",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-home-and-land-real-property"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b2-3-02",
+      "title": "Fannie Mae Selling Guide B2-3-02, Special Property Eligibility and Underwriting Considerations: Factory-Built Housing (02/04/2026)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b2-3-02/special-property-eligibility-and-underwriting-considerations-factory-built-housing",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-02-04",
+      "updatedDate": "2026-02-04",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own eligibility rules. HTML cached via fetch-source.mjs (f26989c27949cb83.html).",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-label-axles-width-area"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b5-2-05",
+      "title": "Fannie Mae Selling Guide B5-2-05, Manufactured Housing Legal Considerations (12/10/2025)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b5-2-05/manufactured-housing-legal-considerations",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes",
+        "title"
+      ],
+      "publicationDate": "2025-12-10",
+      "updatedDate": "2025-12-10",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own closing requirements. HTML cached via fetch-source.mjs (9308a424c0663bfe.html). The guide itself says its state titling information is not legal advice.",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-title-surrender-and-title-insurance",
+        "ms-fnm-affixture-affidavit-converted-home"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2083",
+      "title": "Idaho Code § 54-2083 — Definitions (brokerage representation)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2083/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2008",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-customer-and-ministerial-acts-defined",
+        "hv-sold-price-not-confidential"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2084",
+      "title": "Idaho Code § 54-2084 — Brokerage agency relationships — Creation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2084/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2004",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-representation-only-by-separate-writing"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2085",
+      "title": "Idaho Code § 54-2085 — Disclosure and writing requirements — Agency disclosure brochure and representation confirmation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2085/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "contracts"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2021",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-relationship-set-before-purchase-agreement"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2086",
+      "title": "Idaho Code § 54-2086 — Duties to a customer",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2086/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2007",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-nonagent-duties-to-customer",
+        "fs2-separate-fee-per-service-duties-mandatory",
+        "fs2-nonagent-no-duty-to-check-buyer-finances"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-9-505",
+      "title": "Idaho Code § 9-505 — Certain agreements to be in writing",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title9/t9ch5/sect9-505/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "contracts",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1996",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-sale-agreement-in-writing-9-505"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-67-5909",
+      "title": "Idaho Code § 67-5909 — Acts prohibited (Idaho Human Rights Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch59/sect67-5909/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-idaho-hra-owner-real-estate-acts"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-67-5910",
+      "title": "Idaho Code § 67-5910 — Limitations (Idaho Human Rights Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch59/sect67-5910/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fs2-idaho-hra-subsection-8-rental-limits"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "usc-42-3603",
+      "title": "42 U.S.C. § 3603 — Effective dates of certain prohibitions (Fair Housing Act exemptions)",
+      "publisher": "U.S. Government Publishing Office (United States Code, 2024 edition)",
+      "organizationType": "federal-government",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap45-subchapI-sec3603.htm",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official U.S. Code text published by GPO on govinfo, raw HTML cached. Subsection (b)(1) unchanged since enactment of the 1968 Act's proviso dates.",
+      "stalenessRisk": "LOW — federal statute; re-check the current edition annually.",
+      "claimsSupported": [
+        "fs2-fha-single-family-owner-exemption"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "usc-42-3604",
+      "title": "42 U.S.C. § 3604 — Discrimination in the sale or rental of housing and other prohibited practices",
+      "publisher": "U.S. Government Publishing Office (United States Code, 2024 edition)",
+      "organizationType": "federal-government",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap45-subchapI-sec3604.htm",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "fair-housing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official U.S. Code text published by GPO on govinfo, raw HTML cached.",
+      "stalenessRisk": "LOW — federal statute; re-check the current edition annually.",
+      "claimsSupported": [
+        "fs2-fha-3604c-advertising"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ic3-psa-180712-bec",
+      "title": "FBI IC3 Public Service Announcement I-071218-PSA — Business E-mail Compromise: The 12 Billion Dollar Scam",
+      "publisher": "Federal Bureau of Investigation, Internet Crime Complaint Center",
+      "organizationType": "federal-government",
+      "url": "https://www.ic3.gov/PSA/2018/PSA180712",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "fraud"
+      ],
+      "publicationDate": "2018-07-12",
+      "updatedDate": "2018-07-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FBI IC3 public service announcement, raw HTML cached. Contains a dedicated 'Real Estate Sector Targets' section naming sellers among victims and giving verification and recall steps.",
+      "stalenessRisk": "MEDIUM — dated 2018; the protective steps are stable, but its statistics are dated and must not be quoted.",
+      "claimsSupported": [
+        "fs2-ic3-real-estate-participants-targeted",
+        "fs2-ic3-listing-sites-and-check-to-wire",
+        "fs2-ic3-verify-changes-second-channel",
+        "fs2-ic3-recall-funds-and-report"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-glossary",
+      "title": "Ada County Assessor — Assessment Glossary",
+      "publisher": "Ada County Assessor",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/property-assessments-records/appraisal-glossary/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "valuation",
+        "assessment",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The Assessor's own published glossary, raw HTML cached. Definitions are the office's plain-language usage, not statutory definitions.",
+      "stalenessRisk": "LOW — glossary text changes rarely.",
+      "claimsSupported": [
+        "oc-ada-glossary-legal-description-and-lot",
+        "oc-ada-glossary-metes-and-bounds",
+        "oc-ada-glossary-parcel-number",
+        "hv-ada-glossary-market-value",
+        "hv-ada-glossary-approaches"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-gis-data",
+      "title": "Ada County Assessor — Ada County Assessor Data (GIS downloads, subdivisions and surveys)",
+      "publisher": "Ada County Assessor",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/assessor-data-analytics/ada-county-assessor-data/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "records",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "The Assessor's official data page, raw HTML cached. States that subdivision and survey data is free and lists the Records of Survey download.",
+      "stalenessRisk": "MEDIUM — datasets and access arrangements change; datasets update twice monthly.",
+      "claimsSupported": [
+        "oc-ada-subdivisions-surveys-free"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1026-38",
+      "title": "12 CFR § 1026.38 — Content of disclosures for certain mortgage transactions (Closing Disclosure)",
+      "publisher": "Office of the Federal Register (eCFR)",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-E/section-1026.38",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "liens",
+        "property-tax"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-12-09",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "eCFR text of Regulation Z, raw HTML cached; page states it is up to date as of 12/09/2026. Paragraph (k)(2) sets out the seller's transaction itemization.",
+      "stalenessRisk": "LOW — Regulation Z changes by rulemaking; re-check annually.",
+      "claimsSupported": [
+        "oc-closing-disclosure-seller-side-items"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-502",
+      "title": "Idaho Code § 6-502 — Complaint — Allegations of interests of parties",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-502/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/95d7dcd2d666745c.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-complaint-sets-out-interests"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-503",
+      "title": "Idaho Code § 6-503 — Parties — Lienholders and purchasers of record",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-503/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/c4004f0b60f016d4.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lienholders-of-record-parties"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-510",
+      "title": "Idaho Code § 6-510 — Lienholders — Determination of rights",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-510/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/4dea431672c96197.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-unpaid-liens-referee"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-504",
+      "title": "Idaho Code § 6-504 — Lis pendens — Filing and effect",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-504/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/bb0feb467ecbb85f.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lis-pendens-notice"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-512",
+      "title": "Idaho Code § 6-512 — Partition — Sale — Referees",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-512/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/797e10abb48ea758.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-sale-if-great-prejudice-three-referees"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-546",
+      "title": "Idaho Code § 6-546 — Appointment of single referee",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-546/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/24ed69697d3ab4f3.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-single-referee-consent"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-541",
+      "title": "Idaho Code § 6-541 — Unequal partition — Compensation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-541/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/9fc92c22b9c8ba98.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-unequal-partition-compensation"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-524",
+      "title": "Idaho Code § 6-524 — Conduct of sale — Contents of notice",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-524/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/8e1ecabcf4b5c655.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-referee-sale-public-auction"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-532",
+      "title": "Idaho Code § 6-532 — Purchase by referees and guardians prohibited",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-532/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/ea4ce7128a540be2.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-referees-cannot-buy"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-535",
+      "title": "Idaho Code § 6-535 — Lienholders as purchasers",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-535/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/7a6932251f21a25d.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-party-may-purchase-receipt"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-534",
+      "title": "Idaho Code § 6-534 — Confirmation and order for conveyance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-534/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/66e442ae19250d8f.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-confirmation-conveyance"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-536",
+      "title": "Idaho Code § 6-536 — Record and effect of conveyance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-536/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/1499be0b66dd568e.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-conveyance-recorded-bar"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-520",
+      "title": "Idaho Code § 6-520 — Application of proceeds of sale of encumbered property",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-520/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/535b1c553a74fd28.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-proceeds-application-order"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-522",
+      "title": "Idaho Code § 6-522 — Distribution of proceeds",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-522/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/6d2a7cf064200e71.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-proceeds-distribution"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-545",
+      "title": "Idaho Code § 6-545 — Costs of partition — Apportionment to parties — Lien",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-545/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/ce084e3af4531468.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-costs-apportioned"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-518",
+      "title": "Idaho Code § 6-518 — Lien on undivided interest — Charge on share assigned to lienor",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-518/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/17a54d7b52853b07.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lien-on-undivided-interest"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-201",
+      "title": "Idaho Code § 6-201 — Actions for waste",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch2/sect6-201/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "co-ownership",
+        "waste"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/478259bc93405df1.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-waste-treble-damages"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idleg-2023-s1090",
+      "title": "Senate Bill 1090 (2023), Uniform Partition of Heirs Property Act — bill status page",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/S1090/",
+      "publicationDate": "2023-02-13",
+      "updatedDate": "2023-02-14",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official legislative record, cached at data/idaho/raw/cache/1d7d28479a57ca1e.html. Lists the bill 'by JUDICIARY AND RULES COMMITTEE' with two actions: 02/13 introduced and referred to JR for printing; 02/14 reported printed and referred to Judiciary & Rules. No later action is listed. Those action strings are &#160;-encoded in the cache, so they are cited, not quoted.",
+      "stalenessRisk": "NONE — historical record of a 2023 bill."
+    },
+    {
+      "id": "idleg-2023-s1090-text",
+      "title": "Senate Bill 1090 (2023) — printed bill text (PDF)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/legislation/S1090.pdf",
+      "publicationDate": "2023-02-14",
+      "updatedDate": null,
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Printed bill PDF cached at data/idaho/raw/cache/588daf6e99b4b815.pdf and extracted to data/idaho/raw/extracted/588daf6e99b4b815.txt by scripts/research/extract-pdf-text.mjs. Would have added chapter 16 to Title 15, applying to partition actions filed on or after July 1, 2023.",
+      "stalenessRisk": "NONE — historical bill text."
+    },
+    {
+      "id": "idcode-title-15-chapters",
+      "title": "Idaho Code Title 15 (Uniform Probate Code) — chapter list",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/",
+      "publicationDate": null,
+      "updatedDate": null,
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official Title 15 index cached at data/idaho/raw/cache/36f0cf23f7022699.html. On 2026-12-10 it lists chapters 1 to 15, ending with chapter 15, Uniform Recognition of Substitute Decision-Making Documents Act. No chapter 16.",
+      "stalenessRisk": "MEDIUM — an enactment in a later session would add a chapter; re-check after each session (site updates July 1)."
+    },
+    {
+      "id": "idcode-54-4103",
+      "title": "Idaho Code § 54-4103 — Use of term \"licensed\" or \"certified\" appraiser — Unlawful practice of appraisal",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4103/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1999",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-appraisal-license-required"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-4104",
+      "title": "Idaho Code § 54-4104 — Definitions (Idaho Real Estate Appraisers Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4104/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2018",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-appraisal-definition-and-assignment",
+        "hv-appraiser-credential-scope"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-4105",
+      "title": "Idaho Code § 54-4105 — Exceptions (Idaho Real Estate Appraisers Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4105/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2013",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-licensee-listing-price-opinion-exempt",
+        "hv-bpo-contents-and-limits",
+        "hv-owner-and-lender-opinions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-overview",
+      "title": "FHFA House Price Index® (overview page)",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/data/hpi",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FHFA's own description of its index, raw HTML cached.",
+      "stalenessRisk": "LOW — methodology description; index values on linked files change quarterly and are not quoted.",
+      "claimsSupported": [
+        "hv-fhfa-hpi-broad-measure-repeat-sales"
+      ],
+      "entitiesSupported": [
+        "state:id",
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-faq",
+      "title": "FHFA House Price Index® Frequently Asked Questions",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/faqs/hpi?tab=methodology",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FHFA's HPI FAQ (methodology tab), raw HTML cached. Covers index types, exclusions, geographic coverage and the appreciation formula.",
+      "stalenessRisk": "LOW — methodology; FHFA notes coverage changes (e.g. MSA-level releases from 2026Q2).",
+      "claimsSupported": [
+        "hv-fhfa-every-msa",
+        "hv-fhfa-purchase-only-exclusions",
+        "hv-fhfa-all-transactions-adds-appraisals"
+      ],
+      "entitiesSupported": [
+        "state:id",
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-at-metro-csv",
+      "title": "FHFA HPI All-Transactions Indexes — Metropolitan Statistical Areas and Divisions (Not Seasonally Adjusted), CSV",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_metro.csv",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "FHFA's own downloadable dataset, linked from https://www.fhfa.gov/data/hpi/datasets; cached as text (about 4 MB). Cited only for the existence and label of the 'Boise City, ID' series; no index values are used.",
+      "stalenessRisk": "HIGH for values (revised quarterly); LOW for the series label.",
+      "claimsSupported": [
+        "hv-fhfa-boise-city-series"
+      ],
+      "entitiesSupported": [
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "dopl-real-estate-appraiser-board",
+      "title": "Real Estate Appraiser Board — Division of Occupational and Professional Licenses",
+      "publisher": "Idaho Division of Occupational and Professional Licenses",
+      "organizationType": "state-government",
+      "url": "https://dopl.idaho.gov/rea/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "The Board's official page, raw HTML cached. Links to the eDOPL public license search.",
+      "stalenessRisk": "MEDIUM — DOPL pages are being restructured for biennial licensure (from July 1, 2025).",
+      "claimsSupported": [
+        "hv-dopl-appraiser-license-search"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-31-3205",
+      "title": "Idaho Code § 31-3205 — Recorder's fees",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title31/t31ch32/sect31-3205/",
+      "retrievalUrl": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title31/T31CH32.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "recording",
+        "closing-costs"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2022",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text. The section page was cached via fetch-source.mjs, but its fee amounts sit in hidden form fields that text extraction drops, so the amounts were read from the Legislature's Title 31 Chapter 32 PDF (retrievalUrl), cached as data/idaho/raw/cache/8ec3786823e6e8f4.pdf and extracted with extract-pdf-text.mjs. Both show the same history note ending am. 2022, ch. 43. No future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "scc-idcode-31-3205-paid-by-party-procuring",
+        "scc-idcode-31-3205-reconveyance-poa-fees"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1026-19",
+      "title": "12 CFR 1026.19 — Certain mortgage and variable-rate transactions (Regulation Z)",
+      "publisher": "Office of the Federal Register (eCFR)",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.19",
+      "retrievalUrl": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=1026&section=1026.19",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "closing-costs",
+        "lending"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Current eCFR text of Regulation Z, read through the eCFR renderer API and cached raw. Federal regulation; the seller provisions in 1026.19(f)(4) apply only to transactions subject to 1026.19(e)(1)(i).",
+      "stalenessRisk": "LOW — federal regulation; check eCFR for amendments.",
+      "claimsSupported": [
+        "scc-ecfr-1026-19-seller-closing-disclosure",
+        "scc-ecfr-1026-19-seller-charge-cap"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "cfpb-prepayment-penalty",
+      "title": "What is a prepayment penalty? — Ask CFPB",
+      "publisher": "Consumer Financial Protection Bureau",
+      "organizationType": "federal-government",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "mortgage",
+        "closing-costs"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024-09-11",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal agency consumer guidance, raw HTML cached. Page shows last reviewed SEP 11, 2024. General consumer information, not legal advice.",
+      "stalenessRisk": "LOW — re-check the last reviewed date.",
+      "claimsSupported": [
+        "scc-cfpb-prepayment-penalty"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-1806",
+      "title": "Idaho Code § 41-1806 — Insurable interest — Property",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch18/sect41-1806/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-1806-insurable-interest-at-loss"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-1826",
+      "title": "Idaho Code § 41-1826 — Assignment of policies",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch18/sect41-1826/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-1826-assignability-by-policy-terms"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-2401",
+      "title": "Idaho Code § 41-2401 — Standard fire policy",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch24/sect41-2401/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "mortgage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. FUTURE-DATED: the page shows a version effective until January 1, 2027 and a version effective January 1, 2027 (am. 2026, ch. 201). The 2027 version lengthens cancellation notice to sixty days and adds a sixty-day nonrenewal notice in subsection (1). The mortgagee-provisions language in (4)(b) is the same in both.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-2401-mortgagee-provisions-unchanged"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-602x",
+      "title": "Idaho Code § 63-602X — Property exempt from taxation — Casualty loss",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch6/sect63-602x/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-63-602x-casualty-exemption",
+        "fsl-idcode-63-602x-prorated-value"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "cfpb-how-home-insurers-pay-claims",
+      "title": "How do home insurance companies pay out claims? — Ask CFPB",
+      "publisher": "Consumer Financial Protection Bureau",
+      "organizationType": "federal-government",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-home-insurance-companies-pay-out-claims-en-1523/",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "insurance",
+        "mortgage",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-11-20",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal agency consumer guidance, raw HTML cached. The page shows last reviewed NOV 20, 2026. The en-1525 URL (what should I do when I receive a home insurance settlement) redirects here. General consumer information, not Idaho law.",
+      "stalenessRisk": "LOW — re-check the last reviewed date.",
+      "claimsSupported": [
+        "fsl-cfpb-settlement-check-staged-release"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "occ-insurance-damage-claim",
+      "title": "Why won’t the bank send me the insurance funds for my damaged home? — HelpWithMyBank.gov",
+      "publisher": "Office of the Comptroller of the Currency",
+      "organizationType": "federal-government",
+      "url": "https://helpwithmybank.gov/help-topics/mortgages-home-equity/property-home-insurance/insurance-damage-claim.html",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "insurance",
+        "mortgage",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal banking regulator consumer page, raw HTML cached. Applies to national banks and federal savings associations the OCC regulates; the page says its answers are not legal advice or a legal opinion of the OCC.",
+      "stalenessRisk": "LOW — general guidance; scope limited to OCC-regulated banks.",
+      "claimsSupported": [
+        "fsl-occ-loan-documents-monitor-repairs"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-11-4",
+      "title": "Eagle City Code § 8-11-4 — Restoration of a damaged or dilapidated building or completion of an unfinished building (Minimal Property Maintenance)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4525",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 520, 6-28-2005). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-eagle-restore-within-six-months-secure"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-11-5",
+      "title": "Eagle City Code § 8-11-5 — Enforcement procedures (Minimal Property Maintenance)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4527",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 520, 6-28-2005). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-eagle-council-removal-findings"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-11-2",
+      "title": "Boise City Code § 9-11-2 — Abatement of Dangerous Buildings Code adopted",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10905",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 4-11-02). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-boise-dangerous-buildings-code-adopted"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-11-4",
+      "title": "Boise City Code § 9-11-4 — Amendment to ADB, Board of Appeals, sections 205.1 and 205.2",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10915",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 4-11-04). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-boise-dangerous-building-appeal-ten-days"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-casualty-loss",
+      "title": "Casualty Loss — Ada County Assessor",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/tax-relief-programs/casualty-loss-exemption/",
+      "retrievalUrl": "https://adacounty.id.gov/assessor/?p=41239",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-tax",
+        "tax-relief",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official county page, raw HTML cached under both the canonical URL and the ?p=41239 URL that redirects to it. Restates Idaho Code 63-602X and 63-711 and links the county application form.",
+      "stalenessRisk": "LOW — restates statute; re-check after legislative sessions.",
+      "claimsSupported": [
+        "fsl-ada-assessor-casualty-loss-fire"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-4h",
+      "title": "Garden City Code Title 8, Article 8-4H: Flood Hazard (8-4H-2 definitions, 8-4H-5 flood hazard reduction)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47142739",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Definitions in 8-4H-2 and the residential construction standard in 8-4H-5 (Ord. 1016-20, 6-8-2020; amended by Ord. 1025-22 and Ord. 1046-24, 8-26-2024). 8-4H-6 Riparian Zone was repealed by Ord. 1057-25 and replaced by Article 8-4M. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-flood-substantial-damage-repeat-25-percent",
+        "gc2-flood-market-value-building-only",
+        "gc2-flood-residential-floor-two-feet",
+        "gc2-flood-no-elevation-certificate-presumed-violation"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-flood-services-page",
+      "title": "Flood Services, City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/flood-services",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. The city floodplain page describing NFIP and Community Rating System participation and the elevation certificates the city keeps on file.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-elevation-certificates-free-copies"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-flood-information-page",
+      "title": "Flood Information, City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/flood-information",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. The city flood information page. The same page also gives an estimate of 74% of properties in the 100-year floodplain; that figure is not used (see NOTES.md).",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-1700-properties-regulatory-floodplain"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-1b",
+      "title": "Garden City Code Title 8, Article 8-1B: Existing Nonconforming Properties, Structures, and Uses",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47141086",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. 8-1B-1 (Ord. 967-14, 6-9-2014), 8-1B-2 (Ord. 1016-20, 6-8-2020), 8-1B-3 (Ord. 975-15, 4-27-2015). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-nonconforming-use-lapses-twelve-months",
+        "gc2-nonconforming-structure-rebuild-twelve-months",
+        "gc2-pre-1988-plat-lots-conforming"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-nonconforming-rights-page",
+      "title": "Non-Conforming Rights (Grandfather Rights), City of Garden City Development Services",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/non-conforming-rights-grandfather-rights",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. Development Services guidance page carrying the city's Non-Conforming Status Determination Application. Its own list of ways a use is lost is worded differently from the code (it says 50% of current assessed taxable value); the page copy follows the code (8-1B-2, substantial damage) instead.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-nonconforming-proof-and-determination"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-zoning-certification-page",
+      "title": "Property Information Report (Zoning Certification Letter), City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/property-information-report-zoning-certification-letter",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. Development Services page for the zoning certification letter.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-zoning-certification-letter"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-4m",
+      "title": "Garden City Code Title 8, Article 8-4M: Boise River Natural Resource",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/48621037",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning",
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Article added by Ord. 1057-25, 7/28/2025, replacing the repealed riparian zone section 8-4H-6. The city's Riparian Area web page still carries the older riparian text, so the code is cited instead. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-river-article-applies-within-70-feet",
+        "gc2-river-zone-no-private-structures-or-access"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-7a",
+      "title": "Garden City Code Title 8, Chapter 8-7: References, Article 8-7A Definitions (River Zone)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47144088",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Definition of River Zone. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-river-zone-definition"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-4a",
+      "title": "Garden City Code Title 8, Article 8-4A: General Provisions (8-4A-3, fences near the Greenbelt)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47141904",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. 8-4A-3 as amended by Ord. 1057-25, 7/28/2025. The city's Fences web page cites 8-4A-4; in the codified text the fence section is 8-4A-3, which is cited instead. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-greenbelt-fence-limits"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-6-2",
+      "title": "Garden City Code Title 6, Chapter 6-2: Municipal Water System",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47140333",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "utilities"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Sections 6-2-2, 6-2-5 and 6-2-6 (1988 Code; chapter amended by Ord. 1055-25, 5-12-2025). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-owner-maintains-service-lines",
+        "gc2-meter-per-building-and-connection-binds-owners"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-6-3",
+      "title": "Garden City Code Title 6, Chapter 6-3: Municipal Sewer Collection System",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47140392",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "utilities",
+        "septic"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Sections 6-3-5 and 6-3-7 (1988 Code; 6-3-5 amended by Ord. 1055-25, 5-12-2025). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-owner-maintains-service-lines",
+        "gc2-septic-nuisance-connect-90-days"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-sewer-district-rate-notice-2026",
+      "title": "Notice of Monthly Service Fee Increase (effective December 1, 2026), Eagle Sewer District",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/sites/default/files/u-40/Notice%20of%20Monthly%20Service%20Fee%20Increase%202026.pdf",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. District notice linked from its home page banner 'RATE INCREASE EFFECTIVE DECEMBER 1, 2026'. PDF cached and extracted to committed text. The district's General FAQs page still states the older $45 flat fee.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-monthly-fee-65-december-2026"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-sewer-district-connection-fee-memo-2026",
+      "title": "FY2027 Connection Fee Increase memo (October 13, 2026), Eagle Sewer District General Manager",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/sites/default/files/u-40/FY2027%20Connection%20Fee%20Increase%20Memo.pdf",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer",
+        "fees"
+      ],
+      "publicationDate": "2026-10-13",
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. Memo to builders, contractors, businesses and homeowners linked from the district home page banner 'CONNECTION FEE INCREASE'. PDF cached and extracted to committed text.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-connection-fee-and-permit-before-building-permit"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-sewer-district-general-faqs",
+      "title": "Frequently Asked Questions (billing), Eagle Sewer District",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/general-faqs",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. District billing FAQ. It cites Idaho Code 42-3212(l) for certification of delinquent charges to the county tax roll. Its monthly fee answer ($45) predates the December 1, 2026 increase.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-owner-responsible-july-tax-certification"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-water-backflow-page",
+      "title": "Backflow Prevention and Testing, City of Eagle Water",
+      "publisher": "City of Eagle",
+      "organizationType": "municipal-government",
+      "url": "https://www.cityofeagle.org/1516/Backflow-Prevention-and-Testing",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "utilities",
+        "water"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. City of Eagle Water Division page; applies to City of Eagle Water customers, not to Veolia's Eagle Water Service Area.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice; the backflow due date is set each year.",
+      "claimsSupported": [
+        "eg2-eagle-water-backflow-annual-test"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-7-6-3",
+      "title": "Eagle City Code 7-6-3 to 7-6-5: Development Impact Fee (application and exemptions, collection, capital projects)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-9472",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 7-6-3 (Ord. 345, 5-11-1999; Ord. 358, 11-23-1999), 7-6-4 (Ord. 345), 7-6-5 (Ord. 775, 5-9-2017; amd. Ord. 835, 11-10-2020). The section page renders 7-6-3 with its neighbouring sections. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-impact-fees-city-park-pathway-police",
+        "eg2-impact-fee-replacement-exemption-must-be-claimed"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-7-6-19",
+      "title": "Eagle City Code 7-6-18 to 7-6-21: Development Impact Fee (fire, jail, coroner, emergency medical services)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-17122",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 7-6-18 (Ord. 835, 11-10-2020; amd. Ord. 948, 3-25-2025); 7-6-19, 7-6-20 and 7-6-21 (each Ord. 955, 11-17-2025). The 7-6-19 page renders 7-6-18 through 7-6-21 together. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-impact-fees-fire-two-districts",
+        "eg2-impact-fees-county-jail-coroner-ems"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-9-1",
+      "title": "Eagle City Code 8-9-1: Historic Preservation, register of historic properties, landmarks and districts",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4394",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 8-9-1 (Ord. 157, 10-24-1989; amd. Ord. 391, 5-8-2001), rendered on the chapter page. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-historic-register-and-registry"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-9-7",
+      "title": "Eagle City Code 8-9-7 to 8-9-12: Historic building alteration permit and minimum maintenance",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4441",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Sections 8-9-7 and 8-9-12 (Ord. 157, 10-24-1989; amd. Ord. 391, 5-8-2001); 8-9-16 penalties (Ord. 697, 5-14-2013). The 8-9-7 page renders the following sections with it. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-historic-alteration-permit-180-days",
+        "eg2-historic-minimum-maintenance"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-historic-preservation-commission-page",
+      "title": "Historic Preservation Commission, City of Eagle",
+      "publisher": "City of Eagle",
+      "organizationType": "municipal-government",
+      "url": "https://www.cityofeagle.org/349/Historic-Preservation-Commission",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. City board page linking the Municipal Registry for Eagle, Idaho (PDF) and its map. The registry PDF itself was not read.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice; the backflow due date is set each year.",
+      "claimsSupported": [
+        "eg2-historic-register-and-registry"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
       ],
       "status": "VERIFIED"
     }

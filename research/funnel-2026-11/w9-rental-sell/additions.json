@@ -1,0 +1,46 @@
+{
+  "page": "sell-rental-property-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 970,
+  "wordsAdded": 741,
+  "sections": [
+    {
+      "insertAfter": "If a property manager holds the deposits",
+      "heading": "Does Idaho law say the tenants must be told about the sale?",
+      "body": [
+        "The deposit statute does not. Idaho Code 6-321(3) reads, in full: \"If security deposits have been made as to a particular rental or lease property, and the property changes ownership during a tenancy, the new owner shall be liable for refund of the deposits.\" It settles who owes the refund. It says nothing about notifying the tenants, moving the money, or when either happens.",
+        "The details a tenant relies on sit in the lease. The Idaho Attorney General's Landlord and Tenant Manual says a written lease should give the names, addresses and phone numbers of the landlord or management company, and of the owner where a manager is involved. It should also name the financial institution that holds the deposit. A sale changes some of those facts. How the tenants hear about it, and how the deposit money moves at closing, are written into the purchase contract. An attorney can help if a lease is unusual."
+      ],
+      "claims": ["id-deposit-liability-transfers-on-sale", "rs-ag-lease-contact-and-deposit-bank"]
+    },
+    {
+      "insertAfter": "Tax on selling a former home you rented out",
+      "heading": "Can selling the rental be part of a 1031 exchange?",
+      "body": [
+        "It can, if you set one up before closing, and the rules are the IRS's. The IRS describes a like-kind exchange as trading real property used for business or held as an investment for other business or investment property of the same type. Generally no gain or loss is recognized under Section 1031, but money or other property received in the exchange is taxed as gain to that extent. Under the Tax Cuts and Jobs Act, Section 1031 covers only real property, and property held primarily for sale does not qualify. Improved and unimproved real property are generally like-kind to each other, though U.S. property is not like-kind to property abroad.",
+        "Two deadlines start the day you transfer the property you give up, which in a sale is the closing. IRS Publication 544 says the replacement must be identified within 45 days. It must be received by the 180th day or the due date of that year's tax return with extensions, whichever comes first. If you actually or constructively receive the sale money before you receive the replacement, the IRS treats the deal as a sale, not an exchange. A transfer made through a qualified intermediary is treated as an exchange.",
+        "You choose the closing date in a sale to us, so both clocks start on a day you pick. Whether an exchange suits you, and who acts as intermediary, are questions for a tax professional before you sign."
+      ],
+      "claims": ["rs-irs-like-kind-exchange-defined", "rs-irs-1031-real-property-only", "rs-pub544-45-and-180-days", "rs-pub544-receipt-of-money-ends-exchange"]
+    },
+    {
+      "insertAfter": "Tax on selling a former home you rented out",
+      "heading": "What is depreciation recapture when an Idaho rental sells?",
+      "body": [
+        "It is the part of the gain the IRS taxes differently because the building was depreciated. Publication 544 says that when depreciable property is sold at a gain, part or all of the gain may have to be treated as ordinary income. A rental building is section 1250 property; the land under it is not, because land is not depreciable. Gain on section 1250 property is ordinary income to the extent of additional depreciation, which for property held over a year means depreciation above the straight-line amount. Straight-line depreciation on property held longer than a year leaves no additional depreciation, subject to the publication's other conditions.",
+        "The remaining depreciation still counts. IRS Topic 409 says the portion of any unrecaptured section 1250 gain from selling section 1250 real property is taxed at a maximum 25% rate. Publication 544 tells owners to keep permanent records of the depreciation \"allowed or allowable\" on the property, because recapture is figured from them. Idaho's own treatment of the gain is covered in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho)."
+      ],
+      "claims": ["rs-pub544-recapture-records", "rs-pub544-section-1250-recapture", "cg-irs-capital-gain-rates-ty2025"]
+    },
+    {
+      "insertAfter": "Tax on selling a former home you rented out",
+      "heading": "Do suspended rental losses come back when you sell?",
+      "body": [
+        "Generally yes, when the whole rental is sold. IRS Publication 925 says passive activity losses not yet allowed, including the current year's, are generally allowed in full in the year you dispose of your entire interest in the activity. The sale has to be one in which all realized gain or loss is recognized, and the buyer must not be related to you.",
+        "Publication 527 adds a point for a rental that sits empty while it is for sale. The ordinary and necessary costs of managing, conserving or maintaining a property held for rental are deductible until it sells. If it is not held out and available for rent while listed, those costs are not deductible rental expenses. A tax professional can say how either rule applies to your return."
+      ],
+      "claims": ["rs-pub925-losses-allowed-on-full-disposition", "rs-pub527-vacant-while-listed"]
+    }
+  ],
+  "introAddition": null
+}

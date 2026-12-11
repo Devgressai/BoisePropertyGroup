@@ -392,14 +392,14 @@ export const guides: Guide[] = [
   },
   {
     slug: "selling-a-fire-damaged-house-in-ada-county",
-    title: "Selling a Fire-Damaged House in Ada County",
-    h1: "Selling a fire- or water-damaged house in Ada County",
+    title: "Fire Damage, Insurance and Disclosure in Ada County",
+    h1: "Fire and water damage in Ada County: disclosure, insurance and rebuild rules",
     description:
       "What Idaho's disclosure form asks, what the Department of Insurance says about claims, and the Boise and Star fee rules for rebuilding after a fire.",
     cluster: "disclosure",
     published: "2026-11-26",
-    updated: "2026-11-26",
-    sell: ["sell-house-as-is-idaho", "sell-vacant-house-idaho"],
+    updated: "2026-12-10",
+    sell: ["sell-fire-damaged-house-idaho", "sell-house-as-is-idaho"],
   },
   {
     slug: "selling-an-idaho-house-from-out-of-state",
@@ -422,6 +422,45 @@ export const guides: Guide[] = [
     published: "2026-11-26",
     updated: "2026-11-26",
     sell: ["sell-house-as-is-idaho", "sell-house-code-violations-idaho"],
+  },
+  {
+    slug: "selling-a-house-with-a-co-owner-in-idaho",
+    title: "Selling a House With a Co-Owner in Idaho",
+    h1: "Selling a house with a co-owner in Idaho, and what a partition action does",
+    description:
+      "When Idaho co-owners disagree about selling: tenancy in common, who can file for partition under Idaho Code 6-501, court-ordered sales, costs and proceeds.",
+    cluster: "estate",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    sell: ["sell-inherited-house-idaho", "sell-house-divorce-idaho"],
+    handoff:
+      "When every co-owner is ready to sign, a direct sale through a local title company is one option to compare with listing the house.",
+  },
+  {
+    slug: "how-to-estimate-a-house-value-in-idaho",
+    title: "How to Estimate a House Value in Idaho",
+    h1: "How to estimate what an Idaho house is worth",
+    description:
+      "The price is not a required part of an Idaho deed. What the assessor's value, an agent's opinion, a broker price opinion and an appraisal each tell you.",
+    cluster: "closing",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    sell: ["sell-house-as-is-idaho"],
+    handoff:
+      "If you would rather weigh a direct offer than build a value yourself, our offer page sets out the arithmetic behind the number, line by line.",
+  },
+  {
+    slug: "seller-closing-costs-in-idaho",
+    title: "Seller Closing Costs in Idaho, Line by Line",
+    h1: "What a seller pays at closing in Idaho, line by line",
+    description:
+      "The costs an Idaho seller sees at closing: the mortgage payoff, reconveyance and recording fees, filed title rates, commission, property tax and HOA balances.",
+    cluster: "closing",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    sell: ["sell-house-as-is-idaho"],
+    handoff:
+      "If the house needs repairs that a buyer's lender would ask for, a direct sale is one way to see what you would clear without making them.",
   },
 ];
 

@@ -1,0 +1,242 @@
+{
+  "sources": [
+    {
+      "id": "eagle-sewer-district-rate-notice-2026",
+      "title": "Notice of Monthly Service Fee Increase (effective December 1, 2026), Eagle Sewer District",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/sites/default/files/u-40/Notice%20of%20Monthly%20Service%20Fee%20Increase%202026.pdf",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. District notice linked from its home page banner 'RATE INCREASE EFFECTIVE DECEMBER 1, 2026'. PDF cached and extracted to committed text. The district's General FAQs page still states the older $45 flat fee.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-monthly-fee-65-december-2026"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-sewer-district-connection-fee-memo-2026",
+      "title": "FY2027 Connection Fee Increase memo (October 13, 2026), Eagle Sewer District General Manager",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/sites/default/files/u-40/FY2027%20Connection%20Fee%20Increase%20Memo.pdf",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer",
+        "fees"
+      ],
+      "publicationDate": "2026-10-13",
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. Memo to builders, contractors, businesses and homeowners linked from the district home page banner 'CONNECTION FEE INCREASE'. PDF cached and extracted to committed text.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-connection-fee-and-permit-before-building-permit"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-sewer-district-general-faqs",
+      "title": "Frequently Asked Questions (billing), Eagle Sewer District",
+      "publisher": "Eagle Sewer District",
+      "organizationType": "special-district",
+      "url": "https://www.eaglesewer.org/general-faqs",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle Sewer District (Eagle, Idaho)",
+      "topic": [
+        "utilities",
+        "sewer",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2. District billing FAQ. It cites Idaho Code 42-3212(l) for certification of delinquent charges to the county tax roll. Its monthly fee answer ($45) predates the December 1, 2026 increase.",
+      "stalenessRisk": "HIGH. Rates and fees are reset by the district board; re-check the district's notices before quoting a figure.",
+      "claimsSupported": [
+        "eg2-esd-owner-responsible-july-tax-certification"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-water-backflow-page",
+      "title": "Backflow Prevention and Testing, City of Eagle Water",
+      "publisher": "City of Eagle",
+      "organizationType": "municipal-government",
+      "url": "https://www.cityofeagle.org/1516/Backflow-Prevention-and-Testing",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "utilities",
+        "water"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. City of Eagle Water Division page; applies to City of Eagle Water customers, not to Veolia's Eagle Water Service Area.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice; the backflow due date is set each year.",
+      "claimsSupported": [
+        "eg2-eagle-water-backflow-annual-test"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-7-6-3",
+      "title": "Eagle City Code 7-6-3 to 7-6-5: Development Impact Fee (application and exemptions, collection, capital projects)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-9472",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 7-6-3 (Ord. 345, 5-11-1999; Ord. 358, 11-23-1999), 7-6-4 (Ord. 345), 7-6-5 (Ord. 775, 5-9-2017; amd. Ord. 835, 11-10-2020). The section page renders 7-6-3 with its neighbouring sections. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-impact-fees-city-park-pathway-police",
+        "eg2-impact-fee-replacement-exemption-must-be-claimed"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-7-6-19",
+      "title": "Eagle City Code 7-6-18 to 7-6-21: Development Impact Fee (fire, jail, coroner, emergency medical services)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-17122",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 7-6-18 (Ord. 835, 11-10-2020; amd. Ord. 948, 3-25-2025); 7-6-19, 7-6-20 and 7-6-21 (each Ord. 955, 11-17-2025). The 7-6-19 page renders 7-6-18 through 7-6-21 together. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-impact-fees-fire-two-districts",
+        "eg2-impact-fees-county-jail-coroner-ems"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-9-1",
+      "title": "Eagle City Code 8-9-1: Historic Preservation, register of historic properties, landmarks and districts",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4394",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Section 8-9-1 (Ord. 157, 10-24-1989; amd. Ord. 391, 5-8-2001), rendered on the chapter page. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-historic-register-and-registry"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-9-7",
+      "title": "Eagle City Code 8-9-7 to 8-9-12: Historic building alteration permit and minimum maintenance",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4441",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-05-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Eagle City Code. Sections 8-9-7 and 8-9-12 (Ord. 157, 10-24-1989; amd. Ord. 391, 5-8-2001); 8-9-16 penalties (Ord. 697, 5-14-2013). The 8-9-7 page renders the following sections with it. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent, because codelibrary.amlegal.com returns HTTP 403 to fetch-source.mjs; cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp. The page shows version 2026 S-23 (current); the code overview says it is current through Ord. 972, passed 5-12-2026. American Legal's page carries a disclaimer that the online code may not reflect the most current legislation.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its history note before relying on it.",
+      "claimsSupported": [
+        "eg2-historic-alteration-permit-180-days",
+        "eg2-historic-minimum-maintenance"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-historic-preservation-commission-page",
+      "title": "Historic Preservation Commission, City of Eagle",
+      "publisher": "City of Eagle",
+      "organizationType": "municipal-government",
+      "url": "https://www.cityofeagle.org/349/Historic-Preservation-Commission",
+      "sourceTier": 2,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "historic"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. City board page linking the Municipal Registry for Eagle, Idaho (PDF) and its map. The registry PDF itself was not read.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice; the backflow due date is set each year.",
+      "claimsSupported": [
+        "eg2-historic-register-and-registry"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

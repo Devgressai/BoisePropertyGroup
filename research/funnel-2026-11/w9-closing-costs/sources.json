@@ -1,0 +1,230 @@
+{
+  "sources": [
+    {
+      "id": "idcode-31-3205",
+      "title": "Idaho Code § 31-3205 — Recorder's fees",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title31/t31ch32/sect31-3205/",
+      "retrievalUrl": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title31/T31CH32.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "recording",
+        "closing-costs"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2022",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text. The section page was cached via fetch-source.mjs, but its fee amounts sit in hidden form fields that text extraction drops, so the amounts were read from the Legislature's Title 31 Chapter 32 PDF (retrievalUrl), cached as data/idaho/raw/cache/8ec3786823e6e8f4.pdf and extracted with extract-pdf-text.mjs. Both show the same history note ending am. 2022, ch. 43. No future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "scc-idcode-31-3205-paid-by-party-procuring",
+        "scc-idcode-31-3205-reconveyance-poa-fees"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1026-19",
+      "title": "12 CFR 1026.19 — Certain mortgage and variable-rate transactions (Regulation Z)",
+      "publisher": "Office of the Federal Register (eCFR)",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.19",
+      "retrievalUrl": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=1026&section=1026.19",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "closing-costs",
+        "lending"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Current eCFR text of Regulation Z, read through the eCFR renderer API and cached raw. Federal regulation; the seller provisions in 1026.19(f)(4) apply only to transactions subject to 1026.19(e)(1)(i).",
+      "stalenessRisk": "LOW — federal regulation; check eCFR for amendments.",
+      "claimsSupported": [
+        "scc-ecfr-1026-19-seller-closing-disclosure",
+        "scc-ecfr-1026-19-seller-charge-cap"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "cfpb-prepayment-penalty",
+      "title": "What is a prepayment penalty? — Ask CFPB",
+      "publisher": "Consumer Financial Protection Bureau",
+      "organizationType": "federal-government",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "mortgage",
+        "closing-costs"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024-09-11",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal agency consumer guidance, raw HTML cached. Page shows last reviewed SEP 11, 2024. General consumer information, not legal advice.",
+      "stalenessRisk": "LOW — re-check the last reviewed date.",
+      "claimsSupported": [
+        "scc-cfpb-prepayment-penalty"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-2707",
+      "title": "Idaho Code § 41-2707 — Filing of title insurance rates — Hearings",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch27/sect41-2707/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "title",
+        "fees"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Compiler's history note copied verbatim; no future-dated version shown on the section page or chapter index.",
+      "stalenessRisk": "LOW — changes only by amendment; site updated each July 1.",
+      "claimsSupported": [
+        "cl-title-filed-rate-floor",
+        "scc-idcode-41-2707-filing-public-inspection"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-2708",
+      "title": "Idaho Code § 41-2708 — Determination of insurability — Prohibited risks — Rebates",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch27/sect41-2708/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly with raw HTML cached. Compiler's history note copied verbatim; no future-dated version shown on the section page or chapter index.",
+      "stalenessRisk": "LOW — changes only by amendment; site updated each July 1.",
+      "claimsSupported": [
+        "cl-title-search-before-policy",
+        "cl-title-filed-rate-floor",
+        "tp-title-policy-must-show-recorded-liens",
+        "scc-idcode-41-2708-rebate-scope"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2050",
+      "title": "Idaho Code § 54-2050: Brokerage representation agreements, required elements",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2050/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "listing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2020",
+      "accessedDate": "2026-11-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, raw HTML cached. History: [54-2050, added 2000, ch. 285, sec. 3, p. 939; am. 2001, ch. 123, sec. 19, p. 438; am. 2009, ch. 135, sec. 1, p. 416; am. 2020, ch. 88, sec. 1, p. 238.] No future-dated version shown on the section page.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "dc-listing-agreement-in-writing",
+        "dc-listing-agreement-fees-element",
+        "scc-idcode-54-2050-buyer-agreement-fees"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-property-records",
+      "title": "Property Records — Ada County Clerk/Recorder",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/clerk/property-records/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "recording",
+        "deeds",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-09-09",
+      "freshnessClass": "IRREGULAR",
+      "authorityNotes": "Official county page, read directly with raw HTML cached.",
+      "claimsSupported": [
+        "ada-recorder-maintains-ownership-documents",
+        "ada-recorder-pii-redaction-is-submitter-duty",
+        "cl-ada-deeds-blocked-online",
+        "cl-ada-deed-recording-fee",
+        "ft-ada-recorder-online-search",
+        "sp-rec-ada-notary-and-deed-category",
+        "ada-recorder-deed-ink-and-cover-sheet",
+        "sv-ada-recorder-lists-affidavits-in-lieu-of-probate",
+        "lt-ada-recorder-trust-document-types",
+        "scc-ada-reconveyance-poa-fees"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-treasurer-faq",
+      "title": "Frequently Asked Questions — Ada County Treasurer",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/treasurer/calculation-of-property-taxes/frequently-asked-questions/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-taxes",
+        "payment"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "Official county page, raw HTML cached 2026-11-12. Contains a dated table for the 2025 tax year (Dec 20 2025 / June 20 2026) and a stale-looking deferral date ('by September 3, 2024') — neither is used. ⚠️ The table's '(January – June 2025)' / '(July – December 2025)' labels are descriptive, not a buyer/seller proration rule.",
+      "stalenessRisk": "MEDIUM — the county revises the FAQ table each tax year; re-check before the next billing cycle.",
+      "claimsSupported": [
+        "pt-ada-billed-november-due-december",
+        "pt-ada-late-charge-and-interest-rates",
+        "pt-ada-faq-bill-shows-exemption",
+        "scc-ada-installments-same-tax-year"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

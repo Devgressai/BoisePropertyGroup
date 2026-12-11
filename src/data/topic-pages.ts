@@ -120,6 +120,14 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["pb-deed-of-distribution", "pb-purchaser-from-distributee-protected"],
       },
       {
+        heading: "What an heir sells under if nobody opened an estate",
+        body: [
+          "Idaho's small estate affidavit does not give an heir anything to sell a house under. Idaho Code 15-3-1201 lets a successor collect debts owed to the person who died, tangible personal property and instruments such as stock, 30 days after the death, where the estate subject to probate, \"less liens and encumbrances, does not exceed one hundred thousand dollars ($100,000).\" Ada County's Court Assistance Office says the affidavit may be used if the person \"did not own real estate.\"",
+          "So an heir's title to the house usually comes from an estate: a deed of distribution from the personal representative, as above. Where a surviving spouse is the sole devisee or heir, 15-3-1205 offers a court decree that has the same effect as a formal decree of distribution, and the spouse who chooses it takes on the estate's debts. A house held in survivorship or in a trust passes another way, through the guides linked further down.",
+        ],
+        claims: ["pb-small-estate-affidavit-conditions", "pb-ada-small-estate-affidavit-no-real-estate", "pb-deed-of-distribution", "pb-surviving-spouse-summary"],
+      },
+      {
         heading: "If there is a mortgage or a reverse mortgage",
         body: [
           "For a residential loan on property of less than five dwelling units, federal law bars a lender from using its due-on-sale clause because of a transfer to a relative resulting from the borrower's death. That stops the loan being called because of the inheritance. It does not stop a foreclosure for missed payments, which is why the payments matter while the estate is open. Our guide to [inheriting a house with a mortgage](/guides/inheriting-a-house-with-a-mortgage-in-idaho) covers the servicer side.",
@@ -141,6 +149,32 @@ export const TOPIC_PAGES: TopicPage[] = [
           "If the house was held with a spouse who has died, [selling a house after a spouse dies in Idaho](/guides/selling-a-house-after-a-spouse-dies-in-idaho) covers community property and survivorship first, and a house titled in a trust is sold by the trustee, as [selling a house in a living trust](/guides/selling-a-house-in-a-living-trust-in-idaho) explains. A house cannot be split five ways; money can. That is often the whole reason an estate sells. What helps most at that stage is one number every heir can check, with the arithmetic laid out, and a closing date that suits the estate rather than the buyer.",
           "We deal with the personal representative, because that is who signs. If heirs want to see how the number was built, we will walk through it with them too.",
         ],
+      },
+      {
+        heading: "When the deed of distribution names several heirs",
+        body: [
+          "A house distributed to several heirs is owned by all of them together, so a sale of the whole house is a sale of every heir's share. Idaho Code 55-508 says every interest in real estate \"granted or devised to two (2) or more persons, other than executors or trustees, as such constitutes a tenancy in common, unless expressly declared in the grant or devise to be otherwise.\" Read the deed of distribution itself for how it vests title.",
+          "Idaho has a court route for heirs who cannot agree, and its timing matters. Before the estate is closed, 15-3-911 lets the personal representative or any one of the heirs ask the probate court to partition property in which several heirs are entitled to undivided interests. The court \"may direct the personal representative to sell any property which cannot be partitioned without prejudice to the owners and which cannot conveniently be allotted to any one party.\"",
+          "After distribution the heirs are co-owners like any others. Idaho Code 6-501 lets one or more co-tenants bring an action for partition, and for a sale \"if it appears that a partition cannot be made without great prejudice to the owners.\" Both are lawsuits. An Idaho attorney should weigh either one against simply agreeing a sale, and the [probate guide](/guides/selling-a-house-in-probate-in-idaho) explains how the estate stage works.",
+        ],
+        claims: ["sv-cointerests-in-common-unless-declared", "ih-partition-for-distribution", "ih-cotenant-partition-action"],
+      },
+      {
+        heading: "Each heir who sells gets a Form 1099-S",
+        body: [
+          "The title company closing the sale reports it to the IRS on Form 1099-S, and with several heirs it files one for each of them. IRS instructions say that for multiple transferors of the same real estate the filer \"must file a separate Form 1099-S for each transferor,\" and must ask the transferors, at or before closing, how the gross proceeds are split among them. That request and the answer do not have to be in writing.",
+          "The split the heirs give is the one reported. If no allocation comes back, or the heirs give conflicting ones, the instructions say to report the total unallocated gross proceeds on each heir's form. The filer must also ask each seller for a taxpayer identification number no later than closing. Agreeing the split before the closing date keeps each heir's form matched to what that heir received. What each heir then owes, if anything, starts from the date-of-death basis above and is a question for a tax professional.",
+        ],
+        claims: ["cl-1099s-reports-real-estate-sales", "ih-1099s-multiple-transferors-allocation", "ih-1099s-unallocated-proceeds-each-form", "cl-1099s-tin-requested-at-closing", "cg-irs-inherited-home-basis-pub523"],
+      },
+      {
+        heading: "Selling an inherited house with someone still living in it",
+        body: [
+          "Nobody has to move out before you ask us for a number. We buy inherited houses with an occupant still in them, whether that is a relative who lived with the person who died, a tenant or someone with no right to be there.",
+          "While the estate is open, Idaho lets the personal representative leave real property with the person presumptively entitled to it until the representative judges that possession is needed for administration. The same section requires the personal representative to pay taxes on, and take reasonable steps to manage, protect and preserve, the estate in their possession.",
+          "Who the occupant is decides which rules apply. A tenant with a lease is covered in [selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho). Someone living there without permission is covered in [squatters and unauthorized occupants](/guides/squatters-and-unauthorized-occupants-in-idaho), which sets out the sheriff's process and the cases that have to go through the courts instead. An heir who co-owns the house is in neither group, which is where the partition rules above apply.",
+        ],
+        claims: ["pb-pr-possession-and-taxes"],
       },
       {
         heading: "What selling an inherited house to us looks like",
@@ -182,6 +216,15 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-pr-power-over-title", "pb-pr-may-sell-real-property", "pb-letters-required", "id-pr-powers-limited-by-will"],
       },
       {
+        heading: "Can the personal representative buy the house from the estate?",
+        body: [
+          "It can, but the sale is open to challenge by the other people interested in the estate. Idaho Code 15-3-713 says \"Any sale or encumbrance to the personal representative, his spouse, agent or attorney, or any corporation or trust in which he has a substantial beneficial interest, or any transaction which is affected by a substantial conflict of interest on the part of the personal representative, is voidable by any person interested in the estate except one (1) who has consented after fair disclosure.\"",
+          "The section names two further exits: the will or a contract the person who died signed \"expressly authorized the transaction,\" or \"the transaction is approved by the court after notice to interested persons.\" This comes up most often when the sibling serving as personal representative wants to keep the house and buy out the others. Which exit fits, and how to document it, is for the estate's attorney.",
+          "Under 15-3-712, a personal representative who exercises a power improperly is liable to interested persons for the resulting loss, to the same extent as a trustee of an express trust, and a purchaser's rights are decided under 15-3-713 and 15-3-714.",
+        ],
+        claims: ["ps-conflict-sale-to-pr-voidable", "ps-improper-exercise-liability", "pb-good-faith-buyer-protected"],
+      },
+      {
         heading: "Where an Ada County probate is opened",
         body: [
           "Probate is opened in the county where the person who died lived, not where the house is, so a Boise house owned by someone who lived in Canyon County is probated there. Ada County probates are heard by magistrate judges in the Fourth Judicial District.",
@@ -196,11 +239,27 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["pb-appointment-priority"],
       },
       {
+        heading: "When two or more personal representatives serve together",
+        body: [
+          "Siblings are sometimes appointed jointly, and then a majority has to agree to the sale. Idaho Code 15-3-717 says that, unless the will provides otherwise, \"the concurrence of a majority is required on all acts connected with the administration and distribution of the estate.\" Idaho's text says a majority, so with two corepresentatives that means both.",
+          "The section lists exceptions: receiving property due the estate, emergency action to preserve the estate when everyone cannot be reached in time, and a corepresentative delegated to act for the others. It also protects a person dealing with a corepresentative who is \"actually unaware that another has been appointed to serve with him,\" or who is told that the representative may act alone for one of those reasons. Which of them signs the purchase agreement and the deed is worth settling with the title company before the contract, not at closing.",
+        ],
+        claims: ["ps-corepresentatives-majority", "ps-corepresentative-dealer-protected"],
+      },
+      {
         heading: "Selling before the creditor period ends",
         body: [
           "The sale does not have to wait for the creditor period to run out: the power to sell is not written as conditional on it, though that period controls when the estate can close. When to sell relative to it is a decision for the personal representative and the estate's attorney, and the [probate guide](/guides/selling-a-house-in-probate-in-idaho) sets out the clock.",
         ],
         claims: ["pb-creditor-notice-four-months", "pb-close-no-earlier-six-months"],
+      },
+      {
+        heading: "What the personal representative owes the heirs on the sale",
+        body: [
+          "The personal representative sells as a fiduciary for everyone interested in the estate. Idaho Code 15-3-703 says a personal representative \"shall observe the standards of care applicable to trustees as described by section 15-7-302,\" and must settle the estate \"as expeditiously and efficiently as is consistent with the best interests of the estate.\" Section 15-7-302 sets that standard as what \"would be observed by a prudent man dealing with the property of another.\"",
+          "Neither section names a price, requires an appraisal or requires the house to be listed. They set the standard the sale is measured against, which is one reason we show the arithmetic behind our number. Whether a given price meets the standard is a question for the estate's attorney, and listing is weighed against a direct sale at the foot of this page.",
+        ],
+        claims: ["ps-pr-fiduciary-trustee-standard", "ps-trustee-prudent-man-standard"],
       },
       {
         heading: "What the Ada County Recorder needs from an estate sale",
@@ -215,6 +274,15 @@ export const TOPIC_PAGES: TopicPage[] = [
           "sp-rec-ada-notary-and-deed-category",
           "pb-good-faith-buyer-protected",
         ],
+      },
+      {
+        heading: "If the estate is under supervised administration",
+        body: [
+          "A supervised personal representative can usually still sell without a separate order. Idaho Code 15-3-504 says that, unless restricted by the court, a supervised personal representative has \"without interim orders approving exercise of a power, all powers of personal representatives,\" but \"shall not exercise his power to make any distribution of the estate without prior order of the court.\"",
+          "Any other restriction the court orders \"must be indorsed on his letters of appointment and, unless so indorsed, is ineffective as to persons dealing in good faith with the personal representative.\" An endorsed restriction does bind a buyer, so what is written on the face of the letters matters, not only the appointment date.",
+          "Supervision is not the default. Under 15-3-502 an interested person or the personal representative may ask for it at any time. The court orders it if the will directs it, unless circumstances have changed and there is no necessity. If the will directs unsupervised administration, the court orders supervision only on a finding that it is necessary to protect the people interested in the estate.",
+        ],
+        claims: ["ps-supervised-powers-and-endorsed-restrictions", "ps-supervised-when-ordered", "pb-supervised-administration", "pb-good-faith-buyer-protected"],
       },
       {
         heading: "The small estate affidavit does not reach the house",
@@ -236,6 +304,14 @@ export const TOPIC_PAGES: TopicPage[] = [
           "Sometimes an owner dies and no family member steps forward. The Ada County Treasurer serves as ex officio public administrator, responsible for administering the estates of decedents with no one else to administer them. That is the office the question ultimately reaches.",
         ],
         claims: ["ada-treasurer-ex-officio-public-administrator"],
+      },
+      {
+        heading: "If an heir asks the court to stop the sale",
+        body: [
+          "An heir who objects can go to the court, and two Idaho sections can pause a sale that is under way. Under 15-3-607, anyone who appears to have an interest in the estate can petition for a temporary order restraining the personal representative from specified acts. The court can grant it if the representative \"may take some action which would jeopardize unreasonably the interest\" of an interested person. \"Persons with whom the personal representative may transact business may be made parties,\" and the hearing is set within ten days unless the parties agree otherwise.",
+          "Under 15-3-611, an interested person may petition at any time to remove the personal representative for cause. Once the representative receives notice of removal proceedings, unless the court orders otherwise under 15-3-607, the representative \"shall not act except to account, to correct maladministration or preserve the estate.\" If either petition is filed after a purchase agreement is signed, the timing of the closing becomes a question for the court and the estate's attorney.",
+        ],
+        claims: ["ps-restraining-order-on-pr", "ps-removal-petition-limits-pr-acts"],
       },
       {
         heading: "What a probate sale looks like with us",
@@ -291,6 +367,13 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-disclosure-actual-knowledge-not-warranty"],
       },
       {
+        heading: "What an as-is clause leaves in place",
+        body: [
+          "Idaho's disclosure duties stay in place under an as-is clause: the act preserves any duty to disclose that arises elsewhere in the Idaho Code or under Idaho common law, and it requires every disclosure to be made in good faith, which it defines as honesty in fact. A person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages. The [disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers the rest, and an Idaho attorney can say what a particular as-is clause does.",
+        ],
+        claims: ["id-disclosure-other-duties-preserved", "id-disclosure-good-faith-honesty-in-fact", "id-disclosure-failure-actual-damages"],
+      },
+      {
         heading: "Houses built before 1978",
         body: [
           "For housing built before 1978, federal rules require the seller to give the buyer an EPA-approved lead hazard pamphlet and disclose any known lead-based paint before the buyer is obligated. The buyer also gets a 10-day period to have the property assessed or inspected unless the parties agree otherwise in writing, and the buyer may waive it in writing. Expect that paperwork from any buyer, us included.",
@@ -311,6 +394,40 @@ export const TOPIC_PAGES: TopicPage[] = [
           "If you have a well, IDWR's online well construction search holds most driller's reports from July 1987 on, and the tag number on the casing is the quickest way to find yours. We buy with our own capital, so there is no lender in our purchase to ask for a survey. What the rules say about each system is in our guide to [selling a house with a well or septic in Ada County](/guides/selling-a-house-with-a-well-or-septic-in-ada-county).",
         ],
         claims: ["ws-cdh-mortgage-survey-lender-request", "ws-idwr-well-construction-search"],
+      },
+      {
+        heading: "Why does condition shrink the pool of buyers for an as-is house?",
+        body: [
+          "Because a buyer who borrows through FHA, VA or a loan sold to Fannie Mae needs the house itself to qualify. HUD's Handbook 4000.1 says FHA's Minimum Property Requirements are general requirements that all homes insured by FHA be safe, sound, and secure. When the appraiser finds a house falls short, the appraiser must note all repairs needed to bring it into line, together with the estimated cost to cure.",
+          "The lender then has two outcomes under the handbook. Where defective conditions exist and correction is not feasible, the lender must reject the property. Otherwise it may approve the property only after confirming that every defect the appraiser reported has been corrected. HUD defines defective conditions as defective construction, evidence of continuing settlement, excessive dampness, leakage, decay, termites, environmental hazards, or other conditions affecting the health and safety of occupants, collateral security or structural soundness.",
+          "So if an FHA appraiser reports defects on a house the seller has decided not to repair, someone still has to correct them before that buyer's lender can approve the house.",
+        ],
+        claims: ["ai-fha-mpr-safe-sound-secure", "ai-fha-reject-or-correct-before-approval", "ai-fha-defective-conditions-defined"],
+      },
+      {
+        heading: "What does a VA appraisal require of a house sold as-is?",
+        body: [
+          "It requires the house to meet VA's Minimum Property Requirements before VA guarantees the loan. VA's Lenders Handbook says those requirements help ensure a property is safe, structurally sound and sanitary, and the appraiser prepares the appraisal subject to the completion of any MPR repairs that appear to be needed.",
+          "Chapter 12 of the handbook says conditions that impair the safety, sanitation or structural soundness of the dwelling make the property unacceptable until they have been remedied. Its examples are defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay and termites. The same chapter tells appraisers not to recommend repairs of cosmetic items, minor deferred maintenance or normal wear and tear,.",
+          "There is a narrow exception. After the Notice of Value is issued, VA will consider waiving MPR repairs only if the Veteran signs the request, the lender concurs, and the property is habitable from the standpoint of safety, structural soundness and sanitation.",
+        ],
+        claims: ["ai-va-mprs-before-guaranty", "ai-va-defective-conditions-unacceptable", "ai-va-no-cosmetic-repairs", "ai-va-waiver-of-mpr-repairs"],
+      },
+      {
+        heading: "How do conventional loans treat a house in poor condition?",
+        body: [
+          "Fannie Mae's Selling Guide sorts houses by condition rating, C1 through C6, and C6 is the line. The guide defines C6 as improvements with substantial damage or deferred maintenance, with deficiencies or defects severe enough to affect safety, soundness or structural integrity. If any portion of the dwelling is rated C6, the whole dwelling must be. Loans secured by C6 properties are not eligible for sale to Fannie Mae until those deficiencies are repaired to at least a C5 rating.",
+          "C5 is treated differently. The guide describes it as obvious deferred maintenance and a need for some significant repairs, and it lists C1 through C5 as eligible in as-is condition. A worn house can still carry a loan sold to Fannie Mae. A house with a defect that goes to safety or structure cannot, until someone repairs it.",
+        ],
+        claims: ["ai-fnm-c6-definition", "ai-fnm-c6-repair-to-c5", "ai-fnm-c1-to-c5-eligible-as-is"],
+      },
+      {
+        heading: "Who do those lender rules bind, and who do they not?",
+        body: [
+          "They bind loans. The FHA requirements apply to homes insured by FHA, the VA requirements apply before VA guarantees a loan, and the Fannie Mae ratings decide which loans Fannie Mae will buy. We buy with our own capital, so our purchase carries no FHA, VA or Fannie Mae loan for the house to qualify for.",
+          "A financed buyer is still possible for a house that needs work. HUD's handbook provides for 203(k) mortgages, where the lender confirms that the property will meet FHA's criteria upon completion of repairs and improvements. If a buyer with that kind of loan is interested and you can wait while the work is planned, listing may serve you better than a direct sale.",
+        ],
+        claims: ["ai-fha-mpr-safe-sound-secure", "ai-va-mprs-before-guaranty", "ai-fnm-c6-repair-to-c5", "ai-fha-203k-after-repairs"],
       },
       {
         heading: "How we price a house that needs work",
@@ -374,6 +491,14 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["sp-rt-deposit-third-party-manager-account"],
       },
       {
+        heading: "Does Idaho law say the tenants must be told about the sale?",
+        body: [
+          "The deposit statute does not. Idaho Code 6-321(3) reads, in full: \"If security deposits have been made as to a particular rental or lease property, and the property changes ownership during a tenancy, the new owner shall be liable for refund of the deposits.\" It settles who owes the refund. It says nothing about notifying the tenants, moving the money, or when either happens.",
+          "The details a tenant relies on sit in the lease. The Idaho Attorney General's Landlord and Tenant Manual says a written lease should give the names, addresses and phone numbers of the landlord or management company, and of the owner where a manager is involved. It should also name the financial institution that holds the deposit. A sale changes some of those facts. How the tenants hear about it, and how the deposit money moves at closing, are written into the purchase contract. An attorney can help if a lease is unusual.",
+        ],
+        claims: ["id-deposit-liability-transfers-on-sale", "rs-ag-lease-contact-and-deposit-bank"],
+      },
+      {
         heading: "Leases, notice and the recording act",
         body: [
           "Idaho's recording act makes most unrecorded conveyances of real property void against a later good-faith purchaser, but it carves out a lease for a term not exceeding one year. A tenancy at will is different again: Idaho Code 55-208 says the landlord may end it with written notice to leave within a period of not less than one month, and the tenant may end it with the same notice. Which kind of tenancy you have, and whether a sale changes anything about it, is a question for an attorney.",
@@ -409,6 +534,31 @@ export const TOPIC_PAGES: TopicPage[] = [
           "IRS Publication 523 (2025) says gain is not excludable to the extent it is allocable to periods of nonqualified use after 2008, with exceptions, and that the part of the gain equal to depreciation allowed or allowable on rental use after May 6, 1997 cannot be excluded. If the rental was once your home, those two rules affect how much of the main-home exclusion survives. A tax professional should run the numbers before you sign anything.",
         ],
         claims: ["cg-irs-nonqualified-use", "cg-irs-depreciation-not-excludable"],
+      },
+      {
+        heading: "Can selling the rental be part of a 1031 exchange?",
+        body: [
+          "It can, if you set one up before closing, and the rules are the IRS's. The IRS describes a like-kind exchange as trading real property used for business or held as an investment for other business or investment property of the same type. Generally no gain or loss is recognized under Section 1031, but money or other property received in the exchange is taxed as gain to that extent. Under the Tax Cuts and Jobs Act, Section 1031 covers only real property, and property held primarily for sale does not qualify. Improved and unimproved real property are generally like-kind to each other, though U.S. property is not like-kind to property abroad.",
+          "Two deadlines start the day you transfer the property you give up, which in a sale is the closing. IRS Publication 544 says the replacement must be identified within 45 days. It must be received by the 180th day or the due date of that year's tax return with extensions, whichever comes first. If you actually or constructively receive the sale money before you receive the replacement, the IRS treats the deal as a sale, not an exchange. A transfer made through a qualified intermediary is treated as an exchange.",
+          "You choose the closing date in a sale to us, so both clocks start on a day you pick. Whether an exchange suits you, and who acts as intermediary, are questions for a tax professional before you sign.",
+        ],
+        claims: ["rs-irs-like-kind-exchange-defined", "rs-irs-1031-real-property-only", "rs-pub544-45-and-180-days", "rs-pub544-receipt-of-money-ends-exchange"],
+      },
+      {
+        heading: "What is depreciation recapture when an Idaho rental sells?",
+        body: [
+          "It is the part of the gain the IRS taxes differently because the building was depreciated. Publication 544 says that when depreciable property is sold at a gain, part or all of the gain may have to be treated as ordinary income. A rental building is section 1250 property; the land under it is not, because land is not depreciable. Gain on section 1250 property is ordinary income to the extent of additional depreciation, which for property held over a year means depreciation above the straight-line amount. Straight-line depreciation on property held longer than a year leaves no additional depreciation, subject to the publication's other conditions.",
+          "The remaining depreciation still counts. IRS Topic 409 says the portion of any unrecaptured section 1250 gain from selling section 1250 real property is taxed at a maximum 25% rate. Publication 544 tells owners to keep permanent records of the depreciation \"allowed or allowable\" on the property, because recapture is figured from them. Idaho's own treatment of the gain is covered in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho).",
+        ],
+        claims: ["rs-pub544-recapture-records", "rs-pub544-section-1250-recapture", "cg-irs-capital-gain-rates-ty2025"],
+      },
+      {
+        heading: "Do suspended rental losses come back when you sell?",
+        body: [
+          "Generally yes, when the whole rental is sold. IRS Publication 925 says passive activity losses not yet allowed, including the current year's, are generally allowed in full in the year you dispose of your entire interest in the activity. The sale has to be one in which all realized gain or loss is recognized, and the buyer must not be related to you.",
+          "Publication 527 adds a point for a rental that sits empty while it is for sale. The ordinary and necessary costs of managing, conserving or maintaining a property held for rental are deductible until it sells. If it is not held out and available for rent while listed, those costs are not deductible rental expenses. A tax professional can say how either rule applies to your return.",
+        ],
+        claims: ["rs-pub925-losses-allowed-on-full-disposition", "rs-pub527-vacant-while-listed"],
       },
       {
         heading: "Up to four units here; five and up is commercial",
@@ -466,11 +616,46 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["ft-notice-of-sale-contents"],
       },
       {
+        heading: "Why a purchase contract signed now comes with an Idaho notice",
+        body: [
+          "Idaho Code 45-1602 covers any contract with the owner of record that transfers an interest in a home during the foreclosure period. The contract must be in writing, and it must come with a printed notice in at least 12-point boldface type. A purchase agreement is that kind of contract, and that includes one with us.",
+          "The notice is headed \"NOTICE REQUIRED BY IDAHO LAW\". It warns that some individuals or businesses may say they can \"save\" a home from foreclosure, and that a plan to \"rescue\" the owner may cost valuable equity. It tells the owner to consult an attorney or financial professional, and it points to HUD's list of approved housing counselors.",
+          "Section 45-1604 excludes regulated lenders, banks and credit unions, licensed mortgage lenders and brokers, and the owner's family from the Act. We are none of those, and we hold no mortgage lender or broker license. Under 45-1603 the owner may cancel within five business days of signing, by written notice in any form. Neither funds nor an interest in the property may be transferred until those days have passed. The rest of the Act is in [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho).",
+        ],
+        claims: ["vb-cfpa-written-notice-required", "fs-cfpa-notice-heading-and-rescission-line", "vb-cfpa-exclusions", "vb-cfpa-five-business-day-rescission"],
+      },
+      {
         heading: "The payoff figure is not your balance",
         body: [
           "Any sale pays the loan off at closing, so the number that matters is the payoff, which the CFPB says includes interest through the payoff day and may include unpaid fees. Weighing that figure against keeping the house is covered in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho).",
         ],
         claims: ["sk-cfpb-payoff-differs-from-balance"],
+      },
+      {
+        heading: "How do I get the payoff figure for a closing date?",
+        body: [
+          "Ask the servicer in writing for a payoff statement as of the planned closing date. Under Regulation Z, 12 CFR 1026.36(c)(3), the servicer of a loan secured by a dwelling must give an accurate statement of the total needed to pay the loan in full as of a specified date. It is due within a reasonable time and no more than seven business days after a written request. A request from any person acting on your behalf counts too.",
+          "The same rule relaxes that limit in foreclosure. If the servicer cannot provide the statement within seven business days because the loan is in foreclosure, it must provide it within a reasonable time. Make the request as soon as a closing date is in view.",
+          "The payoff and the amount to cure are different figures. Idaho Code 45-1506(12) lets an owner cure within 115 days of the recording of the notice of default by paying the entire amount then due, with costs, a trustee's fee and attorney's fees as the note provides. The cure leaves out principal that would not yet be due without the default. The supplemental notice Idaho Code 45-1506C requires for some home loans states the amount needed to bring the loan current as of a stated date. A sale pays off the whole loan, so the figure the price has to cover is the payoff.",
+        ],
+        claims: ["sk-payoff-statement-seven-business-days", "sk-cure-right-115-days", "ft-loan-mod-form-thirty-days"],
+      },
+      {
+        heading: "How the closing date has to fit before the sale date",
+        body: [
+          "Work back from the date in the notice of sale. Under Idaho Code 45-1506(8) a postponement happens only at the beneficiary's request, for no more than 30 days at a time, so an owner or a buyer cannot count on one. The [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) has the full rule.",
+          "Three steps then have to fit in front of that date. The purchase contract is signed, and Idaho's five business days pass before any money or title can move. The servicer sends its payoff statement, and the federal rule lets that take longer than seven business days when a loan is in foreclosure. Then the title company closes the sale and pays the loan from the price.",
+          "You choose the closing date with us, and a three-week close is realistic. If the date in the notice is closer than that, say so first. The honest answer may be that a direct sale cannot fit, and another route has to come first.",
+        ],
+        claims: ["ft-postponement-thirty-days", "vb-cfpa-five-business-day-rescission", "sk-payoff-statement-seven-business-days"],
+      },
+      {
+        heading: "What happens to the escrow balance and the deed of trust after the payoff?",
+        body: [
+          "Any balance left in an escrow account comes back from the servicer. Regulation X, 12 CFR 1024.34(b), requires a servicer to return to the borrower any amount remaining in an escrow account within its control within 20 days of the loan being paid in full. Legal public holidays, Saturdays and Sundays do not count toward the 20 days. The duty sits with the servicer, so ask it where the refund will be sent once you have moved.",
+          "Paying the loan also starts the release of the deed of trust. Idaho Code 45-1514 has the trustee reconvey it on the beneficiary's written request. What to do if that never happens is in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho).",
+        ],
+        claims: ["fx-escrow-balance-returned-20-days", "sk-reconveyance-on-performance"],
       },
       {
         heading: "If the sale goes ahead",
@@ -683,6 +868,32 @@ export const TOPIC_PAGES: TopicPage[] = [
         ],
       },
       {
+        heading: "Why can so few buyers finance a manufactured home?",
+        body: [
+          "Because each loan program sets its own test for the home, and a home that fails one loses every buyer who depends on that program. For an FHA Title II mortgage, HUD's Handbook 4000.1 says manufactured housing must have a floor area of at least 400 square feet, be classified as real estate, be designed for a permanent foundation built to HUD's Permanent Foundations Guide for Manufactured Housing, and have been transported directly from the manufacturer or dealership to the site. It must also carry the HUD Certification Label, or a label verification letter issued on behalf of HUD, showing it was built on or after June 15, 1976.",
+          "That date is a hard line. The handbook says manufactured homes produced before it are ineligible for insured financing, and Idaho law calls a factory-built structure generally constructed before that date a mobile home rather than a manufactured home. Where the label and data plate sit on the home is covered in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
+          "The foundation needs paper too. The FHA lender must obtain a certification from an engineer or architect licensed or registered in the state where the home sits, attesting that the foundation complies with HUD's guide. A certification from an earlier FHA loan can be reused only if the foundation has had no alterations or observable damage since, and any addition the appraiser notes must be addressed in the certification.",
+        ],
+        claims: ["ms-fha-title-ii-manufactured-eligibility", "ms-fha-pre-1976-ineligible", "mh2-manufactured-vs-mobile-home-1976", "ms-fha-foundation-certification"],
+      },
+      {
+        heading: "What VA and conventional lenders ask of a manufactured home",
+        body: [
+          "VA's Lenders Handbook requires the home and its site to be a real estate entity under state law, the home to sit on a permanent foundation that meets state and local requirements, and the home to be built to HUD's construction and safety standards. Its minimum floor area is 400 square feet for a single-wide and 700 square feet for a double-wide.",
+          "Fannie Mae's Selling Guide requires both the home and the land to be legally classified as real property, the towing hitch, wheels and axles to be removed, and the home to be at least 12 feet wide with at least 400 square feet of above-grade finished area. Compliance with HUD's standards is shown by the HUD Data Plate or the HUD Certification Labels. Failing those, the lender needs a label verification letter or duplicate data plate from the Institute for Building Technology and Safety, and if neither can be obtained the loan is not eligible for sale to Fannie Mae.",
+          "FHA works the same way on a missing label: HUD's handbook sends FHA lenders to that institute for label verification when the appraisal shows the label missing.",
+        ],
+        claims: ["ms-va-manufactured-real-estate-foundation-size", "ms-fnm-home-and-land-real-property", "ms-fnm-label-axles-width-area", "ms-fha-missing-label-ibts"],
+      },
+      {
+        heading: "What a buyer's lender looks for on a converted home",
+        body: [
+          "Proof that the home and the land are now one piece of real property. Fannie Mae's Selling Guide says that where state law permits, any certificate of title to the home must be surrendered to the appropriate state authority, and the lender keeps evidence of the surrender. The mortgage must be recorded in the land records and describe the property as including both the home and the land. The title policy must insure the home as part of the real property, with an ALTA 7, 7.1 or 7.2 endorsement or whatever endorsement the jurisdiction requires.",
+          "Idaho's statute deals with the title at conversion. Idaho Code 63-304 requires the declaration that makes the home real property to have the certificate of origin or the original title attached. Fannie Mae does not require a new Affidavit of Affixture for a home already converted under applicable law, unless that law requires one. How a particular Idaho declaration satisfies a buyer's lender is a question for the title company, which is why the recorded declaration is the first document we look for.",
+        ],
+        claims: ["ms-fnm-title-surrender-and-title-insurance", "sp-mh-declaration-attaches-title", "ms-fnm-affixture-affidavit-converted-home"],
+      },
+      {
         heading: "Fixtures, sheds and additions",
         body: [
           "Whether a porch, carport, shed or skirting goes with the land is decided in Idaho by a three-factor test of annexation, adaptation and intent. We price the property as it actually stands on the ground, including what is attached to it.",
@@ -709,6 +920,14 @@ export const TOPIC_PAGES: TopicPage[] = [
         body: [
           "Anything that shows how the home is held: a certificate of title, a recorded declaration converting it to real property, the deed to the land, and the most recent property tax statement. If you cannot find them, that is fine. We can start from the county record, but each one shortens the time to a firm number.",
         ],
+      },
+      {
+        heading: "Why is a home on a rented lot harder still to finance?",
+        body: [
+          "Because fewer loan programs reach it. Fannie Mae treats a manufactured home on leased land subject to a ground lease as ineligible unless it sits in a Fannie Mae-approved condo or PUD project. FHA's Title I program covers a home without land: HUD's handbook describes a Manufactured Home Purchase Loan for a home exclusive of any lot or site, and says the home may be treated as personal property while it keeps its certificate of title.",
+          "Even then the lease is tested. For a leased site in a community of three or more homes on adjacent lots owned by one entity, the lender must verify that the lease runs at least three years, renews for terms of one year or more, and requires at least 180 days' written notice if the community is closing. The park's own rights when a home on a rented lot is sold are in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
+        ],
+        claims: ["ms-fnm-home-and-land-real-property", "ms-fha-title-i-home-only-loan", "ms-fha-title-i-site-lease"],
       },
       {
         heading: "What selling a manufactured home to us looks like",
@@ -768,12 +987,37 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["dv-irflp-temporary-order-divide-property", "dv-irflp-injunction-dispose-property", "dv-irflp-401-disclose-deeds"],
       },
       {
+        heading: "Who an order about the house reaches besides the two of you",
+        body: [
+          "An injunction or restraining order in an Idaho family case can reach people other than the spouses. Rule 506 of the Idaho Rules of Family Law Procedure says it binds the parties, their agents, employees and attorneys, and other persons in active concert or participation with them, once they receive actual notice of it.",
+          "A motion for temporary orders can name the house too. Where monthly expenses exceed the couple's combined net income, Rule 504 requires the motion to identify each community asset available to sell or borrow against, with its fair market value. If a motion or order in your case names the house, the title company should have a copy before anyone signs a contract.",
+        ],
+        claims: ["ds-irflp-506-persons-bound", "ds-irflp-504-assets-available-to-sell"],
+      },
+      {
         heading: "Selling now, or letting the decree decide",
         body: [
           "If the house is not sold first, the decree deals with it. Idaho Code 32-712 directs a substantially equal division in value of community property, considering debts, unless there are compelling reasons otherwise, and allows a homestead from community property to be assigned to one spouse, divided, or sold and the proceeds divided.",
           "A decree can also reach the house in another way. A recorded decree that provides for periodic child support or alimony is a lien, but only for payments that are delinquent or not made when due. And the Ada County Recorder's fee schedule lists a divorce decree with property in its deed category, which is a reminder that the decree itself can end up in the title record. Many couples prefer to sell before the decree so that what is divided is money rather than a house and a mortgage. That is a decision for the two of you and your attorneys.",
         ],
         claims: ["dv-decree-substantially-equal-division", "dv-decree-homestead-assign-or-sell", "ln-judgment-lien-child-support", "sp-rec-ada-notary-and-deed-category"],
+      },
+      {
+        heading: "Selling to a buyer or one spouse buying the other out: the tax difference",
+        body: [
+          "IRS Publication 504 (2025) says that generally no gain or loss is recognized on a transfer of property to a spouse, or to a former spouse if the transfer is incident to the divorce, even when it is made for cash or the assumption of liabilities. A transfer is incident to the divorce if it occurs within 1 year after the marriage ends, or is made under the divorce or separation instrument within 6 years; outside those limits it is presumed not to be. The rule does not apply where the spouse is a nonresident alien.",
+          "The spouse who keeps the house keeps its tax history as well. Publication 504 says the receiving spouse's basis is the transferring spouse's adjusted basis, and Publication 523 says the spouse who transfers a home or a share of one in a divorce settlement generally has nothing to report.",
+          "A sale to an outside buyer works differently. Publication 504 says spouses who sell jointly owned property each report their share of the recognized gain or loss, with the share set by state property law. A tax professional can compare both routes.",
+        ],
+        claims: ["ds-irs-pub504-transfer-incident-no-gain", "ds-irs-pub504-incident-to-divorce-defined", "ds-irs-pub504-basis-carries-over", "ds-irs-pub523-transfer-to-spouse-nothing-to-report", "ds-irs-pub504-joint-sale-share-state-law"],
+      },
+      {
+        heading: "What a buyout does to the mortgage, and what it leaves in place",
+        body: [
+          "Under 12 U.S.C. 1701j-3(d), on a loan secured by residential property of less than five dwelling units, a lender may not exercise a due-on-sale clause on a transfer resulting from a divorce decree, legal separation agreement or incidental property settlement agreement by which the borrower's spouse becomes an owner. That stops the loan being called because of the transfer. It does not change who signed the note.",
+          "Releasing the departing spouse is a separate step from the deed. The CFPB says a homeowner who wants the original borrower released from liability, as courts often order in divorces, will generally need to assume the mortgage after meeting the lender or investor's underwriting standards, and generally does not need to refinance to do it. A sale to an outside buyer pays the loan off from the price at closing instead.",
+        ],
+        claims: ["ds-garn-divorce-decree-transfer-exempt", "ds-cfpb-release-requires-assumption"],
       },
       {
         heading: "If one of you has already moved away",
@@ -789,6 +1033,22 @@ export const TOPIC_PAGES: TopicPage[] = [
           "On tax, IRS Topic 701 says a seller may qualify to exclude up to $250,000 of gain on a main home, or up to $500,000 on a joint return. Publication 523 (2025) adds that on a joint return each spouse must meet the residence requirement for the couple to get the full exclusion. When the sale happens relative to the divorce can therefore matter. Ask a tax professional before you set the date.",
         ],
         claims: ["id-disclosure-exempt-divorce", "id-disclosure-required-1-to-4-units", "cg-irs-exclusion-250k-500k", "cg-irs-pub523-joint-return-tests"],
+      },
+      {
+        heading: "If one spouse moved out before the sale",
+        body: [
+          "Moving out does not always cost a spouse the residence test. Publication 523 (2025) says a seller who was separated or divorced before the sale can treat the home as their residence if they are a sole or joint owner and the spouse or former spouse is allowed to live there under a divorce or separation instrument and uses it as their main home. A decree, a written instrument incident to one, or a written separation agreement can qualify as that instrument.",
+          "Publication 523 also lists a seller's, spouse's or co-owner's divorce or legal separation among the unforeseeable events that can support a partial exclusion. The IRS instructions for Form 1099-S treat sellers who are spouses at the time of closing as one transferor, and other co-sellers separately. These rules turn on dates, so have a tax professional check them before the closing date is fixed.",
+        ],
+        claims: ["ds-irs-pub523-former-spouse-use", "ds-irs-pub523-divorce-unforeseeable-event", "cg-irs-partial-exclusion", "ds-1099s-spouses-single-transferor"],
+      },
+      {
+        heading: "Is a spouse's share of the sale money protected from creditors?",
+        body: [
+          "Only on narrow terms. Idaho Code 55-1008 exempts the homestead from execution or forced sale for the owner's debts up to the amount in 55-1003, which caps it at $175,000. Proceeds of a voluntary sale made in good faith to acquire a new homestead are exempt up to that amount for one year from receipt.",
+          "Under 55-1005 the homestead stays subject to forced sale on judgments for debts secured by a deed of trust signed by both spouses or recorded before the homestead took effect. This creditor exemption is a different statute from the property tax homeowner's exemption. Whether either applies to your share is a question for your attorney.",
+        ],
+        claims: ["bk-homestead-exempt-from-forced-sale", "id-homestead-creditor-175k", "bk-homestead-subject-to-deeds-of-trust"],
       },
       {
         heading: "What a sale looks like with us when you are separating",
@@ -833,11 +1093,27 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["cl-title-search-before-policy"],
       },
       {
+        heading: "Which liens are filed with the Secretary of State instead of the county?",
+        body: [
+          "Liens filed by three state agencies. The Idaho Secretary of State receives state liens under Title 45, chapter 19 of the Idaho Code from the Department of Labor, the Department of Health and Welfare and the State Tax Commission. It says Health and Welfare's liens are generally to recover unpaid child support, to recover Medicaid, or for estate recovery. The Tax Commission says its notice of lien is recorded at the Secretary of State's office and attaches to all property the debtor owns in Idaho, including land and a house.",
+          "Those filings can be searched online at sosbiz.idaho.gov, separately from the Ada County record. A federal tax lien on real property is handled differently: Idaho Code 45-202 has notices of federal liens on real property, and the certificates affecting them, recorded with the recorder of the county where the property sits. The two separate tracks for child-support liens are in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho). If you know of a state agency debt, say so at the start, so the payoff can be requested in time.",
+        ],
+        claims: ["ls-sos-state-liens-three-agencies", "ls-istc-lien-filed-with-sos-attaches-to-house", "ls-federal-lien-real-property-county-recorder"],
+      },
+      {
         heading: "Judgment liens",
         body: [
           "A money judgment becomes a lien on Idaho real property only once it is recorded with the county recorder, and the lien generally lasts ten years from the date of the judgment. How each kind of lien attaches and ends is in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho).",
         ],
         claims: ["ln-judgment-lien-arises-on-recording", "ln-judgment-lien-ten-years"],
+      },
+      {
+        heading: "What if a judgment creditor cannot be found to sign a release?",
+        body: [
+          "Idaho Code 10-1115 gives another way to satisfy a money judgment. Anyone against whom the judgment exists, or anyone interested in property on which it is a lien, may pay the amount due to the clerk of the court that rendered it. The clerk then releases and satisfies the judgment on the records of that court and the county, and the money goes to whoever the court determines is entitled to it.",
+          "If the judgment was also recorded in another county, a certified copy of the release can be recorded there. The statute does not say how the amount due is calculated, and that is a question for an Idaho attorney before closing.",
+        ],
+        claims: ["ls-judgment-satisfied-by-paying-court-clerk"],
       },
       {
         heading: "Mechanic's liens from unpaid work",
@@ -862,12 +1138,29 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["ln-property-tax-first-lien-perpetual", "id-tax-deed-three-year-delinquency", "id-irrigation-assessment-lien-survives-sale", "meridian-utility-debt-stays-with-property"],
       },
       {
+        heading: "How is an Idaho state tax lien cleared when the house sells?",
+        body: [
+          "By payment, then a release filed with the Secretary of State. The State Tax Commission says that to sell or refinance, the owner must pay off the tax lien to get a clear title, and that when a lien is satisfied it records a Release of State Lien at the Secretary of State's office. Idaho Code 45-1908 gives the filing agency thirty days after satisfaction to file that release. The same thirty days applies to Health and Welfare once a child-support delinquency is satisfied.",
+          "Full payment is not the only route the statute allows. Idaho Code 63-3055 lets the Tax Commission release all or any portion of the property from an income tax lien where, among other grounds, all or part of the tax has been paid, and its certificate of release is conclusive evidence of the release. Whether it will do that for a given sale is the Commission's decision.",
+          "Two more points from the Commission. A tax lien is valid for five years unless a continuation is filed before it expires, and the continuation adds another five. When a married couple's tax debt is a joint liability, it records a lien against both spouses, and paying the one debt releases both.",
+        ],
+        claims: ["ls-istc-lien-filed-with-sos-attaches-to-house", "ls-istc-lien-five-years-and-release", "ls-state-lien-release-thirty-days", "ls-istc-partial-release-income-tax-lien", "ls-istc-joint-liability-both-spouses"],
+      },
+      {
         heading: "Federal tax liens need lead time",
         body: [
           "The IRS can remove its lien from one specific property with a Certificate of Discharge. IRS Publication 783 says the application is made on Form 14135 and should be submitted at least 45 days before the date the certificate is needed. Where the debt is paid in full instead, the IRS says it releases the lien within 30 days of payment.",
           "That lead time is the reason to mention a federal tax lien at the start. You set the closing date in a sale to us, so the date can be placed far enough out for the IRS to answer. A tax professional should handle the application.",
         ],
         claims: ["ln-irs-discharge-apply-45-days", "ln-irs-discharge-subordination-withdrawal", "ln-irs-release-thirty-days"],
+      },
+      {
+        heading: "What the IRS asks to see before it discharges a lien for a sale",
+        body: [
+          "The sale itself, on paper. Publication 783's instructions for Form 14135 ask whether the proposed sales contract or purchase agreement, a title report and the proposed closing statement are attached, and ask for an appraisal by a disinterested third party. Without a title report, the applicant lists the encumbrances that have priority over the federal lien. Without a closing statement, the applicant itemizes the proposed costs, commissions and expenses of the sale.",
+          "If the application is approved, the applicant receives a conditional commitment letter. Where part of the tax is to be paid from the sale, the publication says not to send payment with the application. The certificate then issues after the IRS receives the agreed payment, proof that the taxpayer has been divested of title, and a copy of the final settlement statement. Under Idaho Code 45-202, certificates affecting a federal lien on real property are recorded with the county recorder.",
+        ],
+        claims: ["ls-irs-discharge-application-attachments", "ls-irs-conditional-commitment-and-certificate", "ln-irs-discharge-partial-payment-or-no-value", "ls-federal-lien-real-property-county-recorder"],
       },
       {
         heading: "After the payoff: clearing the record",
@@ -931,12 +1224,37 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["sp-tx-ada-hearing-and-evidence", "sp-tx-ada-january-review-partial-payments"],
       },
       {
+        heading: "Paying this year's bill does not pause an older year",
+        body: [
+          "Idaho law keeps a current bill and an older delinquency apart. Idaho Code 63-903(7) and 63-1002(3) both say that payment of current property taxes does not invalidate any proceeding in the collection of a delinquency. Section 63-903 also allows any portion of a tax to be paid at any time, but says that does not excuse costs, interest or late charges.",
+          "The order of payment is fixed too. Under 63-1002, a payment is accepted only on the oldest delinquency on the county's records, unless a court authorizes otherwise. The second half of a year is not treated as current while the first half of that year is delinquent.",
+          "The Ada County Treasurer mails delinquent notices in January for an unpaid first half, and in July for any taxes still unpaid. A second half missed on June 20 draws its late charge and interest calculated back to January 1.",
+        ],
+        claims: ["tx-current-payment-does-not-stop-collection", "tx-costs-defined-oldest-delinquency-first", "tx-ada-delinquent-notices-and-june-interest"],
+      },
+      {
         heading: "What waiting costs",
         body: [
           "Idaho property taxes are due by December 20, or in two halves with the second due by June 20. The Ada County Treasurer states that a missed December installment draws a 2% late charge plus interest at 1% per month from the following January 1.",
           "The Treasurer also applies payments to the oldest tax balance first. A partial payment therefore goes to the earliest delinquent year, which is the year the three-year clock is counting from. Our guide to [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) covers how the bill is split at a normal closing.",
         ],
         claims: ["pt-taxes-due-dec-20-two-halves", "pt-ada-late-charge-and-interest-rates", "id-tax-deed-three-year-delinquency"],
+      },
+      {
+        heading: "What the county's delinquent tax figure is made of",
+        body: [
+          "The amount the county collects at closing is more than the old bills added up. Idaho Code 63-201 defines the late charge as 2% of the delinquency, and the Ada County Treasurer applies it to each delinquent half. Under 63-1001, interest runs at 1% per month from January 1 following the year the tax lien attached, and it is not charged on collection costs. The Treasurer's late payment calculator says that interest accrues daily.",
+          "Costs come on top. Idaho Code 63-1002 says they include certified mailings, title searches, advertising and all other expenses of processing and collecting the delinquency. Once a tax deed notice goes out, 63-1005 makes the record owners and parties in interest liable for the costs of preparing, serving and publishing it and of the tax deed process. Those costs become a perpetual lien in favour of the county.",
+        ],
+        claims: ["tx-late-charge-two-percent-of-delinquency", "tx-ada-late-charge-each-half-daily-interest", "tx-interest-one-percent-not-on-collection-costs", "tx-costs-defined-oldest-delinquency-first", "tx-tax-deed-costs-and-itemized-notice"],
+      },
+      {
+        heading: "Getting the delinquent tax amount for your closing date",
+        body: [
+          "A delinquent tax amount is right for one date only, because interest keeps running. The Ada County Treasurer asks owners to chat, call or email the office for the current amount due on a delinquent tax payment. Its calculator tells users to project a future date for when the payment will reach the office. In a sale, that date is the closing date.",
+          "A notice of pending issue of tax deed must carry an itemized statement of the delinquency and all costs and fees up to the date of the notice. It must also give the time, date and place the deed will issue, and who will issue it. That itemized figure is a starting point. It is dated the day the notice was made, so the amount owed at a later closing will be higher. The title company pays the county from the price, and the closing statement shows what was paid.",
+        ],
+        claims: ["tx-ada-current-amount-ask-the-office", "tx-tax-deed-costs-and-itemized-notice", "tx-interest-one-percent-not-on-collection-costs"],
       },
       {
         heading: "The tax is a lien on the house",
@@ -954,6 +1272,14 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-tax-deed-redemption-fourteen-months", "sp-tx-ada-auction-and-excess-proceeds"],
       },
       {
+        heading: "What redeeming after a tax deed puts back in your name",
+        body: [
+          "Redemption ends the county's interest. Under Idaho Code 63-1007, once the delinquency, late charges, accrued interest and costs are paid, the county tax collector issues a redemption deed in the name of the person redeeming, and the rights, title and interest the county acquired cease. Section 63-1010 adds that the tax deed, the delinquency it rests on, and all delinquencies for prior years then become null and void.",
+          "Taxes keep accruing while the county holds the deed. The statute has them extended on a valuation the assessor gives, including the current calendar year at the previous year's levies until the new levies are set. So the redemption figure covers the years since the deed as well. How a sale fits around a redemption is for an Idaho attorney and the title company to work out.",
+        ],
+        claims: ["tx-redemption-deed-and-later-taxes", "tx-redemption-deed-voids-tax-deed", "id-tax-deed-redemption-fourteen-months"],
+      },
+      {
         heading: "Tax delinquency and mortgage foreclosure run on different clocks",
         body: [
           "A tax delinquency and a mortgage foreclosure are separate processes on very different timetables. The two are compared side by side in [tax deed vs foreclosure in Idaho](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
@@ -966,6 +1292,14 @@ export const TOPIC_PAGES: TopicPage[] = [
           "Idaho also has a property tax deferral. It is not a way to hold the house and sell later without paying: a deferral ends on a sale, and the deferred tax and interest must be paid to the State Tax Commission within 180 days.",
         ],
         claims: ["pt-circuit-breaker-max-and-value-threshold", "pt-circuit-breaker-claimant-categories", "pt-ada-circuit-breaker-apply-each-year", "pt-deferral-ends-on-sale-180-days"],
+      },
+      {
+        heading: "Can Ada County cancel delinquent taxes for hardship?",
+        body: [
+          "The county commissioners can, at their discretion. Idaho Code 63-711 says property taxes may be canceled for reason of undue hardship, for a specified time period. The applicant applies to the commissioners and gives a sworn statement with full and complete information about their finances. An application may be made at any time, and the burden of proving the right to cancellation rests on the applicant. A cancellation of delinquent taxes affects only the taxes it covers, with their interest and late charges.",
+          "In Ada County the form is the Individual Property Tax Hardship Application, returned to Ada County Indigent Services. It asks which years the applicant wants cancelled. It asks for a list of assets, including all real property owned and any property sold in the past three years, and it is sworn before a notary. A commissioners' decision may be appealed to the district court within 30 days, and an appeal does not suspend payment of the taxes. If a sale is already likely, ask the county and an Idaho attorney how a pending application fits with it.",
+        ],
+        claims: ["tx-hardship-cancellation-discretionary", "tx-ada-hardship-application-form", "tx-hardship-appeal-thirty-days"],
       },
       {
         heading: "What a sale with back taxes looks like with us",
@@ -1115,6 +1449,15 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["ada-homeowners-exemption-deadline", "pt-homestead-exemption-not-prorated", "pt-homestead-exemption-cap-in-force-2026"],
       },
       {
+        heading: "Can the county take back an exemption from the years the house sat empty?",
+        body: [
+          "It can, if the Assessor decides the exemption was claimed or approved improperly. Under Idaho Code 63-602G(6), the assessor then notifies the taxpayer in writing and assesses a recovery of the tax. The recovery covers each year the exemption was improperly claimed or approved, up to seven years, plus costs, late charges and interest at the rates for delinquent property tax.",
+          "A recovery can reach the title. Thirty days after notifying the taxpayer, the assessor records a notice of intent to attach a lien. Recovered tax left unpaid becomes a lien on the property in the same manner as property taxes. The Ada County Assessor adds that, outside a recovery case, an exemption is not removed during the current assessment year if the owner met the requirements on January 1.",
+          "Two empty-house situations are handled by separate rules. After an owner's death, the exemption continues through that year and the next tax year while the house remains part of the estate. For Idaho's property tax reduction program, a different benefit, a claimant living in a care facility still counts the house as a primary dwelling as long as nobody pays to live there. The homeowner's exemption section defines primary dwelling place for itself and borrows only the meaning of occupied from that program. It does not repeat the care-facility wording. Whether an exemption was proper on a particular house is a question for the Ada County Assessor or an attorney.",
+        ],
+        claims: ["vs-homestead-recovery-seven-years", "vs-homestead-recovery-lien", "vs-ada-exemption-not-removed-current-year", "pt-homestead-death-carryover", "vs-property-tax-reduction-care-facility", "vs-602g-borrows-only-occupied-definition"],
+      },
+      {
         heading: "Can you stop paying utilities on a vacant house in Boise?",
         body: [
           "Partly. Boise lets an owner put city utilities on vacancy status for up to six months when the property has been vacant at least 30 consecutive days with no sewer or trash service used, and lists a property for sale or rent as a qualifying reason. Vacancy status cannot be backdated. Base fees still apply; only usage fees stop. If the city finds service used during the vacancy, the owner pays occupied rates for the whole period.",
@@ -1135,6 +1478,33 @@ export const TOPIC_PAGES: TopicPage[] = [
           "It can. The City of Boise says its Code Compliance office enforces city code for sanitation and zoning, and lists abandoned or vacant buildings among the issues it handles. Elsewhere in the county the city, or for unincorporated land Ada County, runs its own process. An open case on a vacant house is something to disclose and price, as [selling a house with code violations](/sell-house-code-violations-idaho) explains.",
         ],
         claims: ["cv-boise-code-compliance-scope"],
+      },
+      {
+        heading: "Who has to keep the weeds down on an empty lot?",
+        body: [
+          "The owner, everywhere we checked, though each city writes the rule its own way. Statewide, Idaho Code 22-2407 makes it the duty of every landowner to control noxious weeds and makes the cost the landowner's. A landowner who does not comply with a five-day notice reimburses the county control authority for the work.",
+          "City rules reach ordinary overgrowth as well. Boise's nuisance chapter covers letting premises become unsanitary or a fire menace by allowing unsafe matter to grow or accumulate, and the city's Code Compliance office lists weeds and open areas of dry vegetation among its common complaints. Meridian's code enforcement brochure says city code prohibits weed growth over eight inches. Eagle's code defines nuisance weeds to include growth over eight inches or growth dry enough to be a fire hazard, and its officers may report noxious weeds to Ada County.",
+          "Garden City requires every owner, tenant or occupant to keep weeds and grasses cut continuously, and when the city does the cutting it assesses the cost against the property as general taxes. In unincorporated Ada County, outside rural area zoning, the county's nuisance ordinance covers weeds over one foot tall that create a fire, sight-line or health hazard. We did not find a weed height rule for Kuna or Star.",
+        ],
+        claims: ["vs-idcode-22-2407-landowner-noxious-weeds", "vs-boise-nuisance-grow-accumulate", "vs-boise-compliance-weeds-dry-vegetation", "vs-meridian-weeds-eight-inches", "vs-eagle-nuisance-weeds-eight-inches", "vs-eagle-noxious-weeds-reported-to-county", "vs-gardencity-weeds-continuous-cutting", "vs-ada-weeds-over-one-foot", "cv2-ada-nuisance-scope-and-fifteen-days"],
+      },
+      {
+        heading: "How does the city reach an owner who no longer lives there?",
+        body: [
+          "By mail, to the address on record rather than the empty house. Boise's nuisance code says that when a property is unoccupied and the owner lives elsewhere, the notice to abate goes by certified mail to the owner's last known address. Garden City's nuisance code has the same rule for an unoccupied property with a nonresident owner, and its weed chapter sends notice by certified mail to the last known address.",
+          "The clock can start without the owner ever reading the letter. Under Garden City's weed chapter, if a properly addressed notice comes back undeliverable, the owner's ten days run from the date of the notice. Meridian's brochure says code enforcement identifies the owner from the Ada County Tax Assessor's records and mails the Notice of Violation and Order to Abate by U.S. Mail. An appeal to the Meridian City Council has to be filed in writing within five calendar days of the notice.",
+        ],
+        claims: ["vs-boise-unoccupied-nonresident-certified-mail", "vs-gardencity-unoccupied-nonresident-mail", "vs-gardencity-weeds-certified-mail-ten-days", "vs-meridian-weeds-notice-by-mail"],
+      },
+      {
+        heading: "What can Boise do about an empty house that has become unsafe?",
+        body: [
+          "Boise can inspect it and, through a set process, require repairs. Under the city's amendments to the Uniform Housing Code, before entering an unoccupied building the Building Director must first make a reasonable effort to find the owner or whoever has charge of it and ask for entry. If entry is refused, the city has every remedy the law provides to secure it. The same provision keeps every owner responsible for keeping the building structurally sound.",
+          "The housing code treats an attractive nuisance that may harm children as a nuisance, in a building or on an unoccupied lot. Its examples include an abandoned well, basement or excavation, an abandoned refrigerator, and a structurally unsound fence or structure. Boise's dangerous buildings chapter exists so that buildings endangering the public or their occupants may be required to be repaired, vacated or demolished. A decision under it can be appealed in writing to the City Council within ten calendar days. Civil penalties run up to $200 for a first offense and up to $1,000 for each one after.",
+          "These are Boise rules. In [Eagle](/sell-my-house-fast-eagle-id), the nuisance code separately names a building so dilapidated that it menaces public health or safety through fire or other hazard. How cleanup costs and liens work in each city is on [selling a house with code violations](/sell-house-code-violations-idaho).",
+          "An empty house can also draw people with no right to be there. Idaho Code 6-310A gives a residential owner a narrow route to ask the sheriff to remove unlawful occupants, and [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) sets out its conditions. We buy with an occupant still in the house, including one who is there without permission.",
+        ],
+        claims: ["vs-boise-housing-code-unoccupied-entry", "vs-boise-attractive-nuisance-unoccupied-lot", "vs-boise-dangerous-buildings-repair-vacate-demolish", "vs-eagle-dilapidated-building-nuisance", "id-6-310a-remove-unauthorized-persons"],
       },
       {
         heading: "Do you still fill out the disclosure form on an empty house?",
@@ -1307,6 +1677,22 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["idaho-recorded-documents-are-public", "idaho-deed-content-requirement-omits-price"],
       },
       {
+        heading: "Which public records describe a house when the deed carries no price?",
+        body: [
+          "The county record describes the property even where it does not give a price. Recorded documents in Idaho are open to anyone during office hours without charge, and the Ada County Assessor keeps each parcel's ownership, land and improvement characteristics and boundaries, with Records of Survey and subdivision plats on its maps.",
+          "How an owner can work toward a value from the same records, and what an assessment, a broker price opinion and an appraisal each are, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
+        ],
+        claims: ["cl-recorder-records-open-without-charge", "ada-assessor-maintains-parcel-gis"],
+      },
+      {
+        heading: "Which documents fix the legal description of what we are buying?",
+        body: [
+          "The recorded deed does, together with the plat or survey it refers to. The Ada County Assessor's glossary defines a legal description as a statement in words or codes identifying land for all purposes of law, and describes a lot as described by reference to a recorded plat or by definite boundaries. Idaho Code 50-1302 makes lots described by number on a recorded plat good and valid descriptions in conveyances and for taxation. Land outside a plat may be described by metes and bounds, which the glossary describes as a point of beginning, the intermediate points and the direction of each.",
+          "The parcel number on a tax bill is a different thing. The Assessor's glossary calls it a code that serves as an abbreviation of, or replacement for, the legal description, used to store land data. The Assessor makes its subdivision and survey data available free online. Before a title company can insure the title, Idaho law requires the insurer or its agent to search and examine it. Our offer is for the property your deed describes, so a survey or plat you already hold is worth sending with the address.",
+        ],
+        claims: ["oc-ada-glossary-legal-description-and-lot", "ld2-plat-duty-to-survey-and-record", "oc-ada-glossary-metes-and-bounds", "oc-ada-glossary-parcel-number", "oc-ada-subdivisions-surveys-free", "cl-title-search-before-policy"],
+      },
+      {
         heading: "2. The work the house needs",
         body: [
           `On the worksheet the work is a share of the value after the work, set by the condition you pick: ${tierRates()}.`,
@@ -1318,6 +1704,15 @@ export const TOPIC_PAGES: TopicPage[] = [
         body: [
           `From the day we buy until the day we sell, the house costs money: property tax, insurance, utilities and the cost of our own capital, plus title, escrow and the commission when we sell it again. The model puts reselling at ${pct(OFFER_RATES.resale)} of the value after the work, and holding at ${pct(OFFER_RATES.monthlyCarry)} of that value for each month we expect to own it: ${tierMonths()}.`,
         ],
+      },
+      {
+        heading: "How taxes, utility balances and liens come off the seller's side",
+        body: [
+          "They are settled out of the price at closing, not subtracted inside the formula above. The federal Closing Disclosure rules, written for purchases made with a mortgage, show the pattern. The seller's side lists amounts due from the seller, including the payoff of any first mortgage, any other lien-related payoffs, and, under adjustments for items unpaid by seller, the prorated amount of any unpaid county taxes. We buy with our own capital, so there is no buyer's loan in our purchase, but the same items still have to be cleared.",
+          "Property tax is the one every sale carries. Idaho makes it a first and prior lien that is perpetual until paid or cancelled, and Ada County bills each year's tax in November for payment in December. How the year's bill is handled at closing is covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell).",
+          "Unpaid water and sewer charges follow the property in Meridian, Kuna and Garden City, and with Star's water and sewer district, under their own rules; [utilities when you sell](/guides/utilities-when-you-sell-a-house-in-ada-county) goes city by city. A recorded Idaho judgment becomes a lien from the time it is recorded, and a mortgage servicer must in most cases send a payoff statement within seven business days of a written request. [Liens and judgments when selling](/guides/liens-and-judgments-when-selling-in-idaho) covers the rest.",
+        ],
+        claims: ["oc-closing-disclosure-seller-side-items", "ln-property-tax-first-lien-perpetual", "pt-ada-billed-november-due-december", "meridian-utility-debt-stays-with-property", "kuna-utility-charges-lien-on-property", "gardencity-utility-debt-stays-transfer-at-closing", "star-sswd-charges-follow-property", "ln-judgment-lien-arises-on-recording", "sk-payoff-statement-seven-business-days"],
       },
       {
         heading: "4. Our margin",
@@ -1352,6 +1747,15 @@ export const TOPIC_PAGES: TopicPage[] = [
           "Information. A recent inspection report, receipts for a new roof or furnace, a survey, leases and rent figures on a rental: each one replaces an assumption with a fact. Our assumptions on unknowns are deliberately cautious, so facts usually move the number in the seller's favour.",
           "What does not move it is negotiation for its own sake. If a line is wrong, show us why and we will change it. If every line is right, the total is the total.",
         ],
+      },
+      {
+        heading: "What changes after we have seen the house?",
+        body: [
+          "What we see replaces the condition you assumed on the worksheet. We buy in any condition, so condition alone does not rule a house out, and the written offer then lists the work line by line, as described above. Nothing on this page promises that a number given before we have seen a house will be the number in a signed agreement.",
+          "Two things are worth knowing before you sign. Idaho's disclosure form records what a seller actually knows, and the statute says it is not a warranty and not a substitute for inspections; [seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form and its exemptions. Whether either side can revisit the price after signing is a term of the purchase agreement itself. The Real Estate Commission says it cannot enforce, modify or cancel purchase and sale agreements, so a question about those terms is one for an Idaho attorney before you sign.",
+          "One thing that does not stand between signing and closing is a lender's appraisal. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. We buy with our own capital, so our purchase has no lender.",
+        ],
+        claims: ["id-disclosure-actual-knowledge-not-warranty", "vb-irec-investigates-unlicensed-practice", "dc-cfpb-lender-appraisal-and-repairs"],
       },
       {
         heading: "What this number is not",
@@ -1538,6 +1942,132 @@ export const TOPIC_PAGES: TopicPage[] = [
         "claims": [
           "vb-cfpa-written-notice-required"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "sell-fire-damaged-house-idaho",
+    "kind": "situation",
+    "title": "Sell a Fire-Damaged House in Boise, Idaho",
+    "h1": "Sell a fire- or water-damaged house in Boise and Ada County",
+    "eyebrow": "Fire or water damage",
+    "description": "Selling a fire-, smoke- or water-damaged house in Boise or Ada County: the insurance money, your servicer, city repair orders and property tax relief.",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "guides": [
+      "selling-a-fire-damaged-house-in-ada-county",
+      "idaho-property-taxes-when-you-sell",
+      "idaho-seller-disclosure-when-selling-as-is"
+    ],
+    "intro": [
+      "Yes. You can sell a house in Boise or anywhere in Ada County after a fire, smoke or water loss, before or after the insurance claim is settled, and we buy those houses as they stand. The sale turns on things outside the walls: who is entitled to the insurance money, how the mortgage servicer releases repair funds, whether the city has ordered the building secured, restored or removed, and whether the year's property tax can be reduced. Disclosure, the claim process and rebuild permits are covered in our [guide to fire and water damage rules in Ada County](/guides/selling-a-fire-damaged-house-in-ada-county).",
+      "Where this page describes Idaho law, a federal agency or a city code, it says what the source says, with the source at the foot of the page. It is not legal, tax or insurance advice and is not applied to your house, your policy or your loan. We cannot read your policy or deal with your insurer or your servicer. An Idaho attorney, your insurer and your servicer can."
+    ],
+    "sections": [
+      {
+        "heading": "Can you sell a fire-damaged house before the insurance claim is settled?",
+        "body": [
+          "Yes. None of the Idaho statutes read for this page bars a sale while a claim is open. What a sale changes is who stands where under the policy, and Idaho law answers that only in general terms.",
+          "Idaho Code 41-1806 says a contract of property insurance is enforceable only for the benefit of persons having an insurable interest in the things insured as at the time of the loss. It defines an insurable interest as an actual, lawful and substantial economic interest in the safety or preservation of the property, measured by the extent to which the insured might be directly damnified by the loss.",
+          "Idaho Code 41-1826 says a policy may be assignable or not assignable, as provided by its terms. Whether a seller can pass a claim, or the right to its proceeds, to a buyer is therefore a question about the policy itself, and this page does not answer it for any policy.",
+          "Timing inside the claim matters as well. The Department of Insurance describes a depreciated amount that a Replacement Cost policy commonly pays only after repairs are completed, and the fire-damage guide explains it. No source read for that guide or this page says what happens to that payment when the house is sold first, so get the insurer's answer in writing before you sign a sale contract, and have an Idaho attorney read it."
+        ],
+        "claims": [
+          "fsl-idcode-41-1806-insurable-interest-at-loss",
+          "fsl-idcode-41-1826-assignability-by-policy-terms",
+          "fd-doi-acv-first-then-depreciation-after-repairs"
+        ]
+      },
+      {
+        "heading": "Who controls the repair money when the house has a mortgage?",
+        "body": [
+          "Usually the servicer has a hand on it. How the check is made out is covered in the [fire-damage guide](/guides/selling-a-fire-damaged-house-in-ada-county). What matters for a sale is the end of the process: the CFPB says the servicer typically releases part of the settlement before work begins, more as the work progresses, and the rest once the job is finished and the home passes inspection. The last of the money is tied to finished repairs.",
+          "The Office of the Comptroller of the Currency, which regulates national banks, says the loan documents a borrower signed at closing generally give the bank authority to monitor the work and verify that repairs are complete before it sends insurance funds to the borrower. It also says banks have different policies for releasing claim funds and points borrowers to their loan documents.",
+          "Idaho's insurance code also fixes the mortgagee's place in the policy. Idaho Code 41-2401 says that a policy covering fire together with substantial coverage against other perils must incorporate the standard fire policy's provisions in relation to mortgagee interests and obligations without change."
+        ],
+        "claims": [
+          "fsl-cfpb-settlement-check-staged-release",
+          "fsl-occ-loan-documents-monitor-repairs",
+          "fsl-idcode-41-2401-mortgagee-provisions-unchanged"
+        ]
+      },
+      {
+        "heading": "What does the servicer need to give you before a sale can close?",
+        "body": [
+          "A written payoff statement. The CFPB says the payoff amount differs from the current balance: it includes interest due through the day the loan is paid off and may include fees charged and not yet paid. For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time and no more than seven business days after a written request, with exceptions such as a loan in bankruptcy or foreclosure.",
+          "On a damaged house, put a second question in the same letter: how insurance money the servicer is holding, or has not yet released, will be handled if the house is sold before the repairs are made. Neither the CFPB page nor the OCC page read for this page answers that, and the OCC says banks' policies on releasing claim funds differ. A written reply is something you can hand to the title company and to any buyer.",
+          "The CFPB also says that a homeowner with a mortgage is still responsible for the payments while an insurance claim is paid out. If payments fall behind while the house waits, the interest and any fees charged and not yet paid become part of the payoff figure the closing has to clear."
+        ],
+        "claims": [
+          "sk-cfpb-payoff-differs-from-balance",
+          "sk-payoff-statement-seven-business-days",
+          "fsl-cfpb-settlement-check-staged-release"
+        ]
+      },
+      {
+        "heading": "Do you have to secure a fire-damaged house while it is for sale?",
+        "body": [
+          "It depends on which side of a city limit the house sits, and Eagle is the one code read for this page that says so outright. Eagle City Code 8-11-4 requires restoration of a damaged or dilapidated building to begin within six months of the damage, and lets the city require a damaged building that is also unoccupied to be secured, fenced or boarded up, during those six months. The zoning administrator may extend the deadline on documentation of insurance settlement delays or similar complications beyond the owner's control. Once restoration starts, it must be completed within one year.",
+          "Boise's nuisance code includes permitting any premises to become unsanitary or a fire menace by allowing any unsafe matter to accumulate or remain on them. A Boise nuisance notice gives the owner or agent no more than ten days to abate, after which the city removes the nuisance and assesses the cost. The City of Boise lists abandoned or vacant buildings among the issues its Code Compliance office handles.",
+          "In unincorporated Ada County, the county's nuisance ordinance counts a condition of property that creates a fire hazard or any safety hazard to the public as a public nuisance. The county's notice gives 15 days to abate, and the ordinance does not apply to property zoned in a rural area district.",
+          "We did not find a securing or board-up rule for Meridian, Kuna, Star or Garden City in the sources read for this page. Ask the city before the house sits empty."
+        ],
+        "claims": [
+          "fsl-eagle-restore-within-six-months-secure",
+          "fsl-boise-nuisance-fire-menace",
+          "cv2-boise-nuisance-notice-ten-days",
+          "cv-boise-code-compliance-scope",
+          "fsl-ada-public-nuisance-fire-hazard",
+          "cv2-ada-nuisance-scope-and-fifteen-days"
+        ]
+      },
+      {
+        "heading": "Can the city order a damaged house restored or removed before you sell?",
+        "body": [
+          "In Eagle and Boise, yes, through a set process. Under Eagle City Code 8-11-5, if restoration has not begun within six months, or is not finished within a year of starting, the city orders the owner to a City Council meeting by certified mail. The Council may order the building removed only on findings that include the building having been damaged for at least six months and the owner having had written notice. It may then take bids to restore the building or clear the site, and the code says that the building not being a danger is no defense.",
+          "Boise governs the repair, vacation or demolition of buildings endangering life, limb, health, property or safety under the 1997 edition of the Uniform Code for the Abatement of Dangerous Buildings, as the city has amended it. An owner aggrieved by a dangerous-building determination may appeal to the Boise City Council in writing, filed with the City Clerk within ten calendar days. An appeal does not stop the city from taking emergency action to protect life and safety.",
+          "If either city does the work, the cost can come back to the property. Boise files an assessment for repairing or demolishing a dangerous building with the County Auditor, and Eagle may file a restoration or demolition assessment with the Ada County Recorder; [selling a house with code violations](/sell-house-code-violations-idaho) sets out both. Neither code says whether a sale restarts its time limits, so an open order is something to put in writing to any buyer early. Tearing the house down yourself takes a permit of its own, and the fire-damage guide lists each jurisdiction's demolition rules."
+        ],
+        "claims": [
+          "fsl-eagle-council-removal-findings",
+          "fsl-boise-dangerous-buildings-code-adopted",
+          "fsl-boise-dangerous-building-appeal-ten-days",
+          "cv2-boise-dangerous-building-assessment",
+          "cv2-eagle-restoration-assessment-recorded"
+        ]
+      },
+      {
+        "heading": "Is the property tax reduced in the year of a fire?",
+        "body": [
+          "It can be, if someone applies. Idaho Code 63-602X exempts real property damaged by an event causing casualty loss to all or part of it, with the county board of equalization deciding each case. The written application, on the county's form, must identify the claimant, the date of the loss and the property, and must be filed by the end of business on the fourth Monday of June of the year of the loss. The board decides by the second Monday of July.",
+          "If granted, the statute values the property for that year by the share of the year that passed before the loss: the days before the loss divided by the days in the year, multiplied by the January 1 market value less exemptions. The Ada County Assessor says property damaged by an event such as fire may qualify, and posts the application form.",
+          "For a loss after the fourth Monday of June, or one whose amount cannot be known until later, Idaho Code 63-711 lets the county commissioners cancel taxes at their discretion. The applicant gives a sworn statement that includes financial status, and carries the burden of proof.",
+          "This matters for a sale because Ada County's lien date for real property is January 1, so the year's tax sits on the house whoever owns it at closing. Neither statute says whether an owner who has sold, or a buyer, may claim for a loss that happened before the sale. Ask the Assessor before you set the closing date. How the year's tax is settled at closing is in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "fsl-idcode-63-602x-casualty-exemption",
+          "fsl-idcode-63-602x-prorated-value",
+          "fsl-ada-assessor-casualty-loss-fire",
+          "fsl-idcode-63-711-casualty-cancellation",
+          "pt-ada-lien-date-jan-1"
+        ]
+      },
+      {
+        "heading": "Why a buyer with a mortgage may not be able to buy it as it stands",
+        "body": [
+          "The buyer's lender looks at the house before it lends. The CFPB says a lender generally requires a form of appraisal, that some loan programs require the property to meet specified standards, and that where major repairs such as a new roof are needed the lender can require them before closing as a condition of the loan. That is the step a house with an open fire or water loss has to get past, and [cash offer vs listing](/cash-offer-vs-listing-idaho) sets out what it does to a listed sale."
+        ],
+        "claims": [
+          "dc-cfpb-lender-appraisal-and-repairs"
+        ]
+      },
+      {
+        "heading": "Selling a fire-damaged house to us",
+        "body": [
+          "We buy fire-, smoke- and water-damaged houses in any condition, with our own capital, so there is no lender's appraisal or repair condition in our purchase. The sale closes through a local title company on the date you choose, and a three-week close is realistic. If someone is still living in the house, that does not stop a sale to us. Send the address, what you know about the claim and the loan, and any city notice through [contact](/contact).",
+          "If the insurance claim will pay for the repairs, the servicer will release the money as the work is done, and you can carry the house for the months that takes, repairing and then listing will usually net more than selling it as it stands, to us or to anyone. A direct sale trades some of the price for a fixed end date. We cannot advise on the claim, deal with your insurer or your servicer, or tell you what a claim is worth."
+        ],
+        "claims": []
       }
     ]
   },

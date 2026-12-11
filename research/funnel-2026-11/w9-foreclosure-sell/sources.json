@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "id": "ecfr-12-cfr-1024-34",
+      "title": "12 CFR § 1024.34 Timely escrow payments and treatment of escrow account balances (Regulation X)",
+      "publisher": "Office of the Federal Register, Electronic Code of Federal Regulations",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-C/section-1024.34",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": ["foreclosure", "closing", "escrow"],
+      "publicationDate": null,
+      "updatedDate": "2017-01-01",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Current eCFR text of Regulation X, read directly with raw HTML cached. eCFR versioner API checked 2026-12-10: latest version of this section dated 2017-01-01, no future-dated version listed.",
+      "stalenessRisk": "LOW. Federal regulation; re-check eCFR for amendments before relying on it.",
+      "claimsSupported": ["fx-escrow-balance-returned-20-days", "fvt-respa-timely-escrow-disbursements"],
+      "entitiesSupported": ["state:id"],
+      "status": "VERIFIED"
+    }
+  ]
+}

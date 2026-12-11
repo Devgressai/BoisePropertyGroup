@@ -1,0 +1,149 @@
+{
+  "guide": {
+    "slug": "selling-a-house-with-a-co-owner-in-idaho",
+    "title": "Selling a House With a Co-Owner in Idaho",
+    "h1": "Selling a house with a co-owner in Idaho, and what a partition action does",
+    "description": "When Idaho co-owners disagree about selling: tenancy in common, who can file for partition under Idaho Code 6-501, court-ordered sales, costs and proceeds.",
+    "cluster": "estate",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "sell": [
+      "sell-inherited-house-idaho",
+      "sell-house-divorce-idaho"
+    ],
+    "handoff": "When every co-owner is ready to sign, a direct sale through a local title company is one option to compare with listing the house."
+  },
+  "content": {
+    "intro": [
+      "When every co-owner agrees, an Idaho house is sold the ordinary way, with each owner signing. When one co-owner will not sell, Idaho Code 6-501 lets one or more co-owners who hold and are in possession of the property bring a partition action, and under 6-512 the court divides the property or, if it cannot be divided without great prejudice to the owners, may order it sold. A court-ordered sale is made by referees at public auction to the highest bidder under 6-524.",
+      "This page describes what Idaho statutes and IRS instructions say. It is not legal or tax advice, and none of it is applied to your house. Whether you can force a sale, what your share is worth, and what a court would order are questions for an Idaho attorney who has read your deed."
+    ],
+    "sections": [
+      {
+        "heading": "How can two or more people own one Idaho house?",
+        "body": [
+          "Idaho treats shared ownership as a tenancy in common unless the deed says otherwise. Idaho Code 55-508 says every interest in real estate granted or devised to two or more persons, other than executors or trustees as such, is a tenancy in common unless the grant or devise expressly declares otherwise. Idaho Code 55-104 makes an interest held by several persons an interest in common unless it was acquired in partnership, declared a joint interest when it was created, or acquired as community property.",
+          "Married owners have a further option. Idaho Code 15-6-401 provides for community property with right of survivorship, which exists only where the deed expressly declares it and passes the house to the surviving spouse on a death. Under 15-6-402, a divorce or annulment, unless the court orders otherwise, turns those interests into tenancies in common. That is how former spouses who kept a survivorship deed can become ordinary co-owners.",
+          "The deed shows which form you hold. A title company or an attorney reading it is the place to start, because everything below depends on it."
+        ],
+        "claims": [
+          "sv-cointerests-in-common-unless-declared",
+          "sv-interest-in-common-unless-declared-joint",
+          "sv-cpwros-transfers-to-surviving-spouse",
+          "sv-cpwros-termination-affidavit-and-divorce"
+        ]
+      },
+      {
+        "heading": "Does every co-owner have to sign to sell the whole house?",
+        "body": [
+          "Each owner's interest passes by that owner's own signature or an authorized agent's. Idaho Code 55-601 says a conveyance of an estate in real property may be made by an instrument in writing subscribed by the party disposing of it, or by an agent authorized in writing. A buyer of the whole house therefore needs every owner's interest conveyed.",
+          "Spouses face a stricter rule for community real estate. Idaho Code 32-912 says neither spouse may sell, convey or encumber it unless the other joins in the sale agreement and the deed. Our guide to [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho) covers that rule and the court orders that can surround it.",
+          "Several sellers also means several tax forms. The IRS instructions for Form 1099-S require a separate form for each of multiple transferors, and require the filer, at or before closing, to ask the transferors how the gross proceeds are allocated among them. The request and the answer do not have to be in writing. If no allocation comes back, or the co-owners give conflicting ones, each owner's form reports the total unallocated gross proceeds. Agreeing the split before closing avoids that."
+        ],
+        "claims": [
+          "cl-deed-writing-subscribed-grantee-address",
+          "dv-both-spouses-join-community-real-estate",
+          "co-1099s-multiple-transferors-allocation"
+        ]
+      },
+      {
+        "heading": "Can one co-owner buy the others out, or sell only their own share?",
+        "body": [
+          "Idaho statutes treat a co-owner's share as something that can be dealt with on its own. The partition chapter speaks of a person having a conveyance of the property \"or of some part of it\" in 6-503, and in 6-518 of a lien on \"an undivided interest\" of one owner, which after a partition becomes a charge only on the share assigned to that owner.",
+          "A buyout between co-owners is one of the transfers Idaho exempts from the seller property disclosure form. Idaho Code 55-2505 lists \"A transfer from one (1) co-owner to one (1) or more other co-owners\". A sale of the whole house to an outside buyer is a different transfer, and the ordinary disclosure rules in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) apply to it.",
+          "What a buyer of a single share can do afterwards, and what that share is worth, are outside what these statutes say. Ask an attorney before anyone signs a deed for one share."
+        ],
+        "claims": [
+          "co-lienholders-of-record-parties",
+          "co-lien-on-undivided-interest",
+          "id-disclosure-sixteen-exemptions"
+        ]
+      },
+      {
+        "heading": "What is a partition action, and who can file one in Idaho?",
+        "body": [
+          "A partition action is a lawsuit asking a court to divide co-owned real property or to sell it. Idaho Code 6-501 says that when several cotenants hold and are in possession of real property as parceners, joint tenants or tenants in common, an action may be brought by \"one (1) or more of such persons\" for a partition according to their respective rights, and for a sale of the property if partition cannot be made without great prejudice to the owners.",
+          "The complaint must set out the interests of all persons in the property, known or unknown, as specifically as the plaintiff knows them, under 6-502. Recorded interests come into the case. Section 6-503 says a person with a conveyance or lien need not be made a party unless it appears of record, and under 6-510 a court that learns of unpaid liens of record must either bring those lienholders in or appoint a referee to find out what is still owed.",
+          "Filing also reaches the county record. Under 6-504 the plaintiff must, immediately after filing, file with the recorder of each county where the property sits a copy of the complaint or a notice of the pending action describing the property. From the time of that filing it is deemed notice to all persons."
+        ],
+        "claims": [
+          "co-partition-who-may-file",
+          "co-complaint-sets-out-interests",
+          "co-lienholders-of-record-parties",
+          "co-unpaid-liens-referee",
+          "co-lis-pendens-notice"
+        ]
+      },
+      {
+        "heading": "Will the court divide the property or order the house sold?",
+        "body": [
+          "The statute starts from division. Idaho Code 6-512 says that if it is established to the court's satisfaction that the property, or any part of it, is so situated that partition cannot be made without great prejudice to the owners, the court may order a sale. Otherwise the court must order a partition according to the parties' rights and appoint three referees to carry it out. With the parties' consent, 6-546 lets the court appoint a single referee instead of three.",
+          "A division does not have to come out exactly even. Where it cannot be made equal, 6-541 lets the court order one party to pay another compensation for the difference, and gives the court power in all cases to make compensatory adjustments between the parties according to the ordinary principles of equity.",
+          "Whether a particular house can be divided without great prejudice is decided on the evidence in that case. This page cannot predict it."
+        ],
+        "claims": [
+          "co-sale-if-great-prejudice-three-referees",
+          "co-single-referee-consent",
+          "co-unequal-partition-compensation"
+        ]
+      },
+      {
+        "heading": "How does a court-ordered partition sale work?",
+        "body": [
+          "It is a public auction. Idaho Code 6-524 says all sales of real property by referees under the partition chapter must be made at public auction to the highest bidder, after notice published as for a sale on execution. The notice must state the terms of sale and any prior estate, charge or lien the property will stay subject to.",
+          "The referees cannot buy. Under 6-532, neither referee, nor anyone acting for their benefit, can be interested in a purchase, and a sale contrary to that section is void. A co-owner can bid. Section 6-535 says that when a party entitled to a share becomes the purchaser, the referees may take that party's receipt for the part of the proceeds that belongs to them.",
+          "The sale needs the court's confirmation. Under 6-534, if the court confirms it, an order directs the referees to execute the conveyances. Section 6-536 then requires those conveyances to be recorded in the county where the property sits, and makes them a bar against the named parties, unknown parties served by publication, anyone claiming under them, and anyone holding an unrecorded deed or lien when the action began."
+        ],
+        "claims": [
+          "co-referee-sale-public-auction",
+          "co-referees-cannot-buy",
+          "co-party-may-purchase-receipt",
+          "co-confirmation-conveyance",
+          "co-conveyance-recorded-bar"
+        ]
+      },
+      {
+        "heading": "Who pays the costs of a partition, and how is the money divided?",
+        "body": [
+          "Idaho Code 6-520 sets the order for the proceeds of a sale of encumbered property: first its share of the general costs of the action, then the costs of the reference, then the liens in order of priority, and the remainder among the owners according to their respective shares. Under 6-522 the referees distribute the proceeds as the court directs, and if no direction is given the money is paid into court or deposited as the court directs.",
+          "The costs are shared as well. Idaho Code 6-545 says the costs of partition, including reasonable counsel fees spent by any party for the common benefit, referees' fees and other disbursements, are paid by the parties in proportion to their interests. They may be written into the judgment, and then they are a lien on each share. Where the litigation is between only some of the parties, the court may make those parties bear its expense.",
+          "In a court sale, then, liens of record are paid before any owner, and the costs of the action and of the referees come out before the owners' shares are figured."
+        ],
+        "claims": [
+          "co-proceeds-application-order",
+          "co-proceeds-distribution",
+          "co-costs-apportioned"
+        ]
+      },
+      {
+        "heading": "What about rent, upkeep and damage between co-owners?",
+        "body": [
+          "We did not find an Idaho statute that sets out how co-owners account to each other for rent collected or expenses paid outside a partition case. Inside one, 6-541 gives the court power to make compensatory adjustments between the parties under the ordinary principles of equity. The statute does not list what those adjustments cover.",
+          "One statute does speak to co-owners directly. Idaho Code 6-201 says that if a joint tenant or tenant in common commits waste on the property, any person aggrieved by the waste may bring an action, and the judgment may be for treble damages. The statute does not define waste. Whether anything that has happened to your house counts is a question for your attorney."
+        ],
+        "claims": [
+          "co-unequal-partition-compensation",
+          "co-waste-treble-damages"
+        ]
+      },
+      {
+        "heading": "Does Idaho have a separate partition law for inherited property?",
+        "body": [
+          "We found no enacted version. In 2023, Senate Bill 1090 proposed adding the Uniform Partition of Heirs Property Act to the Idaho Code as a new chapter 16 of Title 15. The Legislature's current list of Title 15 chapters ends at chapter 15, and the partition chapter, Title 6, chapter 5, has no heirs property sections.",
+          "Where a will leaves a house to two or more people, 55-508 makes them tenants in common unless the will expressly declares otherwise. How an heir receives a deed in the first place, and why a buyer from an heir is protected, are covered in [selling an inherited house in Idaho](/guides/selling-an-inherited-house-in-idaho)."
+        ],
+        "claims": [
+          "co-uphpa-2023-bill-not-in-code",
+          "sv-cointerests-in-common-unless-declared"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We buy a house when every owner on title is ready to sign, in any condition, with our own capital. The purchase closes through a local title company on a date the sellers choose, and three weeks is realistic. We also buy from trustees and co-trustees, and with an occupant still living in the house.",
+          "We cannot make a co-owner sign, and a sale to us does not replace a partition action or an attorney. If the owners can agree and the house is in good shape, listing it on the open market will usually net more, and we would rather say so. A buyout between the co-owners is another route worth raising with your attorney before anyone sells."
+        ]
+      }
+    ]
+  }
+}

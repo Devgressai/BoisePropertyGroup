@@ -1,0 +1,433 @@
+{
+  "claims": [
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-flood-substantial-damage-repeat-25-percent",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 8-4H-2 counts as substantial damage not only damage costing 50 percent or more of a structure's pre-damage market value to restore, but also flood-related damage on two separate occasions in a ten-year period where repairs at each event average 25 percent or more of the structure's pre-damage market value; legal nonconforming structures in the special flood hazard area may remain until they have substantial damage or become a substantial improvement.",
+      "quotedLanguage": "Damage of any origin sustained by a structure whereby the cost of restoring the structure to its before-damaged condition would equal or exceed fifty percent (50%) of its market value before the damage occurred. \"Substantial damage\" also means flood-related damage sustained by a structure on two (2) separate occasions during a ten (10) year period for which the cost of repairs at the time of each flood event, on average, equals or exceeds twenty-five percent (25%) of the market value of the structure before the damage occurred. Legal nonconforming structures in the SFHA are allowed to remain until such time as they have substantial damage or become a substantial improvement.",
+      "amendmentHistory": null,
+      "topic": [
+        "flood",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4h"
+      ],
+      "notes": "Garden City's repeat-flood figure is 25 percent; Eagle's is 20 percent. Never carry either across the city limit. State as what the code defines; do not apply to a reader's house."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-flood-market-value-building-only",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "For its flood hazard rules, Garden City Code 8-4H-2 defines market value as the building value only, excluding the land and any accessory structures or other improvements on the lot, and says it may be established by independent certified appraisal, by replacement cost depreciated for age and quality of construction (actual cash value), or by tax assessed values.",
+      "quotedLanguage": "The building value, not including the land value and that of any accessory structures or other improvements on the lot. Market value may be established by independent certified appraisal; replacement cost depreciated for age of building and quality of construction (actual cash value); or tax assessed values.",
+      "amendmentHistory": null,
+      "topic": [
+        "flood",
+        "valuation"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4h"
+      ],
+      "notes": "The code lists three methods; it does not say which the city uses for a given permit. Do not compute a threshold for any property."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-flood-residential-floor-two-feet",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 8-4H-5 requires new construction and substantial improvement of any residential structure in its flood hazard area, manufactured homes included, to have the lowest floor, including basement, elevated at least two feet above the base flood elevation.",
+      "quotedLanguage": "Residential Construction: New construction and substantial improvement of any residential structure (including manufactured homes) shall have the lowest floor, including basement, elevated at least two feet (2') above the BFE.",
+      "amendmentHistory": null,
+      "topic": [
+        "flood",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4h"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-flood-no-elevation-certificate-presumed-violation",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 8-4H-2 defines a violation of its floodplain rules to include a structure or other development lacking the finished construction elevation certificate, other certifications or other evidence of compliance required by 44 CFR 60.3, which is presumed to be in violation until that documentation is provided.",
+      "quotedLanguage": "A structure or other development without the finished construction elevation certificate, other certifications, or other evidence of compliance required in 44 CFR Section 60.3 is presumed to be in violation until such time as that documentation is provided.",
+      "amendmentHistory": null,
+      "topic": [
+        "flood",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4h"
+      ],
+      "notes": "A definition in the city's floodplain article. Do not say any particular house is in violation."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-elevation-certificates-free-copies",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City participates in the NFIP and the Community Rating System, keeps elevation certificates on file for public review, and provides copies at no charge to residents, insurance agents, real estate agents and mortgage lenders; requests go to floodplain@gardencityidaho.org or 472-2921.",
+      "quotedLanguage": "The City of Garden City also participates in the Community Rating System (CRS) program ... The City has Elevation Certificates on file for the public to review. Copies are available at no charge to residents, insurance agents, real estate agents, mortgage lenders",
+      "amendmentHistory": null,
+      "topic": [
+        "flood"
+      ],
+      "sourceIds": [
+        "gardencity-flood-services-page"
+      ],
+      "notes": "The city holds certificates it has on file; not every house has one."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "MEDIUM",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-1700-properties-regulatory-floodplain",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City says there are roughly 1,700 properties in its regulatory floodplain, and that on average the Boise River reaches 7,000 cubic feet per second, flood stage at the Glenwood Bridge, once every five years.",
+      "quotedLanguage": "There are roughly 1,700 properties in the regulatory floodplain ... On average, the Boise River reaches 7,000 cubic feet per second (cfs), or flood stage at the Glenwood Bridge, once every 5 years.",
+      "amendmentHistory": null,
+      "topic": [
+        "flood"
+      ],
+      "sourceIds": [
+        "gardencity-flood-information-page"
+      ],
+      "notes": "The same sentence on the city page continues with an estimate of 74% of properties in the 100-year floodplain. That figure was left out: it is not reconcilable with 1,700 properties without knowing the denominator."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-nonconforming-use-lapses-twelve-months",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Under Garden City Code 8-1B-3, a nonconforming use that has ceased for twelve consecutive months without a declared intent to continue the nonuse (as Idaho Code 67-6538 and city procedures define it), or that has been replaced with a conforming use, is deemed abandoned and cannot be reestablished; after ten consecutive years it is abandoned regardless of any declaration. Conducting another use, commencing utility service for another use, or approval of an application to change the use counts as a change of use, which also abandons it.",
+      "quotedLanguage": "Conducting activity of another use on the property, commencing utility service for another use, or approval of an application to change the use of a property shall be considered change of use. ... If a nonconforming use has ceased for twelve (12) consecutive months and not declared the intent to continue the nonuse of the use or improvements designed for the use, as defined by Idaho Code section 67-6538 and approved Garden City procedures, or has been replaced with a conforming use, the nonconforming use shall be deemed abandoned and shall not be reestablished. If a nonconforming use has ceased for ten (10) consecutive years the nonconforming use shall be deemed abandoned and shall not be reestablished regardless of declaration to continue the nonuse of the use or improvements designed for the use.",
+      "amendmentHistory": null,
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-1b"
+      ],
+      "notes": "Describe the code; whether a particular use is legal nonconforming is the city's determination. No legal advice."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-nonconforming-structure-rebuild-twelve-months",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Under Garden City Code 8-1B-2, a nonconforming structure that is destroyed or receives substantial damage must comply with the current code when restored or rebuilt; with less than substantial damage it may be restored to the nonconforming condition, provided restoration or reconstruction commences within twelve months of the event.",
+      "quotedLanguage": "If a nonconforming structure is destroyed or receives substantial damage as defined by this title the structure shall comply with this title upon restoration or reconstruction. If the damage is less than substantial damage as defined by this title, the structure may be restored or reconstructed to the nonconforming condition; provided, that restoration or reconstruction commences within twelve (12) months of the event.",
+      "amendmentHistory": null,
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-1b"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-pre-1988-plat-lots-conforming",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 8-1B-1 treats a lot or tract recorded on any plat created before August 9, 1988, or unplatted contiguous parcels in one ownership, as conforming even if it is below the minimum lot size, while unplatted parcels held in multiple ownerships are nonconforming until a subdivision is approved and recorded.",
+      "quotedLanguage": "unplatted parcels held in multiple ownerships shall be considered nonconforming property, and no entitlement under the provisions of this title shall be granted until a subdivision has been approved and recorded. ... Unplatted contiguous parcels of land held in one ownership, or a lot or tract of land as recorded on any plat of record created prior to August 9, 1988, which do not meet the minimum lot size required by this title shall be considered a conforming property.",
+      "amendmentHistory": null,
+      "topic": [
+        "zoning",
+        "land"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-1b"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-nonconforming-proof-and-determination",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City says a use that existed but was never lawfully permitted is not a legal nonconforming use; proof that a use pre-dated a zoning change can include a permit naming the use, rent receipts, tax records, utility statements showing time and amount of use, and notarized neighbour statements; and the city reviews such evidence through a Non-Conforming Status Determination Application analysed by the City Planner and/or the Legal Department.",
+      "quotedLanguage": "Uses that have been in existence, but never were lawfully permitted are not legal non-conforming uses. ... Statements from utilities, such as power, water or gas, which indicate time and amount of use. ... Garden City has a, Non-Conforming Status Determination Application, where the City Planner and/or the Legal Department will review your materials and provide an analysis of the documentation provided.",
+      "amendmentHistory": null,
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "sourceIds": [
+        "gardencity-nonconforming-rights-page"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-zoning-certification-letter",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City issues a Property Information Report (zoning certification letter) on request through a Planning Submittal Form, and asks requesters, since most companies have their own specific questions, to submit those questions with the request; a Zoning Certificate of Compliance fee applies.",
+      "quotedLanguage": "As most companies requesting a zoning certification letter have their own specific questions, we would request that you submit your specific questions.",
+      "amendmentHistory": null,
+      "topic": [
+        "zoning",
+        "closing"
+      ],
+      "sourceIds": [
+        "gardencity-zoning-certification-page"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-river-article-applies-within-70-feet",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City's Boise River Natural Resource article (Code 8-4M, Ord. 1057-25, July 28, 2025) applies to all property within 70 feet of the Boise River ordinary high-water mark or containing a wetland, tributary, side channel or habitat; existing legal nonconforming structures may remain under 8-1B unless deemed unsafe or substantially improved.",
+      "quotedLanguage": "Within 70 feet of the Boise River Ordinary High-Water Mark; or ... Containing a wetland, tributary or side channels of the Boise River, or habitat. ... Existing legal nonconforming structures may remain as regulated by Garden City Code chapter 8-1, article B unless they are deemed to be unsafe, or the property or structure is substantially improving.",
+      "amendmentHistory": null,
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4m"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-river-zone-definition",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code defines the River Zone as all land between the Greenbelt or Nature Path and the Boise River, or 25 feet from the ordinary high-water mark, or the FIRM floodway, whichever is greater; where there is no Greenbelt or Nature Path, it is 25 feet from the ordinary high-water mark (6,500 cfs) or the floodway, whichever is greater.",
+      "quotedLanguage": "All land between the Greenbelt or Nature Path and the Boise River, or 25 feet from the ordinary high-water mark, or the floodway as designated by the affective Flood Insurance Rate Map (FIRM), whichever is greater",
+      "amendmentHistory": null,
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-7a"
+      ],
+      "notes": "'affective' is the code's own spelling; keep it in the quote."
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-river-zone-no-private-structures-or-access",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "In Garden City's River Zone, Code 8-4M-3 does not allow nonpublic structures such as fencing, signage and benches; prohibits improved access to the Boise River except where approved through a conditional use permit or designated by the city council; and grants access only for public use, not for private use of individuals or subdivisions.",
+      "quotedLanguage": "Nonpublic structures, including fencing, signage, benches, bike racks, etc., are not allowed. ... Improved access to the Boise River shall be prohibited in all areas that are not approved through a conditional use permit or otherwise designated by the city council. ... Access shall only be granted for the use by public and shall not be permitted for private use of individuals or subdivisions.",
+      "amendmentHistory": null,
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4m"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-greenbelt-fence-limits",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 8-4A-3 prohibits fences and retaining walls within five feet of the Greenbelt or Nature Path travel way, and limits fences within five to 15 feet of it, or adjacent to a public park, to three and one-half feet in height unless a fence of six feet or less is screened with Type A landscaping or is see-through with Type B landscaping.",
+      "quotedLanguage": "Fences and retaining walls are prohibited within five feet of the Greenbelt or Nature Path travel way. ... Fences located within five to 15 feet of the Greenbelt or Nature Path travel way, or adjacent to a public park shall not exceed three and one-half feet in height, unless:",
+      "amendmentHistory": null,
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "sourceIds": [
+        "gardencity-code-8-4a"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-owner-maintains-service-lines",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code makes water system users liable for maintaining their own water service line from the building to the connection at the water meter yoke (6-2-2), and makes the property owner responsible, at the owner's expense, for maintaining sewer service pipes on and in property they occupy or own and rent or lease to someone else (6-3-7).",
+      "quotedLanguage": "All users of the municipal water system shall have the responsibility of, and be liable for, and shall pay for, all costs and expenses of maintaining their own water service line(s) extending from the property improvement to a point of connection to the water meter yoke. ... shall be the responsibility of the property owner at their expense to maintain sewer service pipes on and in properties occupied by them or legally owned by them and rented, leased or provided by any means to another person.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities"
+      ],
+      "sourceIds": [
+        "gardencity-code-6-2",
+        "gardencity-code-6-3"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-meter-per-building-and-connection-binds-owners",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 6-2-5 requires each separate building to connect to the city water main through its own service line and meter unless the city council permits a shared meter, and 6-2-6 says a utility service connection binds the owner and all subsequent owners to the city's current and future water rules.",
+      "quotedLanguage": "Each separate building shall be connected to the city water main through a separate service line which includes a meter. ... The issuance of a utility service connection permit and subsequent service connection to the municipal water system will forever bind the owner and all subsequent owners to any and all rules and regulations now in force and that may be adopted in the future by resolution of the city council.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities"
+      ],
+      "sourceIds": [
+        "gardencity-code-6-2"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:garden-city"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Garden City, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "gc2-septic-nuisance-connect-90-days",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Garden City Code 6-3-5 requires owners of property with an adjacent city sewer to connect within 90 days of receiving written notice that connection is required, declares septic tanks and other private sewage systems within city limits where adjacent sewer lines exist a nuisance the council shall order abated, and makes occupying or using a building in violation a misdemeanor unless provided as an infraction.",
+      "quotedLanguage": "all owners of properties, buildings and structures having an adjacent city sewer shall connect to said sewer within ninety (90) days of receipt of written notice that connection is required. ... The maintenance and/or use of privies, private sewers, drains and septic tanks within the city limits where adjacent sewer lines exist is deemed to be deleterious to public health and safety and is declared a nuisance and the city council shall order their abatement ... It shall be unlawful to occupy or use any building or structure that is in violation of this chapter",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities",
+        "septic"
+      ],
+      "sourceIds": [
+        "gardencity-code-6-3"
+      ],
+      "notes": "The 90 days runs from written notice, not from a sale. Do not say any property has been or will be noticed."
+    }
+  ]
+}

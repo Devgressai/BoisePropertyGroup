@@ -43,6 +43,14 @@ export const placeContent: Record<string, PlaceContent> = {
         claims: ["eagle-water-split-city-and-veolia", "eagle-veolia-acquired-eagle-water-company"],
       },
       {
+        heading: "City of Eagle Water customers owe a backflow test every June",
+        body: [
+          "An Eagle house on City of Eagle Water with a backflow assembly must have that assembly tested every year by a State of Idaho certified tester. For 2026 the city set the deadline for certified results at June 16, and it cites a state drinking water rule under which an untested assembly has its water service discontinued.",
+          "The city says cross connections are commonly found between drinking water and irrigation systems, so a house with sprinklers tied into its water line is the usual case. It places the responsibility on the owner from the water meter onward, including every cost of installing, maintaining and testing the device. For a house that sat empty through the spring, or an estate nobody was watching, a missed test is worth checking before a buyer's inspector asks. The city's page covers its own customers; a house on Veolia's system is outside it.",
+        ],
+        claims: ["eg2-eagle-water-backflow-annual-test"],
+      },
+      {
         heading: "Four providers means four accounts to close",
         body: [
           "The city says so itself: water, sewer and trash are not bundled into one municipal bill in Eagle. Hardin Sanitation has collected trash and recycling for every Eagle home and business since January 1, 2023. The Eagle Sewer District provides sewer. Water comes from either the City of Eagle Water Department or Veolia, depending on location. And some properties are still on a private well and a septic system, with no water or sewer account at all.",
@@ -51,12 +59,29 @@ export const placeContent: Record<string, PlaceContent> = {
         claims: ["eagle-utilities-from-four-providers", "eagle-water-deposit-and-transfer-fee"],
       },
       {
+        heading: "The Eagle Sewer District bill rose to $65 a month in December 2026",
+        body: [
+          "From December 1, 2026, the Eagle Sewer District's monthly service fee is $65, up from $45. The district's board set the increase at a public hearing on August 10, 2026, and one reason it gives is the rising cost of treatment charged by its partner, the City of Boise. An older bill, or the district's own FAQ page, still shows the $45 figure.",
+          "An unpaid sewer balance in Eagle does not stay a utility matter for long. The district will send a tenant a copy of the bill on request, but says that does not relieve the property owner of responsibility for clearing delinquent accounts before its July tax certification. Each July, citing Idaho Code 42-3212(l), it certifies balances over $102.00 to the home's property tax. How other utilities behave at a sale is in [utilities when you sell a house in Ada County](/guides/utilities-when-you-sell-a-house-in-ada-county).",
+          "New building pays a separate charge. The district raised its connection fee to $10,301 per equivalent residential unit from December 1, 2026, excluding Valnova, which has its own schedule. A district sewer permit is needed before the City of Eagle or Ada County will issue a building permit inside district boundaries, so a buyer planning to build on an Eagle lot is carrying that figure in their numbers.",
+        ],
+        claims: ["eg2-esd-monthly-fee-65-december-2026", "eg2-esd-owner-responsible-july-tax-certification", "eg2-esd-connection-fee-and-permit-before-building-permit"],
+      },
+      {
         heading: "The building plans may no longer exist",
         body: [
           "Eagle keeps building permits in an online records repository, alongside agendas, contracts and other documents, and publishes its weekly building permit reports there too.",
           "The plans behind a permit may not be. Eagle treats residential building plans as eligible for destruction two years after the certificate of occupancy, and under Resolution 25-15 residential plans for permits with a certificate of occupancy issued before August 1, 2023 are eligible for destruction. For an older Eagle house, a buyer asking for the original drawings may be asking for something the city no longer holds. When you do file a request, Idaho Code gives the city three working days to respond, and up to ten if it needs more time.",
         ],
         claims: ["eagle-residential-plans-not-retained"],
+      },
+      {
+        heading: "Historic designation in Eagle can hold up a demolition for 180 days",
+        body: [
+          "An Eagle property with historic designation, or with designation pending, needs a building department permit before it is demolished, remodeled, rehabilitated or renovated. The Historic Preservation Commission may delay that permit for up to 180 days while it negotiates with the owner over a way to preserve the property. The owner of a designated property, or of one inside a designated historic district, must also not let it fall into disrepair that damages its exterior.",
+          "Two lists are worth keeping apart. The city clerk keeps the register and map of properties designated under the code, open to public review. The commission separately publishes a Municipal Registry of sites it has deemed historically significant. We have not established whether a registry listing carries designation, so for an older Eagle house the clerk's register is the record to check before a buyer plans a teardown.",
+        ],
+        claims: ["eg2-historic-alteration-permit-180-days", "eg2-historic-minimum-maintenance", "eg2-historic-register-and-registry"],
       },
       {
         heading: "Flooding comes from the creek as well as the river",
@@ -73,6 +98,15 @@ export const placeContent: Record<string, PlaceContent> = {
           "Roads are different. Eagle sits inside a countywide highway district, and Idaho law bars a city in that position from maintaining or supervising city highways or taxing for them. A driveway approach, a sidewalk or a frontage question on an Eagle property is [a highway district matter](/guides/selling-land-or-acreage-in-ada-county), even though the planning department works with that district on transportation.",
         ],
         claims: ["eagle-planning-scope", "ada-cities-administer-own-land-use", "achd-city-highway-powers-abolished"],
+      },
+      {
+        heading: "Building a new Eagle house means seven kinds of impact fee",
+        body: [
+          "Eagle collects development impact fees on new development for seven kinds of public facility, all due when the building permit or manufactured home installation permit is issued. The city's own fee funds police, park and pathway facilities. A fire impact fee goes to the Eagle Fire District or the Star Fire Protection District. Since Ordinance 955 of November 17, 2025, the city also collects jail, coroner and emergency medical services impact fees on all new development in the city and passes them to Ada County.",
+          "Replacing a house is treated differently from adding one. Eagle City Code 7-6-3 exempts replacing an existing home, a manufactured or mobile home included, with another on the same lot when the number of service units does not increase. Remodels that add none are exempt, and so is rebuilding the same floor space within two years of a fire. The exemption has to be claimed when the building permit is applied for, or it is deemed waived.",
+          "We have not read the current fee schedule, so we quote no amounts. The point for a seller is the gap between buyers: one replacing a tired house can claim the exemption, and one adding units to the same lot cannot. That difference shows up in what each can offer.",
+        ],
+        claims: ["eg2-impact-fees-city-park-pathway-police", "eg2-impact-fees-fire-two-districts", "eg2-impact-fees-county-jail-coroner-ems", "eg2-impact-fee-replacement-exemption-must-be-claimed"],
       },
       {
         heading: "Irrigation reaches into South Eagle",
@@ -344,6 +378,15 @@ export const placeContent: Record<string, PlaceContent> = {
         claims: ["gardencity-floodplain-50-percent-improvement-rule"],
       },
       {
+        heading: "Two floods in ten years can count as substantial damage",
+        body: [
+          "In Garden City, a house can cross the flood code's damage line without one large loss. Garden City Code counts flood damage on two separate occasions within ten years as substantial damage when the repairs at each event average 25 percent or more of the structure's market value before the damage. A legal nonconforming house in the flood hazard area may stay as it is until it has substantial damage or becomes a substantial improvement.",
+          "Market value in this part of the code means the building alone, without the land, outbuildings or other improvements on the lot. The code allows it to be set by an independent certified appraisal, by depreciated replacement cost or by tax assessed values, and it does not say which one the city uses on a given permit. Once the line is crossed, a rebuilt or substantially improved house must have its lowest floor, basement included, at least two feet above the base flood elevation.",
+          "The paperwork matters as much as the floor height. The code presumes a structure without its finished construction elevation certificate to be in violation until that documentation is provided. The city keeps elevation certificates on file and gives copies at no charge to residents, insurance agents, real estate agents and mortgage lenders, so the one for your address is worth requesting before a buyer's lender does. The city counts roughly 1,700 properties in its regulatory floodplain, and on average the Boise River reaches flood stage at the Glenwood Bridge, 7,000 cubic feet per second, once every five years.",
+        ],
+        claims: ["gc2-flood-substantial-damage-repeat-25-percent", "gc2-flood-market-value-building-only", "gc2-flood-residential-floor-two-feet", "gc2-flood-no-elevation-certificate-presumed-violation", "gc2-elevation-certificates-free-copies", "gc2-1700-properties-regulatory-floodplain"],
+      },
+      {
         heading: "Water and sewer are a city system",
         body: [
           "Garden City's public water system is the Garden City Water and Sewer System. Federal records list it as owned by local government and supplied by groundwater, serving 12,500 people through 4,595 connections.",
@@ -351,6 +394,15 @@ export const placeContent: Record<string, PlaceContent> = {
           "The water itself comes from city wells, treated with small amounts of disinfectant and low doses of polyphosphate. The city draws a clear line on repairs: it cannot deal with plumbing inside a building, but it can deal with the water line from the street to the meter.",
         ],
         claims: ["gardencity-city-water-and-sewer-system", "boise-drinking-water-private-utilities", "gardencity-wells-and-street-to-meter"],
+      },
+      {
+        heading: "The service lines on a Garden City lot belong to the owner",
+        body: [
+          "Garden City Code puts the pipes on private ground on the owner. A water customer pays to maintain the line from the house to the connection at the meter yoke. The property owner maintains the sewer service pipes on the lot at their own expense, and the code says so expressly for a house the owner rents or leases to someone else.",
+          "Two more rules travel with the house. Each separate building must connect to the water main through its own service line and meter unless the city council allows a shared one. A utility service connection also binds the owner and every later owner to the city's water rules, both current ones and any the council adopts later.",
+          "A house still on septic is the narrower case. Where a city sewer is adjacent, the code declares a septic tank within city limits a nuisance for the council to abate, requires connection within 90 days of written notice that connection is required, and makes occupying a building in violation a misdemeanor. The 90 days start with the city's written notice.",
+        ],
+        claims: ["gc2-owner-maintains-service-lines", "gc2-meter-per-building-and-connection-binds-owners", "gc2-septic-nuisance-connect-90-days"],
       },
       {
         heading: "The city bill follows the house, and the title company tells the city",
@@ -377,11 +429,30 @@ export const placeContent: Record<string, PlaceContent> = {
         claims: ["gardencity-zoning-table-and-ncn-overlay", "gardencity-planning-scope", "ada-cities-administer-own-land-use"],
       },
       {
+        heading: "A grandfathered use in Garden City lapses after twelve months",
+        body: [
+          "A use that predates a zoning change can continue in Garden City, but it can be lost by standing empty. Under Garden City Code 8-1B-3, a nonconforming use that stops for twelve consecutive months is deemed abandoned unless the owner has declared an intent to continue it, as Idaho Code 67-6538 and the city's procedures describe. After ten consecutive years it is abandoned whatever was declared. Starting another use, opening utility service for another use or getting approval to change the use ends it too.",
+          "That matters most for an estate or a rental left vacant, such as an older duplex in a district that no longer allows one. Damage is the second risk. A nonconforming building that is destroyed or substantially damaged must meet the current code when it is rebuilt, while lesser damage can be restored to the old condition if work starts within twelve months.",
+          "The city adds that a use which existed but was never lawfully permitted is not a legal nonconforming use. Proof can include a permit naming the use, tax records, rent receipts and utility statements showing the time and amount of use, and the city reviews it through a Non-Conforming Status Determination Application. Whether a particular use qualifies is the city's call. Companies asking about a property can also request a zoning certification letter, and the city asks them to send their specific questions with the request.",
+          "Lot size has a rule of its own. A lot on a plat recorded before August 9, 1988 counts as conforming even if it is smaller than today's minimum, while unplatted parcels in multiple ownerships get no entitlement until a subdivision is approved and recorded.",
+        ],
+        claims: ["gc2-nonconforming-use-lapses-twelve-months", "gc2-nonconforming-structure-rebuild-twelve-months", "gc2-nonconforming-proof-and-determination", "gc2-zoning-certification-letter", "gc2-pre-1988-plat-lots-conforming"],
+      },
+      {
         heading: "Roads belong to the highway district",
         body: [
           "Garden City sits inside a countywide highway district, and Idaho law bars a city in that position from maintaining or supervising city highways or taxing for them. A question about a curb, a driveway approach or the frontage of a Garden City property is [a highway district matter](/guides/selling-land-or-acreage-in-ada-county).",
         ],
         claims: ["achd-city-highway-powers-abolished"],
+      },
+      {
+        heading: "Riverfront lots: the River Zone and the Greenbelt fence line",
+        body: [
+          "On a lot along the Boise River, Garden City's newest river rules decide what can be added near the water. The Boise River Natural Resource article, adopted by Ordinance 1057-25 on July 28, 2025, applies to all property within 70 feet of the river's ordinary high-water mark, or containing a wetland, tributary, side channel or habitat. Existing legal nonconforming structures can stay unless they are unsafe or the property is substantially improved.",
+          "Closest to the water is the River Zone: the land between the Greenbelt or Nature Path and the river, or 25 feet from the ordinary high-water mark, or the mapped floodway, whichever is greater. Nonpublic structures, fencing included, are not allowed there. Improved access to the river needs a conditional use permit or a council designation, and it is granted only for public use, not for the private use of an individual or a subdivision.",
+          "The Greenbelt sets a fence line of its own. Fences and retaining walls are prohibited within five feet of the Greenbelt or Nature Path travel way. Between five and 15 feet, a fence is limited to three and one-half feet. The exception is a fence of six feet or less that is either screened from the path with landscaping or built see-through with landscaping in front of it. Private steps down to the water, or a tall fence against the path, are not things a buyer of a riverfront lot can count on adding.",
+        ],
+        claims: ["gc2-river-article-applies-within-70-feet", "gc2-river-zone-definition", "gc2-river-zone-no-private-structures-or-access", "gc2-greenbelt-fence-limits"],
       },
       {
         heading: "Projected growth, from a small base",

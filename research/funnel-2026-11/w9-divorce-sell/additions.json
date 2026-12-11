@@ -1,0 +1,55 @@
+{
+  "page": "sell-house-divorce-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 993,
+  "wordsAdded": 756,
+  "sections": [
+    {
+      "insertAfter": "What the court can order while the case is open",
+      "heading": "Who an order about the house reaches besides the two of you",
+      "body": [
+        "An injunction or restraining order in an Idaho family case can reach people other than the spouses. Rule 506 of the Idaho Rules of Family Law Procedure says it binds the parties, their agents, employees and attorneys, and other persons in active concert or participation with them, once they receive actual notice of it.",
+        "A motion for temporary orders can name the house too. Where monthly expenses exceed the couple's combined net income, Rule 504 requires the motion to identify each community asset available to sell or borrow against, with its fair market value. If a motion or order in your case names the house, the title company should have a copy before anyone signs a contract."
+      ],
+      "claims": ["ds-irflp-506-persons-bound", "ds-irflp-504-assets-available-to-sell"]
+    },
+    {
+      "insertAfter": "Selling now, or letting the decree decide",
+      "heading": "Selling to a buyer or one spouse buying the other out: the tax difference",
+      "body": [
+        "IRS Publication 504 (2025) says that generally no gain or loss is recognized on a transfer of property to a spouse, or to a former spouse if the transfer is incident to the divorce, even when it is made for cash or the assumption of liabilities. A transfer is incident to the divorce if it occurs within 1 year after the marriage ends, or is made under the divorce or separation instrument within 6 years; outside those limits it is presumed not to be. The rule does not apply where the spouse is a nonresident alien.",
+        "The spouse who keeps the house keeps its tax history as well. Publication 504 says the receiving spouse's basis is the transferring spouse's adjusted basis, and Publication 523 says the spouse who transfers a home or a share of one in a divorce settlement generally has nothing to report.",
+        "A sale to an outside buyer works differently. Publication 504 says spouses who sell jointly owned property each report their share of the recognized gain or loss, with the share set by state property law. A tax professional can compare both routes."
+      ],
+      "claims": ["ds-irs-pub504-transfer-incident-no-gain", "ds-irs-pub504-incident-to-divorce-defined", "ds-irs-pub504-basis-carries-over", "ds-irs-pub523-transfer-to-spouse-nothing-to-report", "ds-irs-pub504-joint-sale-share-state-law"]
+    },
+    {
+      "insertAfter": "Selling now, or letting the decree decide",
+      "heading": "What a buyout does to the mortgage, and what it leaves in place",
+      "body": [
+        "Under 12 U.S.C. 1701j-3(d), on a loan secured by residential property of less than five dwelling units, a lender may not exercise a due-on-sale clause on a transfer resulting from a divorce decree, legal separation agreement or incidental property settlement agreement by which the borrower's spouse becomes an owner. That stops the loan being called because of the transfer. It does not change who signed the note.",
+        "Releasing the departing spouse is a separate step from the deed. The CFPB says a homeowner who wants the original borrower released from liability, as courts often order in divorces, will generally need to assume the mortgage after meeting the lender or investor's underwriting standards, and generally does not need to refinance to do it. A sale to an outside buyer pays the loan off from the price at closing instead."
+      ],
+      "claims": ["ds-garn-divorce-decree-transfer-exempt", "ds-cfpb-release-requires-assumption"]
+    },
+    {
+      "insertAfter": "Disclosure and tax still apply",
+      "heading": "If one spouse moved out before the sale",
+      "body": [
+        "Moving out does not always cost a spouse the residence test. Publication 523 (2025) says a seller who was separated or divorced before the sale can treat the home as their residence if they are a sole or joint owner and the spouse or former spouse is allowed to live there under a divorce or separation instrument and uses it as their main home. A decree, a written instrument incident to one, or a written separation agreement can qualify as that instrument.",
+        "Publication 523 also lists a seller's, spouse's or co-owner's divorce or legal separation among the unforeseeable events that can support a partial exclusion. The IRS instructions for Form 1099-S treat sellers who are spouses at the time of closing as one transferor, and other co-sellers separately. These rules turn on dates, so have a tax professional check them before the closing date is fixed."
+      ],
+      "claims": ["ds-irs-pub523-former-spouse-use", "ds-irs-pub523-divorce-unforeseeable-event", "cg-irs-partial-exclusion", "ds-1099s-spouses-single-transferor"]
+    },
+    {
+      "insertAfter": "If one spouse moved out before the sale",
+      "heading": "Is a spouse's share of the sale money protected from creditors?",
+      "body": [
+        "Only on narrow terms. Idaho Code 55-1008 exempts the homestead from execution or forced sale for the owner's debts up to the amount in 55-1003, which caps it at $175,000. Proceeds of a voluntary sale made in good faith to acquire a new homestead are exempt up to that amount for one year from receipt.",
+        "Under 55-1005 the homestead stays subject to forced sale on judgments for debts secured by a deed of trust signed by both spouses or recorded before the homestead took effect. This creditor exemption is a different statute from the property tax homeowner's exemption. Whether either applies to your share is a question for your attorney."
+      ],
+      "claims": ["bk-homestead-exempt-from-forced-sale", "id-homestead-creditor-175k", "bk-homestead-subject-to-deeds-of-trust"]
+    }
+  ],
+  "introAddition": null
+}

@@ -1,0 +1,377 @@
+{
+  "sources": [
+    {
+      "id": "idcode-41-1806",
+      "title": "Idaho Code § 41-1806 — Insurable interest — Property",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch18/sect41-1806/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-1806-insurable-interest-at-loss"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-1826",
+      "title": "Idaho Code § 41-1826 — Assignment of policies",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch18/sect41-1826/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-1826-assignability-by-policy-terms"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-41-2401",
+      "title": "Idaho Code § 41-2401 — Standard fire policy",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title41/t41ch24/sect41-2401/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "mortgage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. FUTURE-DATED: the page shows a version effective until January 1, 2027 and a version effective January 1, 2027 (am. 2026, ch. 201). The 2027 version lengthens cancellation notice to sixty days and adds a sixty-day nonrenewal notice in subsection (1). The mortgagee-provisions language in (4)(b) is the same in both.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-41-2401-mortgagee-provisions-unchanged"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-602x",
+      "title": "Idaho Code § 63-602X — Property exempt from taxation — Casualty loss",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch6/sect63-602x/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-63-602x-casualty-exemption",
+        "fsl-idcode-63-602x-prorated-value"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-711",
+      "title": "Idaho Code § 63-711 — Cancellation of taxes, hardship and casualty losses",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch7/sect63-711/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "property-tax",
+        "tax-relief",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler history note copied verbatim into amendmentHistory. Last amended 2001, ch. 69; no future-dated version present. Same id and URL as the parallel w9-taxes-sell folder.",
+      "stalenessRisk": "LOW — statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "fsl-idcode-63-711-casualty-cancellation"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "cfpb-how-home-insurers-pay-claims",
+      "title": "How do home insurance companies pay out claims? — Ask CFPB",
+      "publisher": "Consumer Financial Protection Bureau",
+      "organizationType": "federal-government",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-home-insurance-companies-pay-out-claims-en-1523/",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "insurance",
+        "mortgage",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-11-20",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal agency consumer guidance, raw HTML cached. The page shows last reviewed NOV 20, 2026. The en-1525 URL (what should I do when I receive a home insurance settlement) redirects here. General consumer information, not Idaho law.",
+      "stalenessRisk": "LOW — re-check the last reviewed date.",
+      "claimsSupported": [
+        "fsl-cfpb-settlement-check-staged-release"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "occ-insurance-damage-claim",
+      "title": "Why won’t the bank send me the insurance funds for my damaged home? — HelpWithMyBank.gov",
+      "publisher": "Office of the Comptroller of the Currency",
+      "organizationType": "federal-government",
+      "url": "https://helpwithmybank.gov/help-topics/mortgages-home-equity/property-home-insurance/insurance-damage-claim.html",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "insurance",
+        "mortgage",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Federal banking regulator consumer page, raw HTML cached. Applies to national banks and federal savings associations the OCC regulates; the page says its answers are not legal advice or a legal opinion of the OCC.",
+      "stalenessRisk": "LOW — general guidance; scope limited to OCC-regulated banks.",
+      "claimsSupported": [
+        "fsl-occ-loan-documents-monitor-repairs"
+      ],
+      "entitiesSupported": [],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-11-4",
+      "title": "Eagle City Code § 8-11-4 — Restoration of a damaged or dilapidated building or completion of an unfinished building (Minimal Property Maintenance)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4525",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 520, 6-28-2005). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-eagle-restore-within-six-months-secure"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "eagle-code-8-11-5",
+      "title": "Eagle City Code § 8-11-5 — Enforcement procedures (Minimal Property Maintenance)",
+      "publisher": "City of Eagle (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4527",
+      "sourceTier": 1,
+      "jurisdiction": "Eagle, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 520, 6-28-2005). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-eagle-council-removal-findings"
+      ],
+      "entitiesSupported": [
+        "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-11-2",
+      "title": "Boise City Code § 9-11-2 — Abatement of Dangerous Buildings Code adopted",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10905",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 4-11-02). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-boise-dangerous-buildings-code-adopted"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-9-11-4",
+      "title": "Boise City Code § 9-11-4 — Amendment to ADB, Board of Appeals, sections 205.1 and 205.2",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-10915",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "code-enforcement",
+        "dangerous-buildings",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 4-11-04). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-boise-dangerous-building-appeal-ten-days"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "boise-code-4-1-1",
+      "title": "Boise City Code § 4-1-1 — Nuisance defined",
+      "publisher": "City of Boise (hosted by American Legal Publishing)",
+      "organizationType": "municipal-government",
+      "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-4505",
+      "sourceTier": 1,
+      "jurisdiction": "Boise, Idaho",
+      "topic": [
+        "code-enforcement",
+        "nuisance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (1952 Code § 8-08-01; amd. Ord. 36-23, 9-12-2023, eff. 10-1-2023; Ord. 13-24, 5-14-2024). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-boise-nuisance-fire-menace"
+      ],
+      "entitiesSupported": [
+        "city:boise-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-code-5-9-4",
+      "title": "Ada County Code § 5-9-4 — Definitions (Public Nuisances)",
+      "publisher": "Ada County (hosted by American Legal Publishing)",
+      "organizationType": "county-government",
+      "url": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id/0-0-0-1935",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County (unincorporated), Idaho",
+      "topic": [
+        "code-enforcement",
+        "nuisance",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1993",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — codified ordinance text (Ord. 236, 5-2-1991, eff. 5-20-1991; amd. Ord. 259, 1-9-1993). Fetched with fetch-source.mjs (browser user agent) and cached raw. The host carries a disclaimer that the online code may not reflect the most current legislation and that the official printed copy governs.",
+      "stalenessRisk": "MEDIUM — ordinances are amended by the governing board and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "fsl-ada-public-nuisance-fire-hazard"
+      ],
+      "entitiesSupported": [
+        "area:unincorporated-ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-casualty-loss",
+      "title": "Casualty Loss — Ada County Assessor",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/tax-relief-programs/casualty-loss-exemption/",
+      "retrievalUrl": "https://adacounty.id.gov/assessor/?p=41239",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-tax",
+        "tax-relief",
+        "fire-damage"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official county page, raw HTML cached under both the canonical URL and the ?p=41239 URL that redirects to it. Restates Idaho Code 63-602X and 63-711 and links the county application form.",
+      "stalenessRisk": "LOW — restates statute; re-check after legislative sessions.",
+      "claimsSupported": [
+        "fsl-ada-assessor-casualty-loss-fire"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

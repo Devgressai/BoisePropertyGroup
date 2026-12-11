@@ -1,0 +1,65 @@
+{
+  "page": "sell-manufactured-home-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 865,
+  "wordsAdded": 795,
+  "sections": [
+    {
+      "insertAfter": "A converted home is part of the land",
+      "heading": "Why can so few buyers finance a manufactured home?",
+      "body": [
+        "Because each loan program sets its own test for the home, and a home that fails one loses every buyer who depends on that program. For an FHA Title II mortgage, HUD's Handbook 4000.1 says manufactured housing must have a floor area of at least 400 square feet, be classified as real estate, be designed for a permanent foundation built to HUD's Permanent Foundations Guide for Manufactured Housing, and have been transported directly from the manufacturer or dealership to the site. It must also carry the HUD Certification Label, or a label verification letter issued on behalf of HUD, showing it was built on or after June 15, 1976.",
+        "That date is a hard line. The handbook says manufactured homes produced before it are ineligible for insured financing, and Idaho law calls a factory-built structure generally constructed before that date a mobile home rather than a manufactured home. Where the label and data plate sit on the home is covered in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
+        "The foundation needs paper too. The FHA lender must obtain a certification from an engineer or architect licensed or registered in the state where the home sits, attesting that the foundation complies with HUD's guide. A certification from an earlier FHA loan can be reused only if the foundation has had no alterations or observable damage since, and any addition the appraiser notes must be addressed in the certification."
+      ],
+      "claims": [
+        "ms-fha-title-ii-manufactured-eligibility",
+        "ms-fha-pre-1976-ineligible",
+        "mh2-manufactured-vs-mobile-home-1976",
+        "ms-fha-foundation-certification"
+      ]
+    },
+    {
+      "insertAfter": "A converted home is part of the land",
+      "heading": "What VA and conventional lenders ask of a manufactured home",
+      "body": [
+        "VA's Lenders Handbook requires the home and its site to be a real estate entity under state law, the home to sit on a permanent foundation that meets state and local requirements, and the home to be built to HUD's construction and safety standards. Its minimum floor area is 400 square feet for a single-wide and 700 square feet for a double-wide.",
+        "Fannie Mae's Selling Guide requires both the home and the land to be legally classified as real property, the towing hitch, wheels and axles to be removed, and the home to be at least 12 feet wide with at least 400 square feet of above-grade finished area. Compliance with HUD's standards is shown by the HUD Data Plate or the HUD Certification Labels. Failing those, the lender needs a label verification letter or duplicate data plate from the Institute for Building Technology and Safety, and if neither can be obtained the loan is not eligible for sale to Fannie Mae.",
+        "FHA works the same way on a missing label: HUD's handbook sends FHA lenders to that institute for label verification when the appraisal shows the label missing."
+      ],
+      "claims": [
+        "ms-va-manufactured-real-estate-foundation-size",
+        "ms-fnm-home-and-land-real-property",
+        "ms-fnm-label-axles-width-area",
+        "ms-fha-missing-label-ibts"
+      ]
+    },
+    {
+      "insertAfter": "A converted home is part of the land",
+      "heading": "What a buyer's lender looks for on a converted home",
+      "body": [
+        "Proof that the home and the land are now one piece of real property. Fannie Mae's Selling Guide says that where state law permits, any certificate of title to the home must be surrendered to the appropriate state authority, and the lender keeps evidence of the surrender. The mortgage must be recorded in the land records and describe the property as including both the home and the land. The title policy must insure the home as part of the real property, with an ALTA 7, 7.1 or 7.2 endorsement or whatever endorsement the jurisdiction requires.",
+        "Idaho's statute deals with the title at conversion. Idaho Code 63-304 requires the declaration that makes the home real property to have the certificate of origin or the original title attached. Fannie Mae does not require a new Affidavit of Affixture for a home already converted under applicable law, unless that law requires one. How a particular Idaho declaration satisfies a buyer's lender is a question for the title company, which is why the recorded declaration is the first document we look for."
+      ],
+      "claims": [
+        "ms-fnm-title-surrender-and-title-insurance",
+        "sp-mh-declaration-attaches-title",
+        "ms-fnm-affixture-affidavit-converted-home"
+      ]
+    },
+    {
+      "insertAfter": "Paperwork worth finding before you call",
+      "heading": "Why is a home on a rented lot harder still to finance?",
+      "body": [
+        "Because fewer loan programs reach it. Fannie Mae treats a manufactured home on leased land subject to a ground lease as ineligible unless it sits in a Fannie Mae-approved condo or PUD project. FHA's Title I program covers a home without land: HUD's handbook describes a Manufactured Home Purchase Loan for a home exclusive of any lot or site, and says the home may be treated as personal property while it keeps its certificate of title.",
+        "Even then the lease is tested. For a leased site in a community of three or more homes on adjacent lots owned by one entity, the lender must verify that the lease runs at least three years, renews for terms of one year or more, and requires at least 180 days' written notice if the community is closing. The park's own rights when a home on a rented lot is sold are in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho)."
+      ],
+      "claims": [
+        "ms-fnm-home-and-land-real-property",
+        "ms-fha-title-i-home-only-loan",
+        "ms-fha-title-i-site-lease"
+      ]
+    }
+  ],
+  "introAddition": null
+}

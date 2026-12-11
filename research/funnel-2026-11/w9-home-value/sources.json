@@ -1,0 +1,300 @@
+{
+  "sources": [
+    {
+      "id": "idcode-54-2083",
+      "title": "Idaho Code § 54-2083 — Definitions (brokerage representation)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2083/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2008",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-sold-price-not-confidential"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-4103",
+      "title": "Idaho Code § 54-4103 — Use of term \"licensed\" or \"certified\" appraiser — Unlawful practice of appraisal",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4103/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1999",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-appraisal-license-required"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-4104",
+      "title": "Idaho Code § 54-4104 — Definitions (Idaho Real Estate Appraisers Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4104/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2018",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-appraisal-definition-and-assignment",
+        "hv-appraiser-credential-scope"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-4105",
+      "title": "Idaho Code § 54-4105 — Exceptions (Idaho Real Estate Appraisers Act)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch41/sect54-4105/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2013",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; section page checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-licensee-listing-price-opinion-exempt",
+        "hv-bpo-contents-and-limits",
+        "hv-owner-and-lender-opinions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-glossary",
+      "title": "Ada County Assessor — Assessment Glossary",
+      "publisher": "Ada County Assessor",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/property-assessments-records/appraisal-glossary/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "valuation",
+        "assessment"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The Assessor's own published glossary, raw HTML cached. Definitions are the office's plain-language usage, not statutory definitions.",
+      "stalenessRisk": "LOW — glossary text changes rarely.",
+      "claimsSupported": [
+        "hv-ada-glossary-market-value",
+        "hv-ada-glossary-approaches"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-overview",
+      "title": "FHFA House Price Index® (overview page)",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/data/hpi",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FHFA's own description of its index, raw HTML cached.",
+      "stalenessRisk": "LOW — methodology description; index values on linked files change quarterly and are not quoted.",
+      "claimsSupported": [
+        "hv-fhfa-hpi-broad-measure-repeat-sales"
+      ],
+      "entitiesSupported": [
+        "state:id",
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-faq",
+      "title": "FHFA House Price Index® Frequently Asked Questions",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/faqs/hpi?tab=methodology",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "FHFA's HPI FAQ (methodology tab), raw HTML cached. Covers index types, exclusions, geographic coverage and the appreciation formula.",
+      "stalenessRisk": "LOW — methodology; FHFA notes coverage changes (e.g. MSA-level releases from 2026Q2).",
+      "claimsSupported": [
+        "hv-fhfa-every-msa",
+        "hv-fhfa-purchase-only-exclusions",
+        "hv-fhfa-all-transactions-adds-appraisals"
+      ],
+      "entitiesSupported": [
+        "state:id",
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fhfa-hpi-at-metro-csv",
+      "title": "FHFA HPI All-Transactions Indexes — Metropolitan Statistical Areas and Divisions (Not Seasonally Adjusted), CSV",
+      "publisher": "Federal Housing Finance Agency",
+      "organizationType": "federal-government",
+      "url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_metro.csv",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "valuation",
+        "market-data"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "FHFA's own downloadable dataset, linked from https://www.fhfa.gov/data/hpi/datasets; cached as text (about 4 MB). Cited only for the existence and label of the 'Boise City, ID' series; no index values are used.",
+      "stalenessRisk": "HIGH for values (revised quarterly); LOW for the series label.",
+      "claimsSupported": [
+        "hv-fhfa-boise-city-series"
+      ],
+      "entitiesSupported": [
+        "region:treasure-valley"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "dopl-real-estate-appraiser-board",
+      "title": "Real Estate Appraiser Board — Division of Occupational and Professional Licenses",
+      "publisher": "Idaho Division of Occupational and Professional Licenses",
+      "organizationType": "state-government",
+      "url": "https://dopl.idaho.gov/rea/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing",
+        "valuation"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "The Board's official page, raw HTML cached. Links to the eDOPL public license search.",
+      "stalenessRisk": "MEDIUM — DOPL pages are being restructured for biennial licensure (from July 1, 2025).",
+      "claimsSupported": [
+        "hv-dopl-appraiser-license-search"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-assessment-notices-appeals",
+      "title": "Assessment Notices and Appeals — Ada County Assessor",
+      "publisher": "Ada County",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/property-assessments-records/assessment-notices-appeals/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "property-taxes",
+        "assessment",
+        "appeals"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official county page, raw HTML cached 2026-11-12. ⚠️ Two statements diverge from statute: subsequent-roll notices 'no later than the fourth Monday in November' (63-308(7) says third Monday), and a quoted 'clear and convincing evidence' standard (63-502 says preponderance suffices before the board). Neither is used.",
+      "stalenessRisk": "LOW.",
+      "claimsSupported": [
+        "hv-ada-sales-information-sources",
+        "hv-ada-assessed-value-method",
+        "hv-ada-market-evidence-types"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-54-2004",
+      "title": "Idaho Code § 54-2004 — Definitions (Idaho Real Estate License Law)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title54/t54ch20/sect54-2004/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "licensing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2021",
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached. Amendment history copied verbatim; chapter index checked, no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "hv-bpo-definition"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

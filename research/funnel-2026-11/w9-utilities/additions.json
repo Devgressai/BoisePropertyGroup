@@ -1,0 +1,49 @@
+{
+  "page": "utilities-when-you-sell-a-house-in-ada-county",
+  "file": "guide-content.ts",
+  "currentWords": 951,
+  "wordsAdded": 864,
+  "sections": [
+    {
+      "insertAfter": "Garden City: the account transfers on the closing date",
+      "heading": "Irrigation district assessments: a charge on the land, not a utility bill",
+      "body": [
+        "An irrigation district assessment is billed by the district, not the city, and it is tied to the land. Under Idaho Code 43-701 the secretary of the district's board acts as its assessor. By August 1 each year the secretary prepares an assessment book listing all the district's land and the people who own, claim or control it. Nampa & Meridian Irrigation District says its assessment is for the water right allocated to the land, not for water used, and that the owner is ultimately responsible for paying it whether or not a mortgage company does.",
+        "Idaho Code 43-706 makes district assessments a lien on the property from the first Monday in March. The lien is a first lien, ahead of any mortgage or deed of trust whether earlier or not. It stays until the assessments are paid, the property is sold for their payment, or they are cancelled under the statute. How a current or unpaid assessment is handled in a particular sale is a question for the title company or an attorney.",
+        "For residential tracts of one acre or less, a district board may assess a flat rate. It may certify that assessment to the county for collection like other municipal taxes, or collect it itself. The district's own office can say which it does. These rules are written for irrigation districts. Many of the county's irrigation entities are ditch companies or lateral associations, and the statute does not speak to them."
+      ],
+      "claims": ["ut-idcode-43-701-assessment-book", "nmid-assessment-on-water-right-owner-liable", "ld2-irrigation-district-assessment-first-lien", "id-irrigation-flat-rate-on-county-roll", "ada-27-irrigation-entities"]
+    },
+    {
+      "insertAfter": "Garden City: the account transfers on the closing date",
+      "heading": "When irrigation assessments fall due: two district calendars",
+      "body": [
+        "Each district runs its own calendar, and the two largest in western Ada County publish different ones. Idaho Code 43-707 sets the default: unless a district has an earlier federal payment contract, the year's assessments become delinquent after 5 p.m. on December 20. A landowner who pays half by then has until 5 p.m. on June 20 for the rest. Nampa & Meridian Irrigation District follows that split, taking the first half or the full amount by December 20 and the second half by June 20.",
+        "Settlers Irrigation District, which serves parts of West Boise, Meridian and South Eagle, publishes a different schedule. It mails assessments in January, they are due by April 15, and unpaid accounts become delinquent on June 20, when a tax lien is filed on the property. A 2% penalty is added, interest runs at 1% a month, and a redemption fee covers recording the lien's removal. By the fourth Monday of July the district files its delinquency list with the Ada County Recorder. When the full amount is paid, a redemption certificate goes to the Recorder, who removes the lien.",
+        "Settlers also says land inside the district still owes the assessment even without access to irrigation water. Leaving the district by exclusion requires paying all current and past-due assessments first. Its advice to anyone buying a home is to ask about irrigation water."
+      ],
+      "claims": ["ut-idcode-43-707-december-and-june", "ut-nmid-first-half-december-20", "settlers-district-coverage", "ut-settlers-calendar-and-lien", "ut-settlers-delinquency-list-recorder", "ut-settlers-no-water-still-owes"]
+    },
+    {
+      "insertAfter": "Garden City: the account transfers on the closing date",
+      "heading": "Who bills trash, city by city",
+      "body": [
+        "Trash changes hands at each city limit too. In Boise, city utility billing bills residential sewer, trash, recycling and compost. Republic Services collects, and the city's terms list Republic as the contact for starting and stopping trash and recycling service. Meridian contracts with Republic Services for all residential trash collection, and the bill comes from the city's Utility Billing Division.",
+        "Meridian's code lets an owner send the water, sewer and solid waste bill to a tenant or manager, but the owner stays primarily responsible and unpaid charges are a lien on the property. When a tenant leaves, the account goes back into the owner's name by default.",
+        "Garden City makes residential trash service mandatory through the city's designated contractor and credits a utility payment to sanitation first, then sewer, then water. Kuna bills trash through its Utility Billing office, with J&M Sanitation collecting. Eagle's provider, as noted above, is Hardin Sanitation. The City of Star lists Republic Services for trash and recycling."
+      ],
+      "claims": ["ut-boise-city-bills-trash", "ut-boise-republic-start-stop", "ut-meridian-republic-city-bill", "ut-meridian-owner-primarily-responsible-lien", "ut-gardencity-trash-mandatory-payment-order", "kuna-city-bills-water-sewer-trash-irrigation", "eagle-utilities-from-four-providers", "ut-star-republic-trash"]
+    },
+    {
+      "insertAfter": "Garden City: the account transfers on the closing date",
+      "heading": "Power and gas: Idaho Power and Intermountain Gas",
+      "body": [
+        "Electricity and natural gas come from two companies, not from the cities. Eagle tells new residents that Idaho Power provides electric service and Intermountain Gas provides natural gas, and Star's utilities page lists the same two.",
+        "Neither company's pages mention a sale, a closing or a title company. The account holder arranges the change. Idaho Power's FAQ says there is no fee to stop service and that the final bill goes to the address on file. Service is disconnected on the requested date unless a new customer asks for it to be transferred into their name that day. If a landlord has a continuous service agreement on the property, service goes back into the landlord's name without interruption.",
+        "Intermountain Gas takes online requests to start, stop or transfer service from registered customers, and asks anyone who needs service within two business days to call. It also offers landlords a free Continuous Service Agreement. The agreement keeps gas on in the owner's name when a tenant moves out, which the company says avoids a shut-off and damage such as winter freeze-up. Owners can remove a property from the agreement and stop its service through the company's portal."
+      ],
+      "claims": ["ut-eagle-idaho-power-intermountain-gas", "ut-star-republic-trash", "ut-idaho-power-stop-service", "ut-intgas-online-start-stop-transfer", "ut-intgas-continuous-service-agreement"]
+    }
+  ],
+  "introAddition": null
+}

@@ -1,0 +1,472 @@
+{
+  "claims": [
+    {
+      "id": "co-partition-who-may-file",
+      "claim": "Idaho Code 6-501 says that when several cotenants hold and are in possession of real property as parceners, joint tenants or tenants in common, an action may be brought by one or more of them for a partition according to the respective rights of the persons interested, and for a sale of the property or a part of it if partition cannot be made without great prejudice to the owners.",
+      "quotedLanguage": "When several cotenants hold and are in possession of real property as parceners, joint tenants or tenants in common, in which one (1) or more of them have an estate of inheritance, or for life or lives, or for years, an action may be brought by one (1) or more of such persons for a partition thereof, according to the respective rights of the persons interested therein, and for a sale of such property, or a part thereof, if it appears that a partition cannot be made without great prejudice to the owners.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "idcode-6-501"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-501) C.C.P. 1881, sec. 487; R.S., R.C., & C.L., sec. 4560; C.S., sec. 6976; I.C.A., sec. 9-501.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The statute is written for cotenants who 'hold and are in possession'. Do not say whether a particular co-owner can file, or address an owner out of possession; that is for an attorney. Single version on the section page; no future-dated version."
+    },
+    {
+      "id": "co-complaint-sets-out-interests",
+      "claim": "Idaho Code 6-502 requires a partition complaint to set out the interests of all persons in the property, known or unknown, specifically and particularly as far as known to the plaintiff, and to say so where a party or share is unknown, uncertain or contingent.",
+      "quotedLanguage": "The interests of all persons in the property, whether such persons be known or unknown, must be set forth in the complaint specifically and particularly as far as known to the plaintiff;",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "idcode-6-502"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-502) C.C.P. 1881, sec. 488; R.S., R.C., & C.L., sec. 4561; C.S., sec. 6977; I.C.A., sec. 9-502.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-lienholders-of-record-parties",
+      "claim": "Idaho Code 6-503 says no person having a conveyance of, or claiming a lien on, the property or some part of it need be made a party to a partition action unless the conveyance or lien appears of record.",
+      "quotedLanguage": "No person having a conveyance of, or claiming a lien on, the property, or of some part of it, need be made a party to the action, unless such conveyance or lien appear of record.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "liens",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "idcode-6-503"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-503) C.C.P. 1881, sec. 489; R.S., R.C., & C.L., sec. 4562; C.S., sec. 6978; I.C.A., sec. 9-503.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Used also to show that the partition chapter contemplates a conveyance of 'some part' of co-owned property. Do not turn that into a rule about selling an undivided share."
+    },
+    {
+      "id": "co-unpaid-liens-referee",
+      "claim": "Idaho Code 6-510 says that if it appears to the court that there are outstanding liens or encumbrances of record that existed when the partition action began, and the lienholders are not parties, the court must either order them made parties or appoint a referee to ascertain whether the liens have been paid and, if not, what remains due and their order.",
+      "quotedLanguage": "the court must either order such persons to be made parties to the action by an amendment or supplemental complaint, or appoint a referee to ascertain whether or not such liens or encumbrances have been paid, or if not paid what amount remains due thereon,",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "liens"
+      ],
+      "sourceIds": [
+        "idcode-6-510"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-510) C.C.P. 1881, sec. 496; R.S., R.C., & C.L., sec. 4569; C.S., sec. 6985; I.C.A., sec. 9-510.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-lis-pendens-notice",
+      "claim": "Idaho Code 6-504 requires a partition plaintiff, immediately after filing the complaint, to file with the recorder of each county where the property sits a copy of the complaint or a notice of pendency of the action with the parties' names, the object of the action and a property description, which from the time of filing is notice to all persons.",
+      "quotedLanguage": "Immediately after filing the complaint in the district court the plaintiff must file with the recorder of the county, or of the several counties in which the property is situated, either a copy of such complaint or a notice of the pendency of the action, containing the names of the parties so far as known, the object of the action, and a description of the property to be affected thereby. From the time of the filing it shall be deemed notice to all persons.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "recording",
+        "lis-pendens"
+      ],
+      "sourceIds": [
+        "idcode-6-504"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-504) C.C.P. 1881, sec. 490; R.S., R.C., & C.L., sec. 4563; C.S., sec. 6979; I.C.A., sec. 9-504.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Partition-specific lis pendens. The general lis pendens statute (5-505) was not used. Do not describe the effect on a later buyer beyond 'notice to all persons'."
+    },
+    {
+      "id": "co-sale-if-great-prejudice-three-referees",
+      "claim": "Idaho Code 6-512 says that if it is established to the court's satisfaction that the property, or any part of it, is so situated that partition cannot be made without great prejudice to the owners, the court may order a sale; otherwise the court must order a partition according to the parties' rights and appoint three referees.",
+      "quotedLanguage": "If it be alleged in the complaint and established by evidence, or if it appear by the evidence without such allegation in the complaint, to the satisfaction of the court, that the property, or any part of it, is so situated that partition cannot be made without great prejudice to the owners, the court may order a sale thereof. Otherwise, upon the requisite proofs being made, it must order a partition according to the respective rights of the parties as ascertained by the court, and appoint three (3) referees therefor;",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale"
+      ],
+      "sourceIds": [
+        "idcode-6-512"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-512) C.C.P. 1881, sec. 498; R.S., R.C., & C.L., sec. 4571; C.S., sec. 6987; I.C.A., sec. 9-512.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Sale is the exception ('may order a sale') and partition the default ('Otherwise ... must order a partition'). Never predict which a court will choose. Idaho case law on 'great prejudice' was NOT read."
+    },
+    {
+      "id": "co-single-referee-consent",
+      "claim": "Idaho Code 6-546 lets the court, with the consent of the parties, appoint a single referee instead of three in a partition proceeding, with all the powers and duties of the three.",
+      "quotedLanguage": "The court, with the consent of the parties, may appoint a single referee, instead of three (3) referees, in the proceedings under the provisions of this chapter,",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition"
+      ],
+      "sourceIds": [
+        "idcode-6-546"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-546) C.C.P. 1881, sec. 532; R.S., R.C., & C.L., sec. 4605; C.S., sec. 7021; I.C.A., sec. 9-546.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-unequal-partition-compensation",
+      "claim": "Idaho Code 6-541 lets a court that orders a partition which cannot be made equal adjudge compensation from one party to another for the inequality, and gives the court power in all cases to make compensatory adjustment between the parties according to the ordinary principles of equity.",
+      "quotedLanguage": "the court may adjudge compensation to be made by one party to another on account of the inequality; ... And in all cases the court has power to make compensatory adjustment between the respective parties according to the ordinary principles of equity.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "idcode-6-541"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-541) C.C.P. 1881, sec. 527; R.S., R.C., & C.L., sec. 4600; C.S., sec. 7016; I.C.A., sec. 9-541.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The section does not list what may be adjusted (rent, taxes, improvements). Do not say it does. It is the only statutory hook found for adjustments between co-owners; case law was not read."
+    },
+    {
+      "id": "co-referee-sale-public-auction",
+      "claim": "Idaho Code 6-524 requires all sales of real property by referees under the partition chapter to be made at public auction to the highest bidder, on notice published as for a sale on execution, stating the terms of sale and any prior estate, charge or lien the property will remain subject to.",
+      "quotedLanguage": "All sales of real property made by referees under this chapter must be made at public auction to the highest bidder, upon notice published in the manner required for the sale of real property on execution. The notice must state the terms of sale, and if the property or any part of it is to be subject to a prior estate, charge or lien, that must be stated in the notice.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale"
+      ],
+      "sourceIds": [
+        "idcode-6-524"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-524) C.C.P. 1881, sec. 510; R.S., R.C., & C.L., sec. 4583; C.S., sec. 6999; I.C.A., sec. 9-524.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The execution-sale notice rules (Title 11) were not read; do not state notice periods."
+    },
+    {
+      "id": "co-referees-cannot-buy",
+      "claim": "Idaho Code 6-532 says neither referee, nor anyone for their benefit, can be interested in any purchase at a partition sale, nor a guardian of an infant party except for the infant's benefit, and that sales contrary to the section are void.",
+      "quotedLanguage": "Neither of the referees, nor any person for the benefit of either of them, can be interested in any purchase; nor can a guardian of an infant party be interested in the purchase of any real property being the subject of the action, except for the benefit of the infant. All sales contrary to the provisions of this section are void.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale"
+      ],
+      "sourceIds": [
+        "idcode-6-532"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-532) C.C.P. 1881, sec. 518; R.S., R.C., & C.L., sec. 4591; C.S., sec. 7007; I.C.A., sec. 9-532.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-party-may-purchase-receipt",
+      "claim": "Idaho Code 6-535 provides that when a party entitled to a share of the property, or an encumbrancer entitled to be paid from the sale, becomes the purchaser, the referees may take that person's receipt for the part of the proceeds that belongs to them.",
+      "quotedLanguage": "When a party entitled to a share of the property, or an encumbrancer entitled to have his lien paid out of the sale, becomes a purchaser, the referees may take his receipt for so much of the proceeds of the sale as belongs to him.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale",
+        "buyout"
+      ],
+      "sourceIds": [
+        "idcode-6-535"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-535) C.C.P. 1881, sec. 521; R.S., R.C., & C.L., sec. 4594; C.S., sec. 7010; I.C.A., sec. 9-535.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Shows a co-owner may be the buyer at a partition sale and credit their own share. Does not give any co-owner a right of first refusal or a buyout right; Idaho has no such statute in Title 6 ch. 5 (the UPHPA buyout was in the 2023 bill that did not pass)."
+    },
+    {
+      "id": "co-confirmation-conveyance",
+      "claim": "Idaho Code 6-534 provides that if the court confirms a partition sale, an order must direct the referees to execute conveyances and take securities, and may direct how the proceeds are disposed of.",
+      "quotedLanguage": "If the sale be confirmed by the court, an order must be entered directing the referees to execute conveyances and take securities pursuant to such sale, which they are hereby authorized to do.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale"
+      ],
+      "sourceIds": [
+        "idcode-6-534"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-534) C.C.P. 1881, sec. 520; R.S., R.C., & C.L., sec. 4593; C.S., sec. 7009; I.C.A., sec. 9-534.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-conveyance-recorded-bar",
+      "claim": "Idaho Code 6-536 requires partition conveyances to be recorded in the county where the premises are situated and makes them a bar against the persons named as parties, unknown persons if summons was served by publication, everyone claiming under them, and persons with unrecorded deeds or liens when the action began.",
+      "quotedLanguage": "The conveyances must be recorded in the county where the premises are situated, and shall be a bar against all persons interested in the property in any way, who shall have been named as parties in the action,",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "recording"
+      ],
+      "sourceIds": [
+        "idcode-6-536"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-536) C.C.P. 1881, sec. 522; R.S., R.C., & C.L., sec. 4595; C.S., sec. 7011; I.C.A., sec. 9-536.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Paraphrase the rest of the list from the section text; only the opening is quoted."
+    },
+    {
+      "id": "co-proceeds-application-order",
+      "claim": "Idaho Code 6-520 directs that the proceeds of a partition sale of encumbered property be applied under the court's direction first to the property's just proportion of the general costs of the action, then the costs of the reference, then to satisfy the liens in order of priority, and the residue among the owners according to their respective shares.",
+      "quotedLanguage": "The proceeds of the sale of encumbered property must be applied under the direction of the court as follows: 1. To pay its just proportion of the general costs of the action. 2. To pay the costs of the reference. 3. To satisfy and cancel of record the several liens in their order of priority, by payment of the sums due and to become due; the amount due to be verified by affidavit at the time of payment. 4. The residue among the owners of the property sold, according to their respective shares therein.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale",
+        "liens"
+      ],
+      "sourceIds": [
+        "idcode-6-520"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-520) C.C.P. 1881, sec. 506; R.S., R.C., & C.L., sec. 4579; C.S., sec. 6995; I.C.A., sec. 9-520.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Applies to 'encumbered property'. Single version; no future-dated version."
+    },
+    {
+      "id": "co-proceeds-distribution",
+      "claim": "Idaho Code 6-522 says partition sale proceeds and securities must be distributed by the referees to the persons entitled whenever the court so directs, and if no direction is given must be paid into or deposited in court, or as the court directs.",
+      "quotedLanguage": "The proceeds of sale and the securities taken by the referees, or any part thereof, must be distributed by them to the persons entitled thereto, whenever the court so directs. But in case no direction be given, all of such proceeds and securities must be paid into court or deposited therein, or as directed by the court.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "partition-sale"
+      ],
+      "sourceIds": [
+        "idcode-6-522"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-522) C.C.P. 1881, sec. 508; R.S., R.C., & C.L., sec. 4581; C.S., sec. 6997; I.C.A., sec. 9-522.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Single version; no future-dated version."
+    },
+    {
+      "id": "co-costs-apportioned",
+      "claim": "Idaho Code 6-545 says the costs of partition, including reasonable counsel fees expended for the common benefit, referees' fees and other disbursements, must be paid by the parties in proportion to their interests, may be included in the judgment and are then a lien on the several shares, and that where litigation arises between only some parties the court may require those parties to pay its expense.",
+      "quotedLanguage": "The costs of partition, including reasonable counsel fees, expended by the plaintiff or either of the defendants for the common benefit, fees of referees, and other disbursements, must be paid by the parties respectively entitled to share in the lands divided, in proportion to their respective interests therein, and may be included and specified in the judgment. In that case they shall be a lien on the several shares, ... When, however, litigation arises between some of the parties only, the court may require the expense of such litigation to be paid by the parties thereto, or any of them.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "costs"
+      ],
+      "sourceIds": [
+        "idcode-6-545"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-545) C.C.P. 1881, sec. 531; R.S., R.C., & C.L., sec. 4604; C.S., sec. 7020; I.C.A., sec. 9-545.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'For the common benefit' limits which counsel fees are shared. Do not estimate costs. Single version; no future-dated version."
+    },
+    {
+      "id": "co-lien-on-undivided-interest",
+      "claim": "Idaho Code 6-518 says that when a lien is on an undivided interest of one of the parties, the lien, if a partition is made, becomes a charge only on the share assigned to that party, after that share's proportion of the partition costs.",
+      "quotedLanguage": "When a lien is on an undivided interest or estate of any of the parties, such lien, if a partition be made, shall thenceforth be a charge only on the share assigned to such party; but such share must first be charged with its just proportion of the costs of the partition, in preference to such lien.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "liens",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "idcode-6-518"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-518) C.C.P. 1881, sec. 504; R.S., R.C., & C.L., sec. 4577; C.S., sec. 6993; I.C.A., sec. 9-518.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Shows a lien can attach to one co-owner's undivided interest. Do not say whether a particular judgment against one co-owner attaches; see ln- claims on judgment liens."
+    },
+    {
+      "id": "co-waste-treble-damages",
+      "claim": "Idaho Code 6-201 says that if a joint tenant or tenant in common of real property commits waste on it, any person aggrieved may bring an action against them, in which there may be judgment for treble damages.",
+      "quotedLanguage": "If a guardian, tenant for life or years, joint tenant or tenant in common of real property, commit waste thereon, any person aggrieved by the waste may bring an action against him therefor, in which action there may be judgment for treble damages.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "co-ownership",
+        "waste"
+      ],
+      "sourceIds": [
+        "idcode-6-201"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-201) C.C.P. 1881, sec. 472; R.S., R.C., & C.L., sec. 4530; C.S., sec. 6957; I.C.A., sec. 9-201.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'May be' treble. The statute does not define waste; do not define it. Single version; no future-dated version."
+    },
+    {
+      "id": "co-uphpa-2023-bill-not-in-code",
+      "claim": "Idaho Senate Bill 1090 (2023) proposed adding the Uniform Partition of Heirs Property Act to the Idaho Code as a new chapter 16 of Title 15; the Legislature's current Title 15 chapter list ends at chapter 15, and Title 6, chapter 5 (partition) contains no heirs property sections.",
+      "quotedLanguage": "RELATING TO THE UNIFORM PARTITION OF HEIRS PROPERTY ACT; AMENDING TITLE 15, ... by the addition thereto of a NEW CHAPTER, to be known and designated as Chap- ... UNIFORM RECOGNITION OF SUBSTITUTE DECISION-MAKING DOCUMENTS ACT",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "sourceIds": [
+        "idleg-2023-s1090",
+        "idleg-2023-s1090-text",
+        "idcode-title-15-chapters"
+      ],
+      "confidence": "MEDIUM",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Absence claim, hence MEDIUM. Evidence: (1) the printed bill would have created 'Chapter 16, Title 15' (the extracted PDF breaks 'Chap-/ter 16' across lines, so the quote stops at 'Chap-'); (2) the bill status page lists only 02/13 'Introduced; read first time; referred to JR for Printing' and 02/14 'Reported Printed; referred to Judiciary & Rules', strings encoded with &#160; in the cache and so cited, not quoted; (3) the Title 15 index fetched 2026-12-10 ends at chapter 15; (4) the Title 6 ch. 5 index lists 6-501 to 6-547 with no heirs property sections. A web search found no later Idaho UPHPA bill (2024 to 2026); that search was not a primary source. Prose must say 'we found no enacted version', never 'Idaho has rejected' the act."
+    },
+    {
+      "id": "co-1099s-multiple-transferors-allocation",
+      "claim": "The IRS instructions for Form 1099-S require a separate Form 1099-S for each of multiple transferors of the same real estate, require the filer at or before closing to request from the transferors an allocation of the gross proceeds among them (which need not be in writing), and, where no allocation or conflicting allocations are received, require each transferor's form to report the total unallocated gross proceeds.",
+      "quotedLanguage": "For multiple transferors of the same real estate, you must file a separate Form 1099-S for each transferor. At or before closing, you must request from the transferors an allocation of the gross proceeds among the transferors. The request and the response are not required to be in writing. ... If you do not receive any allocation or you receive conflicting allocations, report on each transferor's Form 1099-S the total unallocated gross proceeds.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "co-ownership",
+        "federal-tax",
+        "closing"
+      ],
+      "sourceIds": [
+        "irs-i1099s"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Spouses at closing are a single transferor (ds-1099s-spouses-single-transferor); do not restate that here. The instruction is addressed to the filer (normally the person responsible for closing). Do not say what tax a co-owner owes."
+    }
+  ]
+}

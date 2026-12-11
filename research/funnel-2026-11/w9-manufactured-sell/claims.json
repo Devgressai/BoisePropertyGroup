@@ -1,0 +1,273 @@
+{
+  "claims": [
+    {
+      "id": "ms-fha-title-ii-manufactured-eligibility",
+      "claim": "HUD Handbook 4000.1 says that to be eligible for FHA insurance as a Single Family Title II mortgage, manufactured housing must, among other things, have a floor area of at least 400 square feet; carry the HUD Certification Label or a label verification letter issued on behalf of HUD showing it was built on or after June 15, 1976, to the federal construction and safety standards; be classified as real estate (though not necessarily for state tax purposes); be designed for a permanent foundation built to HUD's Permanent Foundations Guide for Manufactured Housing; and have been transported directly from the manufacturer or dealership to the site.",
+      "quotedLanguage": "To be eligible for FHA mortgage insurance as a Single Family Title II Mortgage, all Manufactured Housing must: ... have a floor area of not less than 400 square feet; ... have the HUD Certification Label affixed or have obtained a letter of label verification issued on behalf of HUD, evidencing the house was constructed on or after June 15, 1976, in compliance with the Federal Manufactured Home Construction and Safety Standards; ... be classified as real estate (but need not be treated as real estate for purposes of state taxation); ... be designed to be used as a dwelling with a permanent foundation built in accordance with the Permanent Foundations Guide for Manufactured Housing (PFGMH); and ... have been directly transported from the manufacturer or the dealership to the site.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Handbook 4000.1 Update 18, II.A.1 (Title II forward mortgages). Also requires one-family design and a permanent chassis; not listed in prose. The direct-transport rule means a home moved from an earlier site may not qualify; do not apply that to any reader's home."
+    },
+    {
+      "id": "ms-fha-pre-1976-ineligible",
+      "claim": "HUD Handbook 4000.1 says manufactured homes produced before June 15, 1976 are ineligible for FHA-insured financing.",
+      "quotedLanguage": "Manufactured Homes produced prior to that date are ineligible for insured financing",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Appraiser section II.D.5.b; 'that date' is June 15, 1976 in the preceding bullet. Title I Property Improvement loans are a separate program that allows older homes; this claim is about Title II insured mortgages."
+    },
+    {
+      "id": "ms-fha-foundation-certification",
+      "claim": "For an FHA Title II mortgage on manufactured housing, the lender must obtain a certification from an engineer or architect licensed or registered in the state where the home is located attesting to compliance with HUD's Permanent Foundations Guide; a certification from a previous FHA-insured mortgage may be used if there are no alterations or observable damage to the foundation since, and any addition the appraiser notes must be addressed in the foundation certification.",
+      "quotedLanguage": "The Mortgagee must obtain a certification by an engineer or architect, who is licensed/registered in the state where the Manufactured Home is located, attesting to compliance with the PFGMH. ... The Mortgagee may obtain a copy of the foundation certification from a previous FHA-insured Mortgage, showing that the foundation met the guidelines published in the PFGMH that were in effect at the time of certification, provided there are no alterations and/or observable damage to the foundation since the original certification. ... If the Appraiser notes additions or alterations to the Manufactured Housing unit, the Mortgagee must ensure the addition was addressed in the foundation certification.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Handbook 4000.1 II.A.1 required documentation."
+    },
+    {
+      "id": "ms-fha-missing-label-ibts",
+      "claim": "HUD Handbook 4000.1 says that if the appraisal shows the HUD Certification Label is missing, the FHA lender must obtain label verification from the Institute for Building Technology and Safety (IBTS).",
+      "quotedLanguage": "If the appraisal indicates the HUD Certification Label is missing from the Manufactured Housing unit, the Mortgagee must obtain label verification from the Institute for Building Technology and Safety (IBTS).",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Handbook 4000.1 II.A.1. Do not state IBTS fees or turnaround; none are sourced."
+    },
+    {
+      "id": "ms-fha-title-i-home-only-loan",
+      "claim": "HUD Handbook 4000.1 describes an FHA Title I Manufactured Home Purchase Loan as a loan to buy or refinance a manufactured home exclusive of any lot or site, and says a manufactured home may be treated as personal property or chattel when it retains its vehicle title, or as realty where the state or locality treats it that way and its vehicle title is surrendered and canceled.",
+      "quotedLanguage": "Manufactured Home Purchase Loan refers to a Loan for the purchase or refinancing of a Manufactured Home exclusive of any lot or site ... may be treated as Personal Property or Chattel when it retains its vehicle title (or certificate of title); or ... may be treated as realty by the state or locality in which the Property is located, and for which the vehicle title is surrendered and canceled.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha",
+        "title-i"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Title I Manufactured Home Loan Program, Handbook 4000.1 II.E.4. Do not state Title I loan limits or terms."
+    },
+    {
+      "id": "ms-fha-title-i-site-lease",
+      "claim": "For an FHA Title I manufactured home loan on a leased site in a community of three or more manufactured homes on adjacent lots owned by the same entity, the lender must verify that the lease runs at least three years, is renewable for successive terms of one year or more, and requires at least 180 days' written notice of termination if the lessee must move because the community is closing.",
+      "quotedLanguage": "For a leased site in a community of three or more Manufactured Homes on adjacent lots which are all owned by the same entity, the Lender must verify that the lease includes the following provisions: ... the lease term must be for a term of three years or longer; ... the lease term must be renewable upon the expiration of the original term by successive terms of one year or more; and ... the lease must require the lessor to provide the lessee written notice of termination of the lease not less than 180 Days prior to the expiration of the current lease term in the event the lessee is required to move due to the closing of the manufactured home community.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "fha",
+        "title-i",
+        "manufactured-home-parks"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Handbook 4000.1 II.E.4 Site Lease. A lender requirement for the lease; Idaho's Manufactured Home Residency Act sets the park's own obligations (mh2- claims). Do not merge the two."
+    },
+    {
+      "id": "ms-va-manufactured-real-estate-foundation-size",
+      "claim": "VA's Lenders Handbook requires a manufactured home and its site to be a real estate entity under state law, the home to be on a permanent foundation that meets state and local requirements and to be built to HUD's construction and safety standards, and the home to have a floor area of at least 400 square feet for a single-wide or 700 square feet for a double-wide.",
+      "quotedLanguage": "The manufactured home and site must be considered a real estate entity in accordance with state law and meet all local zoning requirements for real estate. ... The manufactured home must be placed on a permanent foundation, constructed to withstand both supporting loads and wind-overturning loads, that meets state and local requirements. ... The manufactured home must be built to HUD Manufactured Home Construction and Safety Standards. ... The manufactured home must have a floor area of not less than 400 square feet for a singlewide, or 700 square feet for a double wide manufactured home.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "va-loans"
+      ],
+      "sourceIds": [
+        "va-pamphlet-26-7-ch12"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Pamphlet 26-7 Chapter 12, Topic 40 (change date March 28, 2019)."
+    },
+    {
+      "id": "ms-fnm-home-and-land-real-property",
+      "claim": "Fannie Mae's Selling Guide requires a manufactured home loan to be secured by both the home and the borrower's interest in the land, with both legally classified as real property under state law, and treats manufactured homes on leased land subject to a ground lease as ineligible unless they are in a Fannie Mae-approved condo or PUD project.",
+      "quotedLanguage": "manufactured homes located on leased land and subject to a ground lease, unless located in a Fannie Mae-approved condo or PUD project ... The loan must be secured by both the manufactured home and the borrower's interest in the land on which it is situated, and both the manufactured home and the land must be legally classified as real property under applicable state law.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "conventional-loans"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b5-2-02"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B5-2-02 (12/10/2025). The first fragment is from the 'Ineligible Manufactured Housing Criteria' list."
+    },
+    {
+      "id": "ms-fnm-label-axles-width-area",
+      "claim": "Fannie Mae's Selling Guide requires an existing manufactured home's compliance with HUD's standards to be evidenced by a HUD Data Plate or HUD Certification Labels, with an IBTS label verification letter or duplicate data plate as the alternative, and makes the loan ineligible for sale to Fannie Mae if neither can be obtained; it also requires the towing hitch, wheels and axles to be removed and the home to be at least 12 feet wide with at least 400 square feet of above-grade finished area.",
+      "quotedLanguage": "Compliance with these standards will be evidenced by the presence of either a HUD Data Plate or the HUD Certification Label(s) for each section of the home for existing construction. ... If neither of these can be obtained, the loan is not eligible for sale to Fannie Mae. ... the lender must obtain either a label verification letter with the same information contained on the HUD Certification Label(s) or duplicate HUD Data Plate from the Institute for Building Technology and Safety ... The towing hitch, wheels, and axles must be removed. The dwelling must assume the characteristics of site-built housing. ... The manufactured home must be at least 12 feet wide and have a minimum of 400 square feet of above-grade finished area.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "conventional-loans"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b2-3-02"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B2-3-02 (02/04/2026). 'If neither of these can be obtained' follows the sentence offering the IBTS alternative; read in order on the page."
+    },
+    {
+      "id": "ms-fnm-title-surrender-and-title-insurance",
+      "claim": "Fannie Mae's Selling Guide requires that, where state law permits, any certificate of title to the manufactured home be surrendered to the appropriate state authority, with evidence of the surrender kept in the loan file; that the mortgage be recorded in the land records and identify the property as including both the home and the land; and that a standard real property title policy insure the home as part of the real property, with an ALTA 7, 7.1 or 7.2 endorsement or whatever endorsement the jurisdiction requires.",
+      "quotedLanguage": "a certificate of title has been issued, but state law provides for or permits surrender of the certificate of title, the lender must obtain, and retain as part of the loan file, evidence that the certificate has been surrendered. ... A mortgage, deed of trust, or security deed must be recorded in the land records and must identify the encumbered property as including both the home and the borrower's interest in the land. ... If applicable state law so permits, any certificate of title to the manufactured home must be surrendered to the appropriate state government authority. ... The mortgage must be covered under a standard real property title insurance policy that insures that the manufactured home is part of the real property that secures the loan. ... Endorsement 7, 7.1, or 7.2 or any other endorsement required in the applicable jurisdiction for manufactured homes to be treated as real property must be included in the file.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "conventional-loans",
+        "title"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b5-2-05"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B5-2-05 (12/10/2025). Fannie Mae's own state titling notes are expressly not legal advice. How Idaho's 63-304 declaration (which attaches the title) maps onto 'surrender' is for the title company and an attorney; do not assert it."
+    },
+    {
+      "id": "ms-fnm-affixture-affidavit-converted-home",
+      "claim": "Fannie Mae's Selling Guide requires the borrower to sign an Affidavit of Affixture, but not for a manufactured home already converted from personal property to real property under applicable law, unless that law requires a new affidavit.",
+      "quotedLanguage": "The borrower(s) must sign an Affidavit of Affixture ... If the manufactured home was previously converted from personal property to real property in accordance with applicable law, the Affidavit is not required by Fannie Mae unless applicable law requires a new Affidavit.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "manufactured-homes",
+        "lender-property-standards",
+        "conventional-loans",
+        "title"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b5-2-05"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B5-2-05."
+    }
+  ]
+}

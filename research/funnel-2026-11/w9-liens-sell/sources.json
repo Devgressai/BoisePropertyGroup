@@ -1,0 +1,165 @@
+{
+  "sources": [
+    {
+      "id": "idsos-ucc-other-lien-filings-faq",
+      "title": "Idaho Secretary of State: UCC Frequently Asked Questions, Other Lien Filings (Federal, State, Medical)",
+      "publisher": "Idaho Secretary of State",
+      "organizationType": "state-government",
+      "url": "https://sos.idaho.gov/uniform-commercial-code/ucc-frequently-asked-questions-other-lien-filings-federal-state-medical",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "child-support-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1: the filing office's own description of which liens it receives and from which agencies. HTML cached via fetch-source.mjs (6a16f25de262f1be.html).",
+      "stalenessRisk": "LOW: describes filing roles set by statute (Title 45 ch. 19); contact numbers may change.",
+      "claimsSupported": [
+        "ls-sos-state-liens-three-agencies"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "istc-liens",
+      "title": "Idaho State Tax Commission: Liens",
+      "publisher": "Idaho State Tax Commission",
+      "organizationType": "state-government",
+      "url": "https://tax.idaho.gov/online-services/compliance-audits/liens/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-29",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1: the Tax Commission's own page on its liens. HTML cached via fetch-source.mjs (70fe85d6bea11ecc.html); footer 'last updated: July 29, 2026'. The page carries a general-guidance disclaimer that current tax law governs any conflict.",
+      "stalenessRisk": "MEDIUM: agency guidance page; re-check before relying on it.",
+      "claimsSupported": [
+        "ls-istc-lien-filed-with-sos-attaches-to-house",
+        "ls-istc-lien-five-years-and-release",
+        "ls-istc-joint-liability-both-spouses"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-45-1908",
+      "title": "Idaho Code § 45-1908: Duty of filing agency to release upon satisfaction",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title45/t45ch19/sect45-1908/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "child-support-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1997",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-state-lien-release-thirty-days"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-63-3055",
+      "title": "Idaho Code § 63-3055: Release or subordination of income tax lien",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3055/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "state-tax-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1994",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-istc-partial-release-income-tax-lien"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-45-202",
+      "title": "Idaho Code § 45-202: Place of filing (federal liens)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title45/t45ch2/sect45-202/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "federal-tax-lien",
+        "liens",
+        "recording"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1992",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-federal-lien-real-property-county-recorder"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-10-1115",
+      "title": "Idaho Code § 10-1115: Additional procedure for satisfaction of judgment, disposition of money",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title10/t10ch11/sect10-1115/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "judgment-lien",
+        "liens"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1955",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ls-judgment-satisfied-by-paying-court-clerk"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "sources": [
+    {
+      "id": "ada-assessor-glossary",
+      "title": "Ada County Assessor — Assessment Glossary",
+      "publisher": "Ada County Assessor",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/property-assessments-records/appraisal-glossary/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "valuation",
+        "assessment",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "The Assessor's own published glossary, raw HTML cached. Definitions are the office's plain-language usage, not statutory definitions.",
+      "stalenessRisk": "LOW — glossary text changes rarely.",
+      "claimsSupported": [
+        "oc-ada-glossary-legal-description-and-lot",
+        "oc-ada-glossary-metes-and-bounds",
+        "oc-ada-glossary-parcel-number"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ada-assessor-gis-data",
+      "title": "Ada County Assessor — Ada County Assessor Data (GIS downloads, subdivisions and surveys)",
+      "publisher": "Ada County Assessor",
+      "organizationType": "county-government",
+      "url": "https://adacounty.id.gov/assessor/assessor-data-analytics/ada-county-assessor-data/",
+      "sourceTier": 1,
+      "jurisdiction": "Ada County, Idaho",
+      "topic": [
+        "records",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "The Assessor's official data page, raw HTML cached. States that subdivision and survey data is free and lists the Records of Survey download.",
+      "stalenessRisk": "MEDIUM — datasets and access arrangements change; datasets update twice monthly.",
+      "claimsSupported": [
+        "oc-ada-subdivisions-surveys-free"
+      ],
+      "entitiesSupported": [
+        "county:ada"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "ecfr-12-cfr-1026-38",
+      "title": "12 CFR § 1026.38 — Content of disclosures for certain mortgage transactions (Closing Disclosure)",
+      "publisher": "Office of the Federal Register (eCFR)",
+      "organizationType": "federal-government",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-E/section-1026.38",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "closing",
+        "liens",
+        "property-tax"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-12-09",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "eCFR text of Regulation Z, raw HTML cached; page states it is up to date as of 12/09/2026. Paragraph (k)(2) sets out the seller's transaction itemization.",
+      "stalenessRisk": "LOW — Regulation Z changes by rulemaking; re-check annually.",
+      "claimsSupported": [
+        "oc-closing-disclosure-seller-side-items"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

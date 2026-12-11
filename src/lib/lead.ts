@@ -62,6 +62,8 @@ export const SITUATION_FROM_PATH: Record<string, string> = {
   "/sell-house-as-is-idaho": "as-is",
   "/sell-vacant-house-idaho": "as-is",
   "/sell-house-code-violations-idaho": "as-is",
+  "/sell-fire-damaged-house-idaho": "as-is",
+  "/guides/selling-a-fire-damaged-house-in-ada-county": "as-is",
   "/guides/idaho-seller-disclosure-when-selling-as-is": "as-is",
   "/sell-rental-property-idaho": "rental",
   "/guides/selling-a-rental-with-tenants-in-idaho": "rental",

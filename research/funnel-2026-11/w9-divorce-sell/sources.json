@@ -1,0 +1,197 @@
+{
+  "sources": [
+    {
+      "id": "irs-pub-504",
+      "title": "Publication 504 (2025), Divorced or Separated Individuals",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p504",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "divorce",
+        "property-transfers",
+        "basis"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "IRS's own publication, raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/54189ba5b31aa932.html). This is the 2025 edition, 'For use in preparing 2025 Returns'; page reads 'Page Last Reviewed or Updated: 30-Apr-2026'. It states the IRC section 1041 nonrecognition rule in plain language; the Code section itself was not read.",
+      "stalenessRisk": "MEDIUM. Reissued each year; re-read when the 2026 edition is published.",
+      "claimsSupported": [
+        "ds-irs-pub504-transfer-incident-no-gain",
+        "ds-irs-pub504-incident-to-divorce-defined",
+        "ds-irs-pub504-basis-carries-over",
+        "ds-irs-pub504-joint-sale-share-state-law"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-pub-523",
+      "title": "Publication 523 (2025), Selling Your Home",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/publications/p523",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "capital-gains",
+        "home-sale-exclusion",
+        "basis"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-04-30",
+      "accessedDate": "2026-11-13",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "IRS's own publication, raw HTML cached. This is the 2025 edition, 'For use in preparing 2025 Returns'; page reads 'Page Last Reviewed or Updated: 30-Apr-2026'. No 2026 edition existed on 2026-11-13.",
+      "stalenessRisk": "MEDIUM. Reissued each year. A sale closing in 2026 is reported on a 2026 return, for which the 2026 edition (expected early 2027) will be the governing publication. Re-read then.",
+      "claimsSupported": [
+        "ds-irs-pub523-transfer-to-spouse-nothing-to-report",
+        "ds-irs-pub523-former-spouse-use",
+        "ds-irs-pub523-divorce-unforeseeable-event"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irs-i1099s",
+      "title": "Instructions for Form 1099-S (12/2026)",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/instructions/i1099s",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "reporting",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-12",
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "IRS's own instructions, raw HTML cached. Page states 'Revised: 12/2026' (continuous-use revision for 2026 information filed in early 2027) even though accessed in November 2026.",
+      "stalenessRisk": "MEDIUM — instructions are revised periodically; check the revision line before republishing.",
+      "claimsSupported": [
+        "ds-1099s-spouses-single-transferor"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "usc-12-1701j-3",
+      "title": "12 U.S.C. § 1701j-3 — Preemption of due-on-sale prohibitions (Garn-St Germain Depository Institutions Act of 1982, § 341) — United States Code, 2024 Edition",
+      "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+      "organizationType": "federal-government",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/html/USCODE-2024-title12-chap13-sec1701j-3.htm",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "lending",
+        "inheritance",
+        "mortgages"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2024",
+      "accessedDate": "2026-11-13",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "TIER 1 — U.S. Government Publishing Office edition of the United States Code, raw HTML cached. Source credit: Pub. L. 97-320, title III, § 341, Oct. 15, 1982; amended by Pub. L. 98-181, Nov. 30, 1983 (which added the 'less than five dwelling units' lead-in to subsection (d)). The codification note states the section was enacted as part of the Garn-St Germain Depository Institutions Act of 1982. The implementing regulation (12 CFR part 191) was NOT read. Only the 2024 Edition was fetched.",
+      "stalenessRisk": "LOW — federal statute last amended in 1983; changes only by Act of Congress. Re-check the newest edition on govinfo.gov before each refresh.",
+      "claimsSupported": [
+        "ds-garn-divorce-decree-transfer-exempt"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "cfpb-issue-spotlight-successor-homeowners",
+      "title": "Issue Spotlight: Homeowners face problems with mortgage companies after divorce or death of a loved one",
+      "publisher": "Consumer Financial Protection Bureau",
+      "organizationType": "federal-government",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/homeowners-face-problems-with-mortgage-companies-after-divorce-or-death-of-a-loved-one/",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "lending",
+        "inheritance"
+      ],
+      "publicationDate": "2024-12-17",
+      "updatedDate": "2024-12-17",
+      "accessedDate": "2026-11-13",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "CFPB research report (issue spotlight) dated DEC 17, 2024, raw HTML cached. It summarises consumer complaints and the agency's view of servicer obligations; it is not a regulation and makes no finding against a named company. Only the opening summary was used. Live under /data-research/ on 2026-11-13.",
+      "stalenessRisk": "MEDIUM — agency report from a prior leadership period; could be archived or withdrawn. Re-open the URL before each refresh.",
+      "entitiesSupported": [],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "ds-cfpb-release-requires-assumption"
+      ]
+    },
+    {
+      "id": "irflp-rule-506",
+      "title": "Idaho Rules of Family Law Procedure Rule 506 — Injunctions and Restraining Orders",
+      "publisher": "Idaho Supreme Court",
+      "organizationType": "state-government",
+      "url": "https://isc.idaho.gov/rules-procedure/print/irfl/506",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "divorce",
+        "court-procedure",
+        "injunctions"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2021",
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — the Idaho Supreme Court's official text of I.R.F.L.P. Rule 506, read from the court's printer-friendly rule page with raw HTML cached (the full rules index page https://isc.idaho.gov/irflp was also cached and searched). Rule footer reads '(Adopted March 29, 2021, effective July 1, 2021.)' with no later amendment shown.",
+      "stalenessRisk": "LOW — court rule; changes only by Supreme Court order. Re-check the rule's adoption/amendment line before relying on it.",
+      "claimsSupported": [
+        "ds-irflp-506-persons-bound"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "irflp-rule-504",
+      "title": "Idaho Rules of Family Law Procedure Rule 504 — Motion for Temporary Orders",
+      "publisher": "Idaho Supreme Court",
+      "organizationType": "state-government",
+      "url": "https://isc.idaho.gov/rules-procedure/print/irfl/504",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "divorce",
+        "court-procedure",
+        "temporary-orders"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2021",
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1 — the Idaho Supreme Court's official text of I.R.F.L.P. Rule 504, read from the court's printer-friendly rule page with raw HTML cached (the full rules index page https://isc.idaho.gov/irflp was also cached and searched). Rule footer reads '(Adopted March 29, 2021, effective July 1, 2021.)' with no later amendment shown.",
+      "stalenessRisk": "LOW — court rule; changes only by Supreme Court order. Re-check the rule's adoption/amendment line before relying on it.",
+      "claimsSupported": [
+        "ds-irflp-504-assets-available-to-sell"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "claims": [
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-esd-monthly-fee-65-december-2026",
+      "freshnessClass": "FAST-CHANGING",
+      "claim": "Effective December 1, 2026, the Eagle Sewer District's monthly residential service fee rose from $45 to $65, set by its Board of Directors at a public hearing on August 10, 2026; among the reasons the district gives is increasing wastewater treatment costs charged by its partner, the City of Boise.",
+      "quotedLanguage": "Effective December 1, 2026, Eagle Sewer District's monthly service fee has been increased from $45 per month to $65 per month. ... The Eagle Sewer District's Board of Directors implemented the fee increase at the Public Hearing held on August 10, 2026. ... Address increasing wastewater treatment costs charged by our partner, the City of Boise.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities",
+        "sewer"
+      ],
+      "sourceIds": [
+        "eagle-sewer-district-rate-notice-2026"
+      ],
+      "notes": "The district's own FAQ page still says $45; the dated notice governs. State as the figure in force from December 1, 2026, not as a quote."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "MEDIUM",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-esd-owner-responsible-july-tax-certification",
+      "freshnessClass": "FAST-CHANGING",
+      "claim": "The Eagle Sewer District will send a tenant a copy of the bill on request, but says that does not relieve the property owner of responsibility for getting delinquent accounts paid before the July tax certification; citing Idaho Code 42-3212(l), it certifies account balances over $102.00 to the home's property tax each July. It also levies a small amount on the property tax bill for operations, maintenance and insurance.",
+      "quotedLanguage": "This billing process has been set up as a service to our customers, but it does not relieve the property owner of any responsibility in getting delinquent accounts paid prior to the July tax certification. ... Therefore, in July of each year, Eagle Sewer District certifies account balances over $102.00 to the home's property tax for collection. ... The small amount you see levied on your property tax bill is split between the District's Operation and Maintenance costs and the property and administrative liability insurance.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities",
+        "sewer",
+        "liens",
+        "property-tax"
+      ],
+      "sourceIds": [
+        "eagle-sewer-district-general-faqs"
+      ],
+      "notes": "The $102.00 threshold is from the FAQ page, which predates the December 2026 rate increase. Do not state how the county treats the certified amount beyond what the district says."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-esd-connection-fee-and-permit-before-building-permit",
+      "freshnessClass": "FAST-CHANGING",
+      "claim": "The Eagle Sewer District board voted on August 10, 2026 to raise its sewer connection fee to $10,301 per equivalent residential unit effective December 1, 2026 (Valnova excluded, with its own schedule); a district sewer permit is required before the City of Eagle or Ada County will issue a building permit for a project inside district boundaries, and it is valid for six months.",
+      "quotedLanguage": "the Eagle Sewer District Directors voted to increase the connection fee to $10,301 per equivalent residential unit effective December 1, 2026. ... Sewer permits are valid for 6 months. ... Sewer permits are required before either the City of Eagle or Ada County will issue a building permit for a project inside District boundaries.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities",
+        "sewer",
+        "fees"
+      ],
+      "sourceIds": [
+        "eagle-sewer-district-connection-fee-memo-2026"
+      ],
+      "notes": "A connection fee falls on new connections and new building, not on an existing connected house changing hands. Do not imply a seller pays it."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-eagle-water-backflow-annual-test",
+      "freshnessClass": "FAST-CHANGING",
+      "claim": "City of Eagle Water requires customers with a backflow assembly to have it tested annually by a State of Idaho certified tester, with 2026 results due by June 16, citing IDAPA 58.01.08.552.6; untested assemblies have water service discontinued. The city says cross connections are commonly found between a drinking water system and an irrigation system, that the owner's responsibility starts at the water meter, and that all installation, maintenance and testing costs are the owner's.",
+      "quotedLanguage": "Idaho State Drinking Water regulations (IDAPA 58.01.08.552.6) require that all backflow assemblies are inspected annually. Properties with assemblies that have not been tested, have not been isolated or repaired, or replaced, shall have water service to the failed assembly discontinued. Certified test results are due no later than June 16, 2026. ... Cross connections are commonly found between a potable system and an irrigation system ... This responsibility starts at the water meter and includes your entire property's water system. ... Backflow testing must be completed by a State of Idaho certified backflow tester.",
+      "amendmentHistory": null,
+      "topic": [
+        "utilities",
+        "water"
+      ],
+      "sourceIds": [
+        "eagle-water-backflow-page"
+      ],
+      "notes": "Applies to City of Eagle Water customers. Do not carry it to Veolia's Eagle service area. The due date is set yearly."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-impact-fees-city-park-pathway-police",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 7-6-4 and 7-6-5 collect the city's development impact fee, which funds police, park and pathway facilities, at issuance of a building permit or manufactured/mobile home installation permit (Ord. 775, 2017, amended by Ord. 835, 2020).",
+      "quotedLanguage": "The development impact fee shall be paid and collected at the time of issuance of a building permit or a manufactured/mobile home installation permit. ... The capital improvement projects to be financed by the impact fee are those designated as police facilities, park facilities and pathway facilities",
+      "amendmentHistory": null,
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "eagle-code-7-6-3"
+      ],
+      "notes": "No amounts: the fee schedule is a separate city document not read here."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-impact-fees-fire-two-districts",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 7-6-18 imposes fire impact fees on all new development within the city and the Eagle Fire District and Star Fire Protection District, collected by the city and transferred to each district (Ord. 835, 2020, amended by Ord. 948, March 25, 2025).",
+      "quotedLanguage": "Fire impact fees are hereby imposed on all new development within the conterminous boundaries of the City and the Eagle Fire District and Star Fire Protection District.",
+      "amendmentHistory": null,
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "eagle-code-7-6-19"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-impact-fees-county-jail-coroner-ems",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Since Ord. 955 (November 17, 2025), Eagle City Code 7-6-19, 7-6-20 and 7-6-21 also impose jail, coroner and emergency medical services impact fees on all new development within the city, collected by the city and transferred to Ada County.",
+      "quotedLanguage": "Jail impact fees are hereby imposed on all new development within the conterminous boundaries of the City. ... Coroner impact fees are hereby imposed on all new development within the conterminous boundaries of the City. ... Emergency Medical Services impact fees are hereby imposed on all new development within the conterminous boundaries of the City.",
+      "amendmentHistory": null,
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "eagle-code-7-6-19"
+      ],
+      "notes": "Ordinance number and date are from each section's history note on the code page."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-impact-fee-replacement-exemption-must-be-claimed",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 7-6-3 exempts from impact fees rebuilding the same floor space within two years of a fire or other catastrophe, remodeling that adds no service units, and replacing an existing residential unit (including a modular or manufactured/mobile home) with another on the same lot without adding service units; an exemption must be claimed on applying for the building permit, or it is deemed waived.",
+      "quotedLanguage": "Rebuilding the same amount of floor space of a structure which was destroyed by fire or other catastrophe, providing the structure is rebuilt and ready for occupancy within two (2) years of its destruction; ... Replacing an existing residential unit, including a modular building or manufactured/mobile home, with another residential unit on the same lot, provided that the number of service units does not increase; ... An exemption must be claimed by the fee payer upon application for a building permit. Any exemption not so claimed shall be deemed waived by the fee payer.",
+      "amendmentHistory": null,
+      "topic": [
+        "impact-fees",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "eagle-code-7-6-3"
+      ],
+      "notes": "7-6-18 to 7-6-21 apply the same exemptions to the fire and county fees ('subject to the same rules and procedures')."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-historic-register-and-registry",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 8-9-1 requires the city clerk to keep a current register and map of designated historic properties, landmarks and districts, open to public review; separately, the Historic Preservation Commission, which is authorized to oversee historic properties in the city, publishes a Municipal Registry of sites it has deemed historically significant.",
+      "quotedLanguage": "The city clerk's office shall maintain a current register and map of all historic properties, landmarks and districts. Such register and map shall be made available for public and governmental review. ... The Commission acts in an advisory capacity to the City Council and is authorized to oversee historic properties within the City of Eagle. ... The Municipal Registry for Eagle, Idaho (PDF): The Commission has deemed these sites historically significant",
+      "amendmentHistory": null,
+      "topic": [
+        "historic"
+      ],
+      "sourceIds": [
+        "eagle-code-8-9-1",
+        "eagle-historic-preservation-commission-page"
+      ],
+      "notes": "Whether a registry site is designated by ordinance under chapter 8-9 was not established. Never say a given house is designated."
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-historic-alteration-permit-180-days",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 8-9-7 requires a building department permit before demolition, remodeling, rehabilitation or renovation of any property or landmark given historic designation or with designation pending, and lets the Historic Preservation Commission delay approval for up to 180 days while it negotiates with the owner to find a way to preserve the property.",
+      "quotedLanguage": "A permit must be obtained from the building department prior to the demolition, remodeling, rehabilitation or renovation of any property or landmark which has been given historic designation or for which such designation is pending. The commission may delay approval of such permit for a maximum of one hundred eighty (180) days, during which time the commission may negotiate with the owner and with any other parties in an effort to find a means of preserving the property.",
+      "amendmentHistory": null,
+      "topic": [
+        "historic",
+        "building-permits"
+      ],
+      "sourceIds": [
+        "eagle-code-8-9-7"
+      ],
+      "notes": null
+    },
+    {
+      "entity": [
+        "city:eagle"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "eg2-historic-minimum-maintenance",
+      "freshnessClass": "SLOW-CHANGING",
+      "claim": "Eagle City Code 8-9-12 bars the owner of a designated historic property, or of property in a designated historic district, from letting it fall into disrepair that may cause deterioration of exterior features, including interior conditions that cause exterior deterioration.",
+      "quotedLanguage": "The owner of a designated historic property, landmark, structure, area or site, or property, landmark, structure, area or site within a designated historic district, shall not permit such property, landmark, building, structure, area or site to fall into a state of disrepair",
+      "amendmentHistory": null,
+      "topic": [
+        "historic",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "eagle-code-8-9-7"
+      ],
+      "notes": null
+    }
+  ]
+}

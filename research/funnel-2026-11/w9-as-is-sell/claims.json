@@ -1,0 +1,268 @@
+{
+  "claims": [
+    {
+      "id": "ai-fha-mpr-safe-sound-secure",
+      "claim": "HUD Handbook 4000.1 says FHA's Minimum Property Requirements are general requirements that all homes insured by FHA be safe, sound, and secure, and that when the appraiser's observation shows a property does not comply with HUD's Property Acceptability Criteria, the appraiser must note all repairs necessary to make it comply, together with the estimated cost to cure.",
+      "quotedLanguage": "Minimum Property Requirements refer to general requirements that all homes insured by FHA be safe, sound, and secure. ... When the Appraiser’s observation of a Property reveals noncompliance with the Property Acceptability Criteria, the Appraiser must note all repairs necessary to make the Property comply with HUD’s Property Acceptability Criteria, together with the estimated cost to cure.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Handbook 4000.1 Update 18 (issued 2026-08-12), section II.A.3.a, effective (11/10/2026). Applies to FHA-insured Title II forward mortgages. Say 'homes insured by FHA'; never say a cash buyer is 'exempt' as a legal conclusion. Do not list MPR items beyond what is quoted."
+    },
+    {
+      "id": "ai-fha-reject-or-correct-before-approval",
+      "claim": "Under HUD Handbook 4000.1, when defective conditions exist and correction is not feasible, the FHA lender must reject the property, and it may approve a property only after confirming that all defects reported by the appraiser have been corrected.",
+      "quotedLanguage": "When defective conditions exist and correction is not feasible, the Mortgagee must reject the Property. The Mortgagee may only approve a Property after the Mortgagee confirms that all defects reported by the Appraiser have been corrected.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Title II forward mortgage section (II.A.3.a.i). The HECM section adds a Repair Set-Aside alternative; this claim is the forward-mortgage rule only. 203(k) is a separate route (ai-fha-203k-after-repairs)."
+    },
+    {
+      "id": "ai-fha-defective-conditions-defined",
+      "claim": "HUD Handbook 4000.1 defines defective conditions as defective construction, evidence of continuing settlement, excessive dampness, leakage, decay, termites, environmental hazards or other conditions affecting the health and safety of occupants, collateral security or structural soundness of the dwelling.",
+      "quotedLanguage": "Defective Conditions refer to defective construction, evidence of continuing settlement, excessive dampness, leakage, decay, termites, environmental hazards or other conditions affecting the health and safety of occupants, collateral security or structural soundness of the dwelling.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Appraiser section II.D.3 (Determination of Defective Conditions). Definition only: whether any house has a defective condition is the appraiser's and lender's call."
+    },
+    {
+      "id": "ai-fha-203k-after-repairs",
+      "claim": "HUD Handbook 4000.1 says that if the mortgage is to be insured under the 203(k) program, the FHA lender must confirm that the property will comply with the eligibility criteria upon completion of repairs and improvements.",
+      "quotedLanguage": "If the Mortgage is to be insured under the 203(k) program, the Mortgagee must confirm that the Property will comply with the following eligibility criteria upon completion of repairs and improvements.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "fha"
+      ],
+      "sourceIds": [
+        "hud-handbook-4000-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Balancing fact: a financed buyer can buy a house needing work through 203(k). Do not describe 203(k) limits, costs or timelines; none are claimed here."
+    },
+    {
+      "id": "ai-va-mprs-before-guaranty",
+      "claim": "VA's Lenders Handbook (Pamphlet 26-7, Chapter 12) says properties must meet VA's Minimum Property Requirements before VA guarantees the loan, that MPRs help ensure a property is safe, structurally sound and sanitary, and that the appraiser prepares origination appraisals subject to the completion of any MPR repairs that appear to be needed.",
+      "quotedLanguage": "VA has established Minimum Property Requirements (MPRs) to protect the interests of Veterans, lenders, servicers, and VA. Properties must meet these requirements prior to guaranty of the loan by VA. ... MPRs help ensure that the property is safe, structurally sound, and sanitary. ... The appraiser will prepare origination appraisals \"subject to\" the completion of any MPR repairs that appear to be needed",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "va-loans"
+      ],
+      "sourceIds": [
+        "va-pamphlet-26-7-ch12"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Chapter 12, Topic 1 (change date February 27, 2026). Applies to VA-guaranteed loans."
+    },
+    {
+      "id": "ai-va-defective-conditions-unacceptable",
+      "claim": "VA's Lenders Handbook says conditions that impair the safety, sanitation or structural soundness of the dwelling make the property unacceptable until the defects have been remedied and the probability of further damage eliminated, and gives as examples defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay and termites.",
+      "quotedLanguage": "Conditions which impair the safety, sanitation, or structural soundness of the dwelling will cause the property to be unacceptable until the defects or conditions have been remedied and the probability of further damage eliminated. ... Examples of defective conditions include: defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay, and termites.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "va-loans"
+      ],
+      "sourceIds": [
+        "va-pamphlet-26-7-ch12"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Chapter 12, Topic 21 (change date October 18, 2019)."
+    },
+    {
+      "id": "ai-va-no-cosmetic-repairs",
+      "claim": "VA's Lenders Handbook tells the appraiser not to recommend repairs of cosmetic items, items involving minor deferred maintenance or normal wear and tear, or items that are inconsequential in relation to the overall condition of the property.",
+      "quotedLanguage": "The appraiser should not recommend repairs of cosmetic items, items involving minor deferred maintenance or normal wear and tear, or items that are inconsequential in relation to the overall condition of the property.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "va-loans"
+      ],
+      "sourceIds": [
+        "va-pamphlet-26-7-ch12"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Chapter 12, Topic 1.f. Balancing fact: VA's MPRs do not reach cosmetic condition."
+    },
+    {
+      "id": "ai-va-waiver-of-mpr-repairs",
+      "claim": "After the Notice of Value is issued, VA will consider waiving MPR repairs at the Veteran's request only if the request is signed by the Veteran, the lender concurs, and the property is habitable from the standpoint of safety, structural soundness and sanitation.",
+      "quotedLanguage": "After the NOV has been issued, at the request of the Veteran, VA will consider waiving MPR repairs if the following conditions are met: the request is signed by the Veteran, the lender concurs with the Veteran’s request, and the property is habitable from the standpoint of safety, structural soundness, and sanitation.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "va-loans"
+      ],
+      "sourceIds": [
+        "va-pamphlet-26-7-ch12"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Chapter 12, Topic 43 (change date March 28, 2019). 'Will consider' is not 'will grant'; the same topic says VA may reduce the value by the waived repair's contributory value."
+    },
+    {
+      "id": "ai-fnm-c6-repair-to-c5",
+      "claim": "Fannie Mae's Selling Guide says that if any portion of the dwelling is rated C6, the whole dwelling must be rated C6; that loans secured by C6 properties are not eligible for sale to Fannie Mae; and that deficiencies affecting safety, soundness or structural integrity must be repaired to a minimum condition rating of C5 before the loan is sold.",
+      "quotedLanguage": "if any portion of the dwelling is rated a C6, the whole dwelling must be rated a C6. Loans secured by properties with a condition rating of C6 are not eligible for sale to Fannie Mae. Any deficiencies impacting the safety, soundness, or structural integrity of the property must be repaired with a resulting minimum condition rating of C5 prior to sale of the loan.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "conventional-loans"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b4-1-3-06"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B4-1.3-06 (06/04/2025). Governs which loans Fannie Mae buys; a lender holding a loan itself is outside this rule. Say 'a loan sold to Fannie Mae', never 'any conventional loan'."
+    },
+    {
+      "id": "ai-fnm-c6-definition",
+      "claim": "Fannie Mae's Selling Guide defines a C6 condition rating as improvements with substantial damage or deferred maintenance, with deficiencies or defects severe enough to affect the safety, soundness or structural integrity of the improvements.",
+      "quotedLanguage": "The improvements have substantial damage or deferred maintenance with deficiencies or defects that are severe enough to affect the safety, soundness, or structural integrity of the improvements.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "conventional-loans"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b4-1-3-06"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B4-1.3-06 condition rating table, C6 row."
+    },
+    {
+      "id": "ai-fnm-c1-to-c5-eligible-as-is",
+      "claim": "Fannie Mae's Selling Guide describes a C5 property as having obvious deferred maintenance and needing some significant repairs, and says properties rated C1 through C5 are eligible in as-is condition.",
+      "quotedLanguage": "The improvements feature obvious deferred maintenance and are in need of some significant repairs. ... Properties with condition ratings C1, C2, C3, C4, and C5 as previously defined are eligible in “as is” condition.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "lender-property-standards",
+        "as-is",
+        "conventional-loans"
+      ],
+      "sourceIds": [
+        "fanniemae-sel-b4-1-3-06"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "B4-1.3-06. Balancing fact, and a correction to the research prompt: C5 does NOT require repair under Fannie Mae's guide; only C6 does."
+    }
+  ]
+}

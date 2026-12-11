@@ -1,0 +1,79 @@
+{
+  "page": "selling-a-house-by-owner-in-idaho",
+  "file": "guide-content.ts",
+  "currentWords": 915,
+  "wordsAdded": 1013,
+  "sections": [
+    {
+      "insertAfter": "Do you need a real estate license to sell your own house in Idaho?",
+      "heading": "Can you pay an agent for part of the job and still sell it yourself?",
+      "body": [
+        "Idaho's license law allows it, on terms the statute sets. The law says no license is needed for an owner to dispose of its own property, though that exception may not be used to evade the chapter. A seller is not represented by a brokerage unless the two agree to representation in a separate written document, and no representation can be assumed or created orally or by implication.",
+        "The statute's word for a seller without that agreement is \"customer\", and the brokerage helping is a nonagent. Idaho Code 54-2086 still gives that seller duties: to perform ministerial acts to assist the sale, with honesty, good faith, reasonable skill and care; to account properly for money or property placed with the brokerage; and to disclose to the seller all adverse material facts the licensee actually knew or reasonably should have known. The statute defines ministerial acts as the reasonably necessary and customary acts licensees perform in assisting a transaction to its closing. Those duties are mandatory and cannot be waived by agreement.",
+        "The same section says nothing in it prohibits a brokerage from charging a separate fee or commission for each service it provides. It also says a nonagent brokerage owes the seller no duty to investigate the buyer's financial condition, so that check stays with you. The Real Estate Commission's License Lookup confirms that a licensee is licensed in Idaho and shows formal disciplinary actions from the last five years."
+      ],
+      "claims": [
+        "vb-own-account-exception-no-evasion",
+        "fs2-representation-only-by-separate-writing",
+        "fs2-nonagent-duties-to-customer",
+        "fs2-customer-and-ministerial-acts-defined",
+        "fs2-separate-fee-per-service-duties-mandatory",
+        "fs2-nonagent-no-duty-to-check-buyer-finances",
+        "vb-irec-license-lookup"
+      ]
+    },
+    {
+      "insertAfter": "Do you need a real estate license to sell your own house in Idaho?",
+      "heading": "Who writes the purchase agreement when there is no agent?",
+      "body": [
+        "Idaho law requires the agreement to be in writing and signed, and it does not require a license for an owner selling its own property. Under Idaho Code 9-505, an agreement for the sale of real property is invalid unless it, or a note or memorandum of it, is in writing and subscribed by the party charged or that party's agent. If an agent signs, the agent's authority must also be in writing, signed by the party being charged.",
+        "If a brokerage is helping either side, its own rules attach to the paperwork. Idaho Code 54-2085 requires the brokerage's relationship with the buyer and the seller to be settled, and every necessary agreement signed, no later than the preparation of a purchase and sale agreement. It also requires the agreement, or an attachment to it, to carry a representation confirmation.",
+        "Once signed, the agreement is enforced in court, not by the Real Estate Commission. The Commission says it cannot enforce, modify, rescind or cancel purchase and sale agreements, and it treats earnest money disputes as civil matters it cannot decide. A question about what your agreement should say, or what it means, is one for an Idaho attorney before you sign."
+      ],
+      "claims": [
+        "fs2-sale-agreement-in-writing-9-505",
+        "vb-own-account-exception-no-evasion",
+        "fs2-relationship-set-before-purchase-agreement",
+        "vb-irec-investigates-unlicensed-practice",
+        "vb-irec-earnest-money-disputes-civil"
+      ]
+    },
+    {
+      "insertAfter": "What about lead paint in an older house?",
+      "heading": "Does fair housing law apply when you sell your own house?",
+      "body": [
+        "Part of it applies whatever exemption you meet. The federal Fair Housing Act, at 42 U.S.C. 3603(b), takes most of section 3604 off a single-family house sold by a private individual owner who owns no more than three such houses at a time. The exemption has conditions. An owner who was not living in the house at the sale, and was not its most recent resident, gets it for only one such sale in any twenty-four month period. It holds only if the house is sold without the sales facilities or services of any real estate broker, agent or salesman, and without any advertisement or notice that violates section 3604(c). Attorneys, escrow agents, title companies and similar help needed to transfer title do not count against it.",
+        "Section 3604(c) is the part the exemption never removes. It makes it unlawful to make, print or publish any notice, statement or advertisement about the sale of a dwelling that indicates any preference, limitation or discrimination based on race, color, religion, sex, handicap, familial status or national origin, or an intention to make one.",
+        "Idaho has its own statute, with its own list. The Idaho Human Rights Act makes it a prohibited act for an owner or any other person engaging in a real estate transaction to discriminate because of race, color, religion, sex, national origin or disability. That includes refusing to engage in a real estate transaction with a person, and publishing a statement, advertisement or sign that indicates an intent to discriminate. The exceptions the Act lists for that subsection, in Idaho Code 67-5910, cover certain rentals where the owner or a family member lives in the building. None is written for an individual owner selling a house. Whether either law reaches a particular sale is a question for an Idaho attorney."
+      ],
+      "claims": [
+        "fs2-fha-single-family-owner-exemption",
+        "fs2-fha-3604c-advertising",
+        "fs2-idaho-hra-owner-real-estate-acts",
+        "fs2-idaho-hra-subsection-8-rental-limits"
+      ]
+    },
+    {
+      "insertAfter": "Who holds the earnest money and runs the closing?",
+      "heading": "How do you keep closing money from being wired to a fraudster?",
+      "body": [
+        "Check every change to payment instructions through a second channel you set up yourself. A 2018 alert from the FBI's Internet Crime Complaint Center says victims at all levels of a real estate transaction have reported email compromise schemes, and it names title companies, law firms, real estate agents, buyers and sellers. Victims most often report a spoofed email, sent or received in the name of one of those participants, telling the recipient to change the payment type or location to a fraudulent account. The Idaho Real Estate Commission warns about the same last-minute wiring instructions.",
+        "The alert says the actors use information publicly available on real estate listing sites, which may include homes for sale and the progress of a sale, such as \"under contract\". It adds that they often ask for a payment planned as a check to be sent by wire instead. Its advice is to verify all requests for a change in payment type or location, to be wary of any communication that happens only by email, and to set up a second way to confirm.",
+        "If money has gone to the wrong account, the alert says time is of the essence. First ask your financial institution to recall the funds. Then report the transfer to your local FBI office, and file a complaint at ic3.gov whatever the amount."
+      ],
+      "claims": [
+        "fs2-ic3-real-estate-participants-targeted",
+        "vb-irec-wire-diversion-warning",
+        "fs2-ic3-listing-sites-and-check-to-wire",
+        "fs2-ic3-verify-changes-second-channel",
+        "fs2-ic3-recall-funds-and-report"
+      ]
+    }
+  ],
+  "introAddition": null,
+  "existingSectionEdit": {
+    "heading": "How do you price it when Idaho does not publish sale prices?",
+    "appendToLastParagraph": " What each of those sources is, and what an assessor's value, a broker price opinion and a licensed appraisal can tell you, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
+    "why": "The brief says this section stays short and links to the new value guide. additions.json cannot edit an existing section, so the one-sentence link is supplied here for the merger to append by hand. Not counted in wordsAdded. Optional heading fix for the merger: the existing heading says Idaho 'does not publish sale prices'; the brief's wording rule is that the price is not a required element of the deed, so 'How do you price it when sale prices are not on the deed?' would match it."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "id": "idcode-15-3-911",
+      "title": "Idaho Code § 15-3-911: Partition for purpose of distribution",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch3/sect15-3-911/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1971",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ih-partition-for-distribution"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-501",
+      "title": "Idaho Code § 6-501: When partition may be had",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-501/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "co-ownership",
+        "partition",
+        "title"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Pre-1971 compiled section; history note lists no later amendment. Wave 9 agent 3 (co-owner guide) may register the same URL; reuse one id on merge.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ih-cotenant-partition-action"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

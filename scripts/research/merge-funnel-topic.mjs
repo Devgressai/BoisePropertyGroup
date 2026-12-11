@@ -11,7 +11,10 @@
  * Then run: sync-sources → build-claims → check-evidence → verify-quotes.
  * It refuses to run twice for the same slug.
  *
- * Usage: node scripts/research/merge-funnel-topic.mjs <topic> [--as guide|decision|none]
+ *               or src/data/topic-pages.ts as a BOFU situation page (--as situation;
+ *               guide.json may carry `eyebrow` and `guides`)
+ *
+ * Usage: node scripts/research/merge-funnel-topic.mjs <topic> [--as guide|decision|situation|none]
  */
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -81,14 +84,14 @@ if (as === "guide") {
   if (t.includes(`slug: "${guide.slug}"`)) throw new Error(`topic ${guide.slug} already merged`);
   const page = {
     slug: guide.slug,
-    kind: "decision",
+    kind: as === "situation" ? "situation" : "decision",
     title: guide.title,
     h1: guide.h1,
-    eyebrow: guide.eyebrow ?? "Before you sign",
+    eyebrow: guide.eyebrow ?? (as === "situation" ? "Selling" : "Before you sign"),
     description: guide.description,
     published: guide.published,
     updated: guide.updated,
-    guides: [],
+    guides: guide.guides ?? [],
     intro: content.intro,
     sections: content.sections,
   };

@@ -1,0 +1,143 @@
+{
+  "sources": [
+    {
+      "id": "hud-handbook-4000-1",
+      "title": "HUD Handbook 4000.1, FHA Single Family Housing Policy Handbook (Update 18, issued August 12, 2026)",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "organizationType": "federal-government",
+      "url": "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "fha",
+        "lender-property-standards",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-08-12",
+      "updatedDate": "2026-08-12",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1: HUD's own consolidated FHA policy handbook, the primary source for FHA's rules. Linked as the 'Currently Published Version' from hud.gov/hudclips/handbooks/housing (checked 2026-12-10). PDF cached (c16c441317d3fca2.pdf) and extracted with pdftotext -layout to data/idaho/raw/extracted/c16c441317d3fca2.txt. Each subsection carries its own effective date in parentheses; Property Acceptability Criteria for Title II forward mortgages shows (11/10/2026).",
+      "stalenessRisk": "HIGH: HUD issues handbook updates several times a year; re-check the currently published version and the subsection effective dates before relying on it.",
+      "claimsSupported": [
+        "ms-fha-title-ii-manufactured-eligibility",
+        "ms-fha-pre-1976-ineligible",
+        "ms-fha-foundation-certification",
+        "ms-fha-missing-label-ibts",
+        "ms-fha-title-i-home-only-loan",
+        "ms-fha-title-i-site-lease"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "va-pamphlet-26-7-ch12",
+      "title": "VA Pamphlet 26-7 (VA Lenders Handbook), Chapter 12: Minimum Property Requirements (effective after May 1, 2026)",
+      "publisher": "U.S. Department of Veterans Affairs",
+      "organizationType": "federal-government",
+      "url": "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000314692/VA-Pamphlet-VAP26-7-Chapter-12-Minimum-Property-Requirement-Overview-Effective-after-May-1-2026",
+      "sourceTier": 1,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "va-loans",
+        "lender-property-standards",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-08-12",
+      "updatedDate": "2026-02-27",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 1: VA's own lender handbook chapter, hosted on VA's KnowVA system and linked from VA's 2026-06-25 news release on MPR changes (news.va.gov/147642). The page renders client-side and returns 404 to fetch-source.mjs, so the rendered DOM was captured with local headless Chrome (--dump-dom, desktop UA) and written to the fetch-source cache path (184260688d4f5d51.html) with a meta.json marking fetchedVia chrome-headless-dump-dom. Page shows 'Published on: August 12, 2026'; Topic 1 change date February 27, 2026; Topics 21, 40, 43 change dates 2019.",
+      "stalenessRisk": "HIGH: VA revised Chapter 12 in 2026 (Change 46) and continues to revise MPRs; re-check topic change dates before relying on it.",
+      "claimsSupported": [
+        "ms-va-manufactured-real-estate-foundation-size"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b5-2-02",
+      "title": "Fannie Mae Selling Guide B5-2-02, Manufactured Housing Loan Eligibility (12/10/2025)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b5-2-02/manufactured-housing-loan-eligibility",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2025-12-10",
+      "updatedDate": "2025-12-10",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own eligibility rules. HTML cached via fetch-source.mjs (a106f351121a7d3e.html).",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-home-and-land-real-property"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b2-3-02",
+      "title": "Fannie Mae Selling Guide B2-3-02, Special Property Eligibility and Underwriting Considerations: Factory-Built Housing (02/04/2026)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b2-3-02/special-property-eligibility-and-underwriting-considerations-factory-built-housing",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes"
+      ],
+      "publicationDate": "2026-02-04",
+      "updatedDate": "2026-02-04",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own eligibility rules. HTML cached via fetch-source.mjs (f26989c27949cb83.html).",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-label-axles-width-area"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "fanniemae-sel-b5-2-05",
+      "title": "Fannie Mae Selling Guide B5-2-05, Manufactured Housing Legal Considerations (12/10/2025)",
+      "publisher": "Fannie Mae",
+      "organizationType": "government-sponsored-enterprise",
+      "url": "https://selling-guide.fanniemae.com/sel/b5-2-05/manufactured-housing-legal-considerations",
+      "sourceTier": 2,
+      "jurisdiction": "United States (applies in Idaho)",
+      "topic": [
+        "conventional-loans",
+        "manufactured-homes",
+        "title"
+      ],
+      "publicationDate": "2025-12-10",
+      "updatedDate": "2025-12-10",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "FAST-CHANGING",
+      "authorityNotes": "TIER 2 (GSE contract guide, as freddiemac-mf-guide-glossary in the commercial registry), primary for Fannie Mae's own closing requirements. HTML cached via fetch-source.mjs (9308a424c0663bfe.html). The guide itself says its state titling information is not legal advice.",
+      "stalenessRisk": "MEDIUM: Selling Guide topics are revised by announcement; re-check the topic date.",
+      "claimsSupported": [
+        "ms-fnm-title-surrender-and-title-insurance",
+        "ms-fnm-affixture-affidavit-converted-home"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

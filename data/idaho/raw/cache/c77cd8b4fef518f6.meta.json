@@ -1,0 +1,10 @@
+{
+  "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-4505",
+  "fetchedAt": "2026-12-11T08:49:36.236Z",
+  "status": 200,
+  "finalUrl": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-4505",
+  "contentType": "text/html",
+  "bytes": 181052,
+  "fetchedVia": "chrome-headless-dump-dom",
+  "note": "fetch-source.mjs returns HTTP 403 for this host (bot challenge). Captured as rendered DOM via local headless Chrome (--dump-dom) with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

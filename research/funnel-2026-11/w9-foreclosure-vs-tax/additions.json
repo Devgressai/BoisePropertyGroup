@@ -1,0 +1,84 @@
+{
+  "page": "idaho-foreclosure-vs-property-tax-delinquency",
+  "file": "guide-content.ts",
+  "currentWords": 938,
+  "wordsAdded": 1016,
+  "sections": [
+    {
+      "insertAfter": "What the Ada County Treasurer's own process adds",
+      "heading": "Which comes first, the property tax lien or the deed of trust?",
+      "body": [
+        "The property tax lien does. Idaho Code 63-206 makes property taxes on real property \"a first and prior lien\" on that property, discharged only by payment or cancellation of the taxes, and makes the lien perpetual. Idaho Code 63-1003 adds that a delinquency on real property taxes is a perpetual lien in favour of the county for the taxes, late charges and interest, and entitles the county to a tax deed.",
+        "The trustee's sale statutes do not mention property tax. Idaho Code 45-1507 directs the trustee to pay the sale proceeds to the expenses of the sale, then the loan secured by the trust deed, then later recorded liens, then any surplus to the grantor. No statute read for this page says that a trustee's sale discharges a property tax lien, and 63-206 names payment or cancellation as the only ways it ends. Whether unpaid tax survives a particular sale is a question for a title company or an Idaho attorney."
+      ],
+      "claims": [
+        "ln-property-tax-first-lien-perpetual",
+        "fvt-delinquency-perpetual-lien-entitles-tax-deed",
+        "as-proceeds-order-and-surplus"
+      ]
+    },
+    {
+      "insertAfter": "What the Ada County Treasurer's own process adds",
+      "heading": "What happens to the deed of trust if the county takes a tax deed?",
+      "body": [
+        "Idaho Code 63-1009 says the title a tax deed conveys is free of any recorded purchase contract, mortgage, deed of trust, security interest, lien or lease, as long as notice was sent to the party in interest. So the tax clock reaches the lender's security as well as the owner's title.",
+        "Section 63-201(17) defines a party in interest as a person who holds a recorded purchase contract, mortgage, deed of trust, security interest, lien or lease on the property. Under 63-1005, the notice of pending issue of tax deed must be served on the record owner and on parties in interest of record. A party in interest may also file a written request for the notice with the county tax collector, stating the interest it holds and the date that interest expires.",
+        "A party in interest can act on that notice. Under 63-1007, a party in interest may redeem after the tax deed issues on the same terms as the owner, until the county contracts to sell or transfers the property, and no later than 14 months after the deed. The statutes set out the lender's rights. They do not say what a particular lender will do with them."
+      ],
+      "claims": [
+        "fvt-tax-deed-free-of-recorded-deed-of-trust",
+        "fvt-party-in-interest-defined",
+        "id-tax-deed-notice-service",
+        "fvt-party-in-interest-may-request-notice",
+        "id-tax-deed-redemption-fourteen-months"
+      ]
+    },
+    {
+      "insertAfter": "What the Ada County Treasurer's own process adds",
+      "heading": "If the county sells after a tax deed, who is paid from the excess?",
+      "body": [
+        "Parties in interest are paid before the former owner. Idaho Code 31-808 says that when a county sells property it acquired by tax deed, the proceeds go first to all delinquent taxes, late charges, interest and costs, including the cost of maintaining the property. The county commissioners then apportion what is left to parties in interest as defined in 63-201, and after that to the owners of record at the time the tax deed issued.",
+        "The statute sets a claims timetable. Within 30 days of the sale the commissioners must notify all parties in interest of the sale and the amount of excess proceeds. Parties in interest then have 60 days from receiving that notice to claim, and responses postmarked or received after the sixtieth day are not accepted. Payment follows the priority of the liens, and the funds left after that go back to the owners of record, less the county's costs of following the section. The Ada County Treasurer's auction page states the same 60-day claim deadline.",
+        "Both procedures pay lienholders before the former owner. The trustee's sale order under 45-1507 is set out in [after a foreclosure sale in Idaho](/guides/after-a-foreclosure-sale-in-idaho)."
+      ],
+      "claims": [
+        "fvt-tax-deed-sale-proceeds-order",
+        "fvt-excess-proceeds-notice-and-claims",
+        "fvt-ada-excess-claims-sixty-days",
+        "as-proceeds-order-and-surplus"
+      ]
+    },
+    {
+      "insertAfter": "What the Ada County Treasurer's own process adds",
+      "heading": "Does the lender pay the property tax when the loan has an escrow account?",
+      "body": [
+        "Federal rules say the servicer must, as long as the borrower's payment is no more than 30 days overdue. Under Regulation X, 12 CFR 1024.17(k), if a federally related mortgage loan requires payments into an escrow account, the servicer must pay the disbursements on or before the deadline to avoid a penalty, within that 30-day condition. The servicer must advance its own funds to do so on the same condition, and may then seek repayment of the shortfall from the borrower. Section 1024.34(a) repeats the duty for taxes paid from escrow and points back to 1024.17(k).",
+        "The rule ties the duty to that 30-day condition. It does not say what a servicer must do with a tax bill once a payment is later than that. The deed of trust and the servicer are the places to ask, and a HUD-approved housing counselor or an Idaho attorney can go through the answer with you."
+      ],
+      "claims": [
+        "fvt-respa-escrow-timely-and-advances-30-days",
+        "fvt-respa-timely-escrow-disbursements",
+        "af-cfpb-housing-counselor-what-they-do"
+      ]
+    },
+    {
+      "insertAfter": "What the Ada County Treasurer's own process adds",
+      "heading": "Can a property tax deferral cover back taxes when there is also a mortgage?",
+      "body": [
+        "It can include back taxes, but only where there is enough equity. Under Idaho Code 63-714, a qualified claimant may elect to defer any property tax due, including delinquencies, interest, late charges, costs and fees. For an owner who owes for one or more years, the deferral includes the whole outstanding balance. An application that includes delinquencies for more than two tax years must be submitted by the September deadline, which 63-715 sets as the first Monday in September.",
+        "No deferral is granted without sufficient equity. Idaho Code 63-713 defines it in two parts. The property must not secure a reverse mortgage, a home equity loan or line of credit, or any similar loan. And all encumbrances superior to the deferral lien, plus any tax and interest already deferred, must not exceed 80% of the current year's market value for assessment purposes. The deferral lien itself is not a first and prior lien; it takes its priority from the date and time its notice is filed.",
+        "Eligibility starts from the property tax reduction rules, and 63-713 extends it to some owners above that program's income limits, up to a separate household income cap. Interest accrues on the deferred amount at the annual rate set under Idaho Code 63-3045. The Ada County Assessor says the owner's fire and casualty policy must show the State Tax Commission as a loss payee. A sale ends a deferral, as [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) explains."
+      ],
+      "claims": [
+        "fvt-deferral-may-include-delinquencies",
+        "fvt-deferral-sufficient-equity",
+        "pt-deferral-recorded-lien",
+        "fvt-deferral-qualified-claimant-income",
+        "fvt-deferral-interest-rate-63-3045",
+        "fvt-ada-deferral-insurance-loss-payee",
+        "pt-deferral-ends-on-sale-180-days"
+      ]
+    }
+  ],
+  "introAddition": null
+}

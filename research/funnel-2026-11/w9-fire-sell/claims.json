@@ -1,0 +1,356 @@
+{
+  "claims": [
+    {
+      "id": "fsl-idcode-41-1806-insurable-interest-at-loss",
+      "claim": "Idaho Code 41-1806 says no contract of insurance of property is enforceable as to the insurance except for the benefit of persons having an insurable interest in the things insured as at the time of the loss, defines an insurable interest as an actual, lawful and substantial economic interest in the safety or preservation of the subject of the insurance, and measures it by the extent to which the insured might be directly damnified by loss.",
+      "quotedLanguage": "No contract of insurance of property or of any interest in property or arising from property shall be enforceable as to the insurance except for the benefit of persons having an insurable interest in the things insured as at the time of the loss. ... \"Insurable interest\" as used in this section means any actual, lawful, and substantial economic interest in the safety or preservation of the subject of the insurance free from loss, destruction, or pecuniary damage or impairment. ... The measure of an insurable interest in property is the extent to which the insured might be directly damnified by loss, injury, or impairment thereof.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "closing"
+      ],
+      "sourceIds": [
+        "idcode-41-1806"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[41-1806, added 1961, ch. 330, sec. 398, p. 645.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "State what the section says, attributed. NEVER apply it to say who gets the proceeds when a damaged house is sold before or after settlement; that depends on the policy, the loan documents and the facts, and is an attorney question. The section does not mention a sale."
+    },
+    {
+      "id": "fsl-idcode-41-1826-assignability-by-policy-terms",
+      "claim": "Idaho Code 41-1826 says an insurance policy may be assignable or not assignable, as provided by its terms.",
+      "quotedLanguage": "A policy may be assignable or not assignable, as provided by its terms.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "insurance",
+        "fire-damage"
+      ],
+      "sourceIds": [
+        "idcode-41-1826"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[41-1826, added 1961, ch. 330, sec. 418, p. 645.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Only the first sentence is general; the rest of the section concerns life and disability policies and must not be quoted for property insurance. Use only to say assignability depends on the policy."
+    },
+    {
+      "id": "fsl-idcode-41-2401-mortgagee-provisions-unchanged",
+      "claim": "Idaho Code 41-2401 requires fire insurance policies in Idaho to be on the New York standard form as revised in 1943, and lets a policy that covers fire together with substantial coverage against other perils depart from that form only if, among other conditions, the standard fire policy's provisions in relation to mortgagee interests and obligations are incorporated in it without change.",
+      "quotedLanguage": "No fire insurer shall issue any fire insurance policy covering on property or interest therein in this state, other than on the form known as the New York standard as revised in 1943, except as follows: ... Any policy or contract otherwise subject to the provisions of subsection (1) hereof, which includes either on an unspecified basis as to the coverage or for a single premium coverage against the peril of fire and substantial coverage against other perils need not comply with the provisions of subsection (1) hereof, provided: ... The provisions in relation to mortgagee interests and obligations in such standard fire policy shall be incorporated therein without change,",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "mortgage"
+      ],
+      "sourceIds": [
+        "idcode-41-2401"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[41-2401, added 1961, ch. 330, sec. 552, p. 645; am. 1975, ch. 208, sec. 1, p. 577; am. 1978, ch. 91, sec. 1, p. 168; am. 1987, ch. 278, sec. 15, p. 585; am. 1990, ch. 240, sec. 3, p. 686; am. 2005, ch. 81, sec. 1, p. 292; am. 2005, ch. 237, sec. 1, p. 727; am. 2006, ch. 359, sec. 1, p. 1092; am. 2008, ch. 216, sec. 1, p. 672; am. 2026, ch. 201, sec. 2, p. 874.]",
+      "futureDatedAmendment": true,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The section page shows two versions: one effective until January 1, 2027 and one effective January 1, 2027 (2026, ch. 201). The quoted language is identical in both. The 2027 change is to cancellation and nonrenewal notice in subsection (1)(j)-(k); this page does NOT use those notice rules because subsection (4) exempts multi-peril (homeowners-type) policies from subsection (1). The statute does not reproduce the mortgagee clause itself; never paraphrase its content from this source."
+    },
+    {
+      "id": "fsl-cfpb-settlement-check-staged-release",
+      "claim": "The CFPB says a homeowner's insurance company generally pays a settlement with a check made out to both the homeowner and the mortgage servicer or lender, that most mortgage agreements require this to protect the lender's interest, that the servicer typically releases a portion before work begins, more as work progresses, and the rest once the job is finished and the home passes inspection, and that a homeowner with a mortgage is still responsible for payments while the claim is paid out.",
+      "quotedLanguage": "Your homeowner's insurance company generally pays your settlement with a check made out to both you and your mortgage servicer or lender. Most mortgage agreements require this to protect the lender's interest. Typically, your servicer releases a portion of the settlement money before work begins so you can hire a contractor. As the work progresses, the servicer typically releases more money. The rest is released once the job is finished and the home passes inspection. If you have a mortgage, you are still responsible for making your payments while your insurance claim is paid out.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "mortgage"
+      ],
+      "sourceIds": [
+        "cfpb-how-home-insurers-pay-claims"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Federal (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Page 'last reviewed: NOV 20, 2026'. General consumer guidance with 'generally' and 'typically'; keep those hedges. It says nothing about a sale before repairs. The en-1525 URL redirects to this en-1523 page; cite en-1523."
+    },
+    {
+      "id": "fsl-occ-loan-documents-monitor-repairs",
+      "claim": "The Office of the Comptroller of the Currency says national banks have different policies and procedures for releasing insurance claim funds, that a borrower should review the mortgage loan documents or contact the bank, and that the loan documents signed at closing generally give the bank authority to monitor the work and verify that repairs are completed before sending funds from the insurance check.",
+      "quotedLanguage": "As national banks have different policies and procedures for releasing insurance claim funds, you should review your mortgage loan documents for more information or contact your bank for more information. The loan documents that a consumer signed at mortgage closing generally give the bank the authority to monitor the work and verify that repairs have been completed before sending funds to the consumer from the insurance check.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "insurance",
+        "fire-damage",
+        "mortgage"
+      ],
+      "sourceIds": [
+        "occ-insurance-damage-claim"
+      ],
+      "confidence": "MEDIUM",
+      "jurisdiction": "Federal (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "MEDIUM: written for customers of OCC-regulated banks (national banks, federal savings associations); the page says its answers are not legal advice. Do not extend to every servicer; say 'generally' as the page does."
+    },
+    {
+      "id": "fsl-eagle-restore-within-six-months-secure",
+      "claim": "Eagle City Code 8-11-4 requires restoration of a damaged or dilapidated building to begin within six months of the building becoming damaged or dilapidated, lets the city require such buildings that are also unoccupied to be secured (fenced or boarded up) during that period, lets the zoning administrator extend the deadline on documentation of insurance settlement delays or similar complications beyond the owner's control, and requires restoration to be completed within one year of starting.",
+      "quotedLanguage": "Restoration of a damaged or dilapidated building or completion work on an unfinished building shall begin within six (6) months of the building becoming damaged or dilapidated or being deemed unfinished by the city. The city may require that such buildings that are also unoccupied be secured (fenced or boarded up) during the six (6) month period. This deadline may be extended by the zoning administrator upon submission of documentation of insurance settlement delays or similar complications beyond the owner's control. Restoration of a damaged or dilapidated building, or completion of an unfinished building shall be completed within one year from the date that the restoration work or unfinished construction work is initiated.",
+      "entity": [
+        "city:eagle"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "eagle-code-8-11-4"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "City of Eagle",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Eagle only. Never carry to another city. 'Damaged or dilapidated building' is defined in 8-11-2, which returned 403 and was not read; do not define it. The code does not say whether a sale restarts the six-month clock. Ordinance history note on the code page: (Ord. 520, 6-28-2005) (too short for the verifier, so recorded here, not in amendmentHistory)."
+    },
+    {
+      "id": "fsl-eagle-council-removal-findings",
+      "claim": "Under Eagle City Code 8-11-5, if restoration has not begun within six months or is not completed within a year of starting, the city orders the owner to a City Council meeting by certified mail; removal may be ordered only on findings including that the building has existed in a damaged state for at least six months and that the owner received written notice; the Council may then obtain bids to restore the building or clear the site; and the building not being a danger or attractive visual nuisance is not a defense.",
+      "quotedLanguage": "If a building is not maintained at a minimal property maintenance standard for six (6) months or no efforts to restore or finish a building have begun within six (6) months or completed within one year after restoration or construction work has begun, the city shall order the owner of the property to attend a prescribed city council meeting to address the reason(s) as to why the building has not been restored or completed. ... Removal of the damaged, dilapidated or unfinished building shall be ordered only if the following findings are made: ... The building has existed in a damaged or dilapidated or unfinished state for a period of at least six (6) months; ... The property owner has previously received written notice that the building is in violation of this Code and must be restored or finished; ... then the City may proceed to obtain bids to restore the building or clear the site of the offending building. The fact that the building is not a danger or attractive visual nuisance shall not be a defense for failing to restore or finish a building.",
+      "entity": [
+        "city:eagle"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "eagle-code-8-11-5"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "City of Eagle",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Eagle only. Findings list is abridged in prose; the full list has five items with 'and/or' connectors. Notice goes by certified mail if the owner's address can be obtained, otherwise to the owner on the assessment roll. Ordinance history note on the code page: (Ord. 520, 6-28-2005) (too short for the verifier, so recorded here, not in amendmentHistory)."
+    },
+    {
+      "id": "fsl-boise-dangerous-buildings-code-adopted",
+      "claim": "Boise City Code 9-11-2 provides that the rules and ordinances on the repair, vacation or demolition of buildings endangering life, limb, health, property, safety or welfare are governed by the 1997 edition of the Uniform Code for the Abatement of Dangerous Buildings, which the city has amended in chapter 9-11.",
+      "quotedLanguage": "All the rules, regulations and ordinances of a general and permanent character relating and applying to the repair, vacation or demolition of buildings endangering life, limb, health, property, safety or welfare of the general public or their occupants shall be governed by the Uniform Code for the Abatement of Dangerous Buildings, the 1997 edition, printed and published under the authority of the International Conference of Building Officials.",
+      "entity": [
+        "city:boise-city"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "boise-code-9-11-2"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "City of Boise",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Boise only. The unamended 1997 UCADB model text is not online; do not describe its definitions or timelines. Precedence of Boise amendments is in 9-11-2-1. Ordinance history note on the code page: (1952 Code § 4-11-02) (too short for the verifier, so recorded here, not in amendmentHistory)."
+    },
+    {
+      "id": "fsl-boise-dangerous-building-appeal-ten-days",
+      "claim": "Under Boise's amendment to section 205.1 of the dangerous buildings code (Boise City Code 9-11-4), a person aggrieved by a dangerous-building determination or by an enforcement decision may appeal to the Boise City Council in writing, filed with the City Clerk within ten calendar days, and an appeal does not prevent the city from taking emergency action to protect life and safety.",
+      "quotedLanguage": "Any person, firm or corporation aggrieved by the determination of a dangerous building in accordance with the definitions contained in section 302 or by any action or decision of the Planning and Development Services Department arising out of the enforcement of this chapter may appeal the same to the Boise City Council. Such appeal shall be made in writing and must be filed with the City Clerk within ten (10) calendar days after the action or decision which is the subject of the appeal. An appeal shall not prevent the City from taking emergency action to protect life and safety if necessary.",
+      "entity": [
+        "city:boise-city"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "boise-code-9-11-4"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "City of Boise",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Boise only. Ten CALENDAR days from the action or decision. Never advise whether to appeal. Ordinance history note on the code page: (1952 Code § 4-11-04) (too short for the verifier, so recorded here, not in amendmentHistory)."
+    },
+    {
+      "id": "fsl-boise-nuisance-fire-menace",
+      "claim": "Boise City Code 4-1-1 defines a nuisance as any condition or use of property detrimental to the health or safety of persons or the property of others, and specifically includes permitting any premises to become unsanitary or a fire menace by allowing any unsafe matter to grow, accumulate or otherwise occupy and remain on the premises.",
+      "quotedLanguage": "For the purpose of this chapter, the term \"nuisance\" is defined to mean any condition or use of property which is detrimental to the health or safety of persons or the property of others, ... Permitting any premises to become unsanitary or a fire menace by allowing any unsafe matter to grow, accumulate or otherwise occupy and remain on such premises;",
+      "entity": [
+        "city:boise-city"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "boise-code-4-1-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "City of Boise",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "(1952 Code § 8-08-01; amd. Ord. 36-23, 9-12-2023, eff. 10-1-2023; Ord. 13-24, 5-14-2024)",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Boise only. The code does not mention fire damage, board-up or securing a building; do not say Boise requires boarding. Pair with cv2-boise-nuisance-notice-ten-days for the abatement notice."
+    },
+    {
+      "id": "fsl-ada-public-nuisance-fire-hazard",
+      "claim": "Ada County Code 5-9-4 defines a public nuisance as a condition or use of property harmful or injurious to, or creating a danger of harm to, the health, safety or welfare of the public, and gives as an example a condition or use of premises or property which creates a fire hazard or any traffic or safety hazard to members of the public.",
+      "quotedLanguage": "PUBLIC NUISANCE: A condition or use of property which is harmful or injurious to, or creates a danger of harm or injury to, the health, safety or welfare of members of the public. The term \"public nuisance\" is further defined so as to include, by way of example: A. A condition or use of premises or property which creates a fire hazard or any traffic or safety hazard to members of the public.",
+      "entity": [
+        "area:unincorporated-ada"
+      ],
+      "topic": [
+        "fire-damage",
+        "code-enforcement"
+      ],
+      "sourceIds": [
+        "ada-code-5-9-4"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Ada County (unincorporated)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "(Ord. 236, 5-2-1991, eff. 5-20-1991; amd. Ord. 259, 1-9-1993)",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Unincorporated Ada County only; 5-9-3 excludes property zoned in a rural area district (see cv2-ada-nuisance-scope-and-fifteen-days). Not a city rule."
+    },
+    {
+      "id": "fsl-idcode-63-602x-casualty-exemption",
+      "claim": "Idaho Code 63-602X exempts from taxation real and personal property damaged by an event causing casualty loss to all or a portion of it, with the county board of equalization deciding case by case; the exemption is for the year of the damage, the claimant must apply in writing on a county form identifying the claimant, the date of the loss and the property, the application must be filed by the end of the county's normal business hours on the fourth Monday of June of the year of the loss, and the board decides by the second Monday of July.",
+      "quotedLanguage": "The following property is exempt from taxation: real and personal property which has been damaged by an event causing casualty loss to all or a portion of the property. The board of equalization on a case-by-case basis shall determine whether to grant an exemption. ... An exemption granted under this section shall be for the year in which the real or personal property has been damaged or destroyed. Claimants seeking exemption under this section must apply to the county board of equalization. The application must be in writing on a form provided by the county and must identify the claimant, the date of the casualty loss, and the property that has been damaged or destroyed. The application must be filed on or before the end of the county's normal business hours on the fourth Monday of June of the year in which the casualty loss occurred. ... The county board of equalization shall decide whether to grant such claim for exemption on or before the second Monday of July of the year in which the claim is filed.",
+      "entity": [
+        "state:id",
+        "county:ada"
+      ],
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "sourceIds": [
+        "idcode-63-602x"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[63-602X, added 1996, ch. 98, sec. 7, p. 357; am. 1997, ch. 117, sec. 20, p. 320.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Discretionary (case by case); never imply it will be granted. The statute says 'claimants' and does not say whether a seller who has sold, or a buyer, may claim for a pre-sale loss. Deadline is the fourth Monday of June of the year of the loss."
+    },
+    {
+      "id": "fsl-idcode-63-602x-prorated-value",
+      "claim": "Under Idaho Code 63-602X, if a casualty-loss exemption is granted, the taxable value for the year is the number of days in the year before the loss divided by the number of days in the year, multiplied by the property's January 1 market value less any applicable exemptions.",
+      "quotedLanguage": "If an exemption is granted, the value of the property subject to taxation shall be calculated by dividing the number of days in the year prior to the casualty loss by the number of days in the year and multiplying the resulting quotient by the market value of the property less any applicable exemptions, as of 12:01 a.m. on the first day of January of the tax year.",
+      "entity": [
+        "state:id",
+        "county:ada"
+      ],
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "sourceIds": [
+        "idcode-63-602x"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[63-602X, added 1996, ch. 98, sec. 7, p. 357; am. 1997, ch. 117, sec. 20, p. 320.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Formula only; do not compute an example figure for a reader's house."
+    },
+    {
+      "id": "fsl-ada-assessor-casualty-loss-fire",
+      "claim": "The Ada County Assessor says that, under Idaho Code 63-602X, real and personal property damaged by an event such as fire that causes a casualty loss may qualify for a casualty loss exemption, and offers a Casualty Loss Application Form for download.",
+      "quotedLanguage": "Pursuant to Idaho Code 63-602X real and personal property which has been damaged by an event such as fire that causes a casualty loss to all or a portion of the property may qualify for a casualty loss exemption. ... Download a Casualty Loss Application Form",
+      "entity": [
+        "county:ada"
+      ],
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "sourceIds": [
+        "ada-assessor-casualty-loss"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Ada County",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Ada's paraphrase of 63-711 on the same page omits the statute's words 'of his financial status'; cite the statute (fsl-idcode-63-711-casualty-cancellation) for 63-711 content, not this page."
+    },
+    {
+      "id": "fsl-idcode-63-711-casualty-cancellation",
+      "claim": "Idaho Code 63-711 lets county commissioners, at their discretion, cancel taxes on property damaged by an event causing casualty loss when the event occurs after the fourth Monday of June, or where the amount of loss cannot be determined until after the fourth Monday of June; applicants apply to the commissioners with a sworn statement including information of their financial status, may apply at any time, and bear the burden of proving the right to cancellation.",
+      "quotedLanguage": "The commissioners may, at their discretion, cancel taxes on property which has been damaged by an event causing casualty loss to all or a portion of the property when the event occurs after the fourth Monday of June or casualty losses for which the amount of loss cannot be determined until after the fourth Monday of June. ... Each applicant shall give a sworn statement containing full and complete information of his financial status to the county commissioners ... In applying for a cancellation pursuant to this section, an applicant may submit an application at any time and the county commissioners may grant such application, either in whole or in part, at any regular meeting and the burden of proving the right of such cancellation shall rest upon the applicant.",
+      "entity": [
+        "state:id",
+        "county:ada"
+      ],
+      "topic": [
+        "property-tax",
+        "fire-damage"
+      ],
+      "sourceIds": [
+        "idcode-63-711"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[63-711, added 1996, ch. 98, sec. 8, p. 368; am. 1997, ch. 117, sec. 31, p. 329; am. 1998, ch. 102, sec. 3, p. 352; am. 2001, ch. 69, sec. 8, p. 139.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Discretionary. Source id idcode-63-711 is also minted by the parallel w9-taxes-sell folder (hardship side of the same section); same URL, merge-funnel-topic.mjs dedupes by id and unions claimsSupported."
+    }
+  ]
+}

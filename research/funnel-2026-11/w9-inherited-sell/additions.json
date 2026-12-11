@@ -1,0 +1,64 @@
+{
+  "page": "sell-inherited-house-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 875,
+  "wordsAdded": 745,
+  "sections": [
+    {
+      "insertAfter": "Selling after the estate hands the house to an heir",
+      "heading": "What an heir sells under if nobody opened an estate",
+      "body": [
+        "Idaho's small estate affidavit does not give an heir anything to sell a house under. Idaho Code 15-3-1201 lets a successor collect debts owed to the person who died, tangible personal property and instruments such as stock, 30 days after the death, where the estate subject to probate, \"less liens and encumbrances, does not exceed one hundred thousand dollars ($100,000).\" Ada County's Court Assistance Office says the affidavit may be used if the person \"did not own real estate.\"",
+        "So an heir's title to the house usually comes from an estate: a deed of distribution from the personal representative, as above. Where a surviving spouse is the sole devisee or heir, 15-3-1205 offers a court decree that has the same effect as a formal decree of distribution, and the spouse who chooses it takes on the estate's debts. A house held in survivorship or in a trust passes another way, through the guides linked further down."
+      ],
+      "claims": [
+        "pb-small-estate-affidavit-conditions",
+        "pb-ada-small-estate-affidavit-no-real-estate",
+        "pb-deed-of-distribution",
+        "pb-surviving-spouse-summary"
+      ]
+    },
+    {
+      "insertAfter": "When several heirs want different things",
+      "heading": "When the deed of distribution names several heirs",
+      "body": [
+        "A house distributed to several heirs is owned by all of them together, so a sale of the whole house is a sale of every heir's share. Idaho Code 55-508 says every interest in real estate \"granted or devised to two (2) or more persons, other than executors or trustees, as such constitutes a tenancy in common, unless expressly declared in the grant or devise to be otherwise.\" Read the deed of distribution itself for how it vests title.",
+        "Idaho has a court route for heirs who cannot agree, and its timing matters. Before the estate is closed, 15-3-911 lets the personal representative or any one of the heirs ask the probate court to partition property in which several heirs are entitled to undivided interests. The court \"may direct the personal representative to sell any property which cannot be partitioned without prejudice to the owners and which cannot conveniently be allotted to any one party.\"",
+        "After distribution the heirs are co-owners like any others. Idaho Code 6-501 lets one or more co-tenants bring an action for partition, and for a sale \"if it appears that a partition cannot be made without great prejudice to the owners.\" Both are lawsuits. An Idaho attorney should weigh either one against simply agreeing a sale, and the [probate guide](/guides/selling-a-house-in-probate-in-idaho) explains how the estate stage works."
+      ],
+      "claims": [
+        "sv-cointerests-in-common-unless-declared",
+        "ih-partition-for-distribution",
+        "ih-cotenant-partition-action"
+      ]
+    },
+    {
+      "insertAfter": "When several heirs want different things",
+      "heading": "Each heir who sells gets a Form 1099-S",
+      "body": [
+        "The title company closing the sale reports it to the IRS on Form 1099-S, and with several heirs it files one for each of them. IRS instructions say that for multiple transferors of the same real estate the filer \"must file a separate Form 1099-S for each transferor,\" and must ask the transferors, at or before closing, how the gross proceeds are split among them. That request and the answer do not have to be in writing.",
+        "The split the heirs give is the one reported. If no allocation comes back, or the heirs give conflicting ones, the instructions say to report the total unallocated gross proceeds on each heir's form. The filer must also ask each seller for a taxpayer identification number no later than closing. Agreeing the split before the closing date keeps each heir's form matched to what that heir received. What each heir then owes, if anything, starts from the date-of-death basis above and is a question for a tax professional."
+      ],
+      "claims": [
+        "cl-1099s-reports-real-estate-sales",
+        "ih-1099s-multiple-transferors-allocation",
+        "ih-1099s-unallocated-proceeds-each-form",
+        "cl-1099s-tin-requested-at-closing",
+        "cg-irs-inherited-home-basis-pub523"
+      ]
+    },
+    {
+      "insertAfter": "When several heirs want different things",
+      "heading": "Selling an inherited house with someone still living in it",
+      "body": [
+        "Nobody has to move out before you ask us for a number. We buy inherited houses with an occupant still in them, whether that is a relative who lived with the person who died, a tenant or someone with no right to be there.",
+        "While the estate is open, Idaho lets the personal representative leave real property with the person presumptively entitled to it until the representative judges that possession is needed for administration. The same section requires the personal representative to pay taxes on, and take reasonable steps to manage, protect and preserve, the estate in their possession.",
+        "Who the occupant is decides which rules apply. A tenant with a lease is covered in [selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho). Someone living there without permission is covered in [squatters and unauthorized occupants](/guides/squatters-and-unauthorized-occupants-in-idaho), which sets out the sheriff's process and the cases that have to go through the courts instead. An heir who co-owns the house is in neither group, which is where the partition rules above apply."
+      ],
+      "claims": [
+        "pb-pr-possession-and-taxes"
+      ]
+    }
+  ],
+  "introAddition": null
+}

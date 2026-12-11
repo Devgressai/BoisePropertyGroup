@@ -1,0 +1,62 @@
+{
+  "page": "sell-my-house-fast-eagle-id",
+  "file": "place-content.ts",
+  "currentWords": 1122,
+  "wordsAdded": 762,
+  "sections": [
+    {
+      "insertAfter": "Two neighbours can be on two different water utilities",
+      "heading": "City of Eagle Water customers owe a backflow test every June",
+      "body": [
+        "An Eagle house on City of Eagle Water with a backflow assembly must have that assembly tested every year by a State of Idaho certified tester. For 2026 the city set the deadline for certified results at June 16, and it cites a state drinking water rule under which an untested assembly has its water service discontinued.",
+        "The city says cross connections are commonly found between drinking water and irrigation systems, so a house with sprinklers tied into its water line is the usual case. It places the responsibility on the owner from the water meter onward, including every cost of installing, maintaining and testing the device. For a house that sat empty through the spring, or an estate nobody was watching, a missed test is worth checking before a buyer's inspector asks. The city's page covers its own customers; a house on Veolia's system is outside it."
+      ],
+      "claims": [
+        "eg2-eagle-water-backflow-annual-test"
+      ]
+    },
+    {
+      "insertAfter": "Four providers means four accounts to close",
+      "heading": "The Eagle Sewer District bill rose to $65 a month in December 2026",
+      "body": [
+        "From December 1, 2026, the Eagle Sewer District's monthly service fee is $65, up from $45. The district's board set the increase at a public hearing on August 10, 2026, and one reason it gives is the rising cost of treatment charged by its partner, the City of Boise. An older bill, or the district's own FAQ page, still shows the $45 figure.",
+        "An unpaid sewer balance in Eagle does not stay a utility matter for long. The district will send a tenant a copy of the bill on request, but says that does not relieve the property owner of responsibility for clearing delinquent accounts before its July tax certification. Each July, citing Idaho Code 42-3212(l), it certifies balances over $102.00 to the home's property tax. How other utilities behave at a sale is in [utilities when you sell a house in Ada County](/guides/utilities-when-you-sell-a-house-in-ada-county).",
+        "New building pays a separate charge. The district raised its connection fee to $10,301 per equivalent residential unit from December 1, 2026, excluding Valnova, which has its own schedule. A district sewer permit is needed before the City of Eagle or Ada County will issue a building permit inside district boundaries, so a buyer planning to build on an Eagle lot is carrying that figure in their numbers."
+      ],
+      "claims": [
+        "eg2-esd-monthly-fee-65-december-2026",
+        "eg2-esd-owner-responsible-july-tax-certification",
+        "eg2-esd-connection-fee-and-permit-before-building-permit"
+      ]
+    },
+    {
+      "insertAfter": "The building plans may no longer exist",
+      "heading": "Historic designation in Eagle can hold up a demolition for 180 days",
+      "body": [
+        "An Eagle property with historic designation, or with designation pending, needs a building department permit before it is demolished, remodeled, rehabilitated or renovated. The Historic Preservation Commission may delay that permit for up to 180 days while it negotiates with the owner over a way to preserve the property. The owner of a designated property, or of one inside a designated historic district, must also not let it fall into disrepair that damages its exterior.",
+        "Two lists are worth keeping apart. The city clerk keeps the register and map of properties designated under the code, open to public review. The commission separately publishes a Municipal Registry of sites it has deemed historically significant. We have not established whether a registry listing carries designation, so for an older Eagle house the clerk's register is the record to check before a buyer plans a teardown."
+      ],
+      "claims": [
+        "eg2-historic-alteration-permit-180-days",
+        "eg2-historic-minimum-maintenance",
+        "eg2-historic-register-and-registry"
+      ]
+    },
+    {
+      "insertAfter": "The city plans its own ground, but not its own roads",
+      "heading": "Building a new Eagle house means seven kinds of impact fee",
+      "body": [
+        "Eagle collects development impact fees on new development for seven kinds of public facility, all due when the building permit or manufactured home installation permit is issued. The city's own fee funds police, park and pathway facilities. A fire impact fee goes to the Eagle Fire District or the Star Fire Protection District. Since Ordinance 955 of November 17, 2025, the city also collects jail, coroner and emergency medical services impact fees on all new development in the city and passes them to Ada County.",
+        "Replacing a house is treated differently from adding one. Eagle City Code 7-6-3 exempts replacing an existing home, a manufactured or mobile home included, with another on the same lot when the number of service units does not increase. Remodels that add none are exempt, and so is rebuilding the same floor space within two years of a fire. The exemption has to be claimed when the building permit is applied for, or it is deemed waived.",
+        "We have not read the current fee schedule, so we quote no amounts. The point for a seller is the gap between buyers: one replacing a tired house can claim the exemption, and one adding units to the same lot cannot. That difference shows up in what each can offer."
+      ],
+      "claims": [
+        "eg2-impact-fees-city-park-pathway-police",
+        "eg2-impact-fees-fire-two-districts",
+        "eg2-impact-fees-county-jail-coroner-ems",
+        "eg2-impact-fee-replacement-exemption-must-be-claimed"
+      ]
+    }
+  ],
+  "introAddition": null
+}

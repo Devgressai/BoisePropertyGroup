@@ -1,0 +1,234 @@
+{
+  "claims": [
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(31-3205) 1890-1891, p. 174, sec. 4; reen. 1899, p. 116, sec. 4; modified by 1899, p. 405; compiled R.C., sec. 2124; am. 1911, ch. 173, sec. 1, p. 507; compiled and reen. C.L., sec. 2124; C.S., sec. 3706; I.C.A., sec. 30-2705; am. 1935, ch. 105, sec. 1, p. 254; am. 1949, ch. 168, sec. 1, p. 364; am. 1951, ch. 251, sec. 1, p. 540; am. 1959, ch. 72, sec. 1, p. 157; am. 1967, ch. 272, sec. 6, p. 745; am. 1969, ch. 199, sec. 1, p. 574; am. 1976, ch. 281, sec. 3, p. 963; am. 1979, ch. 61, sec. 1, p. 163; am. 1981, ch. 293, sec. 1, p. 613; am. 1982, ch. 275, sec. 1, p. 706; am. 1984, ch. 29, sec. 1, p. 50; am. 1986, ch. 14, sec. 1, p. 55; am. 1987, ch. 29, sec. 1, p. 38; am. 1994, ch. 364, sec. 1, p. 1139; am. 2006, ch. 286, sec. 1, p. 882; am. 2008, ch. 111, sec. 1, p. 313; am. 2010, ch. 137, sec. 1, p. 291; am. 2013, ch. 280, sec. 1, p. 728; am. 2017, ch. 237, sec. 1, p. 583; am. 2018, ch. 187, sec. 1, p. 411; am. 2022, ch. 43, sec. 1, p. 112.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-idcode-31-3205-paid-by-party-procuring",
+      "claim": "Idaho Code 31-3205 sets the fees a county recorder may receive for its services and says they are to be paid by the party procuring the recorder's services.",
+      "quotedLanguage": "The county recorder is allowed and may receive for his services the following fees to be paid him by the party procuring his services:",
+      "topic": [
+        "recording",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "idcode-31-3205"
+      ],
+      "notes": "The statute does not say whether the seller, buyer or title company is the procuring party in a sale; never say the seller pays a recording fee as a matter of law."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(31-3205) 1890-1891, p. 174, sec. 4; reen. 1899, p. 116, sec. 4; modified by 1899, p. 405; compiled R.C., sec. 2124; am. 1911, ch. 173, sec. 1, p. 507; compiled and reen. C.L., sec. 2124; C.S., sec. 3706; I.C.A., sec. 30-2705; am. 1935, ch. 105, sec. 1, p. 254; am. 1949, ch. 168, sec. 1, p. 364; am. 1951, ch. 251, sec. 1, p. 540; am. 1959, ch. 72, sec. 1, p. 157; am. 1967, ch. 272, sec. 6, p. 745; am. 1969, ch. 199, sec. 1, p. 574; am. 1976, ch. 281, sec. 3, p. 963; am. 1979, ch. 61, sec. 1, p. 163; am. 1981, ch. 293, sec. 1, p. 613; am. 1982, ch. 275, sec. 1, p. 706; am. 1984, ch. 29, sec. 1, p. 50; am. 1986, ch. 14, sec. 1, p. 55; am. 1987, ch. 29, sec. 1, p. 38; am. 1994, ch. 364, sec. 1, p. 1139; am. 2006, ch. 286, sec. 1, p. 882; am. 2008, ch. 111, sec. 1, p. 313; am. 2010, ch. 137, sec. 1, p. 291; am. 2013, ch. 280, sec. 1, p. 728; am. 2017, ch. 237, sec. 1, p. 583; am. 2018, ch. 187, sec. 1, p. 411; am. 2022, ch. 43, sec. 1, p. 112.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-idcode-31-3205-reconveyance-poa-fees",
+      "claim": "Under Idaho Code 31-3205(1)(b), for an instrument of thirty pages or less the recorder's fee is $15.00 for a reconveyance of a trust deed (including one that contains a substitution of trustee in the same instrument) or a release of a mortgage, $10.00 for a substitution of a trustee and $25.00 for a power of attorney, with $3.00 for each additional page beyond thirty pages.",
+      "quotedLanguage": "(iii) Reconveyances of trust deeds, reconveyances of trust deeds that include a substitution of trustee if contained within the same instrument for recording, and releases of mortgages . $15.00 (iv) Substitution of a trustee ......................... $10.00 (v) Powers of attorney ................................ $25.00 For each additional page beyond thirty (30) pages for an instrument listed in this paragraph ..................................... $3.00",
+      "topic": [
+        "recording",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "idcode-31-3205"
+      ],
+      "notes": "Dollar amounts are rendered in hidden form fields on the HTML section page and do not survive text extraction, so this quote comes from the Legislature's Title 31 Chapter 32 PDF (retrievalUrl), extracted with extract-pdf-text.mjs. The PDF history note ends with the same 2022 amendment as the section page. Dot leaders mean verify-quotes splits this quote into several fragments; each fragment over 25 chars was checked. Cross-check: Ada County's fee page shows the same amounts (scc-ada-reconveyance-poa-fees)."
+    },
+    {
+      "entity": [
+        "county:ada"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Ada County",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-ada-reconveyance-poa-fees",
+      "claim": "The Ada County Recorder's predictable-fee schedule lists a deed of reconveyance (including a partial reconveyance) at $15.00, a substitution of trustee at $10.00 and a power of attorney at $25.00, each covering the first 30 pages, with $3.00 per page beyond 30.",
+      "quotedLanguage": "Deed of Reconveyance (including partial Reconveyance) $15.00 Substitution of Trustee $10.00 Power of Attorney $25.00 Predictable fees cover the first 30 pages of a document. Documents that exceed 30 pages will be charged an additional $3.00 per page.",
+      "topic": [
+        "recording",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "ada-property-records"
+      ],
+      "notes": "Cached copy of the Ada property-records page was fetched 2026-09-09 (existing registry source); amounts match Idaho Code 31-3205 as read 2026-12-10. Re-check the county page before publishing if it may have changed."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 41-2707, as added by 1973, ch. 135, sec. 4, p. 252; am. 1977, ch. 142, sec. 9, p. 310.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-idcode-41-2707-filing-public-inspection",
+      "claim": "Idaho Code 41-2707 requires every title insurer or rating organization to file its schedule of rates, basic policy classifications and related rules, and every modification, with the Director of the Department of Insurance, and a filing does not take effect until, among other steps, notice is given to title insurers and the filing has been available for public inspection for thirty days after it is filed.",
+      "quotedLanguage": "every title insurer or rating organization shall file with the director of the department of insurance its schedule of rates, basic classifications of policies or contracts, and rules pertaining thereto, and every modification of any of the foregoing ... Every filing by a title insurer, rating organization of the director of the department of insurance shall propose an effective date and shall not be effective until: ... notice of such filing shall forthwith be given to title insurers qualified to do business in the state of Idaho and the filing shall be available for public inspection for thirty (30) days after its date of filing;",
+      "topic": [
+        "title-insurance",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "idcode-41-2707"
+      ],
+      "notes": "The statute says a filing is available for public inspection for 30 days after filing; it does not say how a consumer looks up a current rate, and this page states no rate."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[41-2708, added 1973, ch. 135, sec. 5, p. 252; am. 2018, ch. 213, sec. 2, p. 482.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-idcode-41-2708-rebate-scope",
+      "claim": "Idaho Code 41-2708(3) applies the insurance anti-rebate rule to everyone in the title insurance business, construes inducements to include underwriting premium, agent's commission, abstracting charges, title examination fees, closing charges, escrow fees, trustee fees and foreclosure fees relating to deeds of trust, allows a reimbursement or discount only for a bona fide employee's residence, and makes each person giving or receiving a rebate, illegal inducement or reduction in rate in violation liable for three times its amount.",
+      "quotedLanguage": "The words \"as inducement to such insurance\" and \"or in connection therewith\" shall be construed to include but not be limited to underwriting premium, agent's commission, abstracting charges, title examination fees, closing charges, escrow fees, trustee fees, and foreclosure fees relating to deeds of trust. ... Nothing in this section or this title shall be deemed to prohibit a title insurer or title insurance agent from providing a reimbursement or discount of the premium otherwise payable for a title insurance policy and for any escrow fees otherwise charged in a transaction handled by such title insurance company or title insurance agent involving a bona fide employee's residence. Each such person and entity giving or receiving a rebate, illegal inducement or a reduction in rate in violation of this section shall, in addition to the other penalties set forth in title 41 , Idaho Code, for violation thereof, be liable for three (3) times the amount of such rebate, illegal inducement or reduced rate.",
+      "topic": [
+        "title-insurance",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "idcode-41-2708"
+      ],
+      "notes": "Do not say escrow fees are filed rates; the section says escrow and closing charges fall within the rebate and inducement rule. The filed-rate floor itself is cl-title-filed-rate-floor."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[54-2050, added 2000, ch. 285, sec. 3, p. 939; am. 2001, ch. 123, sec. 19, p. 438; am. 2009, ch. 135, sec. 1, p. 416; am. 2020, ch. 88, sec. 1, p. 238.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-idcode-54-2050-buyer-agreement-fees",
+      "claim": "Idaho Code 54-2050(2) requires each buyer representation agreement, exclusive or nonexclusive, to contain conspicuous and definite beginning and expiration dates, all financial obligations of the buyer including fees or commissions, the manner in which any fee or commission will be paid to the broker, and appropriate signatures and dates.",
+      "quotedLanguage": "Each buyer representation agreement, whether exclusive or nonexclusive, must contain the following provisions: ... All financial obligations of the buyer or prospective buyer, if any, including, but not limited to, fees or commissions; ... The manner in which any fee or commission will be paid to the broker; and",
+      "topic": [
+        "commission",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "idcode-54-2050"
+      ],
+      "notes": "The section sets no rate and does not say who pays a buyer broker. Never state a typical commission percentage. No IREC or Idaho Code source read says commissions are negotiable (the 2025 Agency Disclosure Brochure does not), so the page does not say it."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Federal (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-ecfr-1026-19-seller-closing-disclosure",
+      "claim": "Under 12 CFR 1026.19(f)(4), in a closed-end consumer credit transaction secured by real property that involves a seller, the settlement agent must provide the seller with the Closing Disclosure items that relate to the seller's transaction, reflecting its actual terms, no later than the day of consummation, and must send corrected disclosures within 30 days of learning of an event in the 30 days after consummation that changes the amount the seller actually paid.",
+      "quotedLanguage": "In a closed-end consumer credit transaction secured by real property or a cooperative unit, other than a reverse mortgage subject to § 1026.33 , the creditor shall provide the consumer with good faith estimates of the disclosures in § 1026.37 . ... In a transaction subject to paragraph (e)(1)(i) of this section that involves a seller, the settlement agent shall provide the seller with the disclosures in § 1026.38 that relate to the seller's transaction reflecting the actual terms of the seller's transaction. ... The settlement agent shall provide the disclosures required under paragraph (f)(4)(i) of this section no later than the day of consummation. If during the 30-day period following consummation, an event in connection with the settlement of the transaction occurs that causes disclosures required under paragraph (f)(4)(i) of this section to become inaccurate, and such inaccuracy results in a change to the amount actually paid by the seller from that amount disclosed under paragraph (f)(4)(i) of this section, the settlement agent shall deliver or place in the mail corrected disclosures not later than 30 days after receiving information sufficient to establish that such event has occurred.",
+      "topic": [
+        "closing",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "ecfr-12-cfr-1026-19"
+      ],
+      "notes": "Applies only when the BUYER has a closed-end consumer mortgage covered by 1026.19(e)(1)(i). It does not apply to a cash purchase; the page says so in those terms and does not describe what a cash closing's statement must contain."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Federal (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-ecfr-1026-19-seller-charge-cap",
+      "claim": "Under 12 CFR 1026.19(f)(4)(iii), the amount imposed on the seller for any settlement service may not exceed the amount actually received by the service provider for that service, except as otherwise provided in 1026.19(f)(3)(ii).",
+      "quotedLanguage": "The amount imposed on the seller for any settlement service shall not exceed the amount actually received by the service provider for that service, except as otherwise provided in paragraph (f)(3)(ii) of this section.",
+      "topic": [
+        "closing",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "ecfr-12-cfr-1026-19"
+      ],
+      "notes": "Same scope limit as scc-ecfr-1026-19-seller-closing-disclosure: transactions with a covered buyer mortgage only."
+    },
+    {
+      "entity": [
+        "state:id"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Federal (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-cfpb-prepayment-penalty",
+      "claim": "The CFPB says a prepayment penalty is a fee some lenders charge if a borrower pays off all or part of the mortgage early, that a borrower who has one agreed to it at closing, that not all mortgages have one, and that it typically applies only if the entire balance is paid off, for example because the home is sold or refinanced, within a specific number of years.",
+      "quotedLanguage": "A prepayment penalty is a fee that some lenders charge if you pay off all or part of your mortgage early. If you have a prepayment penalty, you would have agreed to this when you closed on your home. Not all mortgages have a prepayment penalty. ... Typically, a prepayment penalty only applies if you pay off the entire mortgage balance ... because you sold your home or are refinancing your mortgage ... within a specific number of years",
+      "topic": [
+        "mortgage",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "cfpb-prepayment-penalty"
+      ],
+      "notes": "Page last reviewed SEP 11, 2024. General guidance; the page's parenthetical (usually three or five years) is not used in prose."
+    },
+    {
+      "entity": [
+        "county:ada"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Ada County",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "id": "scc-ada-installments-same-tax-year",
+      "claim": "The Ada County Treasurer says both property tax installments apply to the same tax year's assessment, the June installment being the remaining balance of that tax year's bill, and its 2025 table shows the December 20, 2025 first installment applying to the first half of 2025 taxes (January to June 2025) and the June 20, 2026 second installment applying to the second half (July to December 2025).",
+      "quotedLanguage": "What time period did my June payment cover? ... Second installment: Due the following June (this payment is the remaining balance of that same tax year’s bill). ... While these are often referred to as “half” payments, both installments apply to the same tax year’s assessment. ... 1st installment December 20, 2025 1st half of 2025 taxes (January ... June 2025) 2nd installment June 20, 2026 2nd half of 2025 taxes (July ... December 2025)",
+      "topic": [
+        "property-tax",
+        "closing-costs"
+      ],
+      "sourceIds": [
+        "ada-treasurer-faq"
+      ],
+      "notes": "The page writes the month ranges with an HTML en-dash entity (&#8211;) that verify-quotes does not decode, so the ranges are quoted as fragments joined by '...'. The table is for the 2025 tax year only; the page says the schedule applies only to the Primary Tax Bill. Never say how a contract prorates taxes."
+    }
+  ]
+}

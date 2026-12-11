@@ -1,0 +1,102 @@
+{
+  "claims": [
+    {
+      "id": "ih-partition-for-distribution",
+      "claim": "Under Idaho Code 15-3-911, when two or more heirs or devisees are entitled to undivided interests in estate property, the personal representative or one or more of the heirs or devisees may petition the court, before the estate is closed, to partition it; the court partitions as in a civil partition action and may direct the personal representative to sell property that cannot be partitioned without prejudice to the owners and cannot conveniently be allotted to any one party.",
+      "quotedLanguage": "When two (2) or more heirs or devisees are entitled to distribution of undivided interests in any real or personal property of the estate, the personal representative or one (1) or more of the heirs or devisees may petition the court prior to the formal or informal closing of the estate, to make partition. After notice to the interested heirs or devisees, the court shall partition the property in the same manner as provided by the law for civil actions of partition. The court may direct the personal representative to sell any property which cannot be partitioned without prejudice to the owners and which cannot conveniently be allotted to any one party.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "probate",
+        "co-ownership",
+        "inherited-property"
+      ],
+      "sourceIds": [
+        "idcode-15-3-911"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[I.C., sec. 15-3-911, as added by 1971, ch. 111, sec. 1, p. 233.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Only BEFORE the estate closes ('prior to the formal or informal closing'). 'May direct', not 'shall': never say the court will order a sale. A court route, not advice: point to an attorney. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ih-cotenant-partition-action",
+      "claim": "Idaho Code 6-501 lets one or more cotenants who hold and are in possession of real property as parceners, joint tenants or tenants in common bring an action for partition according to their respective rights, and for a sale of the property or part of it if partition cannot be made without great prejudice to the owners.",
+      "quotedLanguage": "When several cotenants hold and are in possession of real property as parceners, joint tenants or tenants in common, in which one (1) or more of them have an estate of inheritance, or for life or lives, or for years, an action may be brought by one (1) or more of such persons for a partition thereof, according to the respective rights of the persons interested therein, and for a sale of such property, or a part thereof, if it appears that a partition cannot be made without great prejudice to the owners.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "co-ownership",
+        "partition",
+        "title"
+      ],
+      "sourceIds": [
+        "idcode-6-501"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[(6-501) C.C.P. 1881, sec. 487; R.S., R.C., & C.L., sec. 4560; C.S., sec. 6976; I.C.A., sec. 9-501.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Sale only 'if it appears that a partition cannot be made without great prejudice to the owners'. The rest of chapter 5 (procedure, costs, referees) was NOT read: give no timeline or cost. Agent 3 (w9-co-owner) may mint the same source id for the same URL; merge as one source. Future-dated check: the section page shows a single version, with no future-dated text, read 2026-12-10."
+    },
+    {
+      "id": "ih-1099s-multiple-transferors-allocation",
+      "claim": "IRS instructions for Form 1099-S require a separate Form 1099-S for each of multiple transferors of the same real estate, and require the filer to request, at or before closing, an allocation of the gross proceeds among them; the request and response need not be in writing, and the filer may rely on the unchallenged response of any transferor once one complete allocation is received.",
+      "quotedLanguage": "For multiple transferors of the same real estate, you must file a separate Form 1099-S for each transferor. At or before closing, you must request from the transferors an allocation of the gross proceeds among the transferors. The request and the response are not required to be in writing. You must make a reasonable effort to contact all transferors of whom you have knowledge. However, you may rely on the unchallenged response of any transferor, and you need not make additional contacts with other transferors after at least one complete allocation is received (100% of gross proceeds, whether or not received in a single response).",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "federal-tax",
+        "reporting",
+        "closing",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "irs-i1099s"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Federal reporting rule addressed to the filer (the person responsible for closing; see cl-1099s-reports-real-estate-sales), not to the seller. Says nothing about tax owed. Spouses are treated as a single transferor under a separate paragraph; not used here. Instructions revised 12/2026 per cached page."
+    },
+    {
+      "id": "ih-1099s-unallocated-proceeds-each-form",
+      "claim": "IRS instructions for Form 1099-S say that if no allocation or an incomplete allocation is received, the filer reports the total unallocated gross proceeds on the transferor's Form 1099-S, and that with no allocation or conflicting allocations the total unallocated gross proceeds are reported on each transferor's form.",
+      "quotedLanguage": "If no gross proceeds are allocated to a transferor because no allocation or an incomplete allocation is received, you must report the total unallocated gross proceeds on the Form 1099-S made for that transferor. If you do not receive any allocation or you receive conflicting allocations, report on each transferor's Form 1099-S the total unallocated gross proceeds.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "federal-tax",
+        "reporting",
+        "closing",
+        "co-ownership"
+      ],
+      "sourceIds": [
+        "irs-i1099s"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Reporting only. Never say what an heir owes or how the IRS treats the over-reported amount: that is a tax professional's question."
+    }
+  ]
+}

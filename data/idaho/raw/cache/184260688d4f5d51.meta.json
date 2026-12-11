@@ -1,0 +1,7 @@
+{
+  "url": "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000314692/VA-Pamphlet-VAP26-7-Chapter-12-Minimum-Property-Requirement-Overview-Effective-after-May-1-2026",
+  "fetchedAt": "2026-12-11T08:51:09.797Z",
+  "status": 200,
+  "fetchedVia": "chrome-headless-dump-dom",
+  "note": "fetch-source.mjs returns HTTP 404 for this VA knowledge-base page (the article renders client-side). Captured as rendered DOM via local headless Chrome (--dump-dom) with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

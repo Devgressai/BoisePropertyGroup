@@ -1,0 +1,240 @@
+{
+  "claims": [
+    {
+      "id": "ls-sos-state-liens-three-agencies",
+      "claim": "The Idaho Secretary of State receives state liens under Title 45, chapter 19 of the Idaho Code from three agencies (the Departments of Labor and of Health and Welfare, and the State Tax Commission); it says Health and Welfare generally files liens to recover unpaid child support, to recover Medicaid, or for estate recovery, and that lien information can be searched online at sosbiz.idaho.gov.",
+      "quotedLanguage": "all information provided to the Secretary of State as prescribed by Title 45, Chapter 19, Idaho Code by the Departments of Labor, Health & Welfare and the Idaho State Tax Commission ... This agency generally files liens to recover unpaid child support, to recover Medicaid, or for estate recovery of permanently institutionalized people. ... Search UCC and Lien information online at sosbiz.idaho.gov.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien",
+        "child-support-lien"
+      ],
+      "sourceIds": [
+        "idsos-ucc-other-lien-filings-faq"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The second fragment is the SOS FAQ's description of the Idaho Department of Health and Welfare. Do not say a title company does or does not search SOS filings; say only where the liens are filed."
+    },
+    {
+      "id": "ls-istc-lien-filed-with-sos-attaches-to-house",
+      "claim": "The Idaho State Tax Commission says its notice of lien is recorded at the Idaho Secretary of State's office as a public record and attaches to all property the taxpayer owns in Idaho, including land, a house and vehicles, and that to sell or refinance the owner must pay off the tax lien to get a clear title.",
+      "quotedLanguage": "It's recorded at the Idaho Secretary of State's office as a public record and attaches to all property you own in Idaho, including your land, house, and vehicles. ... For example, if you want to sell or refinance your property, you must pay off the tax lien to get a clear title.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien"
+      ],
+      "sourceIds": [
+        "istc-liens"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Agency guidance page (updated July 29, 2026). The page also says a notice of lien is recorded only after appeal opportunities are exhausted."
+    },
+    {
+      "id": "ls-istc-lien-five-years-and-release",
+      "claim": "The Idaho State Tax Commission says a tax lien is valid for five years unless a continuation is filed before it expires, which extends it another five years, and that when a lien is satisfied it records a Release of State Lien at the Secretary of State's office.",
+      "quotedLanguage": "A tax lien is valid for five years unless a continuation is filed before it expires. The continuation extends the lien another five years. ... When a tax lien is satisfied, the Tax Commission records a Release of State Lien at the Idaho Secretary of State's office.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien"
+      ],
+      "sourceIds": [
+        "istc-liens"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "State tax lien (Tax Commission) only; do not carry the five-year figure to child-support or IRS liens."
+    },
+    {
+      "id": "ls-istc-joint-liability-both-spouses",
+      "claim": "The Idaho State Tax Commission says that when a tax debt is a joint liability it records a notice of lien against both spouses, even if the couple has only one Idaho tax debt, and that the couple pays only one debt to have both liens released.",
+      "quotedLanguage": "When a tax debt is a joint liability, the Tax Commission records a notice of lien against both spouses even when the couple only has one Idaho tax debt. However, a married couple will pay only one debt to have both liens released.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien"
+      ],
+      "sourceIds": [
+        "istc-liens"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Agency guidance."
+    },
+    {
+      "id": "ls-state-lien-release-thirty-days",
+      "claim": "Idaho Code 45-1908 requires the filing agency to file a notice of release of a satisfied state lien with the Secretary of State within thirty days after satisfaction, and requires the Department of Health and Welfare to file a release of a child-support lien within thirty days after the delinquency is satisfied or the underlying lien is no longer valid.",
+      "quotedLanguage": "Except as to a state lien for child support delinquency, when a state lien has been satisfied, the filing agency shall, within thirty (30) days after satisfaction, file with the secretary of state a notice of release of lien. ... As to a state lien for child support delinquency, the department of health and welfare shall file a notice of release of lien within thirty (30) days after: ... The delinquency has been satisfied; or",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien",
+        "child-support-lien"
+      ],
+      "sourceIds": [
+        "idcode-45-1908"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[45-1908, added 1997, ch. 205, sec. 1, p. 610.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Thirty days is the agency's deadline after satisfaction, not a processing promise. 7-1206 separately says a perfected child-support lien is automatically released at a zero balance (ln-child-support-department-lien)."
+    },
+    {
+      "id": "ls-istc-partial-release-income-tax-lien",
+      "claim": "Idaho Code 63-3055 lets the State Tax Commission at any time release all or any portion of the property subject to an income tax lien, or subordinate the lien, if it determines among other grounds that all or part of the tax, penalties or interest has been paid, and makes its certificate of release or subordination conclusive evidence of it.",
+      "quotedLanguage": "The state tax commission may at any time release all or any portion of the property subject to the lien from the lien, or it may subordinate the lien to other liens if it determines: ... All or a part of such taxes, penalties or interest have been paid. ... A certificate by the state tax commission to the effect that any property has been released from the lien herein provided for, or that such lien has been subordinated to other liens, shall be conclusive evidence that the property has been released",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "state-tax-lien"
+      ],
+      "sourceIds": [
+        "idcode-63-3055"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[63-3055, added 1959, ch. 299, sec. 55, p. 613; am. 1993, ch. 94, sec. 6, p. 234; am. 1994, ch. 172, sec. 4, p. 392.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "'May'. Discretionary. Never say the Commission will release a property for a partial payment. The other grounds are other security, no jeopardy to collection, or a bond."
+    },
+    {
+      "id": "ls-federal-lien-real-property-county-recorder",
+      "claim": "Idaho Code 45-202(b) requires notices of federal liens on real property, and certificates and notices affecting them, to be recorded with the county recorder of the county where the property sits.",
+      "quotedLanguage": "Notices of liens upon real property for obligations payable to the United States and certificates and notices affecting the liens shall be recorded in the office of the county recorder of the county in which the real property subject to the liens is situated.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "federal-tax-lien",
+        "recording"
+      ],
+      "sourceIds": [
+        "idcode-45-202"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[45-202, added 1979, ch. 226, sec. 2, p. 622; am. 1992, ch. 156, sec. 1, p. 510.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Real property only. Federal liens on personal property of corporations, partnerships, trusts and estates go to the Secretary of State under 45-202(c)."
+    },
+    {
+      "id": "ls-irs-discharge-application-attachments",
+      "claim": "IRS Publication 783's instructions for Form 14135 ask whether the proposed sales contract or purchase agreement, a title report and the proposed closing statement are attached, and ask for the required appraisal by a disinterested third party; without a title report the applicant lists the encumbrances with priority over the federal lien, and without a closing statement itemizes the proposed costs of the sale.",
+      "quotedLanguage": "Check the box indicating whether the proposed sales ... contract or purchase agreement is attached. ... Check the box indicating whether the title report is ... any encumbrances (liens or claims) against the property ... Check the box indicating whether the proposed closing ... itemize all proposed costs, commissions, and expenses of ... indicate whether you have attached the required ... appraisal by a disinterested third party. This is typically a",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "federal-tax-lien",
+        "closing"
+      ],
+      "sourceIds": [
+        "irs-pub-783"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Pub 783 Rev. 12-2022 (existing source irs-pub-783, cached and extracted). pdftotext -layout interleaves the two columns, so the '...' joins bridge column breaks as well as omissions; each fragment sits on one column line. Describe what the form asks for; do not say an application will be approved."
+    },
+    {
+      "id": "ls-irs-conditional-commitment-and-certificate",
+      "claim": "IRS Publication 783 says an approved applicant receives a conditional commitment letter; that a discharge under section 6325(b)(2)(A) requires a payment but no payment should be sent with the application; and that the certificate under that section issues after the IRS receives the agreed payment, proof that the taxpayer has been divested of title, and a copy of the final settlement statement.",
+      "quotedLanguage": "If approved, you will receive a conditional commitment letter. ... Discharge under 6325(b)(2)(A) requires a payment, but do ... not send a payment with the application. The Advisory ... Under 6325(b)(2)(A) you will receive the certificate after ... IRS receives payment of the agreed upon amount in partial ... satisfaction of the tax liability, proof that the taxpayer has ... been divested of title, and receipt of a copy of the final",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "federal-tax-lien",
+        "closing"
+      ],
+      "sourceIds": [
+        "irs-pub-783"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": null,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "Same column-interleave caveat as above. (b)(2)(A) is the partial-payment basis already described in ln-irs-discharge-partial-payment-or-no-value. Other bases issue on other triggers."
+    },
+    {
+      "id": "ls-judgment-satisfied-by-paying-court-clerk",
+      "claim": "Idaho Code 10-1115 lets anyone against whom a money judgment exists, or who is interested in property on which the judgment is a lien, pay the amount due to the clerk of the court that rendered the judgment; the clerk then releases and satisfies the judgment on the records of that court and county, a certified copy of the release may be recorded in any other county where the judgment was entered or docketed, and the money goes to whoever the court determines is entitled to it.",
+      "quotedLanguage": "any person, against whom exists a judgment for the payment of money or who is interested in any property upon which any such judgment is a lien, may pay the amount due on such judgment to the clerk of the court in which such judgment was rendered, and such clerk shall thereupon release and satisfy such judgment upon the records of said court and the county in which such judgment was rendered; and if such judgment has been entered in the records or docketed in any other county than the county in which it was rendered, then a certified copy of the release and satisfaction herein provided to be entered may be recorded in such other county ... Said county treasurer shall at any time pay said money over to the person who shall be determined to be entitled thereto by the order of the court in which such judgment was rendered.",
+      "entity": [
+        "state:id"
+      ],
+      "topic": [
+        "liens",
+        "judgment-lien",
+        "closing"
+      ],
+      "sourceIds": [
+        "idcode-10-1115"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[10-1115, added 1955, ch. 4, sec. 1, p. 6.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "An additional procedure, 'in addition to the satisfaction of a judgment as provided by law or rule of court'. The statute does not say how the amount due is computed; send that to an attorney. Do not quote the section heading (it contains an em dash)."
+    }
+  ]
+}

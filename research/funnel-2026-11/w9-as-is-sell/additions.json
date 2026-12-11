@@ -1,0 +1,77 @@
+{
+  "page": "sell-house-as-is-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 983,
+  "wordsAdded": 724,
+  "sections": [
+    {
+      "insertAfter": "What you disclose is what you actually know",
+      "heading": "What an as-is clause leaves in place",
+      "body": [
+        "Idaho's disclosure duties stay in place under an as-is clause: the act preserves any duty to disclose that arises elsewhere in the Idaho Code or under Idaho common law, and it requires every disclosure to be made in good faith, which it defines as honesty in fact. A person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages. The [disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers the rest, and an Idaho attorney can say what a particular as-is clause does."
+      ],
+      "claims": [
+        "id-disclosure-other-duties-preserved",
+        "id-disclosure-good-faith-honesty-in-fact",
+        "id-disclosure-failure-actual-damages"
+      ]
+    },
+    {
+      "insertAfter": "Wells, septic and the lender problem",
+      "heading": "Why does condition shrink the pool of buyers for an as-is house?",
+      "body": [
+        "Because a buyer who borrows through FHA, VA or a loan sold to Fannie Mae needs the house itself to qualify. HUD's Handbook 4000.1 says FHA's Minimum Property Requirements are general requirements that all homes insured by FHA be safe, sound, and secure. When the appraiser finds a house falls short, the appraiser must note all repairs needed to bring it into line, together with the estimated cost to cure.",
+        "The lender then has two outcomes under the handbook. Where defective conditions exist and correction is not feasible, the lender must reject the property. Otherwise it may approve the property only after confirming that every defect the appraiser reported has been corrected. HUD defines defective conditions as defective construction, evidence of continuing settlement, excessive dampness, leakage, decay, termites, environmental hazards, or other conditions affecting the health and safety of occupants, collateral security or structural soundness.",
+        "So if an FHA appraiser reports defects on a house the seller has decided not to repair, someone still has to correct them before that buyer's lender can approve the house."
+      ],
+      "claims": [
+        "ai-fha-mpr-safe-sound-secure",
+        "ai-fha-reject-or-correct-before-approval",
+        "ai-fha-defective-conditions-defined"
+      ]
+    },
+    {
+      "insertAfter": "Wells, septic and the lender problem",
+      "heading": "What does a VA appraisal require of a house sold as-is?",
+      "body": [
+        "It requires the house to meet VA's Minimum Property Requirements before VA guarantees the loan. VA's Lenders Handbook says those requirements help ensure a property is safe, structurally sound and sanitary, and the appraiser prepares the appraisal subject to the completion of any MPR repairs that appear to be needed.",
+        "Chapter 12 of the handbook says conditions that impair the safety, sanitation or structural soundness of the dwelling make the property unacceptable until they have been remedied. Its examples are defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay and termites. The same chapter tells appraisers not to recommend repairs of cosmetic items, minor deferred maintenance or normal wear and tear,.",
+        "There is a narrow exception. After the Notice of Value is issued, VA will consider waiving MPR repairs only if the Veteran signs the request, the lender concurs, and the property is habitable from the standpoint of safety, structural soundness and sanitation."
+      ],
+      "claims": [
+        "ai-va-mprs-before-guaranty",
+        "ai-va-defective-conditions-unacceptable",
+        "ai-va-no-cosmetic-repairs",
+        "ai-va-waiver-of-mpr-repairs"
+      ]
+    },
+    {
+      "insertAfter": "Wells, septic and the lender problem",
+      "heading": "How do conventional loans treat a house in poor condition?",
+      "body": [
+        "Fannie Mae's Selling Guide sorts houses by condition rating, C1 through C6, and C6 is the line. The guide defines C6 as improvements with substantial damage or deferred maintenance, with deficiencies or defects severe enough to affect safety, soundness or structural integrity. If any portion of the dwelling is rated C6, the whole dwelling must be. Loans secured by C6 properties are not eligible for sale to Fannie Mae until those deficiencies are repaired to at least a C5 rating.",
+        "C5 is treated differently. The guide describes it as obvious deferred maintenance and a need for some significant repairs, and it lists C1 through C5 as eligible in as-is condition. A worn house can still carry a loan sold to Fannie Mae. A house with a defect that goes to safety or structure cannot, until someone repairs it."
+      ],
+      "claims": [
+        "ai-fnm-c6-definition",
+        "ai-fnm-c6-repair-to-c5",
+        "ai-fnm-c1-to-c5-eligible-as-is"
+      ]
+    },
+    {
+      "insertAfter": "Wells, septic and the lender problem",
+      "heading": "Who do those lender rules bind, and who do they not?",
+      "body": [
+        "They bind loans. The FHA requirements apply to homes insured by FHA, the VA requirements apply before VA guarantees a loan, and the Fannie Mae ratings decide which loans Fannie Mae will buy. We buy with our own capital, so our purchase carries no FHA, VA or Fannie Mae loan for the house to qualify for.",
+        "A financed buyer is still possible for a house that needs work. HUD's handbook provides for 203(k) mortgages, where the lender confirms that the property will meet FHA's criteria upon completion of repairs and improvements. If a buyer with that kind of loan is interested and you can wait while the work is planned, listing may serve you better than a direct sale."
+      ],
+      "claims": [
+        "ai-fha-mpr-safe-sound-secure",
+        "ai-va-mprs-before-guaranty",
+        "ai-fnm-c6-repair-to-c5",
+        "ai-fha-203k-after-repairs"
+      ]
+    }
+  ],
+  "introAddition": null
+}

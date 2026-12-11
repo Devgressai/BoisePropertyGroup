@@ -1,0 +1,296 @@
+{
+  "sources": [
+    {
+      "id": "gardencity-code-8-4h",
+      "title": "Garden City Code Title 8, Article 8-4H: Flood Hazard (8-4H-2 definitions, 8-4H-5 flood hazard reduction)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47142739",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood",
+        "building-permits"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Definitions in 8-4H-2 and the residential construction standard in 8-4H-5 (Ord. 1016-20, 6-8-2020; amended by Ord. 1025-22 and Ord. 1046-24, 8-26-2024). 8-4H-6 Riparian Zone was repealed by Ord. 1057-25 and replaced by Article 8-4M. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-flood-substantial-damage-repeat-25-percent",
+        "gc2-flood-market-value-building-only",
+        "gc2-flood-residential-floor-two-feet",
+        "gc2-flood-no-elevation-certificate-presumed-violation"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-flood-services-page",
+      "title": "Flood Services, City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/flood-services",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. The city floodplain page describing NFIP and Community Rating System participation and the elevation certificates the city keeps on file.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-elevation-certificates-free-copies"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-flood-information-page",
+      "title": "Flood Information, City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/flood-information",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. The city flood information page. The same page also gives an estimate of 74% of properties in the 100-year floodplain; that figure is not used (see NOTES.md).",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-1700-properties-regulatory-floodplain"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-1b",
+      "title": "Garden City Code Title 8, Article 8-1B: Existing Nonconforming Properties, Structures, and Uses",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47141086",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. 8-1B-1 (Ord. 967-14, 6-9-2014), 8-1B-2 (Ord. 1016-20, 6-8-2020), 8-1B-3 (Ord. 975-15, 4-27-2015). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-nonconforming-use-lapses-twelve-months",
+        "gc2-nonconforming-structure-rebuild-twelve-months",
+        "gc2-pre-1988-plat-lots-conforming"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-nonconforming-rights-page",
+      "title": "Non-Conforming Rights (Grandfather Rights), City of Garden City Development Services",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/non-conforming-rights-grandfather-rights",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "nonconforming"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. Development Services guidance page carrying the city's Non-Conforming Status Determination Application. Its own list of ways a use is lost is worded differently from the code (it says 50% of current assessed taxable value); the page copy follows the code (8-1B-2, substantial damage) instead.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-nonconforming-proof-and-determination"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-zoning-certification-page",
+      "title": "Property Information Report (Zoning Certification Letter), City of Garden City",
+      "publisher": "City of Garden City",
+      "organizationType": "municipal-government",
+      "url": "https://gardencityidaho.org/property-information-report-zoning-certification-letter",
+      "sourceTier": 2,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "zoning",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 2. Development Services page for the zoning certification letter.",
+      "stalenessRisk": "MEDIUM. Page can be rewritten without notice.",
+      "claimsSupported": [
+        "gc2-zoning-certification-letter"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-4m",
+      "title": "Garden City Code Title 8, Article 8-4M: Boise River Natural Resource",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/48621037",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning",
+        "flood"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Article added by Ord. 1057-25, 7/28/2025, replacing the repealed riparian zone section 8-4H-6. The city's Riparian Area web page still carries the older riparian text, so the code is cited instead. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-river-article-applies-within-70-feet",
+        "gc2-river-zone-no-private-structures-or-access"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-7a",
+      "title": "Garden City Code Title 8, Chapter 8-7: References, Article 8-7A Definitions (River Zone)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47144088",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Definition of River Zone. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-river-zone-definition"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-8-4a",
+      "title": "Garden City Code Title 8, Article 8-4A: General Provisions (8-4A-3, fences near the Greenbelt)",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47141904",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "river",
+        "zoning"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. 8-4A-3 as amended by Ord. 1057-25, 7/28/2025. The city's Fences web page cites 8-4A-4; in the codified text the fence section is 8-4A-3, which is cited instead. Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-greenbelt-fence-limits"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-6-2",
+      "title": "Garden City Code Title 6, Chapter 6-2: Municipal Water System",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47140333",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "utilities"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Sections 6-2-2, 6-2-5 and 6-2-6 (1988 Code; chapter amended by Ord. 1055-25, 5-12-2025). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-owner-maintains-service-lines",
+        "gc2-meter-per-building-and-connection-binds-owners"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "gardencity-code-6-3",
+      "title": "Garden City Code Title 6, Chapter 6-3: Municipal Sewer Collection System",
+      "publisher": "City of Garden City (hosted by eCode360)",
+      "organizationType": "municipal-government",
+      "url": "https://ecode360.com/47140392",
+      "sourceTier": 1,
+      "jurisdiction": "Garden City, Idaho",
+      "topic": [
+        "utilities",
+        "septic"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-07-13",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "TIER 1. Codified Garden City Code on eCode360; the code page states legislation through 07-13-2026. Sections 6-3-5 and 6-3-7 (1988 Code; 6-3-5 amended by Ord. 1055-25, 5-12-2025). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent (eCode360 returns 403 to fetch-source.mjs); cached at the path fetch-source.mjs uses, and meta.json records fetchedVia chrome-cdp.",
+      "stalenessRisk": "MEDIUM. Ordinances are amended by the city council and the online code can lag adoption; re-check the section and its ordinance history before relying on it.",
+      "claimsSupported": [
+        "gc2-owner-maintains-service-lines",
+        "gc2-septic-nuisance-connect-90-days"
+      ],
+      "entitiesSupported": [
+        "city:garden-city"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

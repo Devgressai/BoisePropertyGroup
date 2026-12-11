@@ -1,0 +1,71 @@
+{
+  "page": "how-we-calculate-an-offer",
+  "file": "topic-pages.ts",
+  "currentWords": 1074,
+  "wordsAdded": 734,
+  "sections": [
+    {
+      "insertAfter": "1. The value after the work",
+      "heading": "Which public records describe a house when the deed carries no price?",
+      "body": [
+        "The county record describes the property even where it does not give a price. Recorded documents in Idaho are open to anyone during office hours without charge, and the Ada County Assessor keeps each parcel's ownership, land and improvement characteristics and boundaries, with Records of Survey and subdivision plats on its maps.",
+        "How an owner can work toward a value from the same records, and what an assessment, a broker price opinion and an appraisal each are, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho)."
+      ],
+      "claims": [
+        "cl-recorder-records-open-without-charge",
+        "ada-assessor-maintains-parcel-gis"
+      ]
+    },
+    {
+      "insertAfter": "1. The value after the work",
+      "heading": "Which documents fix the legal description of what we are buying?",
+      "body": [
+        "The recorded deed does, together with the plat or survey it refers to. The Ada County Assessor's glossary defines a legal description as a statement in words or codes identifying land for all purposes of law, and describes a lot as described by reference to a recorded plat or by definite boundaries. Idaho Code 50-1302 makes lots described by number on a recorded plat good and valid descriptions in conveyances and for taxation. Land outside a plat may be described by metes and bounds, which the glossary describes as a point of beginning, the intermediate points and the direction of each.",
+        "The parcel number on a tax bill is a different thing. The Assessor's glossary calls it a code that serves as an abbreviation of, or replacement for, the legal description, used to store land data. The Assessor makes its subdivision and survey data available free online. Before a title company can insure the title, Idaho law requires the insurer or its agent to search and examine it. Our offer is for the property your deed describes, so a survey or plat you already hold is worth sending with the address."
+      ],
+      "claims": [
+        "oc-ada-glossary-legal-description-and-lot",
+        "ld2-plat-duty-to-survey-and-record",
+        "oc-ada-glossary-metes-and-bounds",
+        "oc-ada-glossary-parcel-number",
+        "oc-ada-subdivisions-surveys-free",
+        "cl-title-search-before-policy"
+      ]
+    },
+    {
+      "insertAfter": "3. The cost of holding and reselling",
+      "heading": "How taxes, utility balances and liens come off the seller's side",
+      "body": [
+        "They are settled out of the price at closing, not subtracted inside the formula above. The federal Closing Disclosure rules, written for purchases made with a mortgage, show the pattern. The seller's side lists amounts due from the seller, including the payoff of any first mortgage, any other lien-related payoffs, and, under adjustments for items unpaid by seller, the prorated amount of any unpaid county taxes. We buy with our own capital, so there is no buyer's loan in our purchase, but the same items still have to be cleared.",
+        "Property tax is the one every sale carries. Idaho makes it a first and prior lien that is perpetual until paid or cancelled, and Ada County bills each year's tax in November for payment in December. How the year's bill is handled at closing is covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell).",
+        "Unpaid water and sewer charges follow the property in Meridian, Kuna and Garden City, and with Star's water and sewer district, under their own rules; [utilities when you sell](/guides/utilities-when-you-sell-a-house-in-ada-county) goes city by city. A recorded Idaho judgment becomes a lien from the time it is recorded, and a mortgage servicer must in most cases send a payoff statement within seven business days of a written request. [Liens and judgments when selling](/guides/liens-and-judgments-when-selling-in-idaho) covers the rest."
+      ],
+      "claims": [
+        "oc-closing-disclosure-seller-side-items",
+        "ln-property-tax-first-lien-perpetual",
+        "pt-ada-billed-november-due-december",
+        "meridian-utility-debt-stays-with-property",
+        "kuna-utility-charges-lien-on-property",
+        "gardencity-utility-debt-stays-transfer-at-closing",
+        "star-sswd-charges-follow-property",
+        "ln-judgment-lien-arises-on-recording",
+        "sk-payoff-statement-seven-business-days"
+      ]
+    },
+    {
+      "insertAfter": "What can move the number",
+      "heading": "What changes after we have seen the house?",
+      "body": [
+        "What we see replaces the condition you assumed on the worksheet. We buy in any condition, so condition alone does not rule a house out, and the written offer then lists the work line by line, as described above. Nothing on this page promises that a number given before we have seen a house will be the number in a signed agreement.",
+        "Two things are worth knowing before you sign. Idaho's disclosure form records what a seller actually knows, and the statute says it is not a warranty and not a substitute for inspections; [seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form and its exemptions. Whether either side can revisit the price after signing is a term of the purchase agreement itself. The Real Estate Commission says it cannot enforce, modify or cancel purchase and sale agreements, so a question about those terms is one for an Idaho attorney before you sign.",
+        "One thing that does not stand between signing and closing is a lender's appraisal. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. We buy with our own capital, so our purchase has no lender."
+      ],
+      "claims": [
+        "id-disclosure-actual-knowledge-not-warranty",
+        "vb-irec-investigates-unlicensed-practice",
+        "dc-cfpb-lender-appraisal-and-repairs"
+      ]
+    }
+  ],
+  "introAddition": null
+}

@@ -1,0 +1,77 @@
+{
+  "page": "sell-house-delinquent-property-taxes-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 965,
+  "wordsAdded": 805,
+  "sections": [
+    {
+      "insertAfter": "The Ada County tax deed steps",
+      "heading": "Paying this year's bill does not pause an older year",
+      "body": [
+        "Idaho law keeps a current bill and an older delinquency apart. Idaho Code 63-903(7) and 63-1002(3) both say that payment of current property taxes does not invalidate any proceeding in the collection of a delinquency. Section 63-903 also allows any portion of a tax to be paid at any time, but says that does not excuse costs, interest or late charges.",
+        "The order of payment is fixed too. Under 63-1002, a payment is accepted only on the oldest delinquency on the county's records, unless a court authorizes otherwise. The second half of a year is not treated as current while the first half of that year is delinquent.",
+        "The Ada County Treasurer mails delinquent notices in January for an unpaid first half, and in July for any taxes still unpaid. A second half missed on June 20 draws its late charge and interest calculated back to January 1."
+      ],
+      "claims": [
+        "tx-current-payment-does-not-stop-collection",
+        "tx-costs-defined-oldest-delinquency-first",
+        "tx-ada-delinquent-notices-and-june-interest"
+      ]
+    },
+    {
+      "insertAfter": "What waiting costs",
+      "heading": "What the county's delinquent tax figure is made of",
+      "body": [
+        "The amount the county collects at closing is more than the old bills added up. Idaho Code 63-201 defines the late charge as 2% of the delinquency, and the Ada County Treasurer applies it to each delinquent half. Under 63-1001, interest runs at 1% per month from January 1 following the year the tax lien attached, and it is not charged on collection costs. The Treasurer's late payment calculator says that interest accrues daily.",
+        "Costs come on top. Idaho Code 63-1002 says they include certified mailings, title searches, advertising and all other expenses of processing and collecting the delinquency. Once a tax deed notice goes out, 63-1005 makes the record owners and parties in interest liable for the costs of preparing, serving and publishing it and of the tax deed process. Those costs become a perpetual lien in favour of the county."
+      ],
+      "claims": [
+        "tx-late-charge-two-percent-of-delinquency",
+        "tx-ada-late-charge-each-half-daily-interest",
+        "tx-interest-one-percent-not-on-collection-costs",
+        "tx-costs-defined-oldest-delinquency-first",
+        "tx-tax-deed-costs-and-itemized-notice"
+      ]
+    },
+    {
+      "insertAfter": "What waiting costs",
+      "heading": "Getting the delinquent tax amount for your closing date",
+      "body": [
+        "A delinquent tax amount is right for one date only, because interest keeps running. The Ada County Treasurer asks owners to chat, call or email the office for the current amount due on a delinquent tax payment. Its calculator tells users to project a future date for when the payment will reach the office. In a sale, that date is the closing date.",
+        "A notice of pending issue of tax deed must carry an itemized statement of the delinquency and all costs and fees up to the date of the notice. It must also give the time, date and place the deed will issue, and who will issue it. That itemized figure is a starting point. It is dated the day the notice was made, so the amount owed at a later closing will be higher. The title company pays the county from the price, and the closing statement shows what was paid."
+      ],
+      "claims": [
+        "tx-ada-current-amount-ask-the-office",
+        "tx-tax-deed-costs-and-itemized-notice",
+        "tx-interest-one-percent-not-on-collection-costs"
+      ]
+    },
+    {
+      "insertAfter": "If the tax deed has already issued",
+      "heading": "What redeeming after a tax deed puts back in your name",
+      "body": [
+        "Redemption ends the county's interest. Under Idaho Code 63-1007, once the delinquency, late charges, accrued interest and costs are paid, the county tax collector issues a redemption deed in the name of the person redeeming, and the rights, title and interest the county acquired cease. Section 63-1010 adds that the tax deed, the delinquency it rests on, and all delinquencies for prior years then become null and void.",
+        "Taxes keep accruing while the county holds the deed. The statute has them extended on a valuation the assessor gives, including the current calendar year at the previous year's levies until the new levies are set. So the redemption figure covers the years since the deed as well. How a sale fits around a redemption is for an Idaho attorney and the title company to work out."
+      ],
+      "claims": [
+        "tx-redemption-deed-and-later-taxes",
+        "tx-redemption-deed-voids-tax-deed",
+        "id-tax-deed-redemption-fourteen-months"
+      ]
+    },
+    {
+      "insertAfter": "Check the relief programs before you sell",
+      "heading": "Can Ada County cancel delinquent taxes for hardship?",
+      "body": [
+        "The county commissioners can, at their discretion. Idaho Code 63-711 says property taxes may be canceled for reason of undue hardship, for a specified time period. The applicant applies to the commissioners and gives a sworn statement with full and complete information about their finances. An application may be made at any time, and the burden of proving the right to cancellation rests on the applicant. A cancellation of delinquent taxes affects only the taxes it covers, with their interest and late charges.",
+        "In Ada County the form is the Individual Property Tax Hardship Application, returned to Ada County Indigent Services. It asks which years the applicant wants cancelled. It asks for a list of assets, including all real property owned and any property sold in the past three years, and it is sworn before a notary. A commissioners' decision may be appealed to the district court within 30 days, and an appeal does not suspend payment of the taxes. If a sale is already likely, ask the county and an Idaho attorney how a pending application fits with it."
+      ],
+      "claims": [
+        "tx-hardship-cancellation-discretionary",
+        "tx-ada-hardship-application-form",
+        "tx-hardship-appeal-thirty-days"
+      ]
+    }
+  ],
+  "introAddition": null
+}

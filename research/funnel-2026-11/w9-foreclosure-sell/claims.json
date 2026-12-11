@@ -1,0 +1,20 @@
+{
+  "claims": [
+    {
+      "id": "fx-escrow-balance-returned-20-days",
+      "claim": "Under Regulation X, 12 CFR 1024.34(b)(1), within 20 days (excluding legal public holidays, Saturdays and Sundays) of a borrower's payment of a mortgage loan in full, the servicer must return to the borrower any amounts remaining in an escrow account within the servicer's control, subject to an exception in 1024.34(b)(2) for crediting the balance to a new escrow account if the borrower agrees.",
+      "quotedLanguage": "Except as provided in paragraph (b)(2) of this section, within 20 days (excluding legal public holidays, Saturdays, and Sundays) of a borrower's payment of a mortgage loan in full, a servicer shall return to the borrower any amounts remaining in an escrow account that is within the servicer's control. ... Notwithstanding paragraph (b)(1) of this section, if the borrower agrees, a servicer may credit any amounts remaining in an escrow account that is within the servicer's control to an escrow account for a new mortgage loan",
+      "entity": ["state:id"],
+      "topic": ["foreclosure", "closing", "escrow"],
+      "sourceIds": ["ecfr-12-cfr-1024-34"],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (applies in Idaho)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-10",
+      "notes": "The duty is the SERVICER's, and the clock runs from payment of the loan in full, counting weekdays that are not legal public holidays. The (b)(2) exception applies only to a new loan from the original lender, the owner or assignee of the old loan, or a lender using the same servicer, and only with the borrower's agreement; in a sale it will rarely matter, so the page does not describe it. Do not say the refund comes through the title company or on the settlement statement. Do not tell a reader whether their loan is covered by Regulation X."
+    }
+  ]
+}

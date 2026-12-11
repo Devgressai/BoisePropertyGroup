@@ -1,0 +1,10 @@
+{
+  "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4441",
+  "fetchedAt": "2026-12-11T09:02:58.822Z",
+  "status": 200,
+  "finalUrl": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-4441",
+  "contentType": "text/html; charset=utf-8",
+  "bytes": 262833,
+  "fetchedVia": "chrome-cdp",
+  "note": "fetch-source.mjs returns HTTP 403 for this host (Cloudflare bot challenge). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

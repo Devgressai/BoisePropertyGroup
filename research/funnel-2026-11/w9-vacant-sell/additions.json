@@ -1,0 +1,49 @@
+{
+  "page": "sell-vacant-house-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 858,
+  "wordsAdded": 931,
+  "sections": [
+    {
+      "insertAfter": "Does the homeowner's exemption end when the house is empty?",
+      "heading": "Can the county take back an exemption from the years the house sat empty?",
+      "body": [
+        "It can, if the Assessor decides the exemption was claimed or approved improperly. Under Idaho Code 63-602G(6), the assessor then notifies the taxpayer in writing and assesses a recovery of the tax. The recovery covers each year the exemption was improperly claimed or approved, up to seven years, plus costs, late charges and interest at the rates for delinquent property tax.",
+        "A recovery can reach the title. Thirty days after notifying the taxpayer, the assessor records a notice of intent to attach a lien. Recovered tax left unpaid becomes a lien on the property in the same manner as property taxes. The Ada County Assessor adds that, outside a recovery case, an exemption is not removed during the current assessment year if the owner met the requirements on January 1.",
+        "Two empty-house situations are handled by separate rules. After an owner's death, the exemption continues through that year and the next tax year while the house remains part of the estate. For Idaho's property tax reduction program, a different benefit, a claimant living in a care facility still counts the house as a primary dwelling as long as nobody pays to live there. The homeowner's exemption section defines primary dwelling place for itself and borrows only the meaning of occupied from that program. It does not repeat the care-facility wording. Whether an exemption was proper on a particular house is a question for the Ada County Assessor or an attorney."
+      ],
+      "claims": ["vs-homestead-recovery-seven-years", "vs-homestead-recovery-lien", "vs-ada-exemption-not-removed-current-year", "pt-homestead-death-carryover", "vs-property-tax-reduction-care-facility", "vs-602g-borrows-only-occupied-definition"]
+    },
+    {
+      "insertAfter": "Does the city get involved with a vacant house?",
+      "heading": "Who has to keep the weeds down on an empty lot?",
+      "body": [
+        "The owner, everywhere we checked, though each city writes the rule its own way. Statewide, Idaho Code 22-2407 makes it the duty of every landowner to control noxious weeds and makes the cost the landowner's. A landowner who does not comply with a five-day notice reimburses the county control authority for the work.",
+        "City rules reach ordinary overgrowth as well. Boise's nuisance chapter covers letting premises become unsanitary or a fire menace by allowing unsafe matter to grow or accumulate, and the city's Code Compliance office lists weeds and open areas of dry vegetation among its common complaints. Meridian's code enforcement brochure says city code prohibits weed growth over eight inches. Eagle's code defines nuisance weeds to include growth over eight inches or growth dry enough to be a fire hazard, and its officers may report noxious weeds to Ada County.",
+        "Garden City requires every owner, tenant or occupant to keep weeds and grasses cut continuously, and when the city does the cutting it assesses the cost against the property as general taxes. In unincorporated Ada County, outside rural area zoning, the county's nuisance ordinance covers weeds over one foot tall that create a fire, sight-line or health hazard. We did not find a weed height rule for Kuna or Star."
+      ],
+      "claims": ["vs-idcode-22-2407-landowner-noxious-weeds", "vs-boise-nuisance-grow-accumulate", "vs-boise-compliance-weeds-dry-vegetation", "vs-meridian-weeds-eight-inches", "vs-eagle-nuisance-weeds-eight-inches", "vs-eagle-noxious-weeds-reported-to-county", "vs-gardencity-weeds-continuous-cutting", "vs-ada-weeds-over-one-foot", "cv2-ada-nuisance-scope-and-fifteen-days"]
+    },
+    {
+      "insertAfter": "Does the city get involved with a vacant house?",
+      "heading": "How does the city reach an owner who no longer lives there?",
+      "body": [
+        "By mail, to the address on record rather than the empty house. Boise's nuisance code says that when a property is unoccupied and the owner lives elsewhere, the notice to abate goes by certified mail to the owner's last known address. Garden City's nuisance code has the same rule for an unoccupied property with a nonresident owner, and its weed chapter sends notice by certified mail to the last known address.",
+        "The clock can start without the owner ever reading the letter. Under Garden City's weed chapter, if a properly addressed notice comes back undeliverable, the owner's ten days run from the date of the notice. Meridian's brochure says code enforcement identifies the owner from the Ada County Tax Assessor's records and mails the Notice of Violation and Order to Abate by U.S. Mail. An appeal to the Meridian City Council has to be filed in writing within five calendar days of the notice."
+      ],
+      "claims": ["vs-boise-unoccupied-nonresident-certified-mail", "vs-gardencity-unoccupied-nonresident-mail", "vs-gardencity-weeds-certified-mail-ten-days", "vs-meridian-weeds-notice-by-mail"]
+    },
+    {
+      "insertAfter": "Does the city get involved with a vacant house?",
+      "heading": "What can Boise do about an empty house that has become unsafe?",
+      "body": [
+        "Boise can inspect it and, through a set process, require repairs. Under the city's amendments to the Uniform Housing Code, before entering an unoccupied building the Building Director must first make a reasonable effort to find the owner or whoever has charge of it and ask for entry. If entry is refused, the city has every remedy the law provides to secure it. The same provision keeps every owner responsible for keeping the building structurally sound.",
+        "The housing code treats an attractive nuisance that may harm children as a nuisance, in a building or on an unoccupied lot. Its examples include an abandoned well, basement or excavation, an abandoned refrigerator, and a structurally unsound fence or structure. Boise's dangerous buildings chapter exists so that buildings endangering the public or their occupants may be required to be repaired, vacated or demolished. A decision under it can be appealed in writing to the City Council within ten calendar days. Civil penalties run up to $200 for a first offense and up to $1,000 for each one after.",
+        "These are Boise rules. In [Eagle](/sell-my-house-fast-eagle-id), the nuisance code separately names a building so dilapidated that it menaces public health or safety through fire or other hazard. How cleanup costs and liens work in each city is on [selling a house with code violations](/sell-house-code-violations-idaho).",
+        "An empty house can also draw people with no right to be there. Idaho Code 6-310A gives a residential owner a narrow route to ask the sheriff to remove unlawful occupants, and [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) sets out its conditions. We buy with an occupant still in the house, including one who is there without permission."
+      ],
+      "claims": ["vs-boise-housing-code-unoccupied-entry", "vs-boise-attractive-nuisance-unoccupied-lot", "vs-boise-dangerous-buildings-repair-vacate-demolish", "vs-eagle-dilapidated-building-nuisance", "id-6-310a-remove-unauthorized-persons"]
+    }
+  ],
+  "introAddition": null
+}

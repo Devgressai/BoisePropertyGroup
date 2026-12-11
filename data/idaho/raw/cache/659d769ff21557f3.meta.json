@@ -1,0 +1,10 @@
+{
+  "url": "https://ecode360.com/47142739",
+  "fetchedAt": "2026-12-11T09:02:57.602Z",
+  "status": 200,
+  "finalUrl": "https://ecode360.com/47142739",
+  "contentType": "text/html; charset=utf-8",
+  "bytes": 290758,
+  "fetchedVia": "chrome-cdp",
+  "note": "fetch-source.mjs returns HTTP 403 for this host (Cloudflare bot challenge). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+}

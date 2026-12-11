@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "id": "idcode-15-2-801",
+      "title": "Idaho Code § 15-2-801: Renunciation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-801/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "probate",
+        "inherited-property",
+        "renunciation"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2023",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Last amended 2023 (ch. 218). Idaho's section is titled 'Renunciation'; Idaho has not codified the Uniform Disclaimer of Property Interests Act at this section.",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ig-renunciation-written-instrument",
+        "ig-renunciation-nine-months-where-filed",
+        "ig-renunciation-passes-as-if-predeceased",
+        "ig-renunciation-barred-by-transfer-or-contract"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-56-218",
+      "title": "Idaho Code § 56-218: Recovery of certain medical assistance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title56/t56ch2/sect56-218/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2008",
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, read directly from the Legislature site with raw HTML cached via fetch-source.mjs. Compiler's history note copied verbatim into amendmentHistory. The section page shows a single version; no future-dated version present. Last amended 2008 (ch. 182).",
+      "stalenessRisk": "LOW: statute; re-check the section page after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "ig-medicaid-recovery-age-55-after-both-deaths",
+        "ig-medicaid-estate-includes-nonprobate-transfers",
+        "ig-medicaid-claim-preference-transfer-voidable-pr-notice",
+        "ig-medicaid-lien-and-foreclosure-without-probate",
+        "ig-medicaid-undue-hardship-waiver-rules"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idhw-medicaid-elderly-adults-disabilities",
+      "title": "About Medicaid for Elderly or Adults with Disabilities (Estate recovery process)",
+      "publisher": "Idaho Department of Health and Welfare",
+      "organizationType": "state-government",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-elderly-or-adults-disabilities",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "medicaid",
+        "estate-recovery"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official IDHW program page, raw HTML cached via fetch-source.mjs. The 'Estate recovery process' section is agency guidance; the statute is Idaho Code 56-218. The same section appears on IDHW's 'About Medicaid for Adults' page.",
+      "stalenessRisk": "MEDIUM: agency web page; re-read before republishing.",
+      "claimsSupported": [
+        "ig-idhw-estate-recovery-who-and-what",
+        "ig-idhw-estate-recovery-exemptions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

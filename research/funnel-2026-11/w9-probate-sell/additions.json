@@ -1,0 +1,74 @@
+{
+  "page": "sell-probate-house-idaho",
+  "file": "topic-pages.ts",
+  "currentWords": 908,
+  "wordsAdded": 865,
+  "sections": [
+    {
+      "insertAfter": "Who can sell a house in probate in Idaho",
+      "heading": "Can the personal representative buy the house from the estate?",
+      "body": [
+        "It can, but the sale is open to challenge by the other people interested in the estate. Idaho Code 15-3-713 says \"Any sale or encumbrance to the personal representative, his spouse, agent or attorney, or any corporation or trust in which he has a substantial beneficial interest, or any transaction which is affected by a substantial conflict of interest on the part of the personal representative, is voidable by any person interested in the estate except one (1) who has consented after fair disclosure.\"",
+        "The section names two further exits: the will or a contract the person who died signed \"expressly authorized the transaction,\" or \"the transaction is approved by the court after notice to interested persons.\" This comes up most often when the sibling serving as personal representative wants to keep the house and buy out the others. Which exit fits, and how to document it, is for the estate's attorney.",
+        "Under 15-3-712, a personal representative who exercises a power improperly is liable to interested persons for the resulting loss, to the same extent as a trustee of an express trust, and a purchaser's rights are decided under 15-3-713 and 15-3-714."
+      ],
+      "claims": [
+        "ps-conflict-sale-to-pr-voidable",
+        "ps-improper-exercise-liability",
+        "pb-good-faith-buyer-protected"
+      ]
+    },
+    {
+      "insertAfter": "Which family member gets appointed",
+      "heading": "When two or more personal representatives serve together",
+      "body": [
+        "Siblings are sometimes appointed jointly, and then a majority has to agree to the sale. Idaho Code 15-3-717 says that, unless the will provides otherwise, \"the concurrence of a majority is required on all acts connected with the administration and distribution of the estate.\" Idaho's text says a majority, so with two corepresentatives that means both.",
+        "The section lists exceptions: receiving property due the estate, emergency action to preserve the estate when everyone cannot be reached in time, and a corepresentative delegated to act for the others. It also protects a person dealing with a corepresentative who is \"actually unaware that another has been appointed to serve with him,\" or who is told that the representative may act alone for one of those reasons. Which of them signs the purchase agreement and the deed is worth settling with the title company before the contract, not at closing."
+      ],
+      "claims": [
+        "ps-corepresentatives-majority",
+        "ps-corepresentative-dealer-protected"
+      ]
+    },
+    {
+      "insertAfter": "Selling before the creditor period ends",
+      "heading": "What the personal representative owes the heirs on the sale",
+      "body": [
+        "The personal representative sells as a fiduciary for everyone interested in the estate. Idaho Code 15-3-703 says a personal representative \"shall observe the standards of care applicable to trustees as described by section 15-7-302,\" and must settle the estate \"as expeditiously and efficiently as is consistent with the best interests of the estate.\" Section 15-7-302 sets that standard as what \"would be observed by a prudent man dealing with the property of another.\"",
+        "Neither section names a price, requires an appraisal or requires the house to be listed. They set the standard the sale is measured against, which is one reason we show the arithmetic behind our number. Whether a given price meets the standard is a question for the estate's attorney, and listing is weighed against a direct sale at the foot of this page."
+      ],
+      "claims": [
+        "ps-pr-fiduciary-trustee-standard",
+        "ps-trustee-prudent-man-standard"
+      ]
+    },
+    {
+      "insertAfter": "What the Ada County Recorder needs from an estate sale",
+      "heading": "If the estate is under supervised administration",
+      "body": [
+        "A supervised personal representative can usually still sell without a separate order. Idaho Code 15-3-504 says that, unless restricted by the court, a supervised personal representative has \"without interim orders approving exercise of a power, all powers of personal representatives,\" but \"shall not exercise his power to make any distribution of the estate without prior order of the court.\"",
+        "Any other restriction the court orders \"must be indorsed on his letters of appointment and, unless so indorsed, is ineffective as to persons dealing in good faith with the personal representative.\" An endorsed restriction does bind a buyer, so what is written on the face of the letters matters, not only the appointment date.",
+        "Supervision is not the default. Under 15-3-502 an interested person or the personal representative may ask for it at any time. The court orders it if the will directs it, unless circumstances have changed and there is no necessity. If the will directs unsupervised administration, the court orders supervision only on a finding that it is necessary to protect the people interested in the estate."
+      ],
+      "claims": [
+        "ps-supervised-powers-and-endorsed-restrictions",
+        "ps-supervised-when-ordered",
+        "pb-supervised-administration",
+        "pb-good-faith-buyer-protected"
+      ]
+    },
+    {
+      "insertAfter": null,
+      "heading": "If an heir asks the court to stop the sale",
+      "body": [
+        "An heir who objects can go to the court, and two Idaho sections can pause a sale that is under way. Under 15-3-607, anyone who appears to have an interest in the estate can petition for a temporary order restraining the personal representative from specified acts. The court can grant it if the representative \"may take some action which would jeopardize unreasonably the interest\" of an interested person. \"Persons with whom the personal representative may transact business may be made parties,\" and the hearing is set within ten days unless the parties agree otherwise.",
+        "Under 15-3-611, an interested person may petition at any time to remove the personal representative for cause. Once the representative receives notice of removal proceedings, unless the court orders otherwise under 15-3-607, the representative \"shall not act except to account, to correct maladministration or preserve the estate.\" If either petition is filed after a purchase agreement is signed, the timing of the closing becomes a question for the court and the estate's attorney."
+      ],
+      "claims": [
+        "ps-restraining-order-on-pr",
+        "ps-removal-petition-limits-pr-acts"
+      ]
+    }
+  ],
+  "introAddition": null
+}

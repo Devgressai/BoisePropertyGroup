@@ -1,0 +1,580 @@
+{
+  "sources": [
+    {
+      "id": "idcode-6-501",
+      "title": "Idaho Code § 6-501 — When partition may be had",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-501/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/39ab2d19bf14990b.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-partition-who-may-file"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-502",
+      "title": "Idaho Code § 6-502 — Complaint — Allegations of interests of parties",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-502/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/95d7dcd2d666745c.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-complaint-sets-out-interests"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-503",
+      "title": "Idaho Code § 6-503 — Parties — Lienholders and purchasers of record",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-503/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/c4004f0b60f016d4.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lienholders-of-record-parties"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-510",
+      "title": "Idaho Code § 6-510 — Lienholders — Determination of rights",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-510/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/4dea431672c96197.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-unpaid-liens-referee"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-504",
+      "title": "Idaho Code § 6-504 — Lis pendens — Filing and effect",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-504/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/bb0feb467ecbb85f.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lis-pendens-notice"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-512",
+      "title": "Idaho Code § 6-512 — Partition — Sale — Referees",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-512/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/797e10abb48ea758.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-sale-if-great-prejudice-three-referees"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-546",
+      "title": "Idaho Code § 6-546 — Appointment of single referee",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-546/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/24ed69697d3ab4f3.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-single-referee-consent"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-541",
+      "title": "Idaho Code § 6-541 — Unequal partition — Compensation",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-541/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/9fc92c22b9c8ba98.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-unequal-partition-compensation"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-524",
+      "title": "Idaho Code § 6-524 — Conduct of sale — Contents of notice",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-524/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/8e1ecabcf4b5c655.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-referee-sale-public-auction"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-532",
+      "title": "Idaho Code § 6-532 — Purchase by referees and guardians prohibited",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-532/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/ea4ce7128a540be2.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-referees-cannot-buy"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-535",
+      "title": "Idaho Code § 6-535 — Lienholders as purchasers",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-535/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/7a6932251f21a25d.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-party-may-purchase-receipt"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-534",
+      "title": "Idaho Code § 6-534 — Confirmation and order for conveyance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-534/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/66e442ae19250d8f.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-confirmation-conveyance"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-536",
+      "title": "Idaho Code § 6-536 — Record and effect of conveyance",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-536/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/1499be0b66dd568e.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-conveyance-recorded-bar"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-520",
+      "title": "Idaho Code § 6-520 — Application of proceeds of sale of encumbered property",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-520/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/535b1c553a74fd28.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-proceeds-application-order"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-522",
+      "title": "Idaho Code § 6-522 — Distribution of proceeds",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-522/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/6d2a7cf064200e71.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-proceeds-distribution"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-545",
+      "title": "Idaho Code § 6-545 — Costs of partition — Apportionment to parties — Lien",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-545/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/ce084e3af4531468.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-costs-apportioned"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-518",
+      "title": "Idaho Code § 6-518 — Lien on undivided interest — Charge on share assigned to lienor",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch5/sect6-518/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "co-ownership"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/17a54d7b52853b07.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-lien-on-undivided-interest"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-6-201",
+      "title": "Idaho Code § 6-201 — Actions for waste",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title6/t6ch2/sect6-201/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "co-ownership",
+        "waste"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-10",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text read directly from the Legislature site with raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/478259bc93405df1.html). Amendment history copied verbatim. The section page shows a single version; no future-dated version present.",
+      "stalenessRisk": "LOW — re-check after each legislative session (site updates July 1).",
+      "claimsSupported": [
+        "co-waste-treble-damages"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idleg-2023-s1090",
+      "title": "Senate Bill 1090 (2023), Uniform Partition of Heirs Property Act — bill status page",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/S1090/",
+      "publicationDate": "2023-02-13",
+      "updatedDate": "2023-02-14",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Official legislative record, cached at data/idaho/raw/cache/1d7d28479a57ca1e.html. Lists the bill 'by JUDICIARY AND RULES COMMITTEE' with two actions: 02/13 introduced and referred to JR for printing; 02/14 reported printed and referred to Judiciary & Rules. No later action is listed. Those action strings are &#160;-encoded in the cache, so they are cited, not quoted.",
+      "stalenessRisk": "NONE — historical record of a 2023 bill."
+    },
+    {
+      "id": "idleg-2023-s1090-text",
+      "title": "Senate Bill 1090 (2023) — printed bill text (PDF)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/legislation/S1090.pdf",
+      "publicationDate": "2023-02-14",
+      "updatedDate": null,
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "Printed bill PDF cached at data/idaho/raw/cache/588daf6e99b4b815.pdf and extracted to data/idaho/raw/extracted/588daf6e99b4b815.txt by scripts/research/extract-pdf-text.mjs. Would have added chapter 16 to Title 15, applying to partition actions filed on or after July 1, 2023.",
+      "stalenessRisk": "NONE — historical bill text."
+    },
+    {
+      "id": "idcode-title-15-chapters",
+      "title": "Idaho Code Title 15 (Uniform Probate Code) — chapter list",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "partition",
+        "inheritance",
+        "legislation"
+      ],
+      "accessedDate": "2026-12-10",
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED",
+      "claimsSupported": [
+        "co-uphpa-2023-bill-not-in-code"
+      ],
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/",
+      "publicationDate": null,
+      "updatedDate": null,
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official Title 15 index cached at data/idaho/raw/cache/36f0cf23f7022699.html. On 2026-12-10 it lists chapters 1 to 15, ending with chapter 15, Uniform Recognition of Substitute Decision-Making Documents Act. No chapter 16.",
+      "stalenessRisk": "MEDIUM — an enactment in a later session would add a chapter; re-check after each session (site updates July 1)."
+    },
+    {
+      "id": "irs-i1099s",
+      "title": "Instructions for Form 1099-S (12/2026)",
+      "publisher": "Internal Revenue Service",
+      "organizationType": "federal-government",
+      "url": "https://www.irs.gov/instructions/i1099s",
+      "sourceTier": 1,
+      "jurisdiction": "United States (federal)",
+      "topic": [
+        "federal-tax",
+        "reporting",
+        "closing"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2026-12",
+      "accessedDate": "2026-11-12",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "IRS's own instructions, raw HTML cached. Page states 'Revised: 12/2026' (continuous-use revision for 2026 information filed in early 2027) even though accessed in November 2026.",
+      "stalenessRisk": "MEDIUM — instructions are revised periodically; check the revision line before republishing.",
+      "claimsSupported": [
+        "co-1099s-multiple-transferors-allocation"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    }
+  ]
+}

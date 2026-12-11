@@ -122,3 +122,27 @@ GSC (120 days): guides rank 6 to 10, selling pages 25 to 72, so guides are the e
 - The as-is block is `Guide.handoff` (one guide-specific sentence) plus `AS_IS_FACTS` (owner-confirmed facts and the honest case for listing). Plain text; the block renders the links, including `/contact#offer`.
 - Guide intros now render `[label](/path)` links.
 - Land: the guide is the informational page (water, irrigation, access, zoning, splits, homestead acre) under a new title and H1; `/sell-land-idaho` is the transactional page. They cross-link. Neither URL was moved, redirected or noindexed.
+
+## Wave 9 (2026-12-10): 1,300-word floor + 4 new pages
+
+Owner rule: every indexable content page (guides, sell/decision pages, place pages, commercial pages) carries at least
+**1,300 hand-written body words**. These pages must be unique and must not cannibalise or be scripted. `tests/word-floor.test.ts` fails CI below the floor.
+The 600-word indexation gates stay as they are, because raising them would silently noindex a page instead of failing loudly.
+Hubs, the homepage and the utility pages (about, contact, how-it-works, what-we-buy, privacy) are out of scope. They hold only owner-confirmed facts.
+
+- GSC pull (140d to 12-08): 7 clicks / 1,560 impressions. The week of 11-30 had 4 clicks / 422 impressions. Probate and divorce
+  rank-tracker queries still land on the foreclosure page. Its body never mentions either topic; the only overlap is the
+  sitewide nav. The fix is deeper on-intent probate and divorce pages, not a cut.
+- **Deepened 19 pages** from 858–1,200 words to about 1,600–2,100: 10 sell pages, 4 guides, Garden City, Eagle and
+  how-we-calculate-an-offer. That is 70+ new sections, all sourced (256 new claims, 138 new sources).
+- **New:** BOFU `/sell-fire-damaged-house-idaho`; TOFU `/guides/selling-a-house-with-a-co-owner-in-idaho` (partition),
+  `/guides/how-to-estimate-a-house-value-in-idaho`, `/guides/seller-closing-costs-in-idaho`.
+- **Ownership:** the fire guide was retitled to an informational title ("Fire Damage, Insurance and Disclosure"), so the
+  sell page owns "sell fire damaged house". The value guide owns valuation and the FSBO pricing section links to it. The
+  closing-costs guide owns line items; /cash-offer-vs-listing-idaho owns the model comparison.
+- **Overlap check:** no two content pages share more than 4% of their 10-word shingles.
+- **New CI check:** `check-evidence` now fails a source whose URL matches no cached page. verify-quotes searches the whole
+  cache, so two mistyped statute URLs (t6ch501, t56ch218) had passed.
+- **Brief and attorney flags:** `research/funnel-2026-11/WAVE-9.md`, plus each `w9-*/NOTES.md`. The top flags are the Medicaid
+  recovery voidable-transfer interaction (56-218(5) vs 15-3-714/910), whether a trustee's sale clears delinquent property tax,
+  the Idaho Human Rights Act owner exemption, and the heirs-property act status (none enacted found; MEDIUM).

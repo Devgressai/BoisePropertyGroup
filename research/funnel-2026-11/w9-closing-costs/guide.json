@@ -1,0 +1,146 @@
+{
+  "guide": {
+    "slug": "seller-closing-costs-in-idaho",
+    "title": "Seller Closing Costs in Idaho, Line by Line",
+    "h1": "What a seller pays at closing in Idaho, line by line",
+    "description": "The costs an Idaho seller sees at closing: the mortgage payoff, reconveyance and recording fees, filed title rates, commission, property tax and HOA balances.",
+    "cluster": "closing",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "sell": [
+      "sell-house-as-is-idaho"
+    ],
+    "handoff": "If the house needs repairs that a buyer's lender would ask for, a direct sale is one way to see what you would clear without making them."
+  },
+  "content": {
+    "intro": [
+      "An Idaho seller's closing costs are a short list of line items, and each one is set in a different place: the mortgage payoff by the servicer, the fee to record the release of the deed of trust by Idaho Code 31-3205, title insurance by rates filed with the Idaho Department of Insurance, any commission by the written listing agreement, and the property tax, HOA and utility balances by the county, the association and the city. When the buyer is borrowing, federal rules require the settlement agent to give the seller a disclosure of the seller's side of the transaction no later than the day of closing.",
+      "This page describes what Idaho statutes, Ada County, the CFPB and federal regulations say. It is not legal or tax advice and it is not applied to your sale. No statute read for this page decides who pays most of these costs in a particular sale; the purchase contract and the closing instructions do, and an Idaho attorney or the title company can explain yours."
+    ],
+    "sections": [
+      {
+        "heading": "Where will I see my closing costs listed?",
+        "body": [
+          "On the settlement statement the closing agent prepares. When the buyer is financing the purchase with a closed-end consumer loan secured by the property, 12 CFR 1026.19(f)(4) requires the settlement agent to give the seller the Closing Disclosure items that relate to the seller's transaction, reflecting its actual terms, no later than the day of consummation. If something in the 30 days after closing makes that disclosure wrong and changes the amount the seller actually paid, the settlement agent must send a corrected one within 30 days of learning of it.",
+          "The same rule puts a ceiling on each charge. The amount imposed on the seller for any settlement service may not exceed the amount the service provider actually received for it, except as the regulation itself provides.",
+          "That rule is written for a sale where the buyer has that kind of loan. In a sale without one, the document is the settlement statement the title company prepares, and it is worth asking for a draft before the closing day.",
+          "The settlement agent named on the statement is also the person the IRS instructions make responsible for reporting the sale on Form 1099-S, which is why the closing agent asks for your taxpayer identification number. That reporting step, and the exception for some home sales, are covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho)."
+        ],
+        "claims": [
+          "scc-ecfr-1026-19-seller-closing-disclosure",
+          "scc-ecfr-1026-19-seller-charge-cap",
+          "cl-1099s-reports-real-estate-sales",
+          "cl-1099s-tin-requested-at-closing"
+        ]
+      },
+      {
+        "heading": "What does it cost to pay off the mortgage at closing?",
+        "body": [
+          "Usually a different figure from the balance on your last statement. The CFPB says the payoff amount is what it takes to satisfy the loan and pay off the debt completely, that it differs from the current balance, that it includes interest due through the day the loan is paid off, and that it may include fees charged and not yet paid.",
+          "For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time, and no more than seven business days after a written request from the borrower or someone acting on the borrower's behalf. The rule allows longer, within a reasonable time, for listed cases such as a loan in bankruptcy or foreclosure.",
+          "Some loans add a prepayment penalty. The CFPB says it is a fee some lenders charge when a borrower pays off all or part of a mortgage early, that a borrower who has one agreed to it at closing, and that not all mortgages have one. It says a penalty typically applies only when the whole balance is paid off within a specific number of years, for example because the home is sold or refinanced. The loan documents say whether yours has one."
+        ],
+        "claims": [
+          "sk-cfpb-payoff-differs-from-balance",
+          "sk-payoff-statement-seven-business-days",
+          "scc-cfpb-prepayment-penalty"
+        ]
+      },
+      {
+        "heading": "What does it cost to release the deed of trust?",
+        "body": [
+          "A recording fee for the reconveyance, plus the steps that produce it. Idaho Code 45-1514 says that once the obligation secured by a deed of trust is performed, the trustee, on the beneficiary's written request, shall reconvey the property to the grantor. If that does not happen, Idaho Code 45-1202 and 45-1203 let a title insurer or title agent that has paid the loan in full, or holds satisfactory evidence of payment, record a reconveyance itself. It waits at least 30 days after payment, sends the beneficiary or servicer a notice of intent, and may record if no objection arrives within the 60 days that follow.",
+          "Idaho Code 31-3205 sets the county recorder's fee for a reconveyance of a trust deed, or a release of a mortgage, at $15.00 for an instrument of 30 pages or less, with $3.00 for each page beyond 30. The statute says recorder's fees are paid by the party procuring the recorder's services. It does not say whether that is the seller, the buyer or the title company in a given sale. Ada County's fee schedule lists the same $15.00 for a deed of reconveyance, including a partial reconveyance."
+        ],
+        "claims": [
+          "sk-reconveyance-on-performance",
+          "sk-title-agent-may-reconvey",
+          "sk-title-agent-reconveyance-30-and-60-days",
+          "scc-idcode-31-3205-reconveyance-poa-fees",
+          "scc-idcode-31-3205-paid-by-party-procuring",
+          "scc-ada-reconveyance-poa-fees"
+        ]
+      },
+      {
+        "heading": "What do the other documents in a sale cost to record?",
+        "body": [
+          "Each has its own line in Ada County's fee schedule. The county charges $15.00 to record a deed of up to 30 pages, and two other documents bring fees of their own when a sale needs them.",
+          "If an agent signs the deed for the seller under a power of attorney, Idaho Code 55-806 says the deed must not be recorded until the power of attorney is filed for record in the same office. Both Idaho Code 31-3205 and Ada County set the fee for recording a power of attorney at $25.00 for up to 30 pages.",
+          "A substitution of trustee recorded as its own document is $10.00. A reconveyance that includes the substitution in the same instrument falls in the $15.00 reconveyance category instead.",
+          "Ada County also says a document that cannot take a recording label needs a cover sheet, and that this may increase the recording fee."
+        ],
+        "claims": [
+          "cl-ada-deed-recording-fee",
+          "os-poa-must-be-recorded-before-deed",
+          "scc-idcode-31-3205-reconveyance-poa-fees",
+          "scc-ada-reconveyance-poa-fees",
+          "ada-recorder-deed-ink-and-cover-sheet"
+        ]
+      },
+      {
+        "heading": "Who pays for title insurance in Idaho?",
+        "body": [
+          "No Idaho statute read for this page says. What the law does set is whether it is required and how it is priced. The Idaho Department of Insurance says title insurance is not required in Idaho, though a lender may require a lender's policy. It describes an owner's policy as protecting against losses from ownership problems that arose before the purchase and were not known at the time.",
+          "The price is filed with the state. Under Idaho Code 41-2707, every title insurer files its schedule of rates, its policy classifications and its rules with the Director of the Department of Insurance, and a filing is available for public inspection for 30 days after it is filed. Idaho Code 41-2708(3) bars a title company or title agent from quoting or charging anyone less than the currently filed rate. The only discount the section allows is for a bona fide employee's residence.",
+          "Closing and escrow charges sit under the same section. It reads Idaho's ban on rebates and illegal inducements to include underwriting premium, agent's commission, abstracting charges, title examination fees, closing charges, escrow fees, trustee fees and foreclosure fees. Anyone giving or receiving a rebate, an illegal inducement or a reduction in rate in violation of the section is liable for three times its amount. Idaho also treats a title company's escrow and closing work as part of the business of title insurance."
+        ],
+        "claims": [
+          "vb-doi-find-title-agent",
+          "tp-doi-title-insurance-protects-buyer-pre-purchase",
+          "scc-idcode-41-2707-filing-public-inspection",
+          "cl-title-filed-rate-floor",
+          "scc-idcode-41-2708-rebate-scope",
+          "cl-title-business-includes-escrow-closing"
+        ]
+      },
+      {
+        "heading": "Is the real estate commission set by Idaho law?",
+        "body": [
+          "No. Idaho Code 54-2050 requires every brokerage representation agreement to be in writing. A seller's agreement must contain conspicuous and definite beginning and expiration dates, the price and terms, and all fees or commissions. The section requires the commission to be written into the agreement. It does not set a rate, and this page does not state a typical one.",
+          "A buyer's agent works under an agreement of its own. The same section requires each buyer representation agreement to state all of the buyer's financial obligations, including fees or commissions, and the manner in which any fee or commission will be paid to the broker. Whether a seller pays any part of a buyer's broker fee is not something the section decides.",
+          "In a sale to a direct buyer with no agent on either side, there is no representation agreement, so there is no commission line from one."
+        ],
+        "claims": [
+          "dc-listing-agreement-in-writing",
+          "dc-listing-agreement-fees-element",
+          "scc-idcode-54-2050-buyer-agreement-fees"
+        ]
+      },
+      {
+        "heading": "How is property tax handled when an Idaho house sells mid-year?",
+        "body": [
+          "The year's tax attaches early and is billed late. The Ada County Assessor gives January 1 as the lien date for real property. Under Idaho Code 63-903, the tax is due in full by December 20 of the year it is levied, or in two halves, the first by December 20 and the second by June 20, if the first half is paid in full on time.",
+          "Ada County's Treasurer adds the detail that matters at a closing: both installments pay for the same tax year. Its table for the 2025 tax year shows the December 20, 2025 installment covering the first half of 2025, January to June, and the June 20, 2026 installment covering the second half, July to December 2025. A house that sells in the spring can close with last year's second half still open and the current year's tax not yet billed.",
+          "The Treasurer says a missed December installment draws a 2% late charge plus interest at 1% per month from the following January 1. No statute read for this page divides the year between seller and buyer; the purchase contract does. The exemption, the billing calendar and delinquent taxes are covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "pt-ada-lien-date-jan-1",
+          "pt-taxes-due-dec-20-two-halves",
+          "scc-ada-installments-same-tax-year",
+          "pt-ada-late-charge-and-interest-rates"
+        ]
+      },
+      {
+        "heading": "Which HOA and city utility balances come out of the proceeds?",
+        "body": [
+          "Any the association or the city is owed. An Idaho homeowner's association must give a member, or the member's agent, a free statement of the member's assessment account within five business days of a written request. The statement lists outstanding assessments, charges and fees, including any transfer fee, and the association is bound by the amounts in it. An HOA may charge a transfer fee only if its declaration of covenants expressly authorizes one. [Selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers liens and fines.",
+          "City utility balances can stay with the house as well. Meridian says any debt at the property for city services is the owner's, whoever used the services. Garden City says utility debts stay with the property, and that the title company gives the city the new owner's name and the closing date so it can report any outstanding balance. Other cities and districts in Ada County set their own rules."
+        ],
+        "claims": [
+          "ln-hoa-statement-of-account",
+          "hoa-transfer-fee-only-if-ccrs-authorize",
+          "meridian-utility-debt-stays-with-property",
+          "gardencity-utility-debt-stays-transfer-at-closing"
+        ]
+      },
+      {
+        "heading": "Where we fit, and where we do not",
+        "body": [
+          "We are a direct buyer of property in Ada County. We buy with our own capital and in any condition, so a sale to us has no buyer's lender, no lender's appraisal and no listing agent. The purchase closes through a local title company on the date you choose, and a three-week close is realistic. Any closing costs that fall to you in a sale to us are stated in the written offer, so you can set them beside the line items above.",
+          "If the house is in good order, a buyer's lender would accept it as it stands, and you have a few months, listing it will usually net more, even after the commission and the costs on this page. [Cash offer vs listing](/cash-offer-vs-listing-idaho) shows that arithmetic. We cannot tell you which costs a contract should put on you, check a payoff figure, or tell you what tax you will owe on the sale. An Idaho attorney, the title company and a tax professional can."
+        ],
+        "claims": []
+      }
+    ]
+  }
+}

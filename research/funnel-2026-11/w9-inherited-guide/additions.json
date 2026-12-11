@@ -1,0 +1,44 @@
+{
+  "page": "selling-an-inherited-house-in-idaho",
+  "file": "guide-content.ts",
+  "currentWords": 1200,
+  "wordsAdded": 591,
+  "sections": [
+    {
+      "insertAfter": "Before distribution, the personal representative signs",
+      "heading": "Can an heir turn down an inherited house?",
+      "body": [
+        "Yes. Idaho calls it renunciation, and Idaho Code 15-2-801 sets the form and the clock. An heir or devisee \"may renounce, in whole or in part,\" by filing a written instrument that must describe the property or interest renounced, be signed by the person renouncing, and declare the renunciation and its extent.",
+        "The writing \"must be filed within nine (9) months after the transfer or the death of the decedent,\" whichever is later, in the court of the county where the estate proceedings are pending, or would be if commenced. Where an interest in real estate is renounced, a copy \"may also be recorded\" with the recorder of the county where the land lies, and a copy must be delivered in person or sent by registered or certified mail to the personal representative.",
+        "Unless the person who died indicated otherwise, the renounced share \"passes as if the person renouncing had predeceased the decedent,\" and the renunciation relates back to the date of death. Who takes it next depends on the will or Idaho's intestacy rules.",
+        "Order matters. The statute bars the right to renounce after an \"Assignment, conveyance, encumbrance, pledge or transfer of property therein or any contract therefor,\" after a written waiver, or after a sale under judicial process. An heir weighing renunciation should talk to an attorney, and to a tax adviser about its effect, before signing anything that transfers or contracts to transfer the property."
+      ],
+      "claims": [
+        "ig-renunciation-written-instrument",
+        "ig-renunciation-nine-months-where-filed",
+        "ig-renunciation-passes-as-if-predeceased",
+        "ig-renunciation-barred-by-transfer-or-contract"
+      ]
+    },
+    {
+      "insertAfter": "If nobody is administering the estate",
+      "heading": "Can Idaho Medicaid make a claim against an inherited house?",
+      "body": [
+        "It can, if the person who died received Medicaid at 55 or older. Idaho Code 56-218 lets the state recover that medical assistance from the person's estate and the spouse's estate, but \"There shall be no adjustment or recovery until after the death of both the individual and the spouse, if any,\" and only when there is no surviving child under 21 or a child who is blind or permanently and totally disabled. The Idaho Department of Health and Welfare adds members who were permanently institutionalized, at any age, and says the care covered includes nursing home and in-home care services. Its page also says Idaho exempts property owned by an American Indian or Alaskan Native and located within the boundaries of a tribal reservation.",
+        "The house does not escape the claim by passing outside probate. For recovery, 56-218 defines the estate to include property the person had an interest in at death, \"including such assets conveyed to a survivor, heir, or assign of the deceased individual through joint tenancy, tenancy in common, survivorship, life estate, living trust or other arrangement.\"",
+        "Three provisions bear directly on a sale. The claim is paid as a debt with preference, and \"Any distribution or transfer of the estate prior to satisfying such claim is voidable and may be set aside by an action in the district court.\" The personal representative of an estate subject to a claim must give the department's director written notice of appointment within 30 days of appointment. And the department may file a notice of lien against estate property, and may foreclose it without probate in four listed cases, including where all interested parties consent.",
+        "The statute also directs the department to adopt undue hardship waivers, including where the property is income-producing and the primary support of other family members. How a Medicaid claim interacts with the buyer protection in 15-3-910 is not something this page resolves. Ask the estate's attorney, or the department's Estate Recovery Office, before the house is distributed or sold."
+      ],
+      "claims": [
+        "ig-medicaid-recovery-age-55-after-both-deaths",
+        "ig-idhw-estate-recovery-who-and-what",
+        "ig-idhw-estate-recovery-exemptions",
+        "ig-medicaid-estate-includes-nonprobate-transfers",
+        "ig-medicaid-claim-preference-transfer-voidable-pr-notice",
+        "ig-medicaid-lien-and-foreclosure-without-probate",
+        "ig-medicaid-undue-hardship-waiver-rules"
+      ]
+    }
+  ],
+  "introAddition": null
+}

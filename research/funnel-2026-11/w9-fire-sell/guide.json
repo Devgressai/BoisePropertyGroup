@@ -1,0 +1,130 @@
+{
+  "guide": {
+    "slug": "sell-fire-damaged-house-idaho",
+    "kind": "situation",
+    "title": "Sell a Fire-Damaged House in Boise, Idaho",
+    "h1": "Sell a fire- or water-damaged house in Boise and Ada County",
+    "eyebrow": "Fire or water damage",
+    "description": "Selling a fire-, smoke- or water-damaged house in Boise or Ada County: the insurance money, your servicer, city repair orders and property tax relief.",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "guides": [
+      "selling-a-fire-damaged-house-in-ada-county",
+      "idaho-property-taxes-when-you-sell",
+      "idaho-seller-disclosure-when-selling-as-is"
+    ]
+  },
+  "content": {
+    "intro": [
+      "Yes. You can sell a house in Boise or anywhere in Ada County after a fire, smoke or water loss, before or after the insurance claim is settled, and we buy those houses as they stand. The sale turns on things outside the walls: who is entitled to the insurance money, how the mortgage servicer releases repair funds, whether the city has ordered the building secured, restored or removed, and whether the year's property tax can be reduced. Disclosure, the claim process and rebuild permits are covered in our guide to [selling a fire- or water-damaged house in Ada County](/guides/selling-a-fire-damaged-house-in-ada-county).",
+      "Where this page describes Idaho law, a federal agency or a city code, it says what the source says, with the source at the foot of the page. It is not legal, tax or insurance advice and is not applied to your house, your policy or your loan. We cannot read your policy or deal with your insurer or your servicer. An Idaho attorney, your insurer and your servicer can."
+    ],
+    "sections": [
+      {
+        "heading": "Can you sell a fire-damaged house before the insurance claim is settled?",
+        "body": [
+          "Yes. None of the Idaho statutes read for this page bars a sale while a claim is open. What a sale changes is who stands where under the policy, and Idaho law answers that only in general terms.",
+          "Idaho Code 41-1806 says a contract of property insurance is enforceable only for the benefit of persons having an insurable interest in the things insured as at the time of the loss. It defines an insurable interest as an actual, lawful and substantial economic interest in the safety or preservation of the property, measured by the extent to which the insured might be directly damnified by the loss.",
+          "Idaho Code 41-1826 says a policy may be assignable or not assignable, as provided by its terms. Whether a seller can pass a claim, or the right to its proceeds, to a buyer is therefore a question about the policy itself, and this page does not answer it for any policy.",
+          "Timing inside the claim matters as well. The Department of Insurance describes a depreciated amount that a Replacement Cost policy commonly pays only after repairs are completed, and the fire-damage guide explains it. No source read for that guide or this page says what happens to that payment when the house is sold first, so get the insurer's answer in writing before you sign a sale contract, and have an Idaho attorney read it."
+        ],
+        "claims": [
+          "fsl-idcode-41-1806-insurable-interest-at-loss",
+          "fsl-idcode-41-1826-assignability-by-policy-terms",
+          "fd-doi-acv-first-then-depreciation-after-repairs"
+        ]
+      },
+      {
+        "heading": "Who controls the repair money when the house has a mortgage?",
+        "body": [
+          "Usually the servicer has a hand on it. How the check is made out is covered in the [fire-damage guide](/guides/selling-a-fire-damaged-house-in-ada-county). What matters for a sale is the end of the process: the CFPB says the servicer typically releases part of the settlement before work begins, more as the work progresses, and the rest once the job is finished and the home passes inspection. The last of the money is tied to finished repairs.",
+          "The Office of the Comptroller of the Currency, which regulates national banks, says the loan documents a borrower signed at closing generally give the bank authority to monitor the work and verify that repairs are complete before it sends insurance funds to the borrower. It also says banks have different policies for releasing claim funds and points borrowers to their loan documents.",
+          "Idaho's insurance code also fixes the mortgagee's place in the policy. Idaho Code 41-2401 says that a policy covering fire together with substantial coverage against other perils must incorporate the standard fire policy's provisions in relation to mortgagee interests and obligations without change."
+        ],
+        "claims": [
+          "fsl-cfpb-settlement-check-staged-release",
+          "fsl-occ-loan-documents-monitor-repairs",
+          "fsl-idcode-41-2401-mortgagee-provisions-unchanged"
+        ]
+      },
+      {
+        "heading": "What does the servicer need to give you before a sale can close?",
+        "body": [
+          "A written payoff statement. The CFPB says the payoff amount differs from the current balance: it includes interest due through the day the loan is paid off and may include fees charged and not yet paid. For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time and no more than seven business days after a written request, with exceptions such as a loan in bankruptcy or foreclosure.",
+          "On a damaged house, put a second question in the same letter: how insurance money the servicer is holding, or has not yet released, will be handled if the house is sold before the repairs are made. Neither the CFPB page nor the OCC page read for this page answers that, and the OCC says banks' policies on releasing claim funds differ. A written reply is something you can hand to the title company and to any buyer.",
+          "The CFPB also says that a homeowner with a mortgage is still responsible for the payments while an insurance claim is paid out. If payments fall behind while the house waits, the interest and any fees charged and not yet paid become part of the payoff figure the closing has to clear."
+        ],
+        "claims": [
+          "sk-cfpb-payoff-differs-from-balance",
+          "sk-payoff-statement-seven-business-days",
+          "fsl-cfpb-settlement-check-staged-release"
+        ]
+      },
+      {
+        "heading": "Do you have to secure a fire-damaged house while it is for sale?",
+        "body": [
+          "It depends on which side of a city limit the house sits, and Eagle is the one code read for this page that says so outright. Eagle City Code 8-11-4 requires restoration of a damaged or dilapidated building to begin within six months of the damage, and lets the city require a damaged building that is also unoccupied to be secured, fenced or boarded up, during those six months. The zoning administrator may extend the deadline on documentation of insurance settlement delays or similar complications beyond the owner's control. Once restoration starts, it must be completed within one year.",
+          "Boise's nuisance code includes permitting any premises to become unsanitary or a fire menace by allowing any unsafe matter to accumulate or remain on them. A Boise nuisance notice gives the owner or agent no more than ten days to abate, after which the city removes the nuisance and assesses the cost. The City of Boise lists abandoned or vacant buildings among the issues its Code Compliance office handles.",
+          "In unincorporated Ada County, the county's nuisance ordinance counts a condition of property that creates a fire hazard or any safety hazard to the public as a public nuisance. The county's notice gives 15 days to abate, and the ordinance does not apply to property zoned in a rural area district.",
+          "We did not find a securing or board-up rule for Meridian, Kuna, Star or Garden City in the sources read for this page. Ask the city before the house sits empty."
+        ],
+        "claims": [
+          "fsl-eagle-restore-within-six-months-secure",
+          "fsl-boise-nuisance-fire-menace",
+          "cv2-boise-nuisance-notice-ten-days",
+          "cv-boise-code-compliance-scope",
+          "fsl-ada-public-nuisance-fire-hazard",
+          "cv2-ada-nuisance-scope-and-fifteen-days"
+        ]
+      },
+      {
+        "heading": "Can the city order a damaged house restored or removed before you sell?",
+        "body": [
+          "In Eagle and Boise, yes, through a set process. Under Eagle City Code 8-11-5, if restoration has not begun within six months, or is not finished within a year of starting, the city orders the owner to a City Council meeting by certified mail. The Council may order the building removed only on findings that include the building having been damaged for at least six months and the owner having had written notice. It may then take bids to restore the building or clear the site, and the code says that the building not being a danger is no defense.",
+          "Boise governs the repair, vacation or demolition of buildings endangering life, limb, health, property or safety under the 1997 edition of the Uniform Code for the Abatement of Dangerous Buildings, as the city has amended it. An owner aggrieved by a dangerous-building determination may appeal to the Boise City Council in writing, filed with the City Clerk within ten calendar days. An appeal does not stop the city from taking emergency action to protect life and safety.",
+          "If either city does the work, the cost can come back to the property. Boise files an assessment for repairing or demolishing a dangerous building with the County Auditor, and Eagle may file a restoration or demolition assessment with the Ada County Recorder; [selling a house with code violations](/sell-house-code-violations-idaho) sets out both. Neither code says whether a sale restarts its time limits, so an open order is something to put in writing to any buyer early. Tearing the house down yourself takes a permit of its own, and the fire-damage guide lists each jurisdiction's demolition rules."
+        ],
+        "claims": [
+          "fsl-eagle-council-removal-findings",
+          "fsl-boise-dangerous-buildings-code-adopted",
+          "fsl-boise-dangerous-building-appeal-ten-days",
+          "cv2-boise-dangerous-building-assessment",
+          "cv2-eagle-restoration-assessment-recorded"
+        ]
+      },
+      {
+        "heading": "Is the property tax reduced in the year of a fire?",
+        "body": [
+          "It can be, if someone applies. Idaho Code 63-602X exempts real property damaged by an event causing casualty loss to all or part of it, with the county board of equalization deciding each case. The written application, on the county's form, must identify the claimant, the date of the loss and the property, and must be filed by the end of business on the fourth Monday of June of the year of the loss. The board decides by the second Monday of July.",
+          "If granted, the statute values the property for that year by the share of the year that passed before the loss: the days before the loss divided by the days in the year, multiplied by the January 1 market value less exemptions. The Ada County Assessor says property damaged by an event such as fire may qualify, and posts the application form.",
+          "For a loss after the fourth Monday of June, or one whose amount cannot be known until later, Idaho Code 63-711 lets the county commissioners cancel taxes at their discretion. The applicant gives a sworn statement that includes financial status, and carries the burden of proof.",
+          "This matters for a sale because Ada County's lien date for real property is January 1, so the year's tax sits on the house whoever owns it at closing. Neither statute says whether an owner who has sold, or a buyer, may claim for a loss that happened before the sale. Ask the Assessor before you set the closing date. How the year's tax is settled at closing is in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+        ],
+        "claims": [
+          "fsl-idcode-63-602x-casualty-exemption",
+          "fsl-idcode-63-602x-prorated-value",
+          "fsl-ada-assessor-casualty-loss-fire",
+          "fsl-idcode-63-711-casualty-cancellation",
+          "pt-ada-lien-date-jan-1"
+        ]
+      },
+      {
+        "heading": "Why a buyer with a mortgage may not be able to buy it as it stands",
+        "body": [
+          "The buyer's lender looks at the house before it lends. The CFPB says a lender generally requires a form of appraisal, that some loan programs require the property to meet specified standards, and that where major repairs such as a new roof are needed the lender can require them before closing as a condition of the loan. That is the step a house with an open fire or water loss has to get past, and [cash offer vs listing](/cash-offer-vs-listing-idaho) sets out what it does to a listed sale."
+        ],
+        "claims": [
+          "dc-cfpb-lender-appraisal-and-repairs"
+        ]
+      },
+      {
+        "heading": "Selling a fire-damaged house to us",
+        "body": [
+          "We buy fire-, smoke- and water-damaged houses in any condition, with our own capital, so there is no lender's appraisal or repair condition in our purchase. The sale closes through a local title company on the date you choose, and a three-week close is realistic. If someone is still living in the house, that does not stop a sale to us. Send the address, what you know about the claim and the loan, and any city notice through [contact](/contact).",
+          "If the insurance claim will pay for the repairs, the servicer will release the money as the work is done, and you can carry the house for the months that takes, repairing and then listing will usually net more than selling it as it stands, to us or to anyone. A direct sale trades some of the price for a fixed end date. We cannot advise on the claim, deal with your insurer or your servicer, or tell you what a claim is worth."
+        ],
+        "claims": []
+      }
+    ]
+  }
+}
