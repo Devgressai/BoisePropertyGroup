@@ -5,6 +5,9 @@ import { publishedTopics } from "@/lib/seo/registry";
  * Hub listing for topic pages: /what-we-buy lists the BOFU situations it is
  * the parent of; /how-it-works lists the MOFU decision pages. Read from the
  * registry, so a page appears here the day its gate passes.
+ *
+ * Titles only (audit 2026-12-11): the meta descriptions used to print here
+ * verbatim, which made /what-we-buy mostly recycled text.
  */
 export default function TopicList({
   kind,
@@ -30,7 +33,6 @@ export default function TopicList({
                 {p.h1}
                 <span aria-hidden="true" className="text-[var(--bpg-accent)] transition-transform group-hover:translate-x-1">→</span>
               </span>
-              <span className="mt-2 block text-[0.95rem] leading-relaxed text-[var(--bpg-muted)]">{p.description}</span>
             </Link>
           </li>
         ))}

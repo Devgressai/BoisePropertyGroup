@@ -20,7 +20,7 @@ import { site, hasPhone } from "@/data/site";
  */
 const FACTS = [
   { q: "Whose money is it?", t: "Our own capital", d: "No lender to wait on" },
-  { q: "Who holds it?", t: "A local title company", d: "Holds the money, records the deed" },
+  { q: "Who holds it?", t: "A local title company", d: "Neutral escrow, not us" },
   { q: "Who sets the date?", t: "You do", d: "Three weeks is realistic, or take three months" },
   { q: "What condition?", t: "Any", d: "Sold as it stands" },
 ];
@@ -36,7 +36,7 @@ export default function Hero() {
           </h1>
           <p className="lede mt-6 max-w-[36rem] text-[var(--bpg-muted)]">
             Houses, land, small rentals, multifamily and commercial property, bought as-is with our
-            own capital. Every cash offer arrives with the arithmetic behind it, so you can check it.
+            own capital. The method behind our offers is published, so you can check the arithmetic.
           </p>
 
           <div id="offer" data-offer-form className="mt-8 max-w-[36rem] scroll-mt-28">

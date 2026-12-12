@@ -258,7 +258,7 @@ export default function OfferForm({
           </fieldset>
 
           {/* Everything below is optional, so it stays folded: the visible form
-              is the three things we need (name, phone, consent). */}
+              is the two things we need (name and phone) and the optional consent box. */}
           <details className="group border-y border-[var(--bpg-border)]">
             <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between text-sm font-medium text-[var(--bpg-ink)] [&::-webkit-details-marker]:hidden">
               Add details about the property <span className="font-normal text-[var(--bpg-muted)]">optional</span>

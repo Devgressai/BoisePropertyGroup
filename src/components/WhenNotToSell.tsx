@@ -14,7 +14,7 @@ const CASES = [
   },
   {
     t: "Price is the only thing that matters",
-    d: "We are not the highest bidder. We are the certain one: our own capital, no lender, your date.",
+    d: "A financed buyer on the open market will usually pay more than we do. What we offer is our own capital, no buyer's lender, and your date.",
   },
   {
     t: "You already have a strong offer",

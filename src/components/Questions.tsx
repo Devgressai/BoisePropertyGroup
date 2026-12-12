@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 /**
- * The questions sellers ask before they send an address, answered in the open
+ * The questions worth asking before they send an address, answered in the open
  * (not folded into an accordion: an answer nobody opens answers nothing).
  *
  * ⚠️ EVERY ANSWER IS AN OWNER-CONFIRMED FACT OR SITE POLICY ALREADY PUBLISHED.
@@ -19,7 +19,7 @@ export const QA: { q: string; a: React.ReactNode; text?: string }[] = [
   },
   {
     q: "What can change the number?",
-    a: "Facts. An inspection report, receipts for a new roof, a survey, a rent roll. Each one replaces an assumption of ours with a fact, and you can see which line moved.",
+    a: "Facts about the property. An inspection report, receipts for a new roof, a survey, a rent roll. Each one replaces an assumption of ours.",
   },
   {
     q: "Do I have to fix anything first?",
@@ -35,10 +35,10 @@ export const QA: { q: string; a: React.ReactNode; text?: string }[] = [
   },
   {
     q: "What happens to my details?",
-    text: "They stay with us. We do not sell them or pass them to other companies for marketing. The privacy policy is one page.",
+    text: "They come to us. We do not sell them or pass them to other companies for marketing. The privacy policy is one page.",
     a: (
       <>
-        They stay with us. We do not sell them or pass them to other companies for marketing. The{" "}
+        They come to us. We do not sell them or pass them to other companies for marketing. The{" "}
         <Link href="/privacy-policy" className="text-[var(--bpg-accent-ink)] underline underline-offset-2">privacy policy</Link>{" "}
         is one page.
       </>
@@ -54,9 +54,9 @@ export default function Questions() {
     <section className="section bg-[var(--bpg-sand)]" aria-labelledby="questions">
       <div className="wrap">
         <div className="section-head">
-          <p className="eyebrow text-[var(--bpg-warm)]">Before you send it</p>
+          <p className="eyebrow text-[var(--bpg-warm)]">Questions</p>
           <h2 id="questions" className="display-lg mt-4 text-[var(--bpg-ink)]">
-            What sellers ask first.
+            Questions worth asking before you send an address.
           </h2>
         </div>
         <dl className="section-body mt-10 grid gap-x-12 md:grid-cols-2">

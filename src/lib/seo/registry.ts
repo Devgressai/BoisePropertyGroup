@@ -149,7 +149,7 @@ export interface NextStep {
 export function nextSteps(path: string): NextStep[] {
   const e = entryFor(path);
   if (!e) return [];
-  const howItWorks = { href: "/how-it-works", label: "How a direct sale works", note: "Three steps, and you set the date." };
+  const howItWorks = { href: "/how-it-works", label: "How a direct sale works", note: "Four steps, and you set the date." };
   const whatWeBuy = { href: "/what-we-buy", label: "What we buy", note: "Houses, land and commercial — the criteria." };
   const areas = { href: "/locations", label: "Areas we buy in", note: "Ada County and its six cities." };
   const guidesHub = { href: "/guides", label: "Idaho selling guides", note: "Probate, foreclosure, tenants, disclosure." };

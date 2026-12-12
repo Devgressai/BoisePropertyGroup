@@ -49,7 +49,7 @@ export default function PrivacyPolicy() {
             <li>The property address. It is sent to us as soon as you submit it, before the second step.</li>
             <li>Your name and phone number, and your email address if you give one.</li>
             <li>The answers you choose: how you prefer to be contacted, your situation, your timeline, your relationship to the property, and any notes.</li>
-            <li>Which consent boxes you ticked, the exact wording of each, and the time you sent the form.</li>
+            <li>Whether you ticked the consent box, its exact wording, and the time you sent the form.</li>
           </ul>
           <p>
             To stop the form being abused, our server briefly looks at the internet address your request

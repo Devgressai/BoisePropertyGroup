@@ -54,7 +54,7 @@ export default function WhatWeBuy() {
           </h2>
           <p className="lede mt-5 text-[var(--bpg-muted)]">
             We buy as it stands, so condition does not rule a property out. Not every property
-            fits, and we will say so quickly when one does not.
+            fits, and we will say so when one does not.
           </p>
         </div>
         <ul className="mt-10 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">

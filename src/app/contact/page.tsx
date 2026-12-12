@@ -16,12 +16,13 @@ export const metadata: Metadata = pageMetadata({ path: "/contact", title: TITLE,
 
 const NEXT = [
   { t: "You send the address", d: "It comes to us when you press the button. Then your name and a phone number, so we can reach you with the number." },
-  { t: "We do the arithmetic", d: "We look at the parcel record and the property and build an offer you can check line by line." },
+  { t: "We do the arithmetic", d: "We look at the parcel record and the property and work out a number." },
   { t: "You decide, and you set the date", d: "No obligation. If you accept, the sale closes through a local title company on the date you choose. A three-week close is realistic." },
 ];
 
 export default function Contact() {
-  const anyNap = hasPhone || hasEmail || hasAddress;
+  // The phone already shows beside the form, so this block waits for an email or an address.
+  const anyNap = hasEmail || hasAddress;
   return (
     <>
       <Navbar />
@@ -32,7 +33,7 @@ export default function Contact() {
               <p className="eyebrow text-[var(--bpg-warm)]">Contact</p>
               <h1 className="display-xl mt-4 max-w-[16ch] text-[var(--bpg-ink)]">Start with the address</h1>
               <p className="lede mt-6 max-w-[38rem] text-[var(--bpg-muted)]">
-                Houses, land, multifamily at any size, office or industrial. Tell us where it is and
+                Houses, land, multifamily of five units and up, office or industrial. Tell us where it is and
                 we will come back with a number and the working behind it.
               </p>
 
@@ -88,7 +89,7 @@ export default function Contact() {
             a plausible-looking placeholder. */}
         {anyNap && (
           <div className="wrap py-14">
-            <h2 className="eyebrow text-[var(--bpg-muted)]">By phone</h2>
+            <h2 className="eyebrow text-[var(--bpg-muted)]">Other ways to reach us</h2>
             <div className="mt-4 space-y-2">
               {hasPhone && <p><a href={site.phoneHref} className="serif text-[1.6rem] font-semibold text-[var(--bpg-ink)] no-underline hover:underline">{site.phone}</a></p>}
               {hasEmail && <p><a href={`mailto:${site.email}`} className="text-[var(--bpg-ink)]">{site.email}</a></p>}

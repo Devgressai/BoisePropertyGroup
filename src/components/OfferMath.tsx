@@ -68,7 +68,8 @@ function Band({ value }: { value: number }) {
  * across three pages (duplicate-content audit). The assumptions themselves are
  * unchanged and one click away.
  */
-export default function OfferMath({ compact = false }: { compact?: boolean } = {}) {
+/** `heading` overrides the H2 where "How an offer is calculated" would compete with /how-we-calculate-an-offer (the homepage). */
+export default function OfferMath({ compact = false, heading = "How an offer is calculated." }: { compact?: boolean; heading?: string } = {}) {
   const [arv, setArvState] = useState(ARV_DEFAULT);
   /** What is typed in the box. Committed (clamped) on blur or Enter, so a half-typed figure is not corrected mid-keystroke. */
   const [arvText, setArvText] = useState(formatUsd(ARV_DEFAULT));
@@ -125,7 +126,7 @@ export default function OfferMath({ compact = false }: { compact?: boolean } = {
         <div className="section-head">
           <p className="eyebrow text-[var(--bpg-brass)]">The arithmetic</p>
           <h2 id="offer-math" className="display-lg mt-4 text-white">
-            How an offer is calculated.
+            {heading}
           </h2>
           <p className="lede mt-5">
             Our offer on a house comes from four lines. These are the rates we use. Set the value
@@ -237,8 +238,7 @@ export default function OfferMath({ compact = false }: { compact?: boolean } = {
             </div>
             <p className="mt-6 border-t border-white/12 pt-5 text-sm leading-relaxed">
               An illustration from the two inputs you set. It is not an estimate of your property
-              and not an offer. A real offer names the comparable sales behind the value and lists
-              the work line by line, so you can check every figure.
+              and not an offer. A real offer starts from your address.
             </p>
           </div>
         </div>

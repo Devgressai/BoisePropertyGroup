@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 /**
- * The process in four steps. The long version (eight) lives on /how-it-works.
+ * The process in four steps. The long version lives on /how-it-works.
  *
  * Time labels are deliberately conditional. The owner has confirmed the seller
  * picks the date and that three weeks is realistic; no response-time or
@@ -9,9 +9,9 @@ import Link from "next/link";
  */
 const STEPS = [
   { t: "You send the address", d: "Then a name and a phone number. That is all we ask to start." },
-  { t: "We send the number, with the working", d: "The comparable sales we used, the work priced line by line, the holding costs and our margin. Idaho does not publish sale prices, so we tell you which sales we relied on." },
+  { t: "We send a number", d: "It comes from four lines: the value after the work, the cost of the work, the holding costs and our margin." },
   { t: "You decide", d: "No obligation. Take it to family, get a second opinion, compare it with listing." },
-  { t: "A local title company closes it", d: "It holds the money, records the deed and pays you. We buy with our own capital, on the date you pick. Three weeks is realistic." },
+  { t: "A local title company closes it", d: "It closes on the date you pick. Three weeks is realistic." },
 ];
 
 export default function HowItWorks() {

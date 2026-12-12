@@ -7,6 +7,10 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MobileCTA from "@/components/MobileCTA";
 import FinalCTA from "@/components/FinalCTA";
+import Link from "next/link";
+import { OFFER_RATES } from "@/lib/offer-math";
+
+const LINK = "underline decoration-[var(--bpg-brass)] underline-offset-4";
 
 const TITLE = "How Selling Your House for Cash Works in Boise, Idaho";
 const DESCRIPTION =
@@ -14,38 +18,58 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({ path: "/how-it-works", title: TITLE, description: DESCRIPTION });
 
-const STEPS = [
+const STEPS: { n: string; t: string; d: React.ReactNode[] }[] = [
   {
     n: "01",
     t: "You give us the address",
     d: [
-      "That is genuinely the whole first step. Before asking you anything else we pull the parcel record, the assessed value and history, comparable sales, and what the property actually is — zoning, lot, structure, and whether it sits in a mapped floodplain or an overlay.",
-      "The parcel record, assessed value, zoning and floodplain maps are public. Sale prices are not — an Idaho deed does not have to state the price — so we tell you which comparable sales we relied on. We would rather do the work than make you describe it.",
+      "You send the address, then a name and a phone number. Before we ask anything more, we pull the parcel record, the assessed value and its history, comparable sales, and what the property is: zoning, lot, structure, and whether it sits in a mapped floodplain or an overlay.",
+      <>
+        The parcel record, assessed value, zoning and floodplain maps are public. Sale prices are
+        not, because an Idaho deed does not have to state the price. That is why{" "}
+        <Link href="/guides/how-to-estimate-a-house-value-in-idaho" className={LINK}>estimating a house&rsquo;s value in Idaho</Link>{" "}
+        takes more than a records search. We would rather do that work than make you describe the property.
+      </>,
     ],
   },
   {
     n: "02",
-    t: "We underwrite it",
+    t: "We work out a number",
     d: [
-      "Four numbers decide an offer: what the property is worth once it is fixed, what fixing it costs, what it costs us to hold it while that happens, and the spread we need to make the transaction worth doing.",
-      "For income property the same discipline applies to rent roll, vacancy, and what the operating expenses actually are rather than what a pro forma claims.",
+      <>
+        The number comes from the four lines set out on{" "}
+        <Link href="/how-we-calculate-an-offer" className={LINK}>how we calculate an offer</Link>. Our
+        margin in that method is {+(OFFER_RATES.margin * 100).toFixed(2)}% of the value after the work.
+      </>,
+      "For income property, the number rests on the rent roll, the vacancy and the operating expenses as they are, rather than what a pro forma claims.",
     ],
   },
   {
     n: "03",
-    t: "We show you the arithmetic",
+    t: "You decide",
     d: [
-      "You get the number and the working behind it — the after-repair value we used, the scope we priced, the holding period we assumed, and the margin. The parcel, zoning and assessment inputs are public records you can check yourself, and we name the comparable sales behind the value.",
-      "We do not label that margin profit and we do not present it as a percentage markup. It is the spread the business runs on, and stating it plainly is the point.",
+      <>
+        Asking for a number carries no obligation, and neither does hearing it. Take it to family or
+        an agent, and set it against{" "}
+        <Link href="/cash-offer-vs-listing-idaho" className={LINK}>what listing would net</Link>. Saying
+        no costs you nothing.
+      </>,
+      <>
+        Checking any buyer before you sign is sensible. The questions to ask are in{" "}
+        <Link href="/how-to-check-a-cash-buyer-in-idaho" className={LINK}>how to check a cash buyer in Idaho</Link>.
+      </>,
     ],
   },
   {
     n: "04",
     t: "You choose the date, and we close",
     d: [
-      "If you accept, we open escrow with a local title company. Timing is yours — a fast close where speed is the point, or months where it is not.",
-      "If we agree a number, we sign the purchase agreement and fund the purchase with our own capital, so nothing waits on a lender's approval or appraisal.",
-      "A three-week close is realistic when you want one. We buy in any condition, so there is no repair list to work through before closing day.",
+      "If you accept, we sign a purchase agreement and open escrow with a local title company. We fund the purchase with our own capital, so there is no buyer's mortgage to approve.",
+      "Timing is yours: a fast close where speed is the point, or months where it is not. A three-week close is realistic when you want one. We buy in any condition, so there is no repair list to work through before closing day.",
+      <>
+        The title company runs the closing itself. The steps it takes are in{" "}
+        <Link href="/guides/how-a-property-sale-closes-in-idaho" className={LINK}>how a property sale closes in Idaho</Link>.
+      </>,
     ],
   },
 ];
@@ -58,9 +82,10 @@ export default function HowItWorks() {
         <header className="glow border-b border-[var(--bpg-border)] py-16 sm:py-20">
           <div className="wrap">
             <p className="eyebrow text-[var(--bpg-warm)]">Process</p>
-            <h1 className="display-xl mt-4 max-w-[16ch] text-[var(--bpg-ink)]">How it works</h1>
+            <h1 className="display-xl mt-4 max-w-[18ch] text-[var(--bpg-ink)]">How selling your house to us works</h1>
             <p className="lede mt-6 max-w-[44rem] text-[var(--bpg-muted)]">
-              An offer is arithmetic, not a negotiating position. Here is the arithmetic.
+              You send the address, we send a number, you decide, and a local title company closes on
+              the date you pick. A three-week close is realistic.
             </p>
           </div>
         </header>
@@ -73,14 +98,14 @@ export default function HowItWorks() {
                 <div className="max-w-[46rem]">
                   <h2 className="display-md text-[var(--bpg-ink)]">{s.t}</h2>
                   <div className="mt-4 space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
-                    {s.d.map((p) => <p key={p.slice(0, 30)}>{p}</p>)}
+                    {s.d.map((p, i) => <p key={i}>{p}</p>)}
                   </div>
                 </div>
               </li>
             ))}
           </ol>
         </div>
-        <TopicList kind="decision" heading="Before you decide" lede="How our number is built, how it compares with listing, and how to check any buyer." />
+        <TopicList kind="decision" heading="Before you decide" lede="The method from step 02 and the comparison from step 03." />
         <NextSteps path="/how-it-works" />
         <FinalCTA />
       </main>
