@@ -465,89 +465,95 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "What to establish before you list, or before you call anyone",
         body: [
           "The first question is not what the home is worth. It is which of the two things you own, because the answer changes who the buyer pool is.",
-          "If a statement of intent was recorded with the county recorder, the home is real property and sells with the land under a deed. If it was not, you are selling a titled chattel, and the transaction runs through a title rather than a deed — regardless of how permanently the home is sitting there.",
+          "If a statement of intent was recorded with the county recorder, the Ada County Assessor taxes the home as real property. It sells with the land under a deed only if the other two conditions were also met: the running gear is off and the home is permanently affixed to a foundation on qualifying land. If nothing was recorded, you are selling a titled chattel, and the transaction runs through a title rather than a deed, regardless of how permanently the home is sitting there.",
           "Where an owner is not sure, the county recorder's records and [how Ada County treats the parcel](/sell-my-house-fast-ada-county) are the places that answer it, and a title company can tell you quickly. It is worth resolving before anything else, because almost every other question about the sale depends on it.",
         ],
-        claims: ["id-manufactured-home-becomes-real-property", "id-manufactured-home-removal-requires-consent"],
+        claims: ["id-manufactured-home-becomes-real-property", "mh2-ada-taxed-as-personal-property-without-statement", "id-manufactured-home-removal-requires-consent"],
       },
     ],
   },
 
   "selling-land-or-acreage-in-ada-county": {
     intro: [
-      "The first question a buyer asks about land is not how big it is. It is what it can become — and in Ada County that is decided by water, by irrigation, by who owns the road and by which authority governs the parcel. Two neighbouring pieces of ground can have very different answers.",
+      "In Ada County, what land can become is set by separate authorities: the domestic-water statute, the irrigation entity that serves the ground, the highway district that controls the road, and whichever planning body governs the parcel. Two neighbouring pieces of ground can have very different answers.",
       "This page describes what Idaho statutes and Ada County's own records say. It is not legal advice and it is not applied to your parcel, which is specific and should be looked at on its own facts.",
     ],
     sections: [
       {
-        heading: "Water decides what the ground can become, and a domestic well is smaller than people think",
+        heading: "Water decides what the ground can become, and a domestic well has limits",
         body: [
-          "Idaho defines domestic water use as use for homes, camps, campgrounds and livestock, including irrigation of up to half an acre, provided total use does not exceed 13,000 gallons a day. That is the ordinary domestic right.",
-          "The exclusions are the part that governs development. The definition expressly excludes mobile home and RV parks, apartments, condominiums and similar multiple-dwelling developments, subdivisions, and commercial or business uses. So a domestic well does not carry any of those — not because someone refused permission, but because the use falls outside the definition the right rests on.",
-          "And a subdivision arrives sooner than most sellers expect. For these statutes a subdivision is a tract divided into five or more lots, parcels or sites for sale or building development. Five. A parcel that supports one house comfortably may support no part of a development, and the difference is a water question before it is a planning one.",
+          "Idaho defines domestic water use in two ways. The first is use for homes, camps, campgrounds and livestock, including irrigation of up to half an acre, provided total use does not exceed 13,000 gallons a day. The second is use for any other purpose whose total diversion does not exceed 2.8 acre-feet a year.",
+          "The exclusions are the part that governs development. The definition leaves out mobile home and RV parks, apartments, condominiums and similar multiple-dwelling developments, subdivisions, and commercial or business uses, unless the use stays within that 2.8 acre-foot limit. So a domestic well does not carry any of those at a larger scale, because the use falls outside the definition the right rests on.",
+          "This law moved twice in two years. IDWR reports that the 2025 Legislature revised the domestic-use, shared-well and subdivision statutes, and that a further bill signed on February 17, 2026 took effect that day. The well itself, its records and its water right are covered in our [well and septic guide](/guides/selling-a-house-with-a-well-or-septic-in-ada-county).",
+          "For these water statutes a subdivision is a tract divided into five or more lots, parcels or sites for sale or building development. That number belongs to the water statutes. For land use, Idaho's platting statute lets counties and cities set their own number, and Ada County's code for unincorporated land uses two, as the section on splits below explains. A parcel that supports one house comfortably may support no part of a development, and that is a water question before it is a planning one.",
         ],
-        claims: ["id-domestic-water-13000-gpd", "id-domestic-water-exclusions", "id-water-subdivision-five-lots"],
+        claims: ["id-domestic-water-13000-gpd", "id-domestic-water-exclusions", "ws-domestic-exemption-revised-2026", "id-water-subdivision-five-lots", "ld2-plat-statute-subdivision-definition", "ld2-ada-subdivision-two-lots"],
       },
       {
         heading: "Irrigation is a separate system, with its own owners",
         body: [
-          "Domestic water and irrigation water are different things carried by different infrastructure, and on Ada County ground the irrigation side is unusually crowded. The county's own irrigation districts map identifies twenty-seven separate entities operating in the county — irrigation districts, ditch companies, lateral associations and water users' associations.",
-          "Which one matters to a parcel depends entirely on where it sits. Settlers Irrigation District delivers to 13,187 acres across western Ada County — the West Boise, Meridian and South Eagle areas. The Boise Project Board of Control is the operating agent for five separate districts: Boise-Kuna, Big Bend, Nampa & Meridian, New York and Wilder.",
-          "One fact surprises nearly everyone. Title to the Boise Project's transferred works — Diversion Dam, the New York Canal, the Lake Lowell embankments and roughly 1,500 miles of canals, laterals and drains — remains with the United States. If a lateral crosses the parcel, the question of who you are dealing with is not rhetorical, and the answer is not always a local body.",
-          "What can be built near that lateral is limited by statute. Idaho Code 42-1205 bars roads, utilities, fences, gates, pipelines, structures, landscaping, trees and similar encroachments onto an irrigation entity's easement or right-of-way without the entity's written permission, which may not be unreasonably withheld. An encroachment placed without permission must be removed or modified at the expense of whoever caused or permitted it.",
+          "Domestic water and irrigation water are different things carried by different infrastructure, and on Ada County ground the irrigation side is crowded. The county's own irrigation districts map identifies twenty-seven separate entities operating in the county: irrigation districts, ditch companies, lateral associations, water companies and a drainage district.",
+          "Which one matters to a parcel depends on where it sits. Settlers Irrigation District delivers to 13,187 acres across western Ada County, in the West Boise, Meridian and South Eagle areas. The Boise Project Board of Control is the operating agent for five separate districts: Boise-Kuna, Big Bend, Nampa & Meridian, New York and Wilder.",
+          "Title to the Boise Project's transferred works remains with the United States. Those works run from Diversion Dam on the Boise River and include the New York Canal, the Lake Lowell embankments and roughly 1,500 miles of canals, laterals and drains. So a Boise Project lateral crossing a parcel belongs to works the United States holds title to, even though a local board operates them.",
+          "What can be built near a lateral is limited by statute. Idaho Code 42-1205 bars roads, utilities, fences, gates, pipelines, structures, landscaping, trees and similar encroachments onto an irrigation entity's easement or right-of-way without the entity's written permission, which may not be unreasonably withheld. An unpermitted encroachment that unreasonably or materially interferes must, on the entity's request, be removed or modified at the expense of whoever caused or permitted it.",
+          "An irrigation district's assessments are a lien on the land itself. How they are billed, and when each district's calendar makes them delinquent, is in our guide to [utilities and irrigation assessments at a sale](/guides/utilities-when-you-sell-a-house-in-ada-county).",
         ],
-        claims: ["ada-27-irrigation-entities", "settlers-district-coverage", "boise-project-five-districts", "boise-project-federal-title", "ws-irrigation-encroachment-written-permission"],
+        claims: ["ada-27-irrigation-entities", "settlers-district-coverage", "boise-project-five-districts", "boise-project-federal-title", "ws-irrigation-encroachment-written-permission", "ld2-irrigation-district-assessment-first-lien"],
       },
       {
         heading: "You almost certainly do not control the road",
         body: [
-          "Idaho permits only one countywide highway district to operate in a county whose electorate has voted to form one, and [Ada County](/sell-my-house-fast-ada-county) has one. The consequence is unusual and catches people who have owned property in other states.",
+          "Idaho permits only one countywide highway district to operate in a county whose electorate has voted to form one, and [Ada County](/sell-my-house-fast-ada-county) has one. The consequence reaches every city in the county.",
           "A city inside that district may not maintain or supervise city highways, and may not levy taxes for their construction, repair or maintenance. The district is responsible for the design, construction, reconstruction and maintenance of city rights-of-way and their curbs, gutters, culverts and sidewalks. Ada County Development Services controls no roadway infrastructure within the county at all.",
-          "So an access question, an approach question or a frontage question is a highway district matter, not a city or county one — whichever city the parcel sits in or next to.",
+          "So an access question, an approach question or a frontage question goes to the highway district, whichever city the parcel sits in or next to.",
         ],
         claims: ["achd-one-district-per-county", "achd-city-highway-powers-abolished", "achd-responsibility-within-cities", "achd-is-ada-district"],
       },
       {
         heading: "Septic, floodplain and boundaries are three more authorities again",
         body: [
-          "Central District Health's Environmental Health Division permits septic systems, reviews land development applications and verifies the location of shallow injection wells across the county. That is a health authority, separate from both the city and the highway district. On ground with no septic system yet, DEQ says installing one needs a public health district permit, and advises a site evaluation by the health district and a licensed installer before the property is bought and the permit applied for.",
-          "Floodplain is separate again. Any development within the floodplain in Ada County requires a Floodplain Development Permit, and the county adopted new FEMA Flood Insurance Rate Maps in June 2020 — so a map a seller remembers may not be the map in force. Boise participates in the National Flood Insurance Program because of flood threats from the Boise River, the foothills gulches and several intermittent stream channels. In Star, development in certain flood zones requires a Flood Plain Development Permit under the city's own Flood Hazard Ordinance.",
-          "On boundaries, Kuna's guidance is the plainest statement of something true everywhere in the county: the best way to determine property lines is a professional survey. The Assessor maintains parcel ownership, land and improvement characteristics and parcel boundaries in its records, and those records are a mapping layer rather than a survey. On acreage, where a fence has stood for decades and a lateral runs somewhere near a line, that distinction is where disputes live.",
+          "Septic is a health-district matter. Central District Health permits septic systems in Ada County, and on ground with no system yet DEQ advises a site evaluation by the health district and a licensed installer before the land is bought. Permits, records and the mortgage survey are in our [well and septic guide](/guides/selling-a-house-with-a-well-or-septic-in-ada-county).",
+          "Floodplain is separate again. Any development within the floodplain in Ada County requires a Floodplain Development Permit, and the county adopted new FEMA Flood Insurance Rate Maps in June 2020, so a map a seller remembers may not be the map in force. Boise participates in the National Flood Insurance Program because of flood threats from the Boise River, the foothills gulches and several intermittent stream channels. In Star, development in certain flood zones requires a Flood Plain Development Permit under the city's own Flood Hazard Ordinance.",
+          "Boundaries sit with the Assessor's maps and with surveyors. The Assessor maintains parcel ownership, land and improvement characteristics and parcel boundaries in its records, and those records are a mapping layer rather than a survey. Inside its own city limits, Kuna advises that a professional survey is the best way to determine property lines; that advice is on our [Kuna page](/sell-my-house-fast-kuna-id).",
         ],
-        claims: ["ada-septic-authority-cdh", "ws-deq-site-evaluation-before-purchase", "ada-floodplain-development-permit", "ada-fema-firm-adopted-2020", "boise-nfip-flood-sources", "star-flood-zone-building-permit-question", "kuna-property-lines-survey-guidance", "ada-assessor-maintains-parcel-gis"],
+        claims: ["ada-septic-authority-cdh", "ws-deq-site-evaluation-before-purchase", "ada-floodplain-development-permit", "ada-fema-firm-adopted-2020", "boise-nfip-flood-sources", "star-flood-zone-building-permit-question", "ada-assessor-maintains-parcel-gis", "kuna-property-lines-survey-guidance"],
       },
       {
         heading: "Which authority governs the parcel is itself a question",
         body: [
-          "Ada County uses Areas of City Impact — unincorporated land planned in conjunction with an adjacent city. That arrangement covers most unincorporated residents: 78.8 per cent of them, about 50,143 people, live inside one.",
-          "For a seller that means unincorporated ground is often being planned by a city it does not sit in, and the comprehensive plan that shapes what it can become may be that city's rather than the county's. Most of the residents living outside any Area of City Impact are in the planned communities — Avimor, Cartwright Ranch, Dry Creek Ranch and Hidden Springs — which run on their own frameworks again.",
+          "Ada County uses Areas of City Impact: unincorporated land planned in conjunction with an adjacent city. That arrangement covers most unincorporated residents. 78.8 per cent of them, about 50,143 people, live inside one.",
+          "For a seller that means unincorporated ground is often being planned by a city it does not sit in, and the comprehensive plan that shapes what it can become may be that city's rather than the county's. Many of the residents living outside any Area of City Impact are in the planned communities of Avimor, Cartwright Ranch, Dry Creek Ranch and Hidden Springs.",
           "Ada County's engineering and surveying division reviews preliminary plats, drainage plans, private roads, hillside applications, floodplain permits and property boundary adjustments for unincorporated ground. Inside a city, the city's own planning department does the equivalent work under its own ordinances.",
           "Zoning follows the same split. Ada County's planning division processes land use applications only in unincorporated Ada County, and each city administers land use and zoning inside its own limits through its own planning department and development code. The codes are not interchangeable. Boise's current zoning code took effect on December 1, 2023, so a Boise parcel's rules may differ from what applied before that date. Kuna assigns a zone to every property in city limits and lists uses in the Official Land Use Table in Kuna Municipal Code 5-3-2, where a use that is not listed is prohibited in that zone. Garden City sets out the uses allowed in each district in Garden City Code Table 8-2B-1.",
+          "The county's own code is new. Ada County Development Services says the county updated its zoning ordinance in November 2025, under Ordinance No. 1002, which the Board approved on October 28, 2025. The ordinance repeals and replaces all previous county zoning ordinances, so county zoning advice from before then was given under a code that no longer applies.",
           "Overlays can add rules on top of the base zone. In Boise, the Wildland Urban Interface Overlay covers land at higher risk of wildfire, and its provisions apply to new structures and additions built there.",
         ],
-        claims: ["ada-area-of-city-impact", "ada-planned-communities-outside-aci", "ada-engineering-scope-unincorporated", "ada-planning-unincorporated-only", "ada-cities-administer-own-land-use", "boise-modern-zoning-code-effective-2023", "kuna-land-use-table-convention", "gardencity-zoning-table-and-ncn-overlay", "boise-wui-overlay-district"],
+        claims: ["ada-area-of-city-impact", "ada-planned-communities-outside-aci", "ada-engineering-scope-unincorporated", "ada-planning-unincorporated-only", "ada-cities-administer-own-land-use", "boise-modern-zoning-code-effective-2023", "kuna-land-use-table-convention", "gardencity-zoning-table-and-ncn-overlay", "ada-zoning-ordinance-updated-november-2025", "boise-wui-overlay-district"],
       },
       {
         heading: "Splitting a parcel: who decides, and what it can cost",
         body: [
-          "There is no single countywide rule for dividing ground. The five-lot line in the water statutes, above, is one test, and it excludes a bona fide division of agricultural land for agricultural purposes. The planning procedure is a separate question, answered by whichever authority governs the parcel.",
-          "Small splits show how much that varies. In Star, an original parcel may be divided one time, administratively, into no more than two lots, parcels or sites, without a public hearing, unless the city requires the division to be platted. In unincorporated Ada County, preliminary plats, private roads and property boundary adjustments go through the county's engineering and surveying division.",
+          "There is no single countywide rule for dividing ground. A split goes through whichever authority governs the parcel, and it ends with a recorded deed. The Ada County Assessor sends owners to the city's Planning and Zoning Division or to Ada County Development Services for the procedure, and then needs a new deed recorded with the new legal description. Recording a survey alone does not convey ownership, change boundaries or create new tax parcel numbers.",
+          "Idaho's platting statute sets a default that local codes can replace. For the platting chapter a subdivision is five or more lots, excluding a bona fide division of agricultural land into lots of five acres or more kept as agricultural land, and whoever creates one must have it surveyed and record a plat. Idaho Code 50-1316 sets a $100 forfeit for each lot offered or sold before its plat is acknowledged and recorded. The same chapter lets cities and counties adopt their own definition of a subdivision.",
+          "In unincorporated Ada County the number is two. The county's zoning ordinance defines a subdivision as the division of a lot or parcel into two or more lots for conveyance of ownership or for building development, and the county's engineering and surveying division reviews the plats, private roads and boundary adjustments that follow.",
+          "Ada County Code 8-6-21 offers one exception for unincorporated land: a one-time division into two parcels outside the subdivision rules. It applies to lots created before September 29, 1959, or parcels of record with the Ada County Recorder before January 1, 1985, whose boundaries have not changed except as the code lists. After tentative approval the owner has one year to have the property surveyed, record the record of survey and deeds, and obtain new tax parcel numbers from the Assessor. Whether a parcel qualifies is for Development Services to decide.",
+          "Inside a city, the city's own code applies. In Star, an original parcel may be divided one time, administratively, into no more than two lots, parcels or sites, without a public hearing, unless the city requires the division to be platted. That is Star's rule, and it is separate from the county's 8-6-21.",
           "A split can also bring a utility cost. Boise charges a one-time sewer assessment fee, separate from its connection fees, for property that has never been developed or connected, and the city says it is likely to apply when building on a lot that is being split or on a previously undeveloped lot.",
         ],
-        claims: ["id-water-subdivision-five-lots", "star-one-time-administrative-division", "ada-engineering-scope-unincorporated", "boise-sewer-assessment-fee-undeveloped"],
+        claims: ["ld2-ada-assessor-split-needs-recorded-deed", "ld2-plat-statute-subdivision-definition", "ld2-plat-duty-to-survey-and-record", "ld2-unplatted-lot-sale-penalty", "ld2-ada-subdivision-two-lots", "ada-planning-unincorporated-only", "ada-engineering-scope-unincorporated", "ld2-ada-one-time-division", "ada-cities-administer-own-land-use", "star-one-time-administrative-division", "boise-sewer-assessment-fee-undeveloped"],
       },
       {
         heading: "Acreage with a house: the homestead is at most an acre",
         body: [
-          "Idaho's property tax statutes define a homestead as the owner-occupied primary dwelling and so much of the land around it, not exceeding one acre, as is reasonably necessary for its use as a home. On a large parcel with a house on it, the homestead is the house and at most an acre of the ground, whatever the size of the parcel.",
+          "Idaho's property tax statutes define a homestead as the owner-occupied primary dwelling and so much of the land around it, not exceeding one acre, as is reasonably necessary for its use as a home. That acre is the land the homeowner's exemption can reach. On a large parcel with a house on it, the rest of the acreage gets no exemption, whatever the size of the parcel. How the exemption ends at a sale is in our [property tax guide](/guides/idaho-property-taxes-when-you-sell).",
         ],
         claims: ["id-homestead-one-acre-limit"],
       },
       {
-        heading: "The questions to answer about any Ada County parcel",
+        heading: "Before you sell the parcel: the answers worth gathering",
         body: [
-          "What land in this county can become is a stack of separate answers, held in separate places: whether the water use fits the domestic definition, which irrigation entity serves the ground and whether a lateral crosses it, whether access is over a highway district right-of-way, what Central District Health will permit for septic, whether any of it is in the floodplain on the current maps, which authority's zoning applies, and how that authority handles a split. None of those answers is in the acreage.",
-          "If you are selling the parcel rather than planning it, [selling land or acreage in Ada County](/sell-land-idaho) covers how a direct sale handles these constraints. For a house on a private well or septic system, see [selling a house with a well or septic in Ada County](/guides/selling-a-house-with-a-well-or-septic-in-ada-county).",
+          "What land in this county can become is a stack of separate answers, held in separate places: whether the water use fits the domestic definition, which irrigation entity serves the ground and whether a lateral crosses it, whether access is over a highway district right-of-way, what Central District Health will permit for septic, whether any of it is in the floodplain on the current maps, which authority's zoning applies, and how that authority handles a split.",
+          "A direct sale fits a parcel where several of those answers are still open and the owner would rather sell it as it stands than settle them first. If water, access and zoning are already clear and the ground suits a builder, a listing may reach more buyers. If the plan is to divide the parcel before selling, a surveyor and the authority that governs it, or an Idaho land-use attorney, are the first calls to make. To sell it as it stands, see [a direct land sale](/sell-land-idaho).",
         ],
         claims: ["id-domestic-water-exclusions", "ada-27-irrigation-entities", "achd-responsibility-within-cities", "ada-septic-authority-cdh", "ada-fema-firm-adopted-2020", "ada-area-of-city-impact"],
       },
@@ -1097,71 +1103,71 @@ export const guideContent: Record<string, GuideContent> = {
   },
   "utilities-when-you-sell-a-house-in-ada-county": {
     intro: [
-      "In most of Ada County an unpaid water or sewer bill stays with the house, not the person who ran it up, and it is settled at closing. Meridian, Kuna, Star and Garden City all say so in their own rules. Who provides the service changes at every city limit: Boise's drinking water comes from private regulated companies, Star's from a separate district, and Eagle has four providers for three services. The title company handling the sale is usually the one that requests the final bill.",
+      "In Meridian, Kuna and Garden City, and in Star's water and sewer district, an unpaid water or sewer bill stays with the house rather than the person who ran it up, and each describes how the account is handled at closing. Boise and Eagle publish no such rule, though a Boise sewer deferral falls due when the house is sold. Who provides the service changes at every city limit: Boise's drinking water comes from private regulated companies, Star's from a separate district, and Eagle has four providers for three services. The title company handling the sale is usually the one that requests the final bill.",
       "This page sets out what each city and district publishes. Rules and fees change; the title company handling your sale will confirm the current process.",
     ],
     sections: [
       {
         heading: "Do unpaid utility bills stay with the house in Ada County?",
         body: [
-          "In most of the county, yes. Meridian, Kuna, Star's water and sewer district and Garden City each say in their own rules that charges attach to the property rather than the person who ran them up. The table below sets out, city by city, who provides the service, whether a balance follows the property and how the account moves at closing.",
+          "In four of the six cities, yes. Meridian, Kuna, Star's water and sewer district and Garden City each say in their own rules that charges attach to the property rather than the person who ran them up. Boise and Eagle do not publish that rule for an ordinary bill, though in Boise a recorded sewer deferral does fall due on a sale. The table below sets out, city by city, who provides the service, whether a balance follows the property and how the account moves at closing.",
         ],
-        table: {"caption": "Water and sewer at a sale, city by city in Ada County", "columns": ["City", "Who provides water and sewer", "Does an unpaid balance follow the property?", "How the account moves at closing"], "rows": [["Boise", "Water: Veolia Water Idaho or Capitol Water Corporation (private, regulated). Sewer: City of Boise", "A Boise sewer deferral becomes due on sale and is a lien until paid", "City Escrow Tool gives instant quotes; sewer deferral payoffs answered within 3 business days"], ["Meridian", "City of Meridian, for both", "Yes: debt for city services is the owner's, whoever used them", "The agency handling the sale requests a final billing from the city; the account number changes"], ["Eagle", "Water: City of Eagle or Veolia, by area. Sewer: Eagle Sewer District. Some properties on private well and septic", "Not stated by the city", "City water bills a deposit and a set-up fee on accounts being transferred"], ["Kuna", "City of Kuna, for water, sewer and trash billing", "Yes: the owner stays responsible, and the city may record a lien after 90 days", "Utility application completed at the title company before or at closing; $100.00 deposit, non-transferable"], ["Star", "Star Sewer & Water District, separate from the city", "Yes: unpaid charges are certified to the tax roll", "Title company requests a utility assessment and settles it through escrow"], ["Garden City", "City of Garden City, for water, sewer and trash", "Yes: utility debts stay with the property", "Title company gives the city the closing date; the account transfers that day"]], "note": "From each city's or district's own published rules. A provider can change its process; confirm with the title company handling the sale."},
-        claims: ["meridian-utility-debt-stays-with-property", "kuna-utility-charges-lien-on-property", "star-sswd-charges-follow-property", "gardencity-utility-debt-stays-transfer-at-closing"],
+        table: {"caption": "Water and sewer at a sale, city by city in Ada County", "columns": ["City", "Who provides water and sewer", "Does an unpaid balance follow the property?", "How the account moves at closing"], "rows": [["Boise", "Water: Veolia Water Idaho or Capitol Water Corporation (private, regulated). Sewer: City of Boise", "A Boise sewer deferral becomes due on sale unless the city agrees otherwise in writing, and is a lien until paid", "City Escrow Tool gives instant quotes; sewer deferral payoffs answered within 3 business days"], ["Meridian", "City of Meridian, for both", "Yes: debt for city services is the owner's, whoever used them", "The agency handling the sale requests a final billing from the city; the account number changes"], ["Eagle", "Water: City of Eagle or Veolia, by area. Sewer: Eagle Sewer District. Some properties on private well and septic", "Not stated by the city", "City water bills a deposit and a set-up fee on accounts being transferred"], ["Kuna", "City of Kuna, for water, sewer and trash billing", "Yes: the owner stays responsible, and the city may record a lien after 90 days", "Utility application completed at the title company before or at closing; $100.00 deposit, non-transferable"], ["Star", "Star Sewer & Water District, separate from the city", "Yes: unpaid charges are certified to the tax roll", "Title company requests a utility assessment and settles it through escrow"], ["Garden City", "City of Garden City, for water, sewer and trash", "Yes: utility debts stay with the property", "Title company gives the city the closing date; the account transfers that day"]], "note": "From each city's or district's own published rules. A provider can change its process; confirm with the title company handling the sale."},
+        claims: ["meridian-utility-debt-stays-with-property", "kuna-utility-charges-lien-on-property", "star-sswd-charges-follow-property", "gardencity-utility-debt-stays-transfer-at-closing", "r2-boise-sewer-fee-deferral-due-on-sale"],
       },
       {
         heading: "Boise: private water companies, city sewer, and the sewer deferral",
         body: [
-          "Drinking water in Boise comes from privately owned utilities regulated by the Idaho Public Utilities Commission, chiefly Veolia Water Idaho and Capitol Water Corporation, not from the city. Sewer is the city's: residential and commercial buildings in Boise must connect to the city sewer system.",
-          "The item that matters most at a sale is a sewer deferral. Under Boise City Code 10-2-8 an owner of an existing house can pay sewer connection fees in installments for up to fifteen years, the city records the agreement with the Ada County Recorder, and unless the department agrees otherwise in writing the balance and interest become due in full on a sale. The city's online Escrow Tool gives instant escrow quotes for many residential accounts, and a deferral payoff request, which needs a signed Borrower's Authorization, is answered within 3 business days.",
-          "A house sitting empty while it is for sale can be put on vacancy status for up to six months if it has been vacant at least 30 consecutive days with no sewer or trash use. Base fees still apply; only usage fees stop. More on the city is on our [Boise page](/sell-my-house-fast-boise-id).",
+          "Boise splits water from sewer. The city does not sell drinking water: Veolia Water Idaho and Capitol Water Corporation, private companies regulated by the Idaho Public Utilities Commission, are the main suppliers, while the city runs the sewer that every Boise building must be connected to.",
+          "A sewer deferral is the Boise item that can fall due at a sale. Boise City Code 10-2-8 lets the owner of an existing house spread sewer connection fees over as long as fifteen years, under an agreement the city records with the Ada County Recorder. When the house is sold, the remaining balance and interest become due in full unless the department agrees otherwise in writing. For the title company, the city's online tool returns instant escrow quotes on many residential accounts, and a deferral payoff request, accompanied by a signed Borrower's Authorization, gets an answer within 3 business days.",
+          "An empty house waiting to sell may qualify for Boise's utility vacancy status, which is explained on our [vacant house page](/sell-vacant-house-idaho).",
         ],
         claims: ["boise-drinking-water-private-utilities", "boise-sewer-connection-required", "r2-boise-sewer-fee-deferral-due-on-sale", "boise-escrow-quote-and-sewer-deferral-payoff", "boise-utility-vacancy-six-months"],
       },
       {
         heading: "Meridian: the account stays with the property",
         body: [
-          "City of Meridian utility accounts stay with the property rather than travelling with the customer. Any debt for city services at the property is the owner's responsibility regardless of who used them, and the account number changes when the property is sold.",
-          "At a sale or refinance, the agency handling the transaction must request a final billing option from the city's Utility Billing office so the city can provide a final assessment at the time of transfer. For a landlord, that means a tenant's unpaid balance is the owner's to clear. More on the city is on our [Meridian page](/sell-my-house-fast-meridian-id).",
+          "In Meridian the utility account belongs to the property, not to the customer. The owner answers for any debt for city services there, whoever used them, and a sale gives the property a new account number.",
+          "Whoever is handling the sale or refinance asks the city's Utility Billing office for a final billing, so the city can assess the account at the moment of transfer. A landlord selling a [Meridian rental](/sell-my-house-fast-meridian-id) therefore clears any balance a tenant left behind.",
         ],
         claims: ["meridian-utility-debt-stays-with-property", "meridian-final-utility-bill-at-ownership-transfer"],
       },
       {
         heading: "Eagle: four providers, not one",
         body: [
-          "The City of Eagle says water, sewer and trash are not provided together. Hardin Sanitation handles trash and recycling for all of Eagle. The Eagle Sewer District, separate from the city, provides sewer. Water comes from the City of Eagle Water Department or from Veolia depending on location, and some properties are still on private wells and septic systems.",
-          "City of Eagle Water bills a service deposit on each new customer's first statement and charges a set-up fee on accounts being transferred. Working out which provider serves the house is the first step. More on the city is on our [Eagle page](/sell-my-house-fast-eagle-id).",
+          "Eagle has no single utility bill. The city names Hardin Sanitation for trash and recycling across Eagle, the Eagle Sewer District for sewer, and either its own Water Department or Veolia for water, by location. Some homes still run on a private well and septic system.",
+          "So the first step in an [Eagle sale](/sell-my-house-fast-eagle-id) is identifying which providers serve the house. City of Eagle Water puts a service deposit on a new customer's first statement and charges a set-up fee when an account is transferred.",
         ],
         claims: ["eagle-utilities-from-four-providers", "eagle-water-deposit-and-transfer-fee"],
       },
       {
         heading: "Kuna: the paperwork happens at the title company",
         body: [
-          "Kuna City Code 7-7-5 requires a utility application for every new account owner, provided at the title company where the purchase closes and completed before or at closing. The title company sends the city a copy of the deed and the completed application. Each new account carries a refundable $100.00 deposit that is non-transferable.",
-          "The owner stays financially responsible for city utility charges even when a tenant or property manager receives the bills, and the city attorney may record a lien with the Ada County Recorder on accounts more than 90 days delinquent. More on the city is on our [Kuna page](/sell-my-house-fast-kuna-id).",
+          "Kuna's code puts the account change at the closing table. Under Kuna City Code 7-7-5, the buyer receives a utility application at the title company handling the purchase and completes it before or at closing, and the title company forwards it to the city with the deed. Every new account carries a $100.00 deposit, refundable but not transferable from seller to buyer.",
+          "Responsibility stays with the owner even when the bills go to a tenant or a property manager. Once an account is more than 90 days delinquent, the city attorney may record a lien with the Ada County Recorder, so a tenant's old balance can end up recorded against a [Kuna house](/sell-my-house-fast-kuna-id).",
         ],
         claims: ["kuna-utility-application-at-title-company", "kuna-utility-deposit-100-nontransferable", "kuna-utility-charges-lien-on-property"],
       },
       {
         heading: "Star: a separate district, settled through escrow",
         body: [
-          "In Star, water and sewer come from the Star Sewer & Water District, not the city. When a home is sold, the title company requests a utility assessment, which sets the amount collected from the buyer or withheld from the seller through escrow, and the final bill is paid from escrow. Service stays on.",
-          "The district's charges attach to the property, so a previous owner's unpaid final bill becomes the new owner's. Under Idaho Code 42-3212, charges unpaid 30 days after their due date are delinquent, are certified to the county tax collector by August 1, and are collected on the tax roll. More on the city is on our [Star page](/sell-my-house-fast-star-id).",
+          "Water and sewer in Star belong to the Star Sewer & Water District rather than the city. At a sale, the district's utility assessment tells escrow how much to collect from the buyer or hold from the seller, the seller's last bill comes out of escrow, and service stays on through the change of owner.",
+          "The district's charges follow the property, so an unpaid final bill left by one owner becomes the next owner's. Idaho Code 42-3212 treats charges as delinquent 30 days after they are due, has them certified to the county tax collector by August 1, and collects them on the tax roll. The district's own transfer steps are on our [Star page](/sell-my-house-fast-star-id).",
         ],
         claims: ["star-water-sewer-separate-district", "star-sswd-transfer-through-escrow", "star-sswd-charges-follow-property"],
       },
       {
         heading: "Garden City: the account transfers on the closing date",
         body: [
-          "Garden City runs its own water and sewer system and bills water, sewer and trash on one statement. Its Utility Billing Department says utility debts stay with the property. The title company supplies the new owner's name and closing date, the city reports any outstanding balance, and the account transfers into the new owner's name on that date. The seller's final bill runs through the last date of ownership or occupancy.",
-          "Every renter must complete a Renters Agreement and pay a security deposit, so a rental sold with a tenant in place has an account arrangement to carry over as well as a lease. More on the city is on our [Garden City page](/sell-my-house-fast-garden-city-id).",
+          "Garden City operates its own water and sewer system and puts water, sewer and trash on one bill. Its Utility Billing Department says utility debts stay with the property. At a sale the title company tells the city who is buying and when, the city answers with any balance owed, and the account moves to the buyer on the closing date, with the seller billed up to the last day of ownership or occupancy.",
+          "Renters in Garden City sign their own Renters Agreement with the city and pay a deposit, so a [Garden City rental](/sell-my-house-fast-garden-city-id) sold with a tenant in place carries an account arrangement alongside the lease.",
         ],
         claims: ["gardencity-city-water-and-sewer-system", "gardencity-utility-debt-stays-transfer-at-closing", "gardencity-renters-agreement-deposit"],
       },
       {
         heading: "Irrigation district assessments: a charge on the land, not a utility bill",
         body: [
-          "An irrigation district assessment is billed by the district, not the city, and it is tied to the land. Under Idaho Code 43-701 the secretary of the district's board acts as its assessor. By August 1 each year the secretary prepares an assessment book listing all the district's land and the people who own, claim or control it. Nampa & Meridian Irrigation District says its assessment is for the water right allocated to the land, not for water used, and that the owner is ultimately responsible for paying it whether or not a mortgage company does.",
+          "An irrigation district assessment is billed by the district, not the city, and it is tied to the land. Under Idaho Code 43-701 the secretary of the district's board acts as its assessor. By August 1 each year the secretary prepares an assessment book listing all the district's land and the people who own, claim or control it. Nampa & Meridian Irrigation District bills for the water right that goes with the land rather than for water actually used, and it holds the owner ultimately responsible for payment even where a mortgage company has been paying.",
           "Idaho Code 43-706 makes district assessments a lien on the property from the first Monday in March. The lien is a first lien, ahead of any mortgage or deed of trust whether earlier or not. It stays until the assessments are paid, the property is sold for their payment, or they are cancelled under the statute. How a current or unpaid assessment is handled in a particular sale is a question for the title company or an attorney.",
           "For residential tracts of one acre or less, a district board may assess a flat rate. It may certify that assessment to the county for collection like other municipal taxes, or collect it itself. The district's own office can say which it does. These rules are written for irrigation districts. Many of the county's irrigation entities are ditch companies or lateral associations, and the statute does not speak to them.",
         ],
@@ -1188,7 +1194,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         heading: "Power and gas: Idaho Power and Intermountain Gas",
         body: [
-          "Electricity and natural gas come from two companies, not from the cities. Eagle tells new residents that Idaho Power provides electric service and Intermountain Gas provides natural gas, and Star's utilities page lists the same two.",
+          "Eagle and Star both name Idaho Power for electricity and Intermountain Gas for natural gas, and Eagle says that is the most common arrangement. Neither city provides either service itself.",
           "Neither company's pages mention a sale, a closing or a title company. The account holder arranges the change. Idaho Power's FAQ says there is no fee to stop service and that the final bill goes to the address on file. Service is disconnected on the requested date unless a new customer asks for it to be transferred into their name that day. If a landlord has a continuous service agreement on the property, service goes back into the landlord's name without interruption.",
           "Intermountain Gas takes online requests to start, stop or transfer service from registered customers, and asks anyone who needs service within two business days to call. It also offers landlords a free Continuous Service Agreement. The agreement keeps gas on in the owner's name when a tenant moves out, which the company says avoids a shut-off and damage such as winter freeze-up. Owners can remove a property from the agreement and stop its service through the company's portal.",
         ],
@@ -1346,7 +1352,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Septic in Ada County belongs to Central District Health",
         "body": [
           "Central District Health's Environmental Health Division permits septic systems, reviews land development applications and verifies the location of shallow injection wells across Ada, Boise, Elmore and Valley counties. It is a public health district, not a city or county building department, so a septic question goes to CDH rather than to a city permit counter.",
-          "The rules CDH applies are the state's. Idaho's Individual/Subsurface Sewage Disposal Rules, IDAPA 58.01.03, are written by the Department of Environmental Quality, and DEQ says Idaho's seven public health districts administer them under a memorandum of understanding — conducting site evaluations, issuing permits, inspecting installations, and helping with property-specific questions about existing systems and permit records.",
+          "The rules CDH applies are the state's. Idaho's Individual/Subsurface Sewage Disposal Rules, IDAPA 58.01.03, are written by the Department of Environmental Quality, and DEQ says Idaho's seven public health districts administer them under a memorandum of understanding, conducting site evaluations, issuing permits, inspecting installations, and helping with property-specific questions about existing systems and permit records.",
           "Whether a property is on septic at all can turn on which side of a city limit it sits. Inside Boise, residential and commercial buildings must [connect to the Boise sewer](/sell-my-house-fast-boise-id) system. Our [Ada County page](/sell-my-house-fast-ada-county) covers the county as a whole; the point here is only that a rule for one city does not travel to the parcel next door."
         ],
         "claims": [
@@ -1358,9 +1364,9 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "How do I find the septic permit for my property?",
         "body": [
-          "Start with the health district. DEQ lists permit status and existing permit records among the things a district can help with, and tells owners to contact the district for the county where the property is located. CDH takes public records requests through a form on its About page and asks that you be specific about the documents you want — the property address, the parcel number and the legal description are the obvious things to include.",
+          "Start with the health district. DEQ lists permit status and existing permit records among the things a district can help with, and tells owners to contact the district for the county where the property is located. CDH takes public records requests through a form on its About page and asks that you be specific about the documents you want. The property address, the parcel number and the legal description are the obvious things to include.",
           "Two cautions. CDH's own pages do not say what a septic file contains or how long a request takes, so expect neither to be predictable. And not every system will have a tidy file; that is a reason to gather what you hold yourself.",
-          "DEQ's homeowner guide, which CDH still links as its guide for homeowners, says a tank's location can be found from plot plans, septic inspection records, architectural or landscape drawings, or the house plumbing, and it advises keeping a permanent record of maintenance, repairs, sludge and scum levels, pumping, drainfield condition and backups. CDH's own mortgage survey asks for the pumping receipt when a tank has been or will be pumped, so receipts are worth keeping with the deed. If gathering the file is more than you want to take on before selling, we buy property on a well and septic as it stands; see [selling your house as-is in Ada County](/sell-house-as-is-idaho)."
+          "DEQ's homeowner guide, which CDH still links as its guide for homeowners, says a tank's location can be found from plot plans, septic inspection records, architectural or landscape drawings, or the house plumbing, and it advises keeping a permanent record of maintenance, repairs, sludge and scum levels, pumping, drainfield condition and backups. CDH's own mortgage survey asks for the pumping receipt when a tank has been or will be pumped, so receipts are worth keeping with the deed."
         ],
         "claims": [
           "ws-deq-health-districts-administer-septic-rules",
@@ -1372,8 +1378,8 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "What the septic rule asks of an owner",
         "body": [
-          "The septic rule is written around ownership, not around the moment of sale. Its duties sit with whoever owns the land, and they pass to the next owner with it. Whether anything more applies to a particular property at sale — a lender’s request, a condition on the permit — is worth asking Central District Health directly.",
-          "Under IDAPA 58.01.03 every owner of real property is jointly and individually responsible for storing, treating and disposing of the wastewater generated on it. With listed exceptions, no one may modify, repair, expand or install a system without a valid installation permit. A failing system — the rule's definition includes one that will not accept wastewater, or discharges it into waters or onto the ground surface — must be permitted and repaired by its owner as soon as practical after the owner becomes aware of the failure, or as directed with proper notice.",
+          "The septic rule is written around ownership, not around the moment of sale. Its duties sit with whoever owns the land, and they pass to the next owner with it. Whether anything more applies to a particular property at sale, such as a lender’s request or a condition on the permit, is worth asking Central District Health directly.",
+          "Under IDAPA 58.01.03 every owner of real property is jointly and individually responsible for storing, treating and disposing of the wastewater generated on it. With listed exceptions, no one may modify, repair, expand or install a system without a valid installation permit. A failing system, which the rule defines to include one that will not accept wastewater or that discharges it into waters or onto the ground surface, must be permitted and repaired by its owner as soon as practical after the owner becomes aware of the failure, or as directed with proper notice.",
           "One more provision matters at a sale. The rule allows a permit to carry operation, maintenance and monitoring conditions, and those conditions are perpetual unless the system is removed, abandoned or replaced, or the permit is amended or revoked. If your system's permit carries conditions, they are part of what a buyer is taking on, which is one more reason to get the permit itself rather than rely on memory.",
           "Separately, DEQ advises that anyone planning to install a new system have a site evaluation done by the health district and a licensed installer before buying the land. That is advice to a buyer of unbuilt ground, not a rule about selling a house with a working system."
         ],
@@ -1401,9 +1407,9 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "The well's own paperwork lives at IDWR",
         "body": [
-          "Idaho Code 42-238 requires every well driller, including for domestic wells, to complete a well driller's report and deposit it with the Idaho Department of Water Resources within 30 days after the well is completed. The reports become a permanent record available for public use. Before any well is built or its construction changed, Idaho Code 42-235 requires the driller or owner to get a drilling permit from IDWR — $75 for a domestic well.",
+          "Idaho Code 42-238 requires every well driller, including for domestic wells, to complete a well driller's report and deposit it with the Idaho Department of Water Resources within 30 days after the well is completed. The reports become a permanent record available for public use. Before any well is built or its construction changed, Idaho Code 42-235 requires the driller or owner to get a drilling permit from IDWR. The permit fee for a domestic well is $75.",
           "IDWR's Well Construction Search is where those reports can be read. IDWR says the database holds most driller's reports from July 1987 onward, so an older well may not appear. Since 1997 IDWR has assigned each well a tag number, printed on a metal plate fixed to the casing above ground, and the tag is the most effective way to search; the township, range and section, the well's address, or the name of whoever owned the well when it was drilled also work. Because the report is public, finding it before you list costs nothing but time.",
-          "Water quality is a separate question, and CDH puts it on the owner: in Idaho, it says, private well owners are responsible for ensuring their water is safe to drink, and it recommends testing well water once a year for bacteria and nitrates. CDH also says private water can be required to be tested for a house sale if the lender or buyer requires it — so whether a test happens in your sale depends on the buyer and the financing, not on a rule that applies to every sale."
+          "Water quality is a separate question, and CDH puts it on the owner: in Idaho, it says, private well owners are responsible for ensuring their water is safe to drink, and it recommends testing well water once a year for bacteria and nitrates. CDH also says private water can be required to be tested for a house sale if the lender or buyer requires it. So whether a test happens in your sale depends on the buyer and the financing, not on a rule that applies to every sale."
         ],
         "claims": [
           "ws-well-driller-report-public-record",
@@ -1413,10 +1419,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "A domestic well usually works without a water-right permit — within limits",
+        "heading": "A domestic well usually works without a water-right permit, within limits",
         "body": [
           "Idaho Code 42-227 says that drilling a well and withdrawing water for domestic purposes, as Idaho Code 42-111 defines them, is not subject to the water-right permit process, and that rights to groundwater for those purposes may be acquired by withdrawal and use. The exception is narrow: certain new diversions within subdivisions in regulated groundwater areas need a permit. Domestic wells remain subject to inspection by IDWR and DEQ.",
-          "The definition sets the limits. Domestic use covers homes, livestock and related uses including irrigation of up to half an acre, if total use does not exceed 13,000 gallons per day — or any other use not exceeding 2.8 acre-feet a year. It excludes apartments, condominiums and similar multiple-dwelling developments, subdivisions, and commercial establishments unless they fit within that smaller volume limit. For a larger lot watered from the house well, the half-acre figure is the one to read closely.",
+          "The definition sets the limits. Domestic use covers homes, livestock and related uses including irrigation of up to half an acre, if total use does not exceed 13,000 gallons per day, or any other use not exceeding 2.8 acre-feet a year. It excludes apartments, condominiums and similar multiple-dwelling developments, subdivisions, and commercial establishments unless they fit within that smaller volume limit. For a larger lot watered from the house well, the half-acre figure is the one to read closely.",
           "This law has moved. IDWR reports that the 2025 Legislature revised the domestic-use, shared-well and subdivision statutes and that a further bill, signed February 17, 2026, took effect that day. Anything you read about the domestic exemption from before then may be out of date."
         ],
         "claims": [
@@ -1429,8 +1435,8 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Does a water right have to be updated when the property sells?",
         "body": [
-          "If the property has a water right on record, yes. Idaho Code 42-248 requires anyone owning or claiming a water right represented by a court decree, a claim filed with IDWR, or an IDWR permit or license to notify IDWR of any change in ownership of any part of the right within 120 days, using IDWR's forms. The notice needs a $25 fee per right — $100 per right if the right is being divided — with no fee for a claim still pending in an adjudication, and it must come with deeds, decrees or other evidence of the conveyance. IDWR updating its records is not, the statute says, a determination of who owns the right.",
-          "Whether there is such a record is a fact about your parcel, and the answer is in IDWR's Water Right and Adjudication Search, not in an assumption. IDWR explains that a 1978 statute required holders of beneficial-use rights to record them, other than rights used solely for domestic purposes, so a house well may have nothing on file — or may.",
+          "If the property has a water right on record, yes. Idaho Code 42-248 requires anyone owning or claiming a water right represented by a court decree, a claim filed with IDWR, or an IDWR permit or license to notify IDWR of any change in ownership of any part of the right within 120 days, using IDWR's forms. The notice needs a $25 fee per right, or $100 per right if the right is being divided, with no fee for a claim still pending in an adjudication, and it must come with deeds, decrees or other evidence of the conveyance. IDWR updating its records is not, the statute says, a determination of who owns the right.",
+          "Whether there is such a record is a fact about your parcel, and the answer is in IDWR's Water Right and Adjudication Search, not in an assumption. IDWR explains that a 1978 statute required holders of beneficial-use rights to record them, other than rights used solely for domestic purposes, so a house well may or may not have a record on file.",
           "IDWR also says a landowner may have acquired a water right with the land if water was used there before, the prior owner did not reserve the right in the deed, and the right was not forfeited by five or more years of non-use. It tells buyers to make sure they are listed as the current owner with a correct address. If your deed should reserve or convey a right, or a right is to be split, that is a question for an attorney before closing."
         ],
         "claims": [
@@ -1443,8 +1449,8 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Irrigation water and laterals are a separate system",
         "body": [
-          "Surface irrigation water is a different system again, delivered by a different set of entities. Ada County's own irrigation districts map identifies 27 of them — irrigation districts, ditch companies, lateral associations, water companies and a drainage district — plus the Boise Project Board of Control as operating agent for five districts. The map shows which entities exist, not which one serves a given address.",
-          "If a canal or lateral crosses the lot, two statutes are worth knowing. Idaho Code 42-1204 says the easements and rights-of-way of irrigation districts, lateral ditch associations and similar entities cannot be acquired by adverse possession, and no one may block their personnel's access. Idaho Code 42-1205 bars encroachments onto those easements — fences, gates, structures, landscaping, trees and more — without the entity's written permission, which may not be unreasonably withheld; an unpermitted encroachment that unreasonably or materially interferes must be removed or modified at the expense of whoever caused or permitted it. Both sections were renumbered in 2026, so older documents cite them as 42-1208 and 42-1209.",
+          "Surface irrigation water is a different system again, delivered by a different set of entities. Ada County's own irrigation districts map identifies 27 of them: irrigation districts, ditch companies, lateral associations, water companies and a drainage district, plus the Boise Project Board of Control as operating agent for five districts. The map shows which entities exist, not which one serves a given address.",
+          "If a canal or lateral crosses the lot, two statutes are worth knowing. Idaho Code 42-1204 says the easements and rights-of-way of irrigation districts, lateral ditch associations and similar entities cannot be acquired by adverse possession, and no one may block their personnel's access. Idaho Code 42-1205 bars encroachments onto those easements, such as fences, gates, structures, landscaping, trees and more, without the entity's written permission, which may not be unreasonably withheld. An unpermitted encroachment that unreasonably or materially interferes must, on the entity's request, be removed or modified at the expense of whoever caused or permitted it. Both sections were renumbered in 2026, so older documents cite them as 42-1208 and 42-1209.",
           "All of this meets the seller's disclosure form, which must let the seller disclose the source of the water supply and the nature of the sewer system. Our [disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers when the form applies, and the [land and acreage guide](/guides/selling-land-or-acreage-in-ada-county) covers irrigation on larger parcels."
         ],
         "claims": [
@@ -1456,10 +1462,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "When a direct sale fits a house on a well and septic",
         "body": [
-          "A well and a septic system are part of a property's condition, and we buy in any condition with our own capital. The purchase closes through a local title company on a closing date the seller chooses, and a three-week close is realistic. That can suit a seller who would rather not schedule a survey, chase a permit file or line up repairs before selling. [Selling land or acreage on a well](/sell-land-idaho) sets out the steps.",
-          "If your well tests clean, your septic file is in order and the house shows well, listing with an agent may reach more buyers, and that may serve you better. And a direct sale does not change the rules on this page: a failing system's repair duty, a water right's ownership notice and the disclosure form are set by statute and rule, not by who the buyer is."
+          "A direct sale fits a seller who would rather not schedule a CDH mortgage survey, chase a septic file or line up repairs to a failing system before selling. If the property is bare acreage rather than a house, [selling land in Ada County](/sell-land-idaho) covers that sale.",
+          "If your well tests clean, your septic file is in order and the house shows well, listing with an agent may reach more buyers, and that may serve you better. A direct sale does not change the rules on this page either: a failing system's repair duty, a water right's ownership notice and the disclosure form are set by statute and rule, whoever the buyer is."
         ],
         "claims": []
       }
@@ -3802,7 +3808,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "Idaho's recording statute allows it. Under Idaho Code 55-805, an instrument must be acknowledged by the person who signs it before it can be recorded, unless a statute expressly provides otherwise. The same section says an instrument executed and acknowledged in another state or territory, or in a foreign country, according to the law of the place where the acknowledgment was taken, is entitled to record.",
           "Idaho's notary law says the same thing from the other side. Idaho Code 51-111 gives a notarial act performed in another state the same effect under Idaho law as if an Idaho notary had performed it, as long as it was performed by a notary public of that state, a judge, clerk or deputy clerk of a court of that state, or another individual that state's law authorizes.",
-          "Idaho Code 51-106 requires the signer to appear personally before the notary, and 51-105 requires a notary taking an acknowledgment to determine, from personal knowledge or satisfactory evidence, that the person appearing is who they claim to be and that the signature is theirs.",
+          "Signing elsewhere does not remove the notary's own duties, including the signer's personal appearance; [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho) explains what the notary must confirm.",
           "For a seller abroad, Idaho Code 51-114 gives a notarial act performed under the authority of a foreign state the same effect as one performed by an Idaho notary. It says an apostille in the form prescribed by the Hague Convention of October 5, 1961, issued by a country that is party to the convention, conclusively establishes that the notarial officer's signature is genuine and that the officer holds the office indicated.",
           "Whichever way the deed is signed, Idaho Code 55-808 says it is recorded by the recorder of the county where the property sits. For a house in Ada County, that is the Ada County Recorder."
         ],
@@ -3869,7 +3875,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho law sets a timeline, with exceptions. Idaho Code 15-12-120 says a person presented with an acknowledged power of attorney must either accept it or request an agent's certification, a translation or an opinion of counsel within seven business days. It may not require an additional or different form of power of attorney for authority granted in the one presented.",
           "The same section lists cases where a person is not required to accept. They include a good-faith belief that the power is not valid or that the agent lacks authority for the act requested.",
           "Under 15-12-119, a person who in good faith accepts an acknowledged power of attorney may rely on the presumption that the signature is genuine. A person asked to accept one may request, and rely on, the agent's certification under penalty of perjury of any factual matter about the principal, the agent or the power of attorney. If the person gives the reason in writing, it may also request an opinion of counsel on a question of law.",
-          "A power of attorney ends when the principal dies. Idaho Code 15-12-110 lists death among the events that terminate it, along with revocation and the document's own terms. If the owner has died, [selling a house in probate in Idaho](/guides/selling-a-house-in-probate-in-idaho) covers selling through an estate."
+          "A power of attorney ends when the principal dies. Idaho Code 15-12-110 lists death among the events that terminate it, along with revocation and the document's own terms. If the owner has died, [the Idaho probate guide](/guides/selling-a-house-in-probate-in-idaho) covers a sale through an estate."
         ],
         "claims": [
           "os-poa-acceptance-seven-business-days",
@@ -3884,7 +3890,7 @@ export const guideContent: Record<string, GuideContent> = {
           "The Idaho State Tax Commission says gross income includes gains from property sales. It says nonresidents must file if their total gross income from Idaho sources is more than $2,500, and it identifies Form 43 as the return for nonresidents with Idaho-source income and for part-year residents.",
           "If you moved during the year of the sale, the Tax Commission describes a part-year resident as including an Idaho resident who changed domicile to or from Idaho during the tax year. For a part-year resident, Idaho taxes all income received while living in Idaho and any income from Idaho sources received while not living in Idaho. Which status applies to you is a question for a tax professional.",
           "The federal home-sale exclusion has its own tests. IRS Topic 701 says a seller may qualify to exclude up to $250,000 of gain, or up to $500,000 on a joint return. In general the seller must have owned the home for at least 24 months and used it as a residence for at least 24 months within the 5 years ending on the date of sale.",
-          "This page does not cover state withholding at closing or a credit from your new home state. Ask the title company and a tax professional. [Taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho) covers the Idaho capital gains deduction and basis."
+          "This page does not cover state withholding at closing or a credit from your new home state. Ask the title company and a tax professional. [Our guide to Idaho taxes on a home sale](/guides/taxes-when-you-sell-a-house-in-idaho) covers the Idaho capital gains deduction and basis."
         ],
         "claims": [
           "cg-id-3026a-nonresident-real-property-source",
@@ -3899,14 +3905,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Does FIRPTA withholding apply to my sale?",
         "body": [
-          "Only if the seller is a foreign person under federal tax law. The IRS says a disposition of a U.S. real property interest by a foreign person is subject to withholding under the Foreign Investment in Real Property Tax Act. The buyer generally must withhold 15% of the amount realized, and in most cases the buyer is the withholding agent and may be held liable for failing to withhold.",
-          "The IRS lists as an exception a seller's certification, under penalties of perjury, that the seller is not a foreign person, with the seller's name, U.S. taxpayer identification number and home address. It may be given to a qualified substitute such as the title company responsible for closing.",
-          "Separately, IRS instructions require the Form 1099-S filer to request the seller's taxpayer identification number no later than closing. Whether you are a foreign person is a question for a tax professional."
+          "Only if the seller is a foreign person under federal tax law, which is a question for a tax professional; the withholding and the seller's certification that avoids it are explained in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho)."
         ],
         "claims": [
-          "cl-firpta-buyer-withholds-15-percent",
-          "cl-firpta-non-foreign-certification",
-          "cl-1099s-tin-requested-at-closing"
+          "cl-firpta-buyer-withholds-15-percent"
         ]
       },
       {
@@ -3914,7 +3916,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "Idaho's property-tax homeowner's exemption depends on the house being your primary home. Idaho Code 63-602G allows it only if the homestead is owner-occupied and used as the owner's primary dwelling place. The section defines that as the single place where an owner has a true, fixed and permanent home and principal establishment, and to which the owner intends to return when absent.",
           "An owner needs to apply only once while they received the exemption the previous year on a valid application and still occupy the same homestead as their primary dwelling. The Ada County Assessor says that once approved, you need to reapply only if you move or if ownership changes, and that taxpayers can qualify for an exemption on only one home.",
-          "If you claim the exemption on a new home after January 1 while still receiving it on another property from a prior tax year, 63-602G says the exemption on the other property is removed the following tax year. A first instance of claiming more than one homestead exemption carries a penalty equal to the recovered tax, and a further violation within seven years is a misdemeanor.",
+          "Claiming the exemption on a new home while the Idaho house still has it carries its own rules and penalties, set out in our [property tax guide](/guides/idaho-property-taxes-when-you-sell).",
           "Whether your move or a rental ends the exemption on your Idaho house is a question for the Ada County Assessor. When the house sells, the Assessor says the new owner must file their own application."
         ],
         "claims": [
@@ -3922,16 +3924,15 @@ export const guideContent: Record<string, GuideContent> = {
           "pt-homestead-apply-once-conditions",
           "ada-homeowners-exemption-deadline",
           "os-ada-exemption-one-home",
-          "pt-homestead-new-claim-removes-old",
           "pt-homestead-double-claim-penalty",
           "pt-ada-new-owner-must-apply"
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Signing with us from another state",
         "body": [
-          "If you live out of state, tell us how you plan to sign when you [contact us](/contact), so the title company can plan for it. We buy in any condition with our own capital, the purchase closes through that local title company, you choose the closing date, and a three-week close is realistic.",
-          "We are not the right route for every seller. If the house is in good shape and you can wait, listing it on the open market may bring you more than a direct sale. We cannot draft or review a power of attorney, advise you on Idaho or federal tax, or arrange a notary for you. An Idaho attorney, a tax professional and the title company can."
+          "If you live out of state, tell us how you plan to sign when you [contact us](/contact), so the title company can plan for it. A direct sale suits an owner who would rather not manage showings, repairs and a buyer's financing from a distance.",
+          "A listing can still be the better route from a distance, if the house is in good shape and someone nearby can look after it until it sells. We cannot draft or review a power of attorney, advise you on Idaho or federal tax, or arrange a notary for you. An Idaho attorney, a tax professional and the title company can."
         ],
         "claims": []
       }

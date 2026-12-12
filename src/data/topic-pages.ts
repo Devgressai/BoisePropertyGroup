@@ -665,29 +665,29 @@ export const TOPIC_PAGES: TopicPage[] = [
     h1: "Sell land or acreage in Ada County",
     eyebrow: "Land & acreage",
     description:
-      "We buy raw land, acreage, rural parcels and infill lots across Ada County. What we look at first — water, access, irrigation and who governs the parcel.",
+      "We buy raw land, acreage, rural parcels and infill lots across Ada County. What we look at first: water, access, irrigation and who governs the parcel.",
     published: "2026-11-12",
-    updated: "2026-12-08",
+    updated: "2026-12-11",
     guides: ["selling-land-or-acreage-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county"],
     intro: [
-      "We buy land across Ada County — raw ground, rural acreage with a well and septic, infill lots and parcels with access, easement, water or floodplain complications. Size matters less than four things: whether the parcel has water, legal access, irrigation rights, and which government decides what can be built on it. This page is about selling the parcel to us. What each of those rules says, with the statutes, is in our guide to [what decides what Ada County land can become](/guides/selling-land-or-acreage-in-ada-county).",
+      "We buy land across Ada County: raw ground, rural acreage with a well and septic, infill lots and parcels with access, easement, water or floodplain complications. Size matters less than four things: whether the parcel has water, legal access, irrigation rights, and which government decides what can be built on it. This page is about selling the parcel to us. What each of those rules says, with the statutes, is in our guide to [what decides what Ada County land can become](/guides/selling-land-or-acreage-in-ada-county).",
       NOT_ADVICE,
     ],
     sections: [
       {
         heading: "What we check first: who governs the parcel",
         body: [
-          "Unincorporated Ada County is not one regime. Much of it lies inside Areas of City Impact — land planned jointly with the adjacent city. 78.8% of unincorporated residents, about 50,143 people, live inside one. Which side of that line a parcel sits on changes the rules for dividing and building on it.",
-          "We start every land offer by establishing that, from the county's own maps. The Ada County Assessor maintains the parcel boundaries, road rights-of-way and city limits that tell you which regime applies.",
+          "Unincorporated Ada County is not one regime. Much of it lies inside Areas of City Impact, land planned jointly with the adjacent city, and which side of that line a parcel sits on changes the rules for dividing and building on it.",
+          "A land offer from us starts by establishing that from the county's own maps. The Ada County Assessor maintains the parcel boundaries, road rights-of-way and city limits that tell you which regime applies.",
         ],
         claims: ["ada-area-of-city-impact", "ada-assessor-maintains-parcel-gis"],
       },
       {
         heading: "What we check on water",
         body: [
-          "Idaho treats domestic water use — a home, with irrigation of up to half an acre — as a defined use capped at 13,000 gallons a day. For Idaho's domestic water statutes a subdivision is five or more lots, which is one reason a parcel that looks dividable on paper may not be on water. If there is a well, its driller's report or tag number helps us price the parcel.",
+          "Idaho's domestic water use covers a home, with irrigation of up to half an acre, within 13,000 gallons a day, or any other use within 2.8 acre-feet a year. Subdivisions fall outside that definition unless they stay within the smaller volume, which is one reason a parcel that looks dividable on paper may not be on water. The statutes changed in 2025 and again in February 2026, and the [land guide](/guides/selling-land-or-acreage-in-ada-county) sets out the current wording. If there is a well, its driller's report or tag number helps us price the parcel.",
         ],
-        claims: ["id-domestic-water-13000-gpd", "id-water-subdivision-five-lots"],
+        claims: ["id-domestic-water-13000-gpd", "id-domestic-water-exclusions", "ws-domestic-exemption-revised-2026"],
       },
       {
         heading: "Does the water right go with the land when I sell?",
@@ -701,17 +701,10 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "What we check on irrigation",
         body: [
-          "Ada County's irrigation districts map identifies 27 separate irrigation entities in the county — districts, ditch companies, lateral associations and others. Who delivers water to a parcel, and on what terms, is a question about that map rather than about the city. An irrigation assessment bill, if you have one, tells us which entity it is.",
+          "Ada County's irrigation districts map identifies 27 separate irrigation entities in the county: districts, ditch companies, lateral associations and others. Who delivers water to a parcel, and on what terms, is a question about that map rather than about the city. An irrigation assessment bill, if you have one, tells us which entity it is.",
+          "For an irrigation district, Idaho Code 43-706 makes its assessments a first lien on the land, and how each district's calendar works is in our [utilities and irrigation guide](/guides/utilities-when-you-sell-a-house-in-ada-county). That statute does not reach the ditch companies and lateral associations on the county's map, so send the bill with the parcel number and the entity can be identified.",
         ],
-        claims: ["ada-27-irrigation-entities"],
-      },
-      {
-        heading: "Do unpaid irrigation district assessments follow the land?",
-        body: [
-          "Idaho Code 43-706 makes an irrigation district's assessments a lien on the assessed property from the first Monday in March of each year. The statute calls it a first lien, superior to any mortgage or deed of trust, and it stays until the assessments are paid, the property is sold for payment, or they are cancelled. How that lien applies to a particular sale, and who ends up paying it, is a question for the title company or an attorney; in practice an unpaid assessment is normally settled at closing.",
-          "That statute covers irrigation districts. The 27 irrigation entities on Ada County's map also include ditch companies and lateral associations, which 43-706 does not address. If you have an assessment bill, send it with the parcel number so the entity can be identified.",
-        ],
-        claims: ["ld2-irrigation-district-assessment-first-lien", "ada-27-irrigation-entities"],
+        claims: ["ada-27-irrigation-entities", "ld2-irrigation-district-assessment-first-lien"],
       },
       {
         heading: "Access, septic and floodplain",
@@ -722,37 +715,29 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["achd-responsibility-within-cities", "ada-septic-authority-cdh", "ada-floodplain-development-permit"],
       },
       {
-        heading: "Homestead acreage and property tax",
-        body: [
-          "For Idaho property tax a homestead is the owner-occupied dwelling plus no more than one acre of surrounding land. On a rural parcel with a house, the rest of the acreage is assessed differently from the home site — worth knowing before you compare a tax bill with an offer.",
-        ],
-        claims: ["id-homestead-one-acre-limit"],
-      },
-      {
         heading: "What happens to an agricultural tax valuation when farmland sells?",
         body: [
           "Idaho ties it to how the land is used each year. Under Idaho Code 63-604, land actively devoted to agriculture can be taxed as agricultural property each year it qualifies. Over five contiguous acres, homesite included, the land must grow crops or nursery stock, be grazed for profit or leased for grazing, or sit in a cropland retirement or rotation program. Five acres or less is presumed nonagricultural unless it was farmed for the last three growing seasons and produced 15% or more of the owner's or lessee's gross income, or $1,000 or more in gross revenue the year before. Grazing a horse kept for pleasure does not count.",
           "Ada County's form for parcels over five acres says that if the Assessor does not receive it by April 15, the land is assumed not to qualify and is valued at non-agricultural market value. On five acres or less, the owner must prove the income annually by the same date. Idaho Code 63-205C values qualifying land at its actual use value, not its speculative value as development property, until the use has changed.",
-          "Tax Commission rule text on the Ada form says the homesite and its improvements are assessed at market value each year, separately from the rest. What a change in use means for a tax bill is a question for a tax professional.",
+          "Tax Commission rule text on the Ada form says the homesite and its improvements are assessed at market value each year, separately from the rest. The homeowner's exemption is a different matter: it reaches the house and at most one acre around it, so on acreage the rest of the land gets none of it. What a change in use means for a tax bill is a question for a tax professional.",
         ],
-        claims: ["ld2-ag-land-qualification-tests", "ld2-ag-land-exclusions-and-platting", "ld2-ada-ag-form-april-15-presumption", "ld2-ada-ag-proof-annually-april-15", "ld2-ag-actual-use-value-until-use-changes", "ld2-ag-homesite-market-value"],
+        claims: ["id-homestead-one-acre-limit", "ld2-ag-land-qualification-tests", "ld2-ag-land-exclusions-and-platting", "ld2-ada-ag-form-april-15-presumption", "ld2-ada-ag-proof-annually-april-15", "ld2-ag-actual-use-value-until-use-changes", "ld2-ag-homesite-market-value"],
       },
       {
-        heading: "Where the boundary actually is",
+        heading: "Surveys and the papers worth sending",
         body: [
-          "Fences and curbs are not boundaries. [Kuna's own guidance](/sell-my-house-fast-kuna-id) is that the best way to determine property lines is a professional survey, that owners should look for existing corner pins, and that fence lines and street curbs should not be assumed to follow the property line. The Ada County Assessor's Office may hold a copy showing the parcel's size and the lots around it.",
-          "If you have a survey, a well log, a septic permit, an irrigation assessment bill or a recorded easement, send it with the parcel number. None of it is required before we make an offer, but each one can remove a guess from our arithmetic — and a guess on land is usually priced conservatively.",
+          "If the parcel is in Kuna, the city's [own guidance](/sell-my-house-fast-kuna-id) is that a professional survey is the best way to determine property lines and that fence lines should not be assumed to follow them. That advice is Kuna's, written for property inside its city limits.",
+          "If you have a survey, a well log, a septic permit, an irrigation assessment bill or a recorded easement, send it with the parcel number. None of it is required before we make an offer, and each one answers a question about the parcel that we would otherwise have to look up.",
         ],
         claims: ["kuna-property-lines-survey-guidance"],
       },
       {
         heading: "Can I sell part of my parcel instead of the whole thing?",
         body: [
-          "A split goes through whichever authority governs the parcel, and it ends with a recorded deed. The Ada County Assessor sends owners to the city's Planning and Zoning Division or Ada County Development Services for the procedure. The Assessor then needs a new deed recorded with the new legal description. Recording a survey alone does not convey ownership, change boundaries or create new tax parcel numbers.",
-          "Idaho's platting statute sets a default. A subdivision is five or more lots, and whoever creates one must have it surveyed and record a plat. Idaho Code 50-1316 sets a $100 forfeit for each lot offered or sold before its plat is acknowledged and recorded. The statute also lets cities and counties adopt their own definition. Ada County's zoning ordinance, which governs unincorporated land, defines a subdivision as a division into two or more lots for conveyance or building development.",
-          "Ada County Code 8-6-21 offers one exception: a one-time division into two parcels outside the subdivision rules, for lots created before September 29, 1959 or parcels of record before January 1, 1985 whose boundaries have not changed except as the code lists. After tentative approval the owner has one year to survey, record and get new parcel numbers. Inside a city, the city's own code applies; Star's rule is in the [land guide](/guides/selling-land-or-acreage-in-ada-county).",
+          "Yes, once the authority that governs the parcel approves the split and a deed with the new legal description is recorded. The Ada County Assessor will not create new tax parcels from a recorded survey alone. Who approves a split, and the rules that differ between unincorporated land and each city, are in the [land guide](/guides/selling-land-or-acreage-in-ada-county).",
+          "Selling the whole parcel needs none of that. If you would rather not apply for a split before you sell, we can make an offer on the parcel as it is recorded today.",
         ],
-        claims: ["ld2-ada-assessor-split-needs-recorded-deed", "ld2-plat-statute-subdivision-definition", "ld2-plat-duty-to-survey-and-record", "ld2-unplatted-lot-sale-penalty", "ld2-ada-subdivision-two-lots", "ada-planning-unincorporated-only", "ld2-ada-one-time-division", "ada-cities-administer-own-land-use"],
+        claims: ["ld2-ada-assessor-split-needs-recorded-deed"],
       },
       {
         heading: "Development ground and commercial land",
@@ -761,10 +746,10 @@ export const TOPIC_PAGES: TopicPage[] = [
         ],
       },
       {
-        heading: "How a land sale to us works",
+        heading: "Selling a parcel directly, or listing it for a builder",
         body: [
-          "Send the parcel number or address. We look at the parcel record, the zoning and the constraints above, then come back with a number and the working behind it — including which constraint moved it. We buy with our own capital, so there is no land loan to arrange, and the sale closes through a local title company on the date you choose.",
-          "If the parcel is clean, buildable and in demand, a listing may reach a builder who will pay more than we can. We would rather say so than buy it from you cheaply.",
+          "Send the parcel number or address, and we look at the parcel record, the zoning and the constraints above before making an offer. We buy with our own capital, so there is no land loan to arrange, and the sale closes through a local title company on the date you choose.",
+          "A direct sale suits ground with an open question on water, access or a lateral that its owner would rather not resolve before selling. A parcel that is clean, buildable and in demand is different: a listing may reach a builder who will pay more than we can, and that route may serve its owner better.",
         ],
       },
       {
@@ -785,41 +770,30 @@ export const TOPIC_PAGES: TopicPage[] = [
     h1: "Sell a manufactured home on its land",
     eyebrow: "Manufactured homes",
     description:
-      "We buy manufactured homes on their own land in Boise and Ada County. Real or personal property, where the title went, and what to check before you sell.",
+      "We buy manufactured homes on their own land in Boise and Ada County, in any condition and with our own capital, so no buyer's lender has to approve the home.",
     published: "2026-11-12",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["selling-a-manufactured-home-in-idaho"],
     intro: [
-      "We buy manufactured homes on their own land in Boise and across Ada County, in any condition. The first thing to establish is whether the home has been converted to real property, because in Idaho that decides how it is sold, how it is assessed, where its title went, and whether it can legally be moved.",
+      "We buy manufactured homes on their own land in Boise and across Ada County, in any condition. The first thing we establish is how the home is held, because in Idaho that decides who can finance it, how it is assessed, where its title went, and whether it can legally be moved.",
       NOT_ADVICE,
     ],
     sections: [
       {
-        heading: "Real property or personal property",
+        heading: "How the home is held decides who can buy it",
         body: [
-          "An Idaho manufactured home can become real property only if the running gear is removed, it is permanently affixed to a foundation on land the owner owns or is buying, and the owner records a statement of intent to declare it real property with the county recorder. All three are required. Once it is declared real property, county assessors must treat it like any other site-built house, and lenders may treat it as real property.",
-          "If nothing was ever recorded, the home and the land may be two different things in law, even with the axles long gone. Our guide to [selling a manufactured home in Idaho](/guides/selling-a-manufactured-home-in-idaho) sets out the test and the process.",
+          "A buyer using an FHA Title II, VA or Fannie Mae loan needs the home to be part of the real estate, as the lending sections below set out, so the sale turns on whether the home was converted. The three conditions for that under Idaho Code 63-304 are explained in our guide to [whether an Idaho manufactured home is real or personal property](/guides/selling-a-manufactured-home-in-idaho). In a converted home the statute attaches the original title or certificate of origin to the recorded declaration, so the county record is where we start.",
         ],
-        claims: ["id-manufactured-home-becomes-real-property", "id-manufactured-home-treated-as-site-built"],
-      },
-      {
-        heading: "Where the home's title went",
-        body: [
-          "Before it is converted, a manufactured home has a certificate of origin or a title of its own. Idaho Code 63-304 says the declaration converting it to real property must have the certificate of origin or the original title attached, so that the conversion can be reversed later. So in a converted home the statute puts that title with the declaration, not in a drawer.",
-          "The reverse also works. If a converted home is removed, the owner must apply for a certificate of title within five days, the declaration of reversal must be recorded before it issues, and once it issues the home is personal property again for financing and tax. So the question for a sale is which of the two the record shows today, and the county record is where we start.",
-        ],
-        claims: ["sp-mh-declaration-attaches-title", "sp-mh-reversal-certificate-of-title"],
+        claims: ["id-manufactured-home-becomes-real-property", "sp-mh-declaration-attaches-title"],
       },
       {
         heading: "A converted home is part of the land",
         body: [
-          "Once converted, the home is a fixture and an improvement to the land, and it cannot be physically removed without the consent of everyone holding an interest in the land. The owner has to obtain a title report from a title insurance company to identify who those people are, and give the county assessor at least thirty days' written notice. Removal is prohibited until the county tax collector certifies in writing that all property taxes due and payable have been paid; in Ada County the tax collector is the Treasurer.",
-          "For a sale, that usually means the home and the ground are sold together, and moving the home is a project of its own.",
+          "Once converted, the home is a fixture and an improvement to the land. For a sale, that usually means the home and the ground are sold together. Moving a converted home needs the consent of everyone holding an interest in the land and written sign-off from the county tax collector, which in Ada County is the Treasurer, that the property taxes are paid. The full removal rules are in the [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
         ],
         claims: [
           "id-manufactured-home-removal-requires-consent",
           "sp-mh-removal-title-report-and-tax-approval",
-          "id-manufactured-home-removal-notice-and-taxes",
           "ada-treasurer-ex-officio-tax-collector",
         ],
       },
@@ -827,7 +801,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Why can so few buyers finance a manufactured home?",
         body: [
           "Because each loan program sets its own test for the home, and a home that fails one loses every buyer who depends on that program. For an FHA Title II mortgage, HUD's Handbook 4000.1 says manufactured housing must have a floor area of at least 400 square feet, be classified as real estate, be designed for a permanent foundation built to HUD's Permanent Foundations Guide for Manufactured Housing, and have been transported directly from the manufacturer or dealership to the site. It must also carry the HUD Certification Label, or a label verification letter issued on behalf of HUD, showing it was built on or after June 15, 1976.",
-          "That date is a hard line. The handbook says manufactured homes produced before it are ineligible for insured financing, and Idaho law calls a factory-built structure generally constructed before that date a mobile home rather than a manufactured home. Where the label and data plate sit on the home is covered in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
+          "For an FHA Title II mortgage that date is a hard line. The handbook says manufactured homes produced before it are ineligible for insured financing, and Idaho law calls a factory-built structure generally constructed before that date a mobile home rather than a manufactured home. Where the label and data plate sit on the home is covered in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
           "The foundation needs paper too. The FHA lender must obtain a certification from an engineer or architect licensed or registered in the state where the home sits, attesting that the foundation complies with HUD's guide. A certification from an earlier FHA loan can be reused only if the foundation has had no alterations or observable damage since, and any addition the appraiser notes must be addressed in the certification.",
         ],
         claims: ["ms-fha-title-ii-manufactured-eligibility", "ms-fha-pre-1976-ineligible", "mh2-manufactured-vs-mobile-home-1976", "ms-fha-foundation-certification"],
@@ -859,7 +833,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Replacing the home on a Boise lot",
         body: [
-          "Many buyers of manufactured-home lots are thinking about what replaces the home. [In Boise](/sell-my-house-fast-boise-id), replacing a residential unit, a manufactured home included, with another on the same lot is exempt from impact fees where the number of service units does not increase. That is part of what the land is worth, and part of why we look at the lot as well as the home.",
+          "A lot's value includes what can replace the home. [In Boise](/sell-my-house-fast-boise-id), replacing a residential unit, a manufactured home included, with another on the same lot is exempt from impact fees where the number of service units does not increase. That is part of what the land is worth, and part of why we look at the lot as well as the home.",
         ],
         claims: ["boise-impact-fee-replacement-exemption"],
       },
@@ -874,23 +848,17 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Paperwork worth finding before you call",
         body: [
-          "Anything that shows how the home is held: a certificate of title, a recorded declaration converting it to real property, the deed to the land, and the most recent property tax statement. If you cannot find them, that is fine. We can start from the county record, but each one shortens the time to a firm number.",
+          "Anything that shows how the home is held: a certificate of title, a recorded declaration converting it to real property, the deed to the land, and the most recent property tax statement. If you cannot find them, we start from the county record.",
         ],
       },
       {
-        heading: "Why is a home on a rented lot harder still to finance?",
+        heading: "Selling a manufactured home and its land directly, or to a financed buyer",
         body: [
-          "Because fewer loan programs reach it. Fannie Mae treats a manufactured home on leased land subject to a ground lease as ineligible unless it sits in a Fannie Mae-approved condo or PUD project. FHA's Title I program covers a home without land: HUD's handbook describes a Manufactured Home Purchase Loan for a home exclusive of any lot or site, and says the home may be treated as personal property while it keeps its certificate of title.",
-          "Even then the lease is tested. For a leased site in a community of three or more homes on adjacent lots owned by one entity, the lender must verify that the lease runs at least three years, renews for terms of one year or more, and requires at least 180 days' written notice if the community is closing. The park's own rights when a home on a rented lot is sold are in our [manufactured home guide](/guides/selling-a-manufactured-home-in-idaho).",
+          "Send the address or call (208) 779-4247, and we confirm from the county record how the home is held before making an offer. We buy in any condition with our own capital, so no lender of ours has to accept how the home is held, and the purchase closes through a local title company on a date you choose, with three weeks realistic.",
+          "If the home is converted, carries its HUD label and sits on a certified foundation, a buyer with FHA, VA or conventional financing can reach it, and listing may bring a better price. A direct sale fits the cases those loans screen out: a record with no recorded declaration, a missing label, or a home built before June 15, 1976.",
+          "A home on a rented lot is a different sale, since Fannie Mae treats a home on leased land as ineligible outside an approved condo or PUD project, and the park's part in that sale is in the [guide](/guides/selling-a-manufactured-home-in-idaho).",
         ],
-        claims: ["ms-fnm-home-and-land-real-property", "ms-fha-title-i-home-only-loan", "ms-fha-title-i-site-lease"],
-      },
-      {
-        heading: "What selling a manufactured home to us looks like",
-        body: [
-          "Send the address or call (208) 779-4247. We confirm from the county record how the home is held, then come back with a number and how we got there. Condition does not disqualify a home. We buy with our own capital, which matters here: no lender of ours has to accept how the home is held. The purchase closes through a local title company on a date you choose, and three weeks is realistic.",
-          "If the home sits in a park on a rented space, that is a different kind of sale. Ask us, and we will tell you straight whether it is something we can help with.",
-        ],
+        claims: ["ms-fha-title-ii-manufactured-eligibility", "ms-fha-pre-1976-ineligible", "ms-fnm-home-and-land-real-property"],
       },
     ],
   },

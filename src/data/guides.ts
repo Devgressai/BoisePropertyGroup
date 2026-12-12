@@ -101,7 +101,7 @@ export const guides: Guide[] = [
       "Is your Idaho manufactured home real property or personal property? The answer decides title or deed, who will finance it, and whether it can be moved.",
     cluster: "manufactured",
     published: "2026-09-10",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-manufactured-home-idaho"],
     handoff:
       "If the home sits on land you own and you would rather not wait on a buyer's financing, a direct sale is one option.",
@@ -114,7 +114,7 @@ export const guides: Guide[] = [
       "What decides what Ada County land can become: domestic well limits, 27 irrigation entities, highway district access, who zones the parcel, and lot splits.",
     cluster: "land",
     published: "2026-09-11",
-    updated: "2026-11-18",
+    updated: "2026-12-11",
     sell: ["sell-land-idaho"],
     handoff:
       "If you would rather sell the parcel than work through each of these questions first, a direct sale is one option.",
@@ -200,9 +200,9 @@ export const guides: Guide[] = [
       "Who bills water and sewer in Boise, Meridian, Eagle, Kuna, Star and Garden City, whether unpaid bills follow the house, and how each moves at closing.",
     cluster: "closing",
     published: "2026-11-26",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sell: ["sell-house-as-is-idaho", "sell-rental-property-idaho"],
-    handoff: "If an old utility balance or a sewer deferral is sitting on the house, a direct sale prices it in rather than waiting for it to be cleared.",
+    handoff: "If an unpaid utility balance or a Boise sewer deferral is still on the house when you want to sell, a direct sale is one option.",
   },
   {
     slug: "selling-a-house-with-a-well-or-septic-in-ada-county",
@@ -212,7 +212,7 @@ export const guides: Guide[] = [
       "Who holds septic and well records in Ada County, when a lender asks for a CDH mortgage survey and what it costs, and the 120-day water-right ownership notice.",
     cluster: "well-septic",
     published: "2026-11-12",
-    updated: "2026-11-12",
+    updated: "2026-12-11",
     sell: ["sell-house-as-is-idaho", "sell-land-idaho"],
     handoff:
       "If you would rather not schedule a survey, chase a septic file or line up repairs first, a direct sale is one option.",
@@ -441,8 +441,10 @@ export const guides: Guide[] = [
       "What Idaho law says about signing a deed out of state, remote notarization, powers of attorney, Idaho income tax for nonresidents and the homeowner's exemption.",
     cluster: "closing",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-vacant-house-idaho", "sell-inherited-house-idaho"],
+    handoff:
+      "If running a sale from another state is more than you want to take on, a direct sale is one option.",
   },
   {
     slug: "selling-a-house-in-a-flood-zone-in-ada-county",
