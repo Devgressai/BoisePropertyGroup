@@ -1616,7 +1616,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho Code 45-1506(12) gives the borrower a right to cure. At any time within 115 days of the recording of the notice of default, the grantor, a successor in interest, or a subordinate lienholder may pay the beneficiary \"the entire amount then due under the terms of the deed of trust and the obligation secured thereby,\" other than principal that would not be due had no default occurred.",
           "The effect is stated in the same subsection. Once the default is cured, all proceedings \"shall be dismissed or discontinued and the obligation and deed of trust shall be reinstated and shall be and remain in force and effect, the same as if no acceleration had occurred.\"",
           "The amount is more than the missed payments. The statute includes costs and expenses actually incurred in enforcing the obligation, a reasonable trustee's fee, and attorney's fees as the promissory note may provide. The 45-1506C notice tells the borrower how to get the figure: \"The beneficiary can provide you with the exact amount that you owe, but you have to ask.\"",
-          "Idaho also requires notice of the trustee's sale to be given at least 120 days before the sale date. That period and the 115-day cure period start from different events, and neither is the federal 120-day delinquency rule described above. An Idaho attorney can say which dates apply to a particular loan. The broader process is set out in [our guide to foreclosure and property tax delinquency](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
+          "Idaho also requires notice of the trustee's sale to be given at least 120 days before the sale date. That period and the 115-day cure period start from different events, and neither is the federal 120-day delinquency rule described above. An Idaho attorney can say which dates apply to a particular loan. Each step, in order, is set out in [the Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline)."
         ],
         "claims": [
           "af-cure-within-115-days",
@@ -1629,10 +1629,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Refinancing or selling pays the loan off",
         "body": [
-          "Refinancing is the first item on the CFPB's list of options a servicer might make available. This page has no further source on refinancing.",
-          "A sale works through the payoff amount. The CFPB describes the payoff amount as \"how much you will have to pay to satisfy the terms of your mortgage loan and completely pay off your debt.\" It is different from the current balance, because it includes interest through the day of payoff and may include fees that have been charged and not yet paid. For a loan secured by a dwelling, the servicer must provide an accurate payoff statement when asked.",
+          "Refinancing and a sale both end the loan by paying it off, and refinancing is the first item on the CFPB's list of options a servicer might make available.",
+          "A sale has to cover the payoff amount, which the CFPB describes as \"how much you will have to pay to satisfy the terms of your mortgage loan and completely pay off your debt\" and which differs from the current balance. How to request a payoff statement for a closing date is set out on [selling a house before foreclosure](/sell-house-before-foreclosure-idaho).",
           "Timing matters. Under Idaho Code 45-1506(10), the trustee's deed conveys to the purchaser at the trustee's sale the interest the grantor had in the property. An owner's own sale therefore has to close before the trustee's sale takes place.",
-          "Idaho law also protects an owner who signs a contract during the foreclosure period. Under the Consumer Foreclosure Protection Act, a contract to transfer an interest in the home must be in writing and carry a statutory notice, and the owner may cancel it within five business days of entering into it. That applies to a contract with any buyer, including one with us. The practical side is covered in [selling a house before foreclosure](/sell-house-before-foreclosure-idaho) and in [a cash offer compared with listing](/cash-offer-vs-listing-idaho)."
+          "Idaho law also protects an owner who signs a contract during the foreclosure period. Under the Consumer Foreclosure Protection Act, a contract to transfer an interest in the home must be in writing and carry a statutory notice, and the owner may cancel it within five business days of entering into it. That applies to a contract with any buyer, including one with us. [A cash offer compared with listing](/cash-offer-vs-listing-idaho) sets out the trade-off between the two kinds of sale."
         ],
         "claims": [
           "af-cfpb-options-servicer-might-offer",
@@ -1660,7 +1660,7 @@ export const guideContent: Record<string, GuideContent> = {
           "The CFPB describes a housing counselor at a HUD-approved agency as trained and certified by the government to help a borrower assess their finances, evaluate options and make a plan. It says HUD-approved agencies provide foreclosure prevention counseling free of charge and can help a borrower talk to the servicer. It also says a counselor cannot promise that the borrower will keep the home.",
           "HUD says it funds free or very low-cost housing counseling nationwide and that counselors can represent a homeowner in negotiations with the lender. HUD gives (800) 569-4287 as the number for finding a counselor. The CFPB lists the HOPE Hotline at (888) 995-HOPE (4673), open 24 hours a day, seven days a week. Idaho Housing and Finance Association's homeowner page gives the same direction: free housing counseling with a HUD approved counselor.",
           "Idaho wrote the point into the 45-1506C notice: \"Never pay someone to help you obtain a loan modification. Help is available for free from housing counselors who are certified through the department of housing and urban development (HUD).\"",
-          "The CFPB lists warning signs of a foreclosure scam. They include being asked to pay upfront for help, a guarantee that you will not lose your home, and being asked to sign over title to your home or to sign documents you do not understand. It also says a borrower facing imminent foreclosure, or served with legal papers, might need to consult an attorney. Our page on [how to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho) applies the same caution to buyers, us included. The Idaho and federal protections are in [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho)."
+          "Being asked to pay upfront for help is one of the CFPB's warning signs of a foreclosure scam, and the full list, with Idaho's own protections, is in [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho). The CFPB also says a borrower facing imminent foreclosure, or served with legal papers, might need to consult an attorney. Our page on [how to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho) applies the same caution to buyers, us included."
         ],
         "claims": [
           "af-cfpb-housing-counselor-what-they-do",
@@ -1673,12 +1673,15 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Keeping the house, or selling before the sale date",
         "body": [
-          "An owner who has decided to sell and needs a closing date ahead of a trustee's sale can choose that date with us, and a three-week close is realistic. We buy in Ada County in any condition with our own capital, and the purchase closes through a local title company.",
-          "We cannot stop a foreclosure, negotiate with a lender, approve a short sale or give legal or tax advice. If you want to keep the house, the routes are the ones above: the servicer, the cure right, a modification, and a housing counselor who costs nothing. If there is time to list the house on the open market, a listing may bring a higher price than we would offer. If the loan balance is more than the house would sell for, any sale needs the lender's agreement, and that decision belongs to the lender."
+          "Keeping the house comes first when it can be done. A cure within the 115 days reinstates the loan, and a repayment plan or modification the servicer offers may let you stay. A sale fits an owner who has decided to let the house go, and it has to close before the trustee's sale, which Idaho requires at least 120 days' notice of. If you do sell to us, you pick a closing date ahead of the sale, we pay with our own capital for the house as it stands, a local title company handles the closing, and three weeks is a realistic timeline.",
+          "Two situations call for someone other than us. If the house would sell for less than the payoff, no buyer can close without the lender agreeing to take less, and [short sale vs deed in lieu in Idaho](/guides/short-sale-vs-deed-in-lieu-in-idaho) covers that choice. If there is time before the sale date and the house is ready for the market, listing it may bring a higher price than we would pay. We cannot stop a foreclosure, negotiate with a lender or give legal or tax advice."
         ],
         "claims": [
+          "af-cure-within-115-days",
+          "af-cfpb-modification-definition",
+          "id-trustee-sale-120-day-notice",
           "af-cfpb-short-sale-definition"
         ]
       }
@@ -1687,10 +1690,25 @@ export const guideContent: Record<string, GuideContent> = {
 
   "idaho-foreclosure-timeline": {
     "intro": [
-      "An Idaho deed of trust foreclosure runs in a fixed order: a federal waiting period on delinquency, a notice of default recorded with the county and mailed, for some homes a loan modification notice, a notice of sale that is mailed, served, posted and published, a window in which the default can still be cured, a public auction, and a trustee's deed to the winning bidder. Each step has its own statutory minimum, counted either forward from the recording of the notice of default or back from the sale date, and after the trustee's sale there is no right to redeem the property.",
+      "An Idaho deed of trust foreclosure runs in a fixed order: a federal waiting period on delinquency, a notice of default recorded with the county and mailed, for some homes a loan modification notice, a notice of sale that is mailed, served, posted and published, a window in which the default can still be cured, a public auction, and a trustee's deed to the winning bidder. Each step has its own statutory minimum, counted either forward from the recording of the notice of default or back from the sale date, and after the trustee's sale there is no right to redeem the property. For a loan on the borrower's principal residence, the federal waiting period and Idaho's notice of sale run one after the other, so the earliest a trustee's sale can be held is more than 240 days, about eight months, after the loan fell behind.",
       "This page describes what Idaho Code and federal regulations say, quoted from the official sources. It is not legal advice and it is not applied to your loan. Every day count below is a minimum or a limit set by statute, and a real case can run longer. An Idaho attorney can tell you where your own case stands."
     ],
     "sections": [
+      {
+        "heading": "How the three foreclosure periods fit together",
+        "body": [
+          "The federal delinquency period comes first, and Idaho's cure period and notice of sale both follow the notice of default. Under 12 CFR 1024.41(f)(1), the first foreclosure notice or filing on a principal-residence loan may not be made until the loan is more than 120 days delinquent, apart from two narrow exceptions. Idaho Code 45-1506(2) then requires the notice of sale to be given after the notice of default is recorded and at least 120 days before the sale.",
+          "Those two periods add up. Read together, they put the earliest possible trustee's sale on such a loan more than 240 days, about eight months, after it fell behind. The 115-day cure counts from the recording of the notice of default, so it can run alongside the notice period and never adds to the minimum. A real case can take longer, because a postponement, a stay or a gap between the notice of default and the notice of sale moves the date."
+        ],
+        "table": {"caption": "Three Idaho foreclosure periods that are easy to confuse", "columns": ["Period", "Source", "Counted from", "Length"], "rows": [["Federal delinquency period", "12 CFR 1024.41(f)(1)", "The loan falling behind", "More than 120 days before the first foreclosure notice or filing; principal residence only"], ["Right to cure", "Idaho Code 45-1506(12)", "Recording of the notice of default", "Within 115 days"], ["Notice of trustee's sale", "Idaho Code 45-1506(2)", "Back from the sale date", "At least 120 days, given after the notice of default is recorded"]], "note": "Statutory minimums and limits. A real case can run longer."},
+        "claims": [
+          "ft-federal-120-day-delinquency",
+          "ft-federal-principal-residence-scope",
+          "ft-notice-of-sale-recipients",
+          "id-trustee-sale-120-day-notice",
+          "ft-cure-within-115-days"
+        ]
+      },
       {
         "heading": "A deed of trust can be foreclosed in Idaho without a court",
         "body": [
@@ -1785,15 +1803,13 @@ export const guideContent: Record<string, GuideContent> = {
           "Under Idaho Code 45-1506(8) the sale is held on the date and at the time and place stated in the notice of sale. The trustee sells the property at auction to the highest bidder. Any person may bid, including the beneficiary.",
           "The trustee may postpone the sale at the request of the beneficiary. It does so by announcing the new date and hour publicly at the time and place originally fixed for the sale. No sale may be postponed to a date more than 30 days after the date from which it is postponed. A postponed sale may be postponed again in the same way and within the same limit.",
           "For the loans covered by 45-1506C, the trustee must mail notice of a previously postponed sale at least 14 days before conducting it, to the same persons and by the same means as the original notice of sale. An affidavit of that mailing must be recorded before the sale.",
-          "A bankruptcy stay or a court order can also move the date. Idaho Code 45-1506A says that when a sale cannot be held because of the automatic stay of the U.S. Bankruptcy Code or a court stay order, it may be rescheduled after the stay ends. Notice of the rescheduled sale must be mailed at least 30 days before it and published once a week for three successive weeks, with the last publication at least 10 days before the sale.",
-          "Under Idaho Code 45-1506B, when a stay is lifted before the sale date, a person with the right to cure may ask the trustee in writing, before the time set for the original sale, to postpone it so that at least 115 days pass between the recording of the notice of default and the rescheduled sale, not counting the time the stay was in effect."
+          "A bankruptcy stay or a court order can also stop a sale on its scheduled date, and how Idaho Code 45-1506A and 45-1506B reschedule it is set out in [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho)."
         ],
         "claims": [
           "ft-sale-auction-highest-bidder",
           "ft-postponement-thirty-days",
           "ft-postponed-sale-fourteen-day-mailing",
-          "ft-rescheduled-sale-after-stay",
-          "ft-stay-lifted-postponement-request"
+          "ft-rescheduled-sale-after-stay"
         ]
       },
       {
@@ -1811,13 +1827,16 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Where a sale fits on this timeline",
         "body": [
-          "We are a direct buyer of property in Ada County. We cannot stop a foreclosure, negotiate with your lender, give legal or tax advice, or promise that a sale will close before a trustee's sale date. What we can say about ourselves is short. We buy with our own capital. Purchases close through a local title company. You choose the closing date. We buy in any condition. A three-week close is realistic. [How a sale to us works](/how-it-works) is set out step by step, and [selling a house before foreclosure](/sell-house-before-foreclosure-idaho) covers that situation.",
-          "A sale is not always the right route. If curing the default or a loan modification would let you keep the house, an Idaho attorney or a HUD-certified housing counselor is the place to start, and the statutory notice says that counseling is free. If there is enough time before the sale date and the house can be listed, the open market may bring a higher price than a direct buyer pays. Idaho Code 45-1603 gives a person whose property is in foreclosure the right to cancel any contract about that property made during the foreclosure period within five business days. A contract with us is no exception."
+          "A sale by the owner works on this timeline only if it closes before the date in the notice of sale. A postponement comes only at the beneficiary's request and for no more than 30 days at a time, so the printed date is the one to plan against. With us the closing date is yours to set against that printed date, the purchase is made with our own capital for a house in any condition through a local title company, and a three-week close is realistic. [Selling a house before foreclosure](/sell-house-before-foreclosure-idaho) works back from that date step by step.",
+          "Other routes come first in some cases. If curing the default or a loan modification would let you keep the house, an Idaho attorney or a HUD-certified housing counselor is the place to start, and the statutory notice says that counseling is free. Both a short sale and a deed in lieu need the lender's agreement and sit outside the statutory steps on this page; [short sale vs deed in lieu in Idaho](/guides/short-sale-vs-deed-in-lieu-in-idaho) compares the two. If there is time to list the house, the open market may bring a higher price than a direct buyer pays. Under Idaho Code 45-1603, a contract about the property signed during the foreclosure period can be cancelled within five business days, a contract with us included. We cannot stop a foreclosure, negotiate with your lender or give legal advice."
         ],
         "claims": [
+          "ft-postponement-thirty-days",
           "ft-loan-mod-notice-hud-counselors",
+          "ss-cfpb-short-sale-needs-lender-agreement",
+          "ss-cfpb-deed-in-lieu-definition",
           "vb-cfpa-five-business-day-rescission"
         ]
       }
@@ -1937,12 +1956,16 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Whether you need either option depends on equity",
         "body": [
-          "If your house is worth more than you owe, an ordinary sale pays off the loan at closing and you need neither a short sale nor a deed in lieu. We buy with our own capital, in any condition, the purchase closes through a local title company, and the seller chooses the closing date. In that case a three-week close with us is realistic, and so is listing the house, which may bring a higher price if you have the time. Our page on a [cash offer vs listing in Idaho](/cash-offer-vs-listing-idaho) compares the two.",
-          "If you owe more than the house will sell for, we are a poor fit for most of what you need. We cannot stop a foreclosure, negotiate with your lender, approve a short sale, or give legal or tax advice. We can make an offer that your lender is free to accept or refuse, and the timing then belongs to the lender. A deed in lieu involves no buyer at all. In either case, a HUD-approved housing counselor, an Idaho attorney and a tax professional will serve you better than any buyer can."
+          "If the house is worth more than you owe, an ordinary sale pays off the loan at closing and neither option is needed. That sale can be a listing, which may bring a higher price if you have time, or a direct sale to us, which uses our own capital, takes the house in any condition and closes through a local title company on a date you set, with three weeks a realistic close. [A cash offer vs listing in Idaho](/cash-offer-vs-listing-idaho) compares the two.",
+          "If you owe more than the house will sell for, the lender decides. Any buyer's offer in a short sale is one the lender is free to accept or refuse, and the timing then belongs to the lender. A deed in lieu involves no buyer at all. We cannot stop a foreclosure, negotiate with your lender, approve a short sale, or give legal or tax advice, so at that stage a HUD-approved housing counselor, an Idaho attorney and a tax professional are the people to see."
         ],
-        "claims": []
+        "claims": [
+          "ss-cfpb-short-sale-needs-lender-agreement",
+          "ss-cfpb-deed-in-lieu-definition",
+          "ss-cfpb-hud-approved-housing-counselor"
+        ]
       }
     ]
   },
@@ -2062,13 +2085,13 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Once the trustee's sale is held, and while it is still ahead",
         "body": [
-          "After a trustee's sale we have no role. The former owner no longer holds title, so there is nothing for us to buy from them. We cannot stop a foreclosure, undo a sale, recover a surplus, or negotiate with a lender, and we do not give legal or tax advice. The people who can help at that point are an attorney and a housing counselor.",
-          "Before a sale, an owner who still holds title can sell. Idaho requires at least 120 days' notice before a trustee's sale. We buy with our own capital, in any condition, and close through a local title company on a date the seller chooses; a three-week close is realistic. If there is time and the house is in good repair, listing it on the open market may bring a higher price than we would pay. Under Idaho Code 45-1603, a contract signed during the foreclosure period can be cancelled within five business days, and that includes a contract with us. More on timing is on our page about [selling a house before foreclosure](/sell-house-before-foreclosure-idaho)."
+          "After a trustee's sale there is nothing left for us to buy, because the former owner no longer holds title. We cannot undo a sale, recover a surplus, answer a deficiency claim or negotiate with a lender, and we do not give legal or tax advice. An attorney and a housing counselor are the people who can help at that point.",
+          "An owner whose sale date has not yet come still holds title and can sell. If that sale closes first and pays the loan, there is no trustee's sale, and the rules on this page never apply. For that owner, a sale to us runs on our own capital, takes the house in any condition and closes through a local title company on the seller's date, with three weeks a realistic close. Listing may bring a higher price when there is time and the house is in good repair, and under Idaho Code 45-1603 a contract signed during the foreclosure period can be cancelled within five business days. [Selling a house before foreclosure](/sell-house-before-foreclosure-idaho) covers the timing."
         ],
         "claims": [
-          "id-trustee-sale-120-day-notice",
+          "as-sale-ends-interest-no-redemption",
           "vb-cfpa-five-business-day-rescission"
         ]
       }
@@ -2154,10 +2177,10 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Idaho requires a written notice and gives five business days to cancel",
         "body": [
           "Idaho's Consumer Foreclosure Protection Act is Idaho Code 45-1601 to 45-1605. The Legislature found that some persons and businesses defraud homeowners of their title, equity or other value under the guise of stopping or postponing a foreclosure sale. It also directed that the chapter be read so that it does not inhibit transactions with legitimate lenders and investors.",
-          "Section 45-1602 applies during the foreclosure period described in section 45-1506, the section that requires notice of a trustee's sale at least 120 days before the sale date. During that period, any contract or agreement with the owner of record that involves the transfer of any interest in residential real property subject to foreclosure must be in writing. It must be accompanied by a notice in at least 12-point boldface type.",
+          "Section 45-1602 applies during the foreclosure period described in section 45-1506. During that period, any contract or agreement with the owner of record that involves the transfer of any interest in residential real property subject to foreclosure must be in writing. It must be accompanied by a notice in at least 12-point boldface type.",
           "The notice is headed \"NOTICE REQUIRED BY IDAHO LAW\". It says some individuals or businesses may say they can \"save\" your home from foreclosure, that you should be cautious about such claims, and that a plan to \"rescue\" you may result in your losing valuable equity. It tells you to consult an attorney or financial professional if possible, and adds: \"Do not delay seeking advice, because the longer you wait, the fewer options you may have.\" It points to HUD's list of approved housing counselors and to the Idaho Attorney General's website. If the deal was solicited, negotiated or represented to the consumer in Spanish, the notice must be in Spanish, on a form prepared by the office of the attorney general.",
           "The cancellation right is in Idaho Code 45-1603. A person whose property is in foreclosure as described in section 45-1505 has the right to cancel or rescind any and all contracts or agreements relating to the property entered into during the foreclosure period, within five business days of entering into the contract. The same section says neither funds nor an interest in the property shall be transferred or transferable until the five days have passed.",
-          "Cancellation occurs when the owner gives written notice of cancellation to all other parties to the contract. The notice need not take any particular form. It is effective if it indicates the intention not to be bound. A notice given by mail is effective when deposited in the mail, properly addressed with postage prepaid. Notice by certified mail, return receipt requested, to the address in the contract is conclusive proof of notice of service.",
+          "Cancellation occurs when the owner gives written notice of cancellation to all other parties to the contract. The notice need not take any particular form. It is effective if it indicates the intention not to be bound. A notice given by mail is effective when deposited in the mail, properly addressed with postage prepaid. Notice by certified mail, return receipt requested, to the address in the contract is conclusive proof of notice of service. The cancellation right applies once the property is in foreclosure as described in section 45-1505, the section that sets the conditions for a trustee's sale, including a recorded notice of default.",
           "One wording difference is worth knowing. The printed notice in 45-1602 says \"five (5) days\". Section 45-1603, which creates the right, says five business days. An attorney can say how the period runs for a specific contract."
         ],
         "claims": [
@@ -2165,7 +2188,7 @@ export const guideContent: Record<string, GuideContent> = {
           "vb-cfpa-written-notice-required",
           "fs-cfpa-notice-heading-and-rescission-line",
           "fs-cfpa-spanish-language-notice",
-          "id-trustee-sale-120-day-notice",
+          "ft-foreclosure-conditions",
           "vb-cfpa-five-business-day-rescission",
           "fs-cfpa-mailed-cancellation-effective-on-deposit"
         ]
@@ -2191,7 +2214,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "The FTC's first instruction is to contact your mortgage servicer or lender immediately if you are having trouble paying or have received a foreclosure notice, even if the foreclosure process has already started.",
           "The second is a housing counselor. The CFPB's housing counselor search lists counseling agencies approved by the U.S. Department of Housing and Urban Development. The CFPB says they can offer independent advice, often at little or no cost, on defaults, forbearances and foreclosures, and that not every counselor offers all services. HUD says you can find a housing counseling agency by calling 800-569-4287.",
-          "The Idaho Attorney General's manual says consumers should consult a private attorney before they sign any contract involving the ownership of their homes. For how the Idaho process itself runs, see [Idaho foreclosure vs. property tax delinquency](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
+          "The Idaho Attorney General's manual says consumers should consult a private attorney before they sign any contract involving the ownership of their homes. For how the Idaho process itself runs, see [the Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline)."
         ],
         "claims": [
           "fs-ftc-legitimate-help",
@@ -2217,12 +2240,16 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "A plain sale compared with a rescue offer",
         "body": [
-          "A purchase by us is a sale and nothing more. We buy in Ada County with our own capital and in any condition, the sale closes through a local title company, the seller chooses the closing date, and a three-week close is realistic. We cannot stop or postpone a foreclosure, negotiate with a lender, or promise an outcome with your loan. Our page on [selling a house before foreclosure in Idaho](/sell-house-before-foreclosure-idaho) covers that route.",
-          "A sale to us is the wrong route if you can keep the home. If your servicer will agree to a repayment plan or a modification you can afford, or you can bring the loan current, talk to the servicer and a housing counselor first. If the house is in sound condition and there is time before the sale date, listing it may bring a higher price than we would pay. If you do sign with any buyer during the foreclosure period, read the Idaho notice and have an attorney look at the contract inside the five business days."
+          "A purchase by us is a sale and nothing more, and it carries the same Idaho notice and five-business-day cancellation right as any other contract this chapter reaches. The money is our own capital, the house can be in any condition, a local title company handles the closing on the date the seller chooses, and three weeks is a realistic timeline. We cannot stop or postpone a foreclosure, negotiate with a lender, or promise an outcome with your loan.",
+          "If you can keep the home, a sale is the wrong route. A repayment plan or modification you can afford, or bringing the loan current, starts with the servicer and a housing counselor. If the house is in sound condition and there is time before the sale date, listing it may bring a higher price than we would pay. If you sign with any buyer during the foreclosure period, have an attorney read the contract inside the five business days."
         ],
-        "claims": []
+        "claims": [
+          "vb-cfpa-written-notice-required",
+          "vb-cfpa-five-business-day-rescission",
+          "fs-ftc-legitimate-help"
+        ]
       }
     ]
   },
@@ -2692,14 +2719,12 @@ export const guideContent: Record<string, GuideContent> = {
           "An Idaho trust deed foreclosure requires notice of the trustee's sale at least 120 days before the day fixed for the sale, as [the Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) sets out. The clocks after a bankruptcy stay are shorter.",
           "Under Idaho Code 45-1506A, a sale that could not be held because of the automatic stay may be rescheduled and conducted after the stay expires or terminates. Notice of the rescheduled sale must be mailed at least 30 days before the new date and published once a week for three successive weeks, with the last publication at least 10 days before the sale.",
           "Idaho Code 45-1506B covers a stay that is lifted before the original sale date. A person with the right to reinstate may ask the trustee in writing, before the time set for the original sale, to postpone the sale so that at least 115 days elapse from the recording of the notice of default to the new sale date, not counting the time the stay was in effect.",
-          "A sale that has already happened is treated differently. The U.S. Courts say the debtor may still lose the home if the mortgage company completes the foreclosure sale under state law before the petition is filed. Under Idaho Code 45-1508, a trustee's sale terminates the interest of every person who was given notice, with no right to redeem the property from the purchaser. Idaho Code 45-1510(2) describes a sale that is invalid because of the automatic stay, and lets only the trustee or beneficiary who recorded the trustee's deed record a notice of rescission. Whether a particular sale was valid is a question for a bankruptcy attorney."
+          "A sale that has already been held is covered in [after a foreclosure sale in Idaho](/guides/after-a-foreclosure-sale-in-idaho), including the narrow case of a sale made invalid by a stay, and whether that applies to a given sale is a question for a bankruptcy attorney."
         ],
         "claims": [
           "id-trustee-sale-120-day-notice",
           "ft-rescheduled-sale-after-stay",
           "ft-stay-lifted-postponement-request",
-          "af-uscourts-chapter-13-foreclosure",
-          "ft-sale-final-no-redemption",
           "as-rescission-of-trustee-deed-invalid-sale"
         ]
       },
@@ -2738,7 +2763,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "The U.S. Courts say that commencement of a bankruptcy case creates an estate, and that \"the estate technically becomes the temporary legal owner of all the debtor's property.\"",
           "The sale power over that property is in 11 U.S.C. 363(b)(1): \"The trustee, after notice and a hearing, may use, sell, or lease, other than in the ordinary course of business, property of the estate\". In chapter 13, section 1303 gives the debtor, exclusive of the trustee, the rights and powers of a trustee under section 363(b), and section 1306(b) says the debtor remains in possession of all property of the estate except as provided in a confirmed plan or the order confirming it.",
-          "Read together, these sections place a sale of estate property inside the bankruptcy case, with notice and a hearing, in either chapter. We did not read the definition of \"after notice and a hearing\", the section on what plan confirmation does to ownership, or the District of Idaho's local rules on sale motions, so this page does not describe the procedure.",
+          "Read together, these sections place a sale of estate property inside the bankruptcy case, with notice and a hearing, in either chapter. How that notice and hearing run in a given case is a question for the case trustee or your bankruptcy attorney.",
           "Section 362(d)(4), described above, names a transfer of an interest in the property without the secured creditor's consent or court approval. If the house is in an open bankruptcy case, whether, how and when it can be sold are questions for the debtor's bankruptcy attorney and the case trustee, before any buyer."
         ],
         "claims": [
@@ -2788,14 +2813,15 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Selling instead of filing, or with a case already open",
         "body": [
-          "For an owner who has not filed, has decided to sell, and has enough time before the trustee's sale for a sale to close and pay off the loan, a sale to us is one route. We buy in Ada County in any condition with our own capital, the purchase closes through a local title company, the seller chooses the closing date, and a three-week close is realistic. The page on [selling a house before foreclosure](/sell-house-before-foreclosure-idaho) sets out when a sale works. Under Idaho Code 45-1603, an owner whose property is in foreclosure may cancel a contract signed during the foreclosure period within five business days, and that includes a contract with us.",
-          "We cannot stop a foreclosure, negotiate with a lender, or give legal advice, and we have no say in a bankruptcy case. If you want to keep the house, the routes are the lender, the cure right, a housing counselor, and whatever a bankruptcy attorney advises. If you have already filed, talk to your bankruptcy attorney before any buyer, because the sources above place a sale of estate property inside the case. If there is time to list the house on the open market, a listing may bring a higher price than we would offer."
+          "An owner who has not filed, has decided to sell, and has time before the trustee's sale for a closing that pays off the loan can sell before that date. Such a sale to us uses our own capital, accepts the house in any condition and closes through a local title company on your date, and three weeks is realistic. A contract signed during the foreclosure period still carries the five-business-day cancellation right in Idaho Code 45-1603.",
+          "Once a case is open, a sale of the house runs through it under section 363(b), and the bankruptcy attorney comes before any buyer. If the goal is to keep the house, chapter 13, the cure right and a housing counselor are the routes to weigh with that attorney. If there is time to list the house, a listing may bring a higher price than we would offer. We have no say in a bankruptcy case, and we cannot stop a foreclosure or negotiate with a lender."
         ],
         "claims": [
           "vb-cfpa-five-business-day-rescission",
           "bk-363b-sale-after-notice-and-hearing",
+          "bk-uscourts-chapter-13-cure-over-time",
           "af-cure-within-115-days"
         ]
       }
