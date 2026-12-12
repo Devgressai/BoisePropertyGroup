@@ -67,13 +67,13 @@ export const guides: Guide[] = [
   },
   {
     slug: "idaho-foreclosure-vs-property-tax-delinquency",
-    title: "Idaho Tax Deed vs Foreclosure: 3 Years vs 120 Days",
+    title: "Idaho Tax Deed vs Foreclosure: Two Different Clocks",
     h1: "Two different clocks: foreclosure and tax delinquency in Idaho",
     description:
       "Unpaid Idaho property taxes can lead to a county tax deed after three years; a trustee's sale needs only 120 days' notice. Here is which clock you are on.",
     cluster: "distress",
     published: "2026-09-10",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sell: ["sell-house-delinquent-property-taxes-idaho", "sell-house-before-foreclosure-idaho"],
     handoff:
       "If you are behind on taxes or payments and would rather sell than wait on either clock, a direct sale is one option while you still hold title.",
@@ -149,8 +149,9 @@ export const guides: Guide[] = [
       "What Idaho Code and the IRS say about judgment, mechanic's, HOA, child-support, property-tax and federal tax liens on a house, and how each one ends.",
     cluster: "liens",
     published: "2026-11-12",
-    updated: "2026-11-12",
-    sell: ["sell-house-with-liens-idaho", "sell-house-divorce-idaho"],
+    updated: "2026-12-11",
+    sell: ["sell-house-with-liens-idaho", "sell-house-delinquent-property-taxes-idaho"],
+    handoff: "If a lien or judgment is recorded against the house, a direct sale pays it from the price at closing, the same way any sale would.",
   },
   {
     slug: "selling-a-house-in-probate-in-idaho",
@@ -219,8 +220,9 @@ export const guides: Guide[] = [
       "The January 1 lien, the December and June due dates, why the homeowner's exemption does not pass to a buyer, and what a sale does to tax relief and deferrals.",
     cluster: "property-tax",
     published: "2026-11-12",
-    updated: "2026-11-12",
+    updated: "2026-12-11",
     sell: ["sell-house-delinquent-property-taxes-idaho"],
+    handoff: "If a tax deferral or an unpaid installment has to be settled when you sell, a direct sale lets you set the closing date around it.",
   },
   {
     slug: "how-to-avoid-foreclosure-in-idaho",
@@ -307,8 +309,9 @@ export const guides: Guide[] = [
       "What the IRS says about the home-sale exclusion, basis and Form 1099-S, and what Idaho Code 63-3022H and the Idaho State Tax Commission say about the gain.",
     cluster: "property-tax",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-as-is-idaho"],
+    handoff: "If your tax professional wants the sale to close on a particular day, a direct sale can be set for that date.",
   },
   {
     slug: "bankruptcy-and-foreclosure-in-idaho",
@@ -386,7 +389,7 @@ export const guides: Guide[] = [
       "What Idaho law says about quiet title actions, old deeds of trust that were never released, mechanic's liens, lis pendens and boundary issues when you sell.",
     cluster: "closing",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-house-with-liens-idaho", "sell-house-as-is-idaho"],
     handoff: "If a title problem is holding up a sale, a direct sale can wait while it is cleared, because you choose the closing date.",
   },

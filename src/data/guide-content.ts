@@ -206,36 +206,37 @@ export const guideContent: Record<string, GuideContent> = {
 
   "idaho-foreclosure-vs-property-tax-delinquency": {
     intro: [
-      "A mortgage foreclosure and a property-tax delinquency in Idaho run on clocks that are nothing like each other. A trustee's sale needs notice at least 120 days before the sale date under Idaho Code 45-1506. Unpaid property tax must go unredeemed for three years before the county can take a tax deed under 63-1005, and redemption after that ends within fourteen months under 63-1007, or sooner if the county contracts to sell. Applying the timeline of one to the other is the most expensive mistake available to a distressed owner.",
+      "A mortgage foreclosure and a property-tax delinquency in Idaho run on clocks that are nothing like each other. A trustee's sale needs notice at least 120 days before the sale date under Idaho Code 45-1506. Unpaid property tax must go unredeemed for three years before the county can take a tax deed under 63-1005, and redemption after that ends within fourteen months under 63-1007, or sooner if the county contracts to sell. An owner who knows which clock is running knows how much time is left to act.",
       "This page sets out what the statutes say. It is not legal advice.",
     ],
     sections: [
       {
         heading: "How much notice comes before an Idaho trustee's sale?",
         body: [
-          "Most Idaho residential mortgage debt is secured by a deed of trust, foreclosed without a court, and Idaho Code 45-1506 requires notice of the trustee's sale \"at least one hundred twenty (120) days before the day fixed by the trustee for the trustee's sale.\" The mailing, service, posting and newspaper steps that sit inside that period are laid out in order in the [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline).",
-          "That 120 days is a statutory minimum within a longer process, not \"the foreclosure timeline\". It begins from the date fixed for the sale and works backwards. An owner who still holds title can sell before that date, and [selling your house before a foreclosure sale](/sell-house-before-foreclosure-idaho) covers how a direct sale fits inside the notice period.",
+          "Where an Idaho home loan is secured by a deed of trust, it can be foreclosed by a trustee's sale without a court, and Idaho Code 45-1506 requires notice of the trustee's sale \"at least one hundred twenty (120) days before the day fixed by the trustee for the trustee's sale.\" The mailing, service, posting and newspaper steps that sit inside that period are laid out in order in the [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline).",
+          "That 120 days is a statutory minimum within a longer process, not \"the foreclosure timeline\". It begins from the date fixed for the sale and works backwards. An owner who still holds title can sell before that date, and [selling your house before a foreclosure sale](/sell-house-before-foreclosure-idaho) covers how a direct sale fits inside the notice period. A sale by an owner who still holds title generally still needs the disclosure form, because Idaho's foreclosure-related exemptions cover transfers into or out of the foreclosure process, such as a deed in lieu or a trustee's sale; the form is covered in [Idaho's seller disclosure rules](/guides/idaho-seller-disclosure-when-selling-as-is).",
+          "Idaho's homestead exemption from creditors is a separate statute from the property tax homeowner's exemption. It is capped at $175,000 under Idaho Code 55-1003, though Ada County's website calls both a \"Homestead Exemption\". How the creditor exemption behaves when a foreclosure meets a bankruptcy is in [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho).",
           "One detail matters in [Star, which sits in two counties](/sell-my-house-fast-star-id), and anywhere else straddling a county line: notice must be published in each county where the property sits.",
         ],
         table: {"caption": "Mortgage foreclosure and property-tax delinquency in Idaho: the two clocks", "columns": ["Step", "Idaho Code", "Period"], "rows": [["Notice of trustee's sale", "45-1506", "At least 120 days before the sale date"], ["Newspaper publication", "45-1506", "Once a week for 4 successive weeks, the last at least 30 days before the sale"], ["Tax deed to the county", "63-1005", "Delinquency not redeemed within 3 years"], ["Redemption after the tax deed", "63-1007", "Up to 14 months, ending sooner if the county contracts to sell or transfers by county deed"]], "note": "Statutory minimums and limits, not a timeline for any one property."},
-        claims: ["id-trustee-sale-120-day-notice", "id-trustee-sale-publication", "id-tax-deed-three-year-delinquency", "id-tax-deed-redemption-fourteen-months"],
+        claims: ["id-trustee-sale-120-day-notice", "id-trustee-sale-publication", "id-tax-deed-three-year-delinquency", "id-tax-deed-redemption-fourteen-months", "id-disclosure-exempt-foreclosure", "id-homestead-creditor-175k"],
       },
       {
         heading: "How long can Idaho property taxes go unpaid before a tax deed?",
         body: [
           "Property tax delinquency runs on an entirely different scale. Idaho Code 63-1005: \"If real property on which there is a delinquency is not redeemed within three (3) years from the date of delinquency, the county tax collector … must make, in favor of said county, a tax deed for such property.\"",
           "Even then the county is not entitled to the deed until a notice of pending issue has been given and an affidavit of compliance recorded. Service is by certified mail with return receipt, no more than five months and no less than two months before the deed is set to issue. If that comes back undelivered, notice is published once a week for four consecutive weeks. The statute calls this the exclusive manner of service, and the owner is liable for the costs of it.",
-          "So an owner behind on property taxes has years, where an owner behind on a mortgage may have months. Both are serious. They are not the same emergency. If the plan is to sell with the taxes still owing, see [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho).",
+          "So an owner behind on property taxes has years, where an owner behind on a mortgage may have months. If the plan is to sell with the taxes still owing, see [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho).",
         ],
         claims: ["id-tax-deed-three-year-delinquency", "id-tax-deed-notice-service"],
       },
       {
         heading: "Can you redeem a house after an Idaho tax deed?",
         body: [
-          "After a tax deed issues to the county, redemption remains possible — but on two conditions, and most summaries give only one.",
+          "After a tax deed issues to the county, redemption remains possible, on two conditions.",
           "Idaho Code 63-1007 permits the record owner or a party in interest to redeem \"up to the time the county commissioners have entered into a contract of sale or the property has been transferred by county deed.\" Separately, \"such right of redemption shall expire fourteen (14) months from the date of issuance of a tax deed to the county, in the event the county commissioners have not extinguished the right of redemption by contract of sale or transfer by county deed during said redemption period.\"",
           "Read those together: fourteen months is a ceiling, not a guarantee. The right can die considerably earlier if the county contracts to sell. Anyone told \"you have fourteen months\" without the earlier cut-off has been given time they may not have.",
-          "Redeeming means paying the delinquency plus late charges, accrued interest and costs — including title search and other professional fees.",
+          "Redeeming means paying the delinquency plus late charges, accrued interest and costs, including title search and other professional fees.",
         ],
         claims: ["id-tax-deed-redemption-fourteen-months"],
       },
@@ -244,7 +245,7 @@ export const guideContent: Record<string, GuideContent> = {
         body: [
           "The Ada County Treasurer publishes its tax deed steps, and they fill in what the statutes leave implicit. Each January 1, real property with a three-year tax delinquency may be considered for tax deed. The notice of pending issue goes by certified mail two to five months before the hearing.",
           "Two of the Treasurer's points change how an owner should plan. Partial payments are accepted before the hearing, but they do not stop the tax deed process; only redemption does, by paying all taxes, delinquent and current, with late charges, interest and costs. And if the county does sell, the public auction is held within 14 months from the issuance of the tax deed, with money left after parties in interest are paid returned to the record owner at the time the deed issued.",
-          "That last point is the sharpest contrast with a mortgage. A trustee's sale ends the owner's rights within months of the notice; a tax deed takes years to arrive, and even then the former owner keeps a claim to the leftover proceeds.",
+          "The timing is the sharpest contrast with a mortgage. A trustee's sale can follow within months of the notice. A tax deed cannot issue until the delinquency is three years old.",
         ],
         claims: ["ada-treasurer-tax-deed-steps"],
       },
@@ -290,20 +291,6 @@ export const guideContent: Record<string, GuideContent> = {
           "Eligibility starts from the property tax reduction rules, and 63-713 extends it to some owners above that program's income limits, up to a separate household income cap. Interest accrues on the deferred amount at the annual rate set under Idaho Code 63-3045. The Ada County Assessor says the owner's fire and casualty policy must show the State Tax Commission as a loss payee. A sale ends a deferral, as [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) explains.",
         ],
         claims: ["fvt-deferral-may-include-delinquencies", "fvt-deferral-sufficient-equity", "pt-deferral-recorded-lien", "fvt-deferral-qualified-claimant-income", "fvt-deferral-interest-rate-63-3045", "fvt-ada-deferral-insurance-loss-payee", "pt-deferral-ends-on-sale-180-days"],
-      },
-      {
-        heading: "Does a pre-foreclosure sale still need the disclosure form?",
-        body: [
-          "Usually yes: Idaho's foreclosure-related exemptions cover transfers into or out of the foreclosure process, such as a deed in lieu or a trustee's sale, not an owner who still holds title and sells to a buyer first, and the rest of the rules are in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is).",
-        ],
-        claims: ["id-disclosure-exempt-foreclosure"],
-      },
-      {
-        heading: "How much equity does the Idaho homestead exemption protect?",
-        body: [
-          "Idaho's homestead exemption shields up to $175,000 of equity from creditors, which is a different instrument from the property tax homeowner's exemption even though Ada County's website calls both a \"Homestead Exemption\"; how the creditor exemption behaves when a foreclosure meets a bankruptcy is in [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho).",
-        ],
-        claims: ["id-homestead-creditor-175k"],
       },
     ],
   },
@@ -691,7 +678,7 @@ export const guideContent: Record<string, GuideContent> = {
 
   "liens-and-judgments-when-selling-in-idaho": {
     "intro": [
-      "Nothing in the Idaho statutes on this page forbids selling a house that has a lien or judgment against it. What those statutes do set out is how each kind of lien attaches and how it ends: property taxes are a first lien discharged only by payment or cancellation; most recorded judgment liens run ten years from the judgment unless satisfied or renewed; a mechanic's lien stops binding the property six months after filing unless a court action to enforce it is started or a payment or credit extension is endorsed on the record; and the IRS releases a federal tax lien within 30 days of full payment, or can discharge it from a specific property.",
+      "Each kind of lien on an Idaho house attaches and ends under its own rule: property taxes are a first lien discharged only by payment or cancellation; most recorded judgment liens run ten years from the judgment unless satisfied or renewed; a mechanic's lien stops binding the property six months after filing unless a court action to enforce it is started or a payment or credit extension is endorsed on the record; and the IRS releases a federal tax lien within 30 days of full payment, or can discharge it from a specific property.",
       "This page describes what Idaho Code and IRS publications say, quoted from the official sources. It is not legal or tax advice and it is not applied to your situation. If a lien or judgment is on your property, an Idaho attorney, and for a federal tax lien a tax professional, should look at it before you sign anything."
     ],
     "sections": [
@@ -722,6 +709,16 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
+        "heading": "Paying a judgment into court when the creditor cannot be found",
+        "body": [
+          "Idaho Code 10-1115 gives a way to satisfy a money judgment without the creditor's signature. Anyone against whom the judgment exists, or anyone interested in property on which it is a lien, may pay the amount due to the clerk of the court that rendered it. The clerk then releases and satisfies the judgment on the records of that court and the county, and the money goes to whoever the court determines is entitled to it.",
+          "The procedure is in addition to the ordinary ways a judgment is satisfied. If the judgment was also recorded in another county, a certified copy of the release can be recorded there. The statute does not say how the amount due is calculated, and that is a question for an Idaho attorney before closing."
+        ],
+        "claims": [
+          "ls-judgment-satisfied-by-paying-court-clerk"
+        ]
+      },
+      {
         "heading": "Child-support liens run on two separate tracks",
         "body": [
           "The first track is the recorded court decree. Under Idaho Code 10-1110, a recorded divorce or separate-maintenance decree that provides for periodic child support or alimony is a lien only for payments that are delinquent or not made when due, not for the whole future obligation. A lien arising from a delinquency under an Idaho child-support judgment continues until ten years after the death or emancipation of the last child owed support, unless the judgment is renewed, satisfied or stayed on appeal.",
@@ -731,6 +728,24 @@ export const guideContent: Record<string, GuideContent> = {
         "claims": [
           "ln-judgment-lien-child-support",
           "ln-child-support-department-lien"
+        ]
+      },
+      {
+        "heading": "State agency liens filed with the Secretary of State",
+        "body": [
+          "Three state agencies file their liens with the Idaho Secretary of State rather than the county. Under Title 45, chapter 19 of the Idaho Code, the Secretary of State receives state liens from the Department of Labor, the Department of Health and Welfare and the State Tax Commission. It says Health and Welfare's liens are generally to recover unpaid child support, to recover Medicaid, or for estate recovery. The filings can be searched online at sosbiz.idaho.gov, separately from the county record.",
+          "The State Tax Commission says its notice of lien is recorded at the Secretary of State's office as a public record and attaches to all property the debtor owns in Idaho, including land and a house. It says a tax lien is valid for five years unless a continuation is filed before it expires, and the continuation adds another five. When a married couple's tax debt is a joint liability, the Commission records a lien against both spouses, and paying the one debt releases both.",
+          "Release follows payment. The Commission says that to sell or refinance, an owner must pay off the tax lien to get a clear title, and that when a lien is satisfied it records a Release of State Lien at the Secretary of State's office. Idaho Code 45-1908 gives the filing agency thirty days after satisfaction to file that release, and the same thirty days applies to Health and Welfare once a child-support delinquency is satisfied.",
+          "Full payment is not the only route the statute allows. Idaho Code 63-3055 lets the Tax Commission release all or any portion of the property from an income tax lien where, among other grounds, all or part of the tax has been paid, and its certificate of release is conclusive evidence of the release. Whether it will do that for a given sale is the Commission's decision. A federal tax lien on real property is not filed this way: Idaho Code 45-202 has notices of federal liens on real property, and the certificates affecting them, recorded with the county recorder where the property sits."
+        ],
+        "claims": [
+          "ls-sos-state-liens-three-agencies",
+          "ls-istc-lien-filed-with-sos-attaches-to-house",
+          "ls-istc-lien-five-years-and-release",
+          "ls-istc-joint-liability-both-spouses",
+          "ls-state-lien-release-thirty-days",
+          "ls-istc-partial-release-income-tax-lien",
+          "ls-federal-lien-real-property-county-recorder"
         ]
       },
       {
@@ -752,15 +767,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "HOA and condominium assessment liens",
         "body": [
-          "Idaho's Homeowner's Association Act defines a homeowner's association as a residential association whose membership is based on owning an interest in real property and which has authority, under recorded covenants, bylaws or other governing documents, to assess and record liens against its members' property. Idaho Code 55-3207 then lets an association levy an assessment against a lot for the reasonable costs of maintaining common areas it owns and maintains.",
-          "To claim a lien for that assessment, the association must file a verified claim in the county where the lot sits, stating the amount due after credits and offsets, and within five business days of recording must serve a copy on the owner by personal delivery or certified mail. Once recorded, the claim automatically accumulates later unpaid assessments. The board may enforce the lien, and the association may instead sue for a money judgment without giving up the lien, or take a deed in lieu of foreclosure. Section 55-3207 ties the lien to common-area maintenance assessments; it does not, on its face, say whether fines can be liened, and this page does not either.",
-          "For a seller, the most useful provision is Idaho Code 55-3205. On a written request from the member or the member's agent, the association must provide a statement of the member's assessment account within five business days, listing all outstanding assessments, charges and fees, including any transfer fee, late fees and interest. The association is bound by the amounts in that statement, and it may not charge for it.",
-          "Condominiums are governed by a different statute. Under Idaho Code 55-1518, a condominium assessment becomes a lien when the management body records a notice of assessment with the county recorder. Unless it is satisfied and released or enforcement is begun, that lien expires one year after the notice is recorded, and the management body may extend it once, by no more than one additional year, by recording a written extension. Whether a particular community falls under 55-1518, the Homeowner's Association Act, or both is a question an attorney can answer from its recorded documents."
+          "An Idaho homeowner's association records a verified lien claim for unpaid assessments with the county, and a condominium assessment lien under Idaho Code 55-1518 expires one year after its notice is recorded unless it is satisfied, enforced or extended once. The figure itself comes from the free written statement of account that Idaho Code 55-3205 requires within five business days, and the association is bound by it; the rest of the Act is in [selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho)."
         ],
         "claims": [
-          "ln-hoa-definition-lien-authority",
           "ln-hoa-lien-claim-requirements",
-          "ln-hoa-lien-enforcement",
           "ln-hoa-statement-of-account",
           "ln-condo-assessment-lien-one-year"
         ]
@@ -768,7 +778,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Property taxes come first and do not expire",
         "body": [
-          "Idaho Code 63-206 makes property taxes a first and prior lien on the property that is perpetual and continuous, so unlike a judgment or mechanic's lien there is no expiry clock to wait out; how the tax bill is prorated and paid at closing is in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell), and what happens when taxes go unpaid for years is in [the foreclosure and tax-delinquency guide](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
+          "Idaho Code 63-206 makes property taxes a first and prior lien on the property that is perpetual and continuous, so unlike a judgment or mechanic's lien there is no expiry clock to wait out. When the tax is due and what a sale does to the exemption is in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell), how the year's bill is divided on the closing statement is in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho), and what happens when taxes go unpaid for years is in [the foreclosure and tax-delinquency guide](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
         ],
         "claims": [
           "ln-property-tax-first-lien-perpetual"
@@ -780,7 +790,9 @@ export const guideContent: Record<string, GuideContent> = {
           "The IRS describes a federal tax lien as the government's legal claim against a taxpayer's property, including real estate, when a tax debt is not paid. It exists after the IRS assesses the liability, sends a Notice and Demand for Payment, and the taxpayer neglects or refuses to pay in time. The IRS may file a public Notice of Federal Tax Lien to alert creditors.",
           "The IRS says paying the debt in full is the best way to get rid of the lien, and that it releases the lien within 30 days after the debt is paid. When full payment is not possible, the IRS distinguishes three tools. A discharge removes the lien from specific property. A subordination does not remove the lien but lets another creditor move ahead of the IRS; Publication 784 describes it as letting a named creditor move its junior position ahead of the United States for the property in the certificate, and the IRS ties it to making it easier to get a loan or mortgage, so it is a refinancing tool rather than a way to clear a lien for a sale. A withdrawal removes the public notice, but the taxpayer is still liable for the amount due.",
           "For a sale, the relevant document is IRS Publication 783. A Certificate of Discharge under Internal Revenue Code section 6325(b) removes the United States' lien from the property named in it, and the application is made on Form 14135. Among the bases the publication describes are a discharge where the liability is partly paid with an amount not less than the value of the government's interest in the property, and a discharge where that interest has no value because debts senior to the federal tax lien exceed the property's fair market value or sale value. The IRS decides whether either applies.",
-          "On timing, Publication 783 asks that the application be submitted at least 45 days before the transaction date on which the certificate is needed."
+          "On timing, Publication 783 asks that the application be submitted at least 45 days before the transaction date on which the certificate is needed.",
+          "The application describes the sale itself. Publication 783's instructions for Form 14135 ask whether the proposed sales contract or purchase agreement, a title report and the proposed closing statement are attached, and ask for an appraisal by a disinterested third party. Without a title report, the applicant lists the encumbrances that have priority over the federal lien. Without a closing statement, the applicant itemizes the proposed costs, commissions and expenses of the sale.",
+          "If the application is approved, the applicant receives a conditional commitment letter. Where part of the tax is to be paid from the sale, the publication says not to send payment with the application. Under that partial-payment basis, the certificate issues after the IRS receives the agreed payment, proof that the taxpayer has been divested of title, and a copy of the final settlement statement. Idaho Code 45-202 then has certificates affecting a federal lien on real property recorded with the county recorder."
         ],
         "claims": [
           "ln-irs-federal-tax-lien-what-it-is",
@@ -788,13 +800,16 @@ export const guideContent: Record<string, GuideContent> = {
           "ln-irs-discharge-subordination-withdrawal",
           "ln-irs-subordination-pub-784",
           "ln-irs-discharge-apply-45-days",
-          "ln-irs-discharge-partial-payment-or-no-value"
+          "ln-irs-discharge-partial-payment-or-no-value",
+          "ls-irs-discharge-application-attachments",
+          "ls-irs-conditional-commitment-and-certificate",
+          "ls-federal-lien-real-property-county-recorder"
         ]
       },
       {
         "heading": "Where each kind of lien is recorded",
         "body": [
-          "The statutes above point to different places. Recorded judgments, mechanic's lien claims, HOA lien claims and condominium notices of assessment are all recorded with the county recorder, which in Ada County keeps property-ownership documents open to public inspection. A child-support lien perfected by the Department of Health and Welfare is filed with the Secretary of State instead. A federal tax lien becomes public when the IRS files its Notice of Federal Tax Lien. An HOA balance can be confirmed in writing through the 55-3205 statement of account, which binds the association to its figures.",
+          "The statutes above point to different places. Recorded judgments, mechanic's lien claims, HOA lien claims and condominium notices of assessment are all recorded with the county recorder, which in Ada County keeps property-ownership documents open to public inspection. Liens from the Department of Labor, the Department of Health and Welfare and the State Tax Commission, a perfected child-support lien among them, are filed with the Secretary of State instead. A federal tax lien becomes public when the IRS files its Notice of Federal Tax Lien, and for real property that notice is recorded with the county recorder. An HOA balance can be confirmed in writing through the 55-3205 statement of account, which binds the association to its figures.",
           "Knowing which of these apply before you agree a price is what lets you tell whether the sale can cover them. The arithmetic and the legal effect on your own property are for your attorney and the title company handling the closing, not for this page."
         ],
         "claims": [
@@ -805,17 +820,20 @@ export const guideContent: Record<string, GuideContent> = {
           "ada-recorder-maintains-ownership-documents",
           "ln-child-support-department-lien",
           "ln-irs-federal-tax-lien-what-it-is",
-          "ln-hoa-statement-of-account"
+          "ln-hoa-statement-of-account",
+          "ls-sos-state-liens-three-agencies",
+          "ls-federal-lien-real-property-county-recorder"
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Lead time when a federal tax lien is involved",
         "body": [
-          "A lien does not change how we buy: with our own capital, in any condition, through a local title company, on a date the seller chooses, and a three-week close is realistic for us. It can change whether three weeks is realistic for the sale as a whole: if a federal tax lien needs a Certificate of Discharge, the IRS asks for the application at least 45 days before closing. [Selling a house with a lien or judgment](/sell-house-with-liens-idaho) explains the steps on our side.",
-          "If you have time and enough equity to cover what is recorded against the house, listing it on the open market will often net more than selling to a direct buyer. If you want a number to compare against that, [get in touch](/contact)."
+          "A federal tax lien can set the closing date. The IRS asks for a discharge application at least 45 days before the date the certificate is needed, and the application is built from the proposed sales contract and the proposed closing statement, so the sale has to be agreed before that period starts. Every buyer waits on the same answer. [Selling a house with a lien or judgment](/sell-house-with-liens-idaho) covers how the sale side runs.",
+          "When the equity plainly covers every recorded lien and nothing forces a date, a listing lets the open market bid, and the liens come out of the price either way. A fixed-date sale is the better trade when a payoff deadline, a lien that needs time, or the condition of the house matters more than the extra price."
         ],
         "claims": [
-          "ln-irs-discharge-apply-45-days"
+          "ln-irs-discharge-apply-45-days",
+          "ls-irs-discharge-application-attachments"
         ]
       }
     ]
@@ -1414,7 +1432,7 @@ export const guideContent: Record<string, GuideContent> = {
   "idaho-property-taxes-when-you-sell": {
     "intro": [
       "Idaho values a house as of January 1 each year, and the tax on it is a first and prior lien on the property itself, discharged only by payment or cancellation. That year's bill is not mailed until late November and is due by December 20, or in halves by December 20 and June 20. A sale does not move the homeowner's exemption to the buyer, who has to apply for it, and a sale ends any state property tax deferral on the house.",
-      "This page describes what the Idaho Code and Ada County's Assessor and Treasurer say. It is not legal or tax advice, and it does not apply any of this to your sale. How a year's taxes are split between buyer and seller is set by the purchase contract, not by the statutes on this page, so ask your title company or an Idaho attorney about your own closing."
+      "This page describes what the Idaho Code and Ada County's Assessor and Treasurer say. It is not legal or tax advice, and it does not apply any of this to your sale. How a year's taxes are split between buyer and seller is set by the purchase contract, not by the statutes on this page. The closing-statement side of that split is in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho), and your title company or an Idaho attorney can speak to your own closing."
     ],
     "sections": [
       {
@@ -1451,7 +1469,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "The homeowner's exemption belongs to the owner who lives there, not to the house",
         "body": [
           "Idaho Code 63-602G exempts from property tax the lesser of the first $125,000 of a homestead's market value for assessment purposes, or 50% of that value. For tax purposes a homestead is the owner-occupied primary dwelling plus no more than one acre of the land around it. The Ada County Assessor gives the same 50%-up-to-$125,000 figure. This is the property-tax exemption. It is not the separate creditor-protection homestead in Idaho Code 55-1003, even though Ada County's website calls both a \"Homestead Exemption\".",
-          "We did not publish the $125,000 figure until we could confirm when the statute's latest amendment (2026 chapter 236, House Bill 843) took effect, because the statute page shows no effective date. The Legislature's own record settles it. The bill declared an emergency and took effect \"retroactively to January 1, 2026\", and no later version of the section is displayed. The text quoted here is the law in force for the 2026 tax year.",
+          "House Bill 843 (2026 chapter 236) amended 63-602G. It declared an emergency and took effect \"retroactively to January 1, 2026\", so the text quoted here is the law in force for the 2026 tax year.",
           "The exemption does not pass to a buyer. Under 63-602G an owner applies only once as long as they still occupy the same homestead. The Ada County Assessor says that once approved the exemption is permanent as long as one owns and occupies the property, and that \"if the property is sold, the new owner must file an application\". To get it for a given tax year, a buyer has to own and occupy the home and file by the close of business on the last county business day in December. The Treasurer notes that the tax bill shows whether a parcel has the exemption, and so does the Assessor's website."
         ],
         "claims": [
@@ -1467,7 +1485,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Since 2026 the exemption is no longer prorated, and a second claim has consequences",
         "body": [
-          "Until this year, 63-602G contained a day-count proration: when a property's eligibility changed during the year, its taxes were prorated by the days spent in each status. House Bill 843 removed that, retroactively to January 1, 2026. The section now says the full exemption is in effect as of January 1 of the tax year in which a complete application is submitted and approved, and that \"the exemption allowed by this section shall not be prorated\". The sponsor's statement of purpose describes the change in the same terms. Material written before 2026 that describes a day-by-day exemption for the year of a sale is out of date.",
+          "Until 2026, 63-602G contained a day-count proration: when a property's eligibility changed during the year, its taxes were prorated by the days spent in each status. House Bill 843 removed that, retroactively to January 1, 2026. The section now says the full exemption is in effect as of January 1 of the tax year in which a complete application is submitted and approved, and that \"the exemption allowed by this section shall not be prorated\". The sponsor's statement of purpose describes the change in the same terms. Material written before 2026 that describes a day-by-day exemption for the year of a sale is out of date.",
           "This is a rule about the exemption, not about the bill. It does not say which party to a sale pays which part of the year's taxes. That is still a term of the purchase contract.",
           "Sellers who move into another home before the old one sells should read one more provision. The statute lets a taxpayer claim the exemption after January 1 on a property that does not already have it. If that taxpayer is still receiving an exemption on a separate property from a prior year, the exemption on the separate property is removed the following tax year. Separately, a taxpayer first found to have claimed more than one homestead exemption owes a penalty equal to the recovered tax, on top of the recovery itself, and a further violation within seven years is a misdemeanor. The Assessor's office applies these rules, and it is the place to ask how they work for your two addresses."
         ],
@@ -1524,10 +1542,14 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Timing a sale around the December and June tax dates",
         "body": [
-          "A seller timing a sale around a December or June due date, a deferral, or an estate's year-end can choose the closing date with us, and a three-week close is realistic. We buy in Ada County in any condition, with our own capital, and purchases close through a local title company. How the year's taxes are handled at closing is still set out in the contract and settled by the title company, as in any sale. You can read more on [how it works](/how-it-works).",
-          "If the house is in good shape and timing is not pressing, listing it with an agent will often net more, and the property tax picture is the same either way. If arrears or a deferral are what is driving the decision, call the Treasurer or the State Tax Commission for the balance first, and talk to an Idaho attorney."
+          "The closing date fixes which tax balances the title company works from. An owner with a deferral on record owes the deferred tax and interest to the State Tax Commission within 180 days of the sale. An owner who missed a December installment pays a 2% late charge and interest at 1% a month from the following January 1 until it is paid. Ask the Commission or the Treasurer for those balances before you pick a date.",
+          "If nothing on the tax side is pressing and the house is ready for buyers, a listing with an agent is likely to net more, and every rule on this page applies the same way to that sale. The case for a direct sale is a deferral payoff or a tax arrears figure that needs a fixed date, or a house that needs work before it could be listed. Ours closes through a local title company on the date you pick, with our own capital and in any condition."
+        ],
+        "claims": [
+          "pt-deferral-ends-on-sale-180-days",
+          "pt-ada-late-charge-and-interest-rates"
         ]
       }
     ]
@@ -2545,7 +2567,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Publication 523 (2025) says that to figure the gain or loss on a main home you need the selling price, the amount realized, and the adjusted basis. Its worksheet describes the amount realized as the sale price minus selling expenses. You subtract the adjusted basis from the amount realized. The mortgage balance is not one of the terms in that formula.",
           "IRS Topic 703 says that in most situations the basis of an asset is its cost to you. Basis then moves. Topic 703 says to increase it by items such as the cost of improvements that add to the value of the property, and to decrease it by items such as allowable depreciation and insurance reimbursements for casualty and theft losses. The result is the adjusted basis.",
           "If the adjusted basis is greater than the amount realized, Publication 523 says you sold your home at a loss. It says you cannot deduct that loss, and that you do not need to pay tax on the money you received from the sale.",
-          "For gain that is taxable, IRS Topic 409 separates long-term from short-term. Generally a gain is long-term if you held the asset for more than one year and short-term if you held it one year or less, and net short-term gains are taxed as ordinary income. Topic 409 notes exceptions to the holding rule, including for property acquired from a decedent, and sends readers to Publication 544 for them. For taxable years beginning in 2025, Topic 409 says the rate on most net capital gain is no higher than 15% for most individuals, that some or all of it may be taxed at 0%, and that a 20% rate applies above the income thresholds set for the 15% rate. The page did not give thresholds for 2026 when we read it."
+          "For gain that is taxable, IRS Topic 409 separates long-term from short-term. Generally a gain is long-term if you held the asset for more than one year and short-term if you held it one year or less, and net short-term gains are taxed as ordinary income. Topic 409 notes exceptions to the holding rule, including for property acquired from a decedent, and sends readers to Publication 544 for them. For taxable years beginning in 2025, Topic 409 says the rate on most net capital gain is no higher than 15% for most individuals, that some or all of it may be taxed at 0%, and that a 20% rate applies above the income thresholds set for the 15% rate."
         ],
         "claims": [
           "cg-irs-gain-is-amount-realized-less-basis",
@@ -2586,7 +2608,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Form 1099-S: the closing agent may report the sale to the IRS",
         "body": [
-          "The person responsible for closing files Form 1099-S to report the sale of real estate, unless the seller of a residence gives a written certification that it was a principal residence and the full gain is excludable; who files it, why the closing agent asks for your taxpayer identification number, and the separate withholding rule for a foreign seller are covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
+          "The person responsible for closing files Form 1099-S to report the sale of real estate. There is a narrow exception for a residence sold for $250,000 or less, or $500,000 where the certification says the seller is married. The filer need not report that sale if each seller signs a written certification, under penalties of perjury, that the house was the seller's principal residence and the full gain is excludable, and the filer is not required to obtain one. The exception is to reporting, not to tax. Who files the form, why the closing agent asks for your taxpayer identification number, and the separate withholding rule for a foreign seller are covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
           "What matters for your return is the next step. Topic 701 says that if you receive a Form 1099-S you must report the sale of the home on your return even if the gain is excludable. It also says you must report the sale if you cannot exclude all of the gain. A form that arrives is not a bill, and a form that does not arrive does not mean nothing needs reporting."
         ],
         "claims": [
@@ -2600,7 +2622,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "How Idaho taxes the gain, for residents and nonresidents",
         "body": [
           "Idaho's income tax starts from the federal figure. Idaho Code 63-3011B defines taxable income as \"federal taxable income as determined under the Internal Revenue Code\". Section 63-3011C defines Idaho taxable income as that amount \"as modified pursuant to the Idaho adjustments specifically provided in this chapter\". The capital gains deduction described in the next section is one of those adjustments.",
-          "The Idaho State Tax Commission states that the income tax rate for 2025 is 5.3% on Idaho taxable income. The page did not show a 2026 rate when we read it. The Commission also says that gross income includes gains from property sales.",
+          "The Idaho State Tax Commission states that the income tax rate for 2025 is 5.3% on Idaho taxable income. The Commission also says that gross income includes gains from property sales.",
           "Residency decides how much income Idaho reaches. The Tax Commission says Idaho taxes all of a resident's income, including income from sources outside Idaho, and taxes only a nonresident's income from Idaho sources. It defines Idaho source income as income from transactions or activities that take place in Idaho, or from property in Idaho.",
           "The statute is specific about real estate. Under Idaho Code 63-3026A, a nonresident's Idaho taxable income includes only the components derived from or related to sources within Idaho, and income is from an Idaho source when it is attributable to \"the ownership or disposition of any interest in real or tangible personal property located in this state\". The Tax Commission says nonresidents of Idaho must file if their total gross income from Idaho sources is more than $2,500. A seller who lives in another state should ask a tax professional how the two states' returns fit together."
         ],
@@ -2618,7 +2640,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho Code 63-3022H(1) gives an individual taxpayer who reports capital gain net income a deduction of sixty percent of the capital gain net income from the sale or exchange of \"qualified property\". The sixty percent is a deduction taken in determining Idaho taxable income.",
           "Subsection (3) defines qualified property. The property must have had an Idaho situs at the time of sale, and one of the listed categories is \"Real property held at least twelve (12) months\". The other categories cover business equipment, livestock, timber and certain partnership interests.",
           "The statute's definition of real property is narrower than everyday speech. Subsection (6) says real property \"means land\" and includes a qualified conservation easement, certain grazing permits or leases, and any other property defined in section 1250(c) of the Internal Revenue Code as \"section 1250 property\" conveyed in perpetuity. The words house, home and residence do not appear in the section. Subsection (7) excludes property that has been depreciated under section 1245 of the Internal Revenue Code.",
-          "The Tax Commission's own form shows how it administers the deduction. Its Form CG for tax year 2025 has a line 2 for \"Qualifying capital gain from sale of personal residence from federal Schedule D\", and the instructions say to enter there \"the taxable gain from the sale of your Idaho home from federal Schedule D\". The 2026 form had not been published when we read the page. A form line is not a ruling on any one sale, and the gain still has to meet the statute's tests.",
+          "The Tax Commission's own form shows how it administers the deduction. Its Form CG for tax year 2025 has a line 2 for \"Qualifying capital gain from sale of personal residence from federal Schedule D\", and the instructions say to enter there \"the taxable gain from the sale of your Idaho home from federal Schedule D\". A form line is not a ruling on any one sale, and the gain still has to meet the statute's tests.",
           "Subsection (2) sets limits. The deduction is limited to the capital gain net income from all property included in taxable income, and gains treated as ordinary income by the Internal Revenue Code do not qualify. The Tax Commission adds that gains from real property not located in Idaho do not qualify, and that the deduction is computed on Form CG. Whether a given sale produces a qualifying gain, and how much, is a question for a tax professional."
         ],
         "claims": [
@@ -2640,12 +2662,16 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Choosing a closing date for tax reasons",
         "body": [
-          "When a tax professional says the timing of a sale matters, the useful part of a sale to us is that the seller picks the closing date and can set it to suit that plan. We buy in Ada County with our own capital and in any condition, the purchase closes through a local title company, and a three-week close is realistic.",
-          "We do not give tax advice, and we cannot tell you what you will owe or whether an exclusion or deduction applies to you. The tax rules on this page apply the same way whoever buys the house. If a listing on the open market is likely to bring you a higher price and you have the time and the house is ready for it, that route may serve you better. Talk to a tax professional before you choose, and bring your purchase records, improvement records and any depreciation history."
+          "Several rules on this page turn on dates. The ownership and use tests count back five years from the date of sale, a gain is long-term only after more than a year of holding, and Idaho's deduction needs real property held at least twelve months. A tax professional may therefore care which day the sale closes, and a sale to us closes on the date you pick.",
+          "The tax itself does not change with the buyer. The exclusion, the basis and the Idaho deduction apply the same way to a listing, and a listing will often bring a higher price when the house is ready for the market and there is time to wait. We do not give tax advice and cannot tell you what you will owe. Bring your purchase records, improvement records and any depreciation history to a tax professional before you choose."
         ],
-        "claims": []
+        "claims": [
+          "cg-irs-ownership-and-use-tests",
+          "cg-irs-long-term-more-than-one-year",
+          "cg-id-3022h-real-property-twelve-months"
+        ]
       }
     ]
   },
@@ -3455,19 +3481,20 @@ export const guideContent: Record<string, GuideContent> = {
 
   "selling-a-house-with-title-problems-in-idaho": {
     "intro": [
-      "A title problem is anything in the public record, or missing from it, that clouds who owns the house or what is owed against it. Idaho law gives specific tools for common ones: a paid-off deed of trust can be reconveyed by the trustee or, as a backstop, by a title company; a quiet title action lets a court decide an adverse claim; and a mechanic's lien stops binding the property after six months unless a lawsuit to enforce it is started. A title company must search the record before it insures a sale, and its policy must show the enforceable liens it finds.",
+      "A title problem is anything in the public record, or missing from it, that clouds who owns the house or what is owed against it. Idaho law gives specific tools for common ones: a paid-off deed of trust can be reconveyed by the trustee or, as a backstop, by a title company; a quiet title action lets a court decide an adverse claim; and a mechanic's lien stops binding the property after six months unless a lawsuit to enforce it is started or a payment or credit extension is endorsed on the record. A title company must search the record before it insures a sale, and its policy may not knowingly omit enforceable recorded liens, except as the Department of Insurance allows by rule.",
       "This page describes what the statutes and agencies say. It is not legal advice and it is not applied to your house or your records. We are a direct buyer of property. We cannot tell you whether a lien is valid, whether an old loan is time-barred, or who owns a strip of land. An Idaho real estate attorney can answer those questions, and a title company can tell you what its search found."
     ],
     "sections": [
       {
         "heading": "What counts as a title problem?",
         "body": [
-          "The Idaho Department of Insurance gives a list of examples of title defects. It includes forged or fraudulent documents, a document affecting ownership that was not properly signed, notarized or delivered, undisclosed or unrecorded easements, no right of access, a document not properly recorded, ownership claims by undisclosed or missing heirs, and a previous owner's unpaid mortgage, tax assessment or association dues.",
+          "The Idaho Department of Insurance gives a list of examples of title defects. It includes forged or fraudulent documents, a document affecting ownership that was not properly signed, notarized or delivered, undisclosed or unrecorded easements, no right of access, a document not properly recorded, ownership claims by undisclosed or missing heirs, and a previous owner's unpaid mortgage, tax assessment or association dues. A mechanic's lien from unpaid work can cloud title too; it binds the property for six months after filing unless a suit is started or a payment or credit extension is endorsed on the record, and the filing rules are in [liens and judgments when selling in Idaho](/guides/liens-and-judgments-when-selling-in-idaho).",
           "The record matters because Idaho's recording statutes make a recorded conveyance constructive notice of its contents to later purchasers and mortgagees; how deeds are recorded at a normal closing, and who is protected when one is not, is covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
           "The state's seller disclosure form also touches title. Question 6 asks the seller to describe any conditions that may affect the ability to clear title, and names encroachments, easements, zoning violations and lot line disputes as examples. Our [seller disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form and who must complete it."
         ],
         "claims": [
           "tp-doi-title-defect-examples",
+          "ln-mechanics-lien-six-month-duration",
           "cl-recorded-conveyance-constructive-notice",
           "cv-form-q6-zoning-violations-title"
         ]
@@ -3536,20 +3563,11 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "How long does a mechanic's lien last in Idaho?",
-        "body": [
-          "An Idaho mechanic's lien binds the property for no longer than six months after the claim is filed unless a court action to enforce it is started in that time, though a lapsed lien can still sit in the county index; filing deadlines, bond releases and the rest are in [liens and judgments when selling in Idaho](/guides/liens-and-judgments-when-selling-in-idaho)."
-        ],
-        "claims": [
-          "ln-mechanics-lien-six-month-duration"
-        ]
-      },
-      {
         "heading": "What is a lis pendens?",
         "body": [
           "A lis pendens is a recorded notice that a lawsuit affecting title to, or possession of, real property is pending. Under Idaho Code 5-505, the plaintiff when filing the complaint, or a defendant who claims affirmative relief when filing the answer, may record the notice with the recorder of the county where the property sits.",
           "The notice must give the names of the parties, the object of the action or defense, and a description of the property. Only from the time it is filed for record is a purchaser or encumbrancer deemed to have constructive notice of the pending action, and only against parties named by their real names.",
-          "The section sets no expiration date and no release procedure. How a recorded lis pendens is released was outside what we researched. Your attorney can explain the options."
+          "The section sets no expiration date and no release procedure, and an Idaho attorney can explain how one is removed."
         ],
         "claims": [
           "tp-lis-pendens-notice-of-pending-action"
@@ -3558,7 +3576,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "What about boundary lines and encroachments?",
         "body": [
-          "Boundary and encroachment questions start with a survey and the county's parcel records. The City of Kuna advises that a professional survey is the best way to determine property lines, that owners should look for existing corner pins or stakes, and that fence lines and street curbs should not be assumed to follow property lines. The Ada County Assessor maintains parcel boundaries and makes Records of Survey and subdivision plats available on its online maps.",
+          "Boundary and encroachment questions start with a survey and the county's parcel records. Inside Kuna, the city's own survey advice is summarized on [selling a house in Kuna](/sell-my-house-fast-kuna-id), including its warning that fences and curbs should not be assumed to follow property lines. The Ada County Assessor maintains parcel boundaries and makes Records of Survey and subdivision plats available on its online maps.",
           "In unincorporated Ada County, the county's engineering and surveying division reviews property boundary adjustments.",
           "Someone else's long use of a strip of land can raise adverse possession. Idaho Code 5-210 requires twenty years of continuous occupation and claim, payment of all state, county and municipal taxes levied on the land, and clear and convincing evidence. Whether a fence or a neighbor's use meets them is for a court and an attorney."
         ],
@@ -3570,12 +3588,14 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Selling once the record is fixed",
         "body": [
-          "Because you choose the closing date, a sale to us can wait while a title defect is cleared, and then close through a local title company once the record is right. We buy with our own capital and in any condition, and when the title is ready a three-week close is realistic. Tell us what you know about the title problem when you [contact us](/contact).",
-          "We are not the right route for every seller. If the problem is a simple missing reconveyance, a listing with a patient buyer may bring you more once the record is fixed. We cannot clear title for you, judge whether a lien is valid, or bring a quiet title action. An Idaho real estate attorney and your title company can."
+          "The fixes on this page run on their own calendars. A title-company reconveyance cannot be recorded until 60 days pass after its notice without an objection, and a quiet title action moves at the pace of the court. A closing that depends on a clean record has to sit after the fix, whoever the buyer is.",
+          "If the problem is a simple missing reconveyance and the house is ready for the market, a listing with a patient buyer may bring you more once the record is fixed. Selling to a direct buyer suits a title defect that is one of several problems with the house, or a cure that will take months when you want the closing set for a date of your own choosing. Ours closes through a local title company, with our own capital and in any condition. We cannot clear title, judge whether a lien is valid, or bring a quiet title action; an Idaho real estate attorney and your title company can."
         ],
-        "claims": []
+        "claims": [
+          "sk-title-agent-reconveyance-30-and-60-days"
+        ]
       }
     ]
   },
