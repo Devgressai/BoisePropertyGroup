@@ -173,6 +173,7 @@ export const guides: Guide[] = [
     published: "2026-11-12",
     updated: "2026-11-12",
     sell: ["sell-house-as-is-idaho", "sell-house-with-liens-idaho"],
+    handoff: "The closing steps on this page are the same whoever buys, so a direct sale is one more way to reach the same recorded deed.",
   },
   {
     slug: "selling-a-house-by-owner-in-idaho",
@@ -447,7 +448,7 @@ export const guides: Guide[] = [
     updated: "2026-12-10",
     sell: ["sell-house-as-is-idaho"],
     handoff:
-      "If you would rather weigh a direct offer than build a value yourself, our offer page sets out the arithmetic behind the number, line by line.",
+      "If you would rather have a buyer's price than build a value yourself, a direct offer gives you one to set beside your own estimate.",
   },
   {
     slug: "seller-closing-costs-in-idaho",
@@ -460,7 +461,7 @@ export const guides: Guide[] = [
     updated: "2026-12-10",
     sell: ["sell-house-as-is-idaho"],
     handoff:
-      "If the house needs repairs that a buyer's lender would ask for, a direct sale is one way to see what you would clear without making them.",
+      "If you are adding up what a sale would leave you after these costs, a direct sale is one more net figure to compare.",
   },
 ];
 

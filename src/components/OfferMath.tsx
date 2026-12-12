@@ -35,7 +35,7 @@ const pctOf = (r: number) => `${+(r * 100).toFixed(2)}%`;
  * not an offer, and the page says so beside the total. It does not apply to
  * land or income property, and says that too. The "sell to us" column shows
  * no line for the seller's closing costs because none has been confirmed by
- * the owner; they are named in the note as stated in the written offer.
+ * the owner.
  * The ± band is a rounding band on an illustration, never a confidence range.
  */
 function Line({ label, value, minus = false, strong = false }: { label: string; value: number; minus?: boolean; strong?: boolean }) {
@@ -237,8 +237,8 @@ export default function OfferMath({ compact = false }: { compact?: boolean } = {
             </div>
             <p className="mt-6 border-t border-white/12 pt-5 text-sm leading-relaxed">
               An illustration from the two inputs you set. It is not an estimate of your property
-              and not an offer. A real offer names the comparable sales behind the value and lists
-              the work line by line, so you can check every figure.
+              and not an offer. For a real offer, ask which sales the value rests on and what work
+              the repair figure covers, so you can check every line.
             </p>
           </div>
         </div>
