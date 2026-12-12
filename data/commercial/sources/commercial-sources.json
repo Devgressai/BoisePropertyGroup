@@ -964,7 +964,9 @@
       "stalenessRisk": "LOW — changes by ordinance; the version line names the last one.",
       "claimsSupported": [
         "boise-r3-no-maximum-density",
-        "boise-city-pages-differ-from-codified-tables"
+        "boise-city-pages-differ-from-codified-tables",
+        "boise-r2-allows-multiple-family",
+        "boise-r3-purpose-and-third-story-side-setback"
       ],
       "status": "VERIFIED"
     },
@@ -1151,7 +1153,8 @@
       "authorityNotes": "TIER 1 — codified Eagle City Code, version 2026 S-23, current through Ord. 972 passed 12 May 2026. Unlike Boise, Eagle publishes its note conditions A–J on the same page as the table. ⚠️ PROVENANCE: amlegal returns HTTP 403 to the caching fetcher; captured as rendered DOM via local Chrome over CDP, meta.json records fetchedVia \"chrome-cdp\". See research/commercial/CDP-CAPTURE-RECIPE.md.",
       "stalenessRisk": "LOW — changes by ordinance; the version banner names the last one.",
       "claimsSupported": [
-        "eagle-multistory-side-setback-increment"
+        "eagle-multistory-side-setback-increment",
+        "eagle-multifamily-conditional-only-cbd-mu"
       ],
       "status": "VERIFIED"
     },
@@ -1278,7 +1281,8 @@
         "commercial-district-letters-do-not-correspond",
         "eagle-limited-office-purpose",
         "garden-city-c1-is-highway-commercial",
-        "eagle-commercial-district-purposes"
+        "eagle-commercial-district-purposes",
+        "eagle-multifamily-prohibited-r1-to-r5-unless-pud"
       ],
       "status": "VERIFIED"
     },

@@ -2348,6 +2348,126 @@ export const commercialClaims: CommercialClaim[] = [
         "tier": 1
       }
     ]
+  },
+  {
+    "id": "boise-r2-allows-multiple-family",
+    "claim": "Boise's R-2 Residential Compact district is intended to provide a flexible mix of compact detached, attached and multiple-family housing as well as civic, community and limited commercial uses. Its codified table states no maximum density and caps building height at four stories not to exceed 45 feet.",
+    "quote": "The R-2 district is intended to provide a flexible mix of compact detached, attached, and Multiple-Family housing as well as civic, community, and limited commercial uses. ... D Building Height 4 stories not to exceed 45 ft.",
+    "assetClasses": [
+      "multifamily",
+      "land"
+    ],
+    "entities": [
+      "city:boise-city"
+    ],
+    "topics": [
+      "zoning",
+      "multifamily",
+      "differentiation"
+    ],
+    "confidence": "HIGH",
+    "jurisdiction": "Boise, Idaho",
+    "verifiedOn": "2026-12-11",
+    "freshness": "SLOW-CHANGING",
+    "temporalStatus": "CURRENT",
+    "sources": [
+      {
+        "title": "Boise City Code Table 11-02.11 — R-3 Lot and Building Standards",
+        "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-65331",
+        "publisher": "City of Boise (American Legal Publishing)",
+        "tier": 1
+      }
+    ]
+  },
+  {
+    "id": "boise-r3-purpose-and-third-story-side-setback",
+    "claim": "Boise's R-3 Residential Urban district is intended to provide predominantly residential development near retail, employment, transit and other concentrated uses. Its interior side setback is 5 feet, or 10 feet for the third story or higher of a building when abutting a single-story building.",
+    "quote": "The R-3 district is intended to provide predominantly residential development near retail, employment, transit, and other concentrated uses, as well as supportive civic, public, institutional uses, and limited commercial uses. ... [3] For the third story or higher of a building when abutting a single-story building.",
+    "assetClasses": [
+      "multifamily",
+      "land"
+    ],
+    "entities": [
+      "city:boise-city"
+    ],
+    "topics": [
+      "zoning",
+      "multifamily",
+      "differentiation"
+    ],
+    "confidence": "HIGH",
+    "jurisdiction": "Boise, Idaho",
+    "verifiedOn": "2026-12-11",
+    "freshness": "SLOW-CHANGING",
+    "temporalStatus": "CURRENT",
+    "sources": [
+      {
+        "title": "Boise City Code Table 11-02.11 — R-3 Lot and Building Standards",
+        "url": "https://codelibrary.amlegal.com/codes/boise_id/latest/boise/0-0-0-65331",
+        "publisher": "City of Boise (American Legal Publishing)",
+        "tier": 1
+      }
+    ]
+  },
+  {
+    "id": "eagle-multifamily-prohibited-r1-to-r5-unless-pud",
+    "claim": "Eagle sets gross density in an R district by the numeral following the R, which designates the maximum number of dwelling units per acre, and prohibits multi-family and two-family units or developments in R-1 through R-5 unless approved as part of a planned unit development.",
+    "quote": "Gross density in an R district shall be determined according to the numeral following the R. The numeral designates the maximum number of dwelling units per acre. Multi-family and two-family units/developments are prohibited in R-1, R-2, R-3, R-4 and R-5 zoning districts, unless approved as part of a planned unit development (PUD).",
+    "assetClasses": [
+      "multifamily",
+      "land"
+    ],
+    "entities": [
+      "city:eagle"
+    ],
+    "topics": [
+      "zoning",
+      "multifamily",
+      "differentiation"
+    ],
+    "confidence": "HIGH",
+    "jurisdiction": "Eagle, Idaho",
+    "verifiedOn": "2026-12-11",
+    "freshness": "SLOW-CHANGING",
+    "temporalStatus": "CURRENT",
+    "sources": [
+      {
+        "title": "Eagle City Code § 8-2-1 — Zoning Districts and Purposes",
+        "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-9902",
+        "publisher": "City of Eagle, Idaho",
+        "tier": 1
+      }
+    ]
+  },
+  {
+    "id": "eagle-multifamily-conditional-only-cbd-mu",
+    "claim": "Eagle's official schedule of district regulations lists a multi-family dwelling as a conditional use in two districts only, CBD Central Business and MU Mixed Use, and leaves every other column blank. Under the schedule's own rule a conditional use needs a conditional use permit and/or a development agreement, and a use with no letter in a district's column is prohibited there.",
+    "quote": "if \"C\" appears, the use is only allowed upon the issuance of a conditional use permit and/or a development agreement upon rezone to an MU or BP zoning designation; if no letter appears the use is prohibited.",
+    "assetClasses": [
+      "multifamily",
+      "land"
+    ],
+    "entities": [
+      "city:eagle"
+    ],
+    "topics": [
+      "zoning",
+      "multifamily",
+      "differentiation"
+    ],
+    "confidence": "HIGH",
+    "jurisdiction": "Eagle, Idaho",
+    "verifiedOn": "2026-12-11",
+    "freshness": "SLOW-CHANGING",
+    "temporalStatus": "CURRENT",
+    "sources": [
+      {
+        "title": "Eagle City Code § 8-2-4 — Schedule of Building Height and Lot Area Regulations",
+        "url": "https://codelibrary.amlegal.com/codes/eagleid/latest/eagle_id/0-0-0-9941",
+        "publisher": "City of Eagle, Idaho",
+        "tier": 1
+      }
+    ]
   }
 ];
 

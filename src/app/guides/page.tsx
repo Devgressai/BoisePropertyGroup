@@ -10,9 +10,9 @@ import MobileCTA from "@/components/MobileCTA";
 import FinalCTA from "@/components/FinalCTA";
 import { guides, GUIDE_GROUPS } from "@/data/guides";
 
-const TITLE = "Guides — Selling Property in Idaho";
+const TITLE = "Idaho Home Selling Guides: Probate, Foreclosure, Taxes";
 const DESCRIPTION =
-  "What Idaho statutes actually say about probate sales, foreclosure and tax deeds, selling with tenants, and disclosure. Sourced, quoted and dated.";
+  "Idaho statutes and Ada County rules on probate sales, foreclosure and tax deeds, tenants, disclosure and closing, each quoted from its source and dated.";
 
 const GROUPS = GUIDE_GROUPS;
 
@@ -28,9 +28,9 @@ export default function GuidesHub() {
             <p className="eyebrow text-[var(--bpg-warm)]">Idaho property</p>
             <h1 className="display-xl mt-4 max-w-[14ch] text-[var(--bpg-ink)]">Guides</h1>
             <p className="lede mt-6 max-w-[46rem] text-[var(--bpg-muted)]">
-              What the statutes actually say — quoted, attributed and dated. Written because most of
-              what is published about selling property in Idaho is either generic or wrong, and a
-              seller making a decision deserves better than either.
+              Each guide quotes the Idaho statute or Ada County source it relies on, with the date we
+              checked it. They are grouped by the situation a seller is in, and each group opens with
+              what decides which guide in it you need.
             </p>
           </div>
         </header>
@@ -42,6 +42,7 @@ export default function GuidesHub() {
             return (
               <section key={grp.h} aria-labelledby={`g-${grp.id}`} className="mb-14 scroll-mt-28 last:mb-0">
                 <h2 id={`g-${grp.id}`} className="eyebrow border-b border-[var(--bpg-ink)] pb-3 text-[var(--bpg-warm)]">{grp.h}</h2>
+                <p className="mt-4 max-w-[46rem] leading-relaxed text-[var(--bpg-muted)]">{grp.intro}</p>
                 <ol className="grid gap-x-12 md:grid-cols-2">
                   {list.map((g) => (
                     <li key={g.slug} className="border-b border-[var(--bpg-border)]">
