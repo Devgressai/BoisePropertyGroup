@@ -230,8 +230,10 @@ export const guides: Guide[] = [
       "The options an Idaho homeowner has before a trustee's sale, in the order they open: servicer plans, modification, the 115-day cure right, sale, counseling.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "If you have weighed the options above and decided not to keep the house, a sale before the trustee's sale is one of them.",
   },
   {
     slug: "idaho-foreclosure-timeline",
@@ -241,8 +243,10 @@ export const guides: Guide[] = [
       "Each step of an Idaho deed of trust foreclosure, who must act, and the minimum days between steps, quoted from Idaho Code and federal rules.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "If the date in your notice of sale still leaves room for a closing, a sale before it is one option.",
   },
   {
     slug: "short-sale-vs-deed-in-lieu-in-idaho",
@@ -252,8 +256,10 @@ export const guides: Guide[] = [
       "How a short sale and a deed in lieu differ, why both need the lender's consent, what Idaho Code says on deficiencies, and what the IRS says on canceled debt.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "If the house is worth more than the loan, a direct sale is one way to pay it off without asking the lender for either option.",
   },
   {
     slug: "after-a-foreclosure-sale-in-idaho",
@@ -263,8 +269,10 @@ export const guides: Guide[] = [
       "What Idaho Code says after a trustee's sale: no redemption, possession on the tenth day, who gets surplus money, deficiency limits, tenants, and credit reports.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "Once the trustee's sale has been held the former owner has no title left to sell, so a sale is an option only for a reader whose sale date has not yet come.",
   },
   {
     slug: "foreclosure-rescue-scams-in-idaho",
@@ -274,8 +282,10 @@ export const guides: Guide[] = [
       "How foreclosure rescue and mortgage relief scams work, what Idaho and federal law require of anyone who contracts with you in foreclosure, and where to report.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "If you decide to sell, Idaho's notice and five-business-day cancellation right apply to a contract with us as they do to any other buyer.",
   },
   {
     slug: "inheriting-a-house-with-a-mortgage-in-idaho",
@@ -318,8 +328,10 @@ export const guides: Guide[] = [
       "What federal law and the U.S. Courts say a bankruptcy filing does to a pending Idaho trustee's sale: the automatic stay, chapter 7, chapter 13, selling.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-12-08",
+    updated: "2026-12-11",
     sell: ["sell-house-before-foreclosure-idaho"],
+    handoff:
+      "If you have not filed and have decided to sell, a sale before the trustee's sale date is one option; once a case is open, any sale runs through the case.",
   },
   {
     slug: "selling-a-house-with-unpermitted-work-in-ada-county",

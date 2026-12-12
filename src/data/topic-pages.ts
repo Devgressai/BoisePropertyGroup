@@ -588,34 +588,30 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Behind on payments in Boise or Ada County? We buy before the trustee's sale, the loan is paid off at closing, and you pick the date. Any condition.",
     published: "2026-11-12",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["how-to-avoid-foreclosure-in-idaho", "idaho-foreclosure-timeline", "short-sale-vs-deed-in-lieu-in-idaho", "after-a-foreclosure-sale-in-idaho", "foreclosure-rescue-scams-in-idaho", "bankruptcy-and-foreclosure-in-idaho", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
-      "If a house in Boise or elsewhere in Ada County is heading toward a trustee's sale, selling it before the sale date is one option the owner still has. If the property is worth more than what is owed, it is the option that can leave the difference with the owner rather than at the auction. Idaho requires notice of a trustee's sale at least 120 days before the sale, so the clock is real but not instant.",
+      "If a house in Boise or elsewhere in Ada County is heading toward a trustee's sale, selling it before the sale date is one option the owner still has. If the property is worth more than what is owed, a sale you arrange sets the price, rather than leaving the result to what bidders pay at the auction. Idaho requires notice of a trustee's sale at least 120 days before the sale, so the clock is real but not instant.",
       NOT_ADVICE,
     ],
     sections: [
       {
         heading: "Three Idaho foreclosure dates that look alike",
         body: [
-          "Most Idaho home loans are secured by a deed of trust, foreclosed by a trustee's sale rather than a lawsuit. Three different periods are involved, they run from different starting points, and they must not be added together or swapped.",
-          "First, a federal rule: for a principal residence, a servicer may not make the first notice or filing for a foreclosure unless the loan is more than 120 days delinquent, with narrow exceptions. Second, Idaho's cure right: the notice of default is recorded with the recorder of the county where the property sits, in Ada County the Ada County Recorder, and within 115 days of that recording the owner may cure by paying the amount then due plus costs and fees, which reinstates the loan. Third, Idaho's notice of sale, which must be given at least 120 days before the day fixed for the sale.",
-          "Our guide to [the Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) sets them out step by step. If a notice has arrived, the date printed on it is the one to plan around.",
+          "An Idaho deed of trust can be foreclosed by a trustee's sale without a lawsuit, and three periods decide how soon that sale can come. For a principal residence, a servicer may not make the first notice or filing for a foreclosure unless the loan is more than 120 days delinquent, with narrow exceptions. The notice of default is recorded with the recorder of the county where the property sits, in Ada County the Ada County Recorder, and within 115 days of that recording the owner may cure by paying the amount then due plus costs and fees, which reinstates the loan. Idaho's notice of sale is given after that recording and at least 120 days before the day fixed for the sale.",
+          "The federal 120 days and Idaho's 120-day notice of sale run one after the other, so together they set the minimum. The 115-day cure overlaps the notice period and does not add to it. Our guide to [the Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) puts the three side by side.",
+          "The notice of sale states the default, the sum owing, and the date, time and place of the sale. If one has arrived, that date is the one to plan around.",
         ],
         claims: [
+          "ft-power-of-sale-or-judicial-option",
           "ft-federal-120-day-delinquency",
           "ft-federal-principal-residence-scope",
           "ft-notice-of-default-recorded-and-mailed",
           "ft-cure-within-115-days",
+          "ft-notice-of-sale-recipients",
           "id-trustee-sale-120-day-notice",
+          "ft-notice-of-sale-contents",
         ],
-      },
-      {
-        heading: "What the notice of sale tells you",
-        body: [
-          "The notice of sale states the default, the sum owing, and the date, time and place of the sale. Plan around that date. Each step leading up to it is set out in our [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline).",
-        ],
-        claims: ["ft-notice-of-sale-contents"],
       },
       {
         heading: "Why a purchase contract signed now comes with an Idaho notice",
@@ -627,27 +623,20 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["vb-cfpa-written-notice-required", "fs-cfpa-notice-heading-and-rescission-line", "vb-cfpa-exclusions", "vb-cfpa-five-business-day-rescission"],
       },
       {
-        heading: "The payoff figure is not your balance",
-        body: [
-          "Any sale pays the loan off at closing, so the number that matters is the payoff, which the CFPB says includes interest through the payoff day and may include unpaid fees. Weighing that figure against keeping the house is covered in [how to avoid foreclosure in Idaho](/guides/how-to-avoid-foreclosure-in-idaho).",
-        ],
-        claims: ["sk-cfpb-payoff-differs-from-balance"],
-      },
-      {
         heading: "How do I get the payoff figure for a closing date?",
         body: [
-          "Ask the servicer in writing for a payoff statement as of the planned closing date. Under Regulation Z, 12 CFR 1026.36(c)(3), the servicer of a loan secured by a dwelling must give an accurate statement of the total needed to pay the loan in full as of a specified date. It is due within a reasonable time and no more than seven business days after a written request. A request from any person acting on your behalf counts too.",
+          "Ask the servicer in writing for a payoff statement as of the planned closing date. Any sale pays the loan off at closing, so the payoff is the number that matters, and the CFPB says it includes interest through the payoff day and may include unpaid fees. Under Regulation Z, 12 CFR 1026.36(c)(3), the servicer of a loan secured by a dwelling must give an accurate statement of the total needed to pay the loan in full as of a specified date. It is due within a reasonable time and no more than seven business days after a written request. A request from any person acting on your behalf counts too.",
           "The same rule relaxes that limit in foreclosure. If the servicer cannot provide the statement within seven business days because the loan is in foreclosure, it must provide it within a reasonable time. Make the request as soon as a closing date is in view.",
           "The payoff and the amount to cure are different figures. Idaho Code 45-1506(12) lets an owner cure within 115 days of the recording of the notice of default by paying the entire amount then due, with costs, a trustee's fee and attorney's fees as the note provides. The cure leaves out principal that would not yet be due without the default. The supplemental notice Idaho Code 45-1506C requires for some home loans states the amount needed to bring the loan current as of a stated date. A sale pays off the whole loan, so the figure the price has to cover is the payoff.",
         ],
-        claims: ["sk-payoff-statement-seven-business-days", "sk-cure-right-115-days", "ft-loan-mod-form-thirty-days"],
+        claims: ["sk-cfpb-payoff-differs-from-balance", "sk-payoff-statement-seven-business-days", "sk-cure-right-115-days", "ft-loan-mod-form-thirty-days"],
       },
       {
-        heading: "How the closing date has to fit before the sale date",
+        heading: "Working back from your sale date",
         body: [
-          "Work back from the date in the notice of sale. Under Idaho Code 45-1506(8) a postponement happens only at the beneficiary's request, for no more than 30 days at a time, so an owner or a buyer cannot count on one. The [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) has the full rule.",
-          "Three steps then have to fit in front of that date. The purchase contract is signed, and Idaho's five business days pass before any money or title can move. The servicer sends its payoff statement, and the federal rule lets that take longer than seven business days when a loan is in foreclosure. Then the title company closes the sale and pays the loan from the price.",
-          "You choose the closing date with us, and a three-week close is realistic. If the date in the notice is closer than that, say so first. The honest answer may be that a direct sale cannot fit, and another route has to come first.",
+          "Start from the date in the notice of sale and count backwards. Under Idaho Code 45-1506(8) a postponement happens only at the beneficiary's request, for no more than 30 days at a time, so an owner or a buyer cannot count on one.",
+          "Four steps have to fit in front of that date, in this order. First, the purchase contract is signed. Second, Idaho's five business days to cancel pass before any money or title can move. Third, the servicer sends its payoff statement, which the federal rule lets take longer than seven business days when a loan is in foreclosure, so ask for it as soon as a closing date is set. Fourth, the title company closes the sale and pays the loan from the price.",
+          "With us you choose the closing date and three weeks is realistic, and because we buy with our own capital and in any condition there is no buyer's mortgage to approve. If the date in the notice is closer than three weeks, say so first. The honest answer may be that a direct sale cannot fit, and another route has to come first.",
         ],
         claims: ["ft-postponement-thirty-days", "vb-cfpa-five-business-day-rescission", "sk-payoff-statement-seven-business-days"],
       },
@@ -668,18 +657,12 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["ft-sale-final-no-redemption", "ft-possession-tenth-day", "as-proceeds-order-and-surplus", "ss-trustee-sale-deficiency-three-months"],
       },
       {
-        heading: "Behind on property tax is a different, slower clock",
+        heading: "Property tax and the disclosure form follow their own rules",
         body: [
-          "A property tax delinquency does not lead to a trustee's sale; Idaho issues a tax deed only after a delinquency goes unredeemed for three years. If that is the problem, [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho) is the page for it.",
+          "Property tax delinquency and the disclosure form each follow their own rules, whatever the date in the notice of sale. A property tax delinquency does not lead to a trustee's sale; Idaho issues a tax deed only after a delinquency goes unredeemed for three years. If that is the problem, [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho) is the page for it.",
+          "Idaho exempts the foreclosure sale itself from the property condition disclosure form, but a sale by the owner before that date is an ordinary sale, and the form applies. What it asks is in our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is).",
         ],
-        claims: ["id-tax-deed-three-year-delinquency"],
-      },
-      {
-        heading: "A sale before the date is still an ordinary sale",
-        body: [
-          "Idaho exempts the foreclosure sale itself from the property condition disclosure form, but a sale by the owner before that date is an ordinary sale. What the form asks is in our [seller disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is).",
-        ],
-        claims: ["id-disclosure-exempt-foreclosure"],
+        claims: ["id-tax-deed-three-year-delinquency", "id-disclosure-exempt-foreclosure"],
       },
       {
         heading: "What we can do, and what we cannot",
@@ -690,16 +673,12 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["fs-cfpb-scam-warning-signs", "af-cfpb-housing-counselor-what-they-do"],
       },
       {
-        heading: "When selling to us will not help",
+        heading: "When a sale before the trustee's sale is the wrong route",
         body: [
-          "If you owe more than the house would bring, a quick sale to us does not fix that, and we will tell you so rather than use up the time you have. A short sale or a deed in lieu needs the lender's agreement; our guide to [short sales and deeds in lieu](/guides/short-sale-vs-deed-in-lieu-in-idaho) explains each. And if you have equity and enough runway to list, listing will usually net more than we can pay.",
+          "A direct sale before the date does not help if you owe more than the house would bring. A short sale or a deed in lieu needs the lender's agreement; our guide to [short sales and deeds in lieu](/guides/short-sale-vs-deed-in-lieu-in-idaho) explains each. If a cure or a modification would let you keep the house, that comes before any sale. And if you have equity and enough runway to list, listing will usually net more than we can pay.",
+          "If none of that applies, send the address, the date on any notice of sale, and roughly what is owed, or call (208) 779-4247. We will tell you whether a sale can close before that date and, if it can, what we would pay. [How it works](/how-it-works) lists each step.",
         ],
-      },
-      {
-        heading: "What a sale before the date looks like with us",
-        body: [
-          "Send the address, the sale date on any notice you have, and roughly what is owed, or call (208) 779-4247. We will tell you quickly whether a direct sale is workable before the date, and if it is, what we would pay and why. We buy with our own capital, so there is no loan of ours to approve, and we buy the house in any condition. The sale closes through a local title company on a date you choose; three weeks is realistic, which matters when a notice period is counting down. The title company pays the loan from the price at closing. The steps are on [how it works](/how-it-works).",
-        ],
+        claims: ["ss-cfpb-short-sale-needs-lender-agreement", "ft-cure-within-115-days"],
       },
     ],
   },
