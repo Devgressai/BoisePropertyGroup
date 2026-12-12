@@ -168,7 +168,7 @@
     {
       "id": "cv2-boise-permits-withheld-for-violations",
       "claim": "Boise's development code says no building permit or final certificate of occupancy shall be issued for a building or structure that does not fully comply with that code, and that where violations relate to permits already granted the city may withhold later permits or approvals for the development until the violations are corrected.",
-      "quotedLanguage": "No Building Permit or final Certificate of Occupancy shall be issued for any building or structure that does not fully comply with the provisions of this Code. ... the City may withhold later permits or approvals for the development until the violations have been corrected.",
+      "quotedLanguage": "No Building Permit or final Certificate of Occupancy shall be issued for any building or structure that does not fully comply with the provisions of this Code. ... the City may withhold later permits or approvals for the development until the violations have been corrected. ... As an alternative to withholding of permits or approvals, the City may issue later permits or approvals subject to conditions that the existing violations be cured within a stated period of time.",
       "entity": [
         "city:boise-city"
       ],

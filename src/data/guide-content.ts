@@ -15,14 +15,14 @@ export interface GuideContent {
 export const guideContent: Record<string, GuideContent> = {
   "idaho-seller-disclosure-when-selling-as-is": {
     intro: [
-      "Selling a house as-is settles one question: the seller will not make repairs. It does not settle what the seller has to tell the buyer. In Idaho those are separate rules, and the second one lives in the Idaho Property Condition Disclosure Act, Idaho Code 55-2501 onward.",
+      "Idaho's seller disclosure form is owed by most sellers of a home with one to four dwelling units, rentals included, unless the transfer is one of sixteen exempt kinds. It goes to the buyer within ten days of accepting the offer, and it records what the seller actually knows. The rules sit in the Idaho Property Condition Disclosure Act, Idaho Code 55-2501 onward, and a federal rule adds a lead-paint disclosure for older houses.",
       "This page describes what those statutes, and the federal lead-paint rule that sits beside them, say. It is not legal advice and it is not applied to your situation. If a disclosure question is live in your sale, an Idaho attorney should look at it.",
     ],
     sections: [
       {
-        heading: "As-is is a repair term, not a disclosure exemption",
+        heading: "Who must complete the form",
         body: [
-          "Idaho Code 55-2504 requires a seller of residential property with one to four dwelling units — including a rental the owner does not live in — to complete a property condition disclosure form. It applies to a sale, an exchange, an installment sale contract, a lease with an option to purchase, any other option to purchase, and a ground lease coupled with improvements.",
+          "Idaho Code 55-2504 requires a seller of residential property with one to four dwelling units, including a rental the owner does not live in, to complete a property condition disclosure form. It applies to a sale, an exchange, an installment sale contract, a lease with an option to purchase, any other option to purchase, and a ground lease coupled with improvements.",
           "That list matters for less conventional deals. A seller-financed sale on an installment contract and a lease-option are both covered. The act asks what you know about the house; whether you will fix what you know about is a different conversation, and the act does not make it an excuse. The form's permit question has its own guide: [selling a house with unpermitted work in Ada County](/guides/selling-a-house-with-unpermitted-work-in-ada-county), and how a buyer prices condition in an as-is sale is on [selling your house as-is in Ada County](/sell-house-as-is-idaho).",
         ],
         claims: ["id-disclosure-required-1-to-4-units", "id-disclosure-applies-to-sale-contract-options"],
@@ -31,15 +31,15 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "What counts as residential property here",
         body: [
           "For this act, residential real property is real property improved by a building with one to four dwelling units, or an individually owned unit in a structure of any size. It also covers property with a combined residential and commercial use.",
-          "Two consequences follow. A condominium unit in a large building is covered, because it is individually owned. A building of five or more units sold whole falls outside this definition — which is this act's line only, and says nothing about how lenders, the Census or other statutes classify the same building. Our [multifamily page](/commercial/multifamily) deals with where that line moves.",
+          "Two consequences follow. A condominium unit in a large building is covered, because it is individually owned. A building of five or more units sold whole falls outside this definition. That is this act's line only. It says nothing about how lenders, the Census or other statutes classify the same building. Our [multifamily page](/commercial/multifamily) deals with where that line moves.",
         ],
         claims: ["id-disclosure-residential-definition"],
       },
       {
-        heading: "Sixteen exemptions, and as-is is not one of them",
+        heading: "The sixteen exempt transfers",
         body: [
           "Idaho Code 55-2505 lists sixteen kinds of transfer the act does not reach. They include court-ordered transfers, several foreclosure-related transfers, transfers by a fiduciary administering an estate, guardianship, conservatorship or trust, transfers from one co-owner to another, transfers to a spouse or lineal relatives, divorce transfers, transfers to or from a government body, relocation-company transfers within a year, and transfers from a decedent's estate.",
-          "Three are easy to miss. A sale to a buyer who has lived in the property as a personal residence for a year or more is exempt, which can cover a long-term tenant buying the home they rent. Inherited property is exempt when the seller acquired it by inheritance or devise and has not lived there within the prior year — both conditions, not either. And uninhabited new construction is exempt from the form, except that its sellers must still disclose annexation and city-service status.",
+          "Three are easy to miss. A sale to a buyer who has lived in the property as a personal residence for a year or more is exempt, which can cover a long-term tenant buying the home they rent. Inherited property is exempt when the seller acquired it by inheritance or devise and has not lived there within the prior year. Both conditions must be met. And uninhabited new construction is exempt from the form, except that its sellers must still disclose annexation and city-service status.",
           "Nothing in the sixteen turns on the condition of the house, the price, a cash buyer or the words as-is. If your sale fits none of them, the form applies. The estate exemptions are covered in more depth in [the inherited-house guide](/guides/selling-an-inherited-house-in-idaho), and the foreclosure ones in [the foreclosure guide](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
         ],
         claims: ["id-disclosure-sixteen-exemptions", "id-disclosure-exempt-divorce", "id-disclosure-exempt-foreclosure", "id-disclosure-exempt-estate-fiduciary", "id-disclosure-new-construction-annexation"],
@@ -48,23 +48,23 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "What the form asks, and what it is not",
         body: [
           "The form has to let the seller disclose material matters about the property's physical condition, including the source of the water supply, the nature of the sewer system, the condition of the structure including the roof, foundation, walls and floors, and the known presence of hazardous materials or substances.",
-          "Water and sewer are not idle questions in Ada County, where the answer changes across a city limit — a private regulated utility in parts of [Boise](/sell-my-house-fast-boise-id), city wells in [Kuna](/sell-my-house-fast-kuna-id), a separate sewer district in [Star](/sell-my-house-fast-star-id). A seller who does not know should say so rather than guess.",
-          "The act also fixes what the form is. It has to state that it records conditions and information actually known by the seller, that it is not a warranty of any kind by the seller or the seller's agent, and that it is not a substitute for any inspections. It is a record of knowledge, not a promise about the house.",
+          "Water and sewer are not idle questions in Ada County, where the answer changes across a city limit: a private regulated utility in parts of [Boise](/sell-my-house-fast-boise-id), city wells in [Kuna](/sell-my-house-fast-kuna-id), and a separate sewer and water district in [Star](/sell-my-house-fast-star-id). A seller who does not know should say so rather than guess.",
+          "The act also fixes what the form is. It has to state that it records conditions and information actually known by the seller, that it is not a warranty of any kind by the seller or the seller's agent, and that it is not a substitute for any inspections.",
         ],
-        claims: ["id-disclosure-form-covers-water-sewer-structure", "id-disclosure-actual-knowledge-not-warranty"],
+        claims: ["id-disclosure-form-covers-water-sewer-structure", "id-disclosure-actual-knowledge-not-warranty", "boise-drinking-water-private-utilities", "kuna-city-owned-wells", "star-water-sewer-separate-district"],
       },
       {
         heading: "Ten days to deliver, three business days to object",
         body: [
           "The seller must deliver a signed and dated copy of the completed form to each prospective buyer, or the buyer's agent, within ten days of accepting the buyer's offer. The buyer acknowledges it by signing, dating and returning a copy.",
-          "A buyer who receives the form after entering the purchase agreement may rescind — but only in a written, signed and dated notice delivered within three business days of receiving the form, and only on a specific objection to a disclosure that the notice identifies. A rescinding buyer gets their deposit back. If no signed notice arrives in that window, the right to rescind is waived. It is a right to object to what was disclosed, not a general change of mind.",
+          "A buyer who receives the form after entering the purchase agreement may rescind, but only in a written, signed and dated notice delivered within three business days of receiving the form, and only on a specific objection to a disclosure that the notice identifies. A rescinding buyer gets their deposit back. If no signed notice arrives in that window, the right to rescind is waived. A general change of mind does not qualify.",
         ],
         claims: ["id-disclosure-deliver-within-ten-days", "id-disclosure-rescission-three-days"],
       },
       {
         heading: "When something changes before closing",
         body: [
-          "A seller who discovers that information on the statement has changed must amend it before closing. If the statement is amended, the buyer's right to rescind is strictly limited to the amendments — the rest of the form is not reopened.",
+          "A seller who discovers that information on the statement has changed must amend it before closing. If the statement is amended, the buyer's right to rescind is strictly limited to the amendments. The rest of the form is not reopened.",
           "Two provisions keep this workable. Information that becomes inaccurate because of something that happens after the disclosures were delivered is not a violation. And an item the seller cannot know may be given as an approximation, provided it is clearly marked as one, reasonable, based on the best information available and not used to get around the act.",
         ],
         claims: ["id-disclosure-amend-before-closing", "id-disclosure-later-inaccuracy-and-approximations"],
@@ -73,15 +73,15 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "Where a seller's liability sits",
         body: [
           "A seller and the seller's agents are not liable for an error, inaccuracy or omission that was not within the seller's personal knowledge, or that rested on information timely provided by a public agency or a hired inspector and passed on with ordinary care.",
-          "That protection has edges. Every disclosure must be made in good faith, which the act defines as honesty in fact. A failure to comply does not by itself undo the sale, but a person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages. And the act expressly does not limit any duty to disclose that arises elsewhere in the Idaho Code or under Idaho common law — so being exempt from the form is not permission to conceal a known defect.",
+          "That protection has edges. Every disclosure must be made in good faith, which the act defines as honesty in fact. A failure to comply does not by itself undo the sale, but a person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages. And the act expressly does not limit any duty to disclose that arises elsewhere in the Idaho Code or under Idaho common law. Being exempt from the form is not permission to conceal a known defect.",
         ],
         claims: ["id-disclosure-no-liability-outside-personal-knowledge", "id-disclosure-good-faith-honesty-in-fact", "id-disclosure-failure-actual-damages", "id-disclosure-other-duties-preserved"],
       },
       {
-        heading: "Deaths, crimes and neighbours",
+        heading: "Deaths, crimes and neighbors",
         body: [
           "Idaho treats some facts as psychologically impacting a property rather than physically affecting it: a suspected or actual suicide, homicide or felony at the property that had no effect on its physical condition, an occupant's disease that is highly unlikely to be transmitted through living in the home, and a registered or suspected sex offender living at or near the property. No cause of action arises against an owner or the owner's representative for not disclosing those facts.",
-          "The limit is in the definition. A felony that did affect the property's physical condition or environment is not inside it. And if a buyer making a bona fide offer says in writing that this information matters to the decision, the owner's representative must ask the owner and, with the owner's consent and consistent with privacy law, report what is found — or tell the buyer the information will not be disclosed.",
+          "The limit is in the definition. A felony that did affect the property's physical condition or environment is not inside it. And if a buyer making a bona fide offer says in writing that this information matters to the decision, the owner's representative must ask the owner and, with the owner's consent and consistent with privacy law, report what is found, or tell the buyer the information will not be disclosed.",
         ],
         claims: ["id-psych-impacted-no-cause-of-action", "id-psych-impacted-written-request"],
       },
@@ -89,17 +89,17 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "Houses built before 1978: the federal lead-paint rule",
         body: [
           "A separate federal rule applies on top of the Idaho form. For housing built before 1978, the seller must, before the buyer is bound by the contract, give the buyer an EPA-approved lead hazard pamphlet and disclose any known lead-based paint or lead-based paint hazards, along with any records or reports the seller has. The rule does not require the seller to test or remove anything.",
-          "The buyer must also be allowed 10 days to have a lead-based paint risk assessment or inspection done, unless both sides agree in writing to a different period, and the buyer can waive it in writing. The federal rule has its own exceptions — sales at foreclosure, housing for the elderly or people with disabilities, and 0-bedroom dwellings unless a child under six lives or is expected to live there. Idaho's exemptions for estates, inheritances or as-is sales do not carry over to it.",
+          "The buyer must also be allowed 10 days to have a lead-based paint risk assessment or inspection done, unless both sides agree in writing to a different period, and the buyer can waive it in writing. The federal rule has its own exceptions: sales at foreclosure, housing for the elderly or people with disabilities, and 0-bedroom dwellings unless a child under six lives or is expected to live there. Idaho's exemptions for estates, inheritances or as-is sales do not carry over to it.",
         ],
         claims: ["fed-lead-paint-pre-1978-seller-disclosure", "fed-lead-paint-ten-day-evaluation"],
       },
       {
-        heading: "What this means when you sell to us",
+        heading: "A known defect, and which buyer to sell to",
         body: [
-          "When we buy a house as-is, as-is means we price the work rather than asking you to do it. It does not mean you stop telling us what you know, and we would not ask you to. We still expect the disclosure the law requires, and we still inspect.",
-          "A defect you disclose is a cost we can put a number on. A defect nobody mentioned is the thing that turns a closed sale into a dispute. When we make an offer we show the value we used, the work we think the property needs, our holding costs and the margin we run on, so you can see exactly where a disclosed problem landed in the number.",
+          "A defect you disclose is a cost a buyer can weigh before signing. One nobody mentioned is what the act's damages rule reaches, and it can surface after closing. When a modest repair would clear the defect and you have time, fixing it and selling on the open market usually returns more, with the same form handed to that buyer.",
+          "When the defect is serious enough that a financed buyer's lender would hold up the loan, a cash sale is the other route, and the form is owed there too. How a disclosed defect shows up in our number is on [how we calculate an offer](/how-we-calculate-an-offer). What a particular fact requires you to disclose is a question for an Idaho attorney.",
         ],
-        claims: [],
+        claims: ["id-disclosure-failure-actual-damages"],
       },
     ],
   },
@@ -2852,8 +2852,8 @@ export const guideContent: Record<string, GuideContent> = {
 
   "selling-a-house-with-unpermitted-work-in-ada-county": {
     "intro": [
-      "Idaho's seller disclosure form asks directly whether any substantial additions or alterations were made without a building permit, and no exemption from the form depends on the house being sold as-is. Building permits and code enforcement in Ada County belong to the city the property sits in, or to Ada County for unincorporated land. Ada County, Boise and Eagle each have a written rule for seeking a permit after work has started. Each adds an investigation fee, and none promises that a permit will be issued.",
-      "This page describes what the statutes, local codes and agency pages say. It is not legal advice and it is not applied to your property. We are a direct buyer of property. We cannot tell you whether past work needed a permit, how to answer a disclosure question, or how an enforcement case will end. The building department for your address can answer the first question, and an Idaho attorney can answer the other two."
+      "Idaho's seller disclosure form asks directly whether any substantial additions or alterations were made without a building permit, and no exemption from the form depends on the house being sold as-is. Building permits and code enforcement in Ada County belong to the city the property sits in, or to Ada County for unincorporated land. Ada County, Boise and Eagle each have a written rule for seeking a permit after work has started. Each adds an investigation fee, Garden City doubles the permit fee, and none promises that a permit will be issued.",
+      "This page describes what the statutes, local codes and agency pages say. Nothing here is legal advice, and none of it is applied to your property. As a direct buyer of property, we are in no position to say whether past work needed a permit, how to answer a disclosure question, or how an enforcement case will end. The building department for your address can answer the first question, and an Idaho attorney can answer the other two."
     ],
     "sections": [
       {
@@ -2862,7 +2862,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho Code 55-2504 requires a seller of residential property with one to four dwelling units to complete a property condition disclosure form unless the transfer is exempt. The form is printed in Idaho Code 55-2508. Three of its questions bear on unpermitted work and code cases.",
           "Question 8 reads: \"Have any substantial additions or alterations been made without a building permit?\" The statute does not define \"substantial\", and the question is worded without naming who did the work.",
           "Question 6 asks the seller to describe any conditions that may affect the ability to clear title, and lists encroachments, easements, zoning violations and lot line disputes as examples. Question 9 asks for \"any other problems, including legal, physical or other not listed above that you know concerning the property.\"",
-          "The form does not use the words \"code enforcement\". Whether an open case belongs under question 6 or question 9 on your form is a question for an Idaho attorney. Our guide to [Idaho seller disclosure in an as-is sale](/guides/idaho-seller-disclosure-when-selling-as-is) covers the rest of the chapter."
+          "The form does not use the words \"code enforcement\". Whether an open case belongs under question 6 or question 9 on your form is a question for an Idaho attorney. Our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) covers the rest of the chapter."
         ],
         "claims": [
           "id-disclosure-required-1-to-4-units",
@@ -2874,7 +2874,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "The form records what you know, in good faith",
         "body": [
-          "Under the act the form records conditions actually known to the seller, is not a warranty or a substitute for inspections, and must be completed in good faith, so an unpermitted addition the seller knows about belongs on it; liability, amendments before closing and damages are covered in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is)."
+          "Under the act the form records conditions actually known to the seller, is not a warranty or a substitute for inspections, and must be completed in good faith, so an unpermitted addition the seller knows about belongs on it; liability, amendments before closing and damages are covered in our guide to [the seller disclosure form and its deadlines](/guides/idaho-seller-disclosure-when-selling-as-is)."
         ],
         "claims": [
           "id-disclosure-actual-knowledge-not-warranty",
@@ -2951,11 +2951,12 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Can you get a permit after the work is done?",
         "body": [
-          "We found a written rule on this in three local codes. None of the three promises approval.",
+          "Three local codes set out a review for work started without a permit, and Garden City publishes the penalty. None of them promises approval.",
           "Unincorporated Ada County: if work is commenced without first obtaining a required county building permit, an investigative fee equal to the county permit fee for that work must be paid before the county accepts a building permit application. The fee is in addition to any later permit fee. The ordinance says payment \"does not vest the illegal work with any legitimacy, nor does it establish any right to an Ada County permit\". Ada County Code 7-2-12 makes each violation of the building code chapter a misdemeanor and lets the county bring an action to correct or abate a violation.",
           "Boise: under Boise City Code 9-1B-21, a person who commences work before obtaining the necessary permits is subject to a special investigation before a permit may be issued for that work. A special investigation fee equal to the permit fee is collected in addition to the permit fee, whether or not a permit is issued. Boise City Code 9-1B-29 makes a violation of the dwelling code a misdemeanor with a fine of not more than $1,000, imprisonment for not more than 180 days, or both. The same section lets the building official charge an infraction with a $300 fine instead, and lets a prosecuting attorney reduce a misdemeanor charge to that infraction if the defendant engages in corrective actions resulting in fully completed and permitted work.",
           "[Eagle](/sell-my-house-fast-eagle-id): under the city's residential code section R108.6, work begun before obtaining the necessary permits is subject to a special investigation that is made before a permit may be issued, with an investigation fee in addition to the permit fee.",
-          "For Meridian, Kuna, Star and Garden City we did not find a primary source on after-the-fact permits, so this page says nothing about their rules. Call the building department listed above for the address.",
+          "[Garden City](/sell-my-house-fast-garden-city-id) says work without a permit may result in discontinued utility service, an infraction with a fine of up to $100, and double the permit fees. Its page does not describe an investigation before a permit issues.",
+          "For Meridian, Kuna and Star we did not find a primary source on after-the-fact permits, so this page says nothing about their rules. Call the building department listed above for the address.",
           "None of these sources says what the inspector will need to see. Ask the building department that question before you spend money on plans."
         ],
         "claims": [
@@ -2963,7 +2964,8 @@ export const guideContent: Record<string, GuideContent> = {
           "cv-ada-building-code-penalties",
           "cv-boise-special-investigation-fee",
           "cv-boise-building-code-penalties",
-          "cv-eagle-investigation-fee-work-before-permit"
+          "cv-eagle-investigation-fee-work-before-permit",
+          "gardencity-work-without-permit-consequences"
         ]
       },
       {
@@ -2982,13 +2984,14 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Permitting the work first, or selling it as built",
         "body": [
-          "Unpermitted work is part of a property's condition, and we buy in any condition with our own capital. The purchase closes through a local title company, you choose the closing date, and a three-week close is realistic. Whether the disclosure form applies turns on the exemptions in Idaho Code 55-2505, which an attorney can match to your transfer. Tell us about unpermitted work and any open case when you [contact us](/contact). [How we calculate an offer](/how-we-calculate-an-offer) explains what goes into the number.",
-          "We are not the right route for every seller. If the building department tells you the work can be permitted and you have the time and money to finish that process, listing the house afterward on the open market may bring you more than a direct sale. We cannot resolve an enforcement case for you, obtain a permit for you before closing, or tell you what the law requires of you. The building department and an Idaho attorney can."
+          "The building department's answer decides the route. If it will review the work after the fact, and you have the time and money for the investigation fee, any plans it asks for and the inspections, a house with the work permitted can go to the open market and will usually bring more.",
+          "If the work cannot be permitted as built, or an enforcement case is open and you would rather not see it through yourself, a sale with the work disclosed is the other route. [Selling a house with code violations](/sell-house-code-violations-idaho) covers how that sale is handled. We cannot obtain a permit or close a case for you. The building department and an Idaho attorney can."
         ],
         "claims": [
-          "id-disclosure-sixteen-exemptions"
+          "cv-ada-investigative-fee-work-without-permit",
+          "cv-boise-special-investigation-fee"
         ]
       }
     ]
@@ -2997,7 +3000,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-house-with-an-hoa-in-idaho": {
     "intro": [
       "Idaho's Homeowner's Association Act requires an HOA to give a member a free statement of the member's assessment account within five business days of a written request, and the HOA is bound by the amounts in it. An HOA may charge a transfer fee only if its declaration of covenants, conditions and restrictions expressly authorizes one, and it may not add surcharges at transfer beyond its own annual fee disclosure. Unpaid assessments can become a recorded lien on the lot, and the Act sets out how the HOA files it.",
-      "This page describes what the statutes say. It is not legal advice and it is not applied to your property or your association. We are a direct buyer of property. We cannot read your covenants for you, tell you whether a fee or fine is valid, or deal with your HOA on your behalf. An Idaho attorney can answer those questions."
+      "This page describes what the statutes say. It is not legal advice and it is not applied to your property or your association. We buy houses. We do not read covenants for sellers, judge whether a fee or fine is valid, or deal with an HOA on a seller's behalf. An Idaho attorney can answer those questions."
     ],
     "sections": [
       {
@@ -3051,12 +3054,13 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "Unpaid assessments can become a lien recorded against the lot. Idaho Code 55-3207 lets an association levy an assessment against a lot for the reasonable costs of maintaining common areas that the association owns and maintains. To claim a lien for unpaid assessments, the association must file a claim in the county where the lot is located.",
           "The claim must state the amount due after all just credits and offsets, must be verified by the oath of someone with knowledge of the facts, and must be recorded by the county recorder. Within five business days after recording it, the association must serve a copy on the owner by personal delivery or certified mail. Once recorded, the claim automatically accumulates later unpaid assessments without another filing.",
-          "The board may enforce the lien on the association's behalf. The association may also sue for a money judgment for unpaid assessments without foreclosing or waiving the lien, or accept a deed in lieu of foreclosure. A recovery in that lawsuit satisfies the lien to the extent of the recovery. Section 55-3207 does not lay out a foreclosure procedure or a timeline, and it does not mention the homestead exemption. How the homestead exemption applies to an HOA lien is a question for an Idaho attorney.",
+          "The board may enforce the lien on the association's behalf. The association may also sue for a money judgment for unpaid assessments without foreclosing or waiving the lien, or accept a deed in lieu of foreclosure. A recovery in that lawsuit satisfies the lien to the extent of the recovery. Section 55-3207 does not lay out a foreclosure procedure or a timeline, and it does not mention the homestead exemption. Whether an HOA can force the sale of a house over unpaid dues, and how the homestead exemption applies to its lien, are questions for an Idaho attorney. For a condominium, Idaho Code 55-1518 does say the lien may be enforced by sale, as described below.",
           "[Liens and judgments when selling in Idaho](/guides/liens-and-judgments-when-selling-in-idaho) explains how recorded liens work when you sell."
         ],
         "claims": [
           "ln-hoa-lien-claim-requirements",
-          "ln-hoa-lien-enforcement"
+          "ln-hoa-lien-enforcement",
+          "hoa-condo-assessment-debt-priority-and-sale"
         ]
       },
       {
@@ -3090,7 +3094,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "What records can I get from the HOA?",
         "body": [
           "A member can request an updated financial disclosure. Idaho Code 55-3205(3) requires the association to provide it to the member and the member's agent no more than ten business days after the request is received. Separately, within sixty days of the close of its fiscal year, the association must give every member an updated and reconciled financial disclosure for that year.",
-          "These are records a buyer may ask to see. The disclosure form a seller completes under Idaho law is a separate document, covered in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is).",
+          "These are records a buyer may ask to see. The disclosure form a seller completes under Idaho law is a separate document, covered in our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is).",
           "If an association violates the Act and a member prevails in a legal action to protect the member's rights, Idaho Code 55-3204(8) entitles the member to reasonable attorney's fees. That depends on prevailing in court, and an attorney can say whether a claim exists."
         ],
         "claims": [
@@ -3103,7 +3107,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "Idaho's Condominium Property Act has its own statement-of-account rule. Idaho Code 55-1528 requires a condominium management body to give a unit owner and the owner's agent a statement of account within five business days after receiving a request. It must show at least the annual charges, the dates they are due and any unpaid assessments or charges. The management body is bound by the amounts in it, and charging for it violates the Idaho Consumer Protection Act.",
           "The same section requires a management body, on or before January 1 each year, to disclose the fees it will charge in connection with a transfer of a unit. Fees for the following calendar year may not exceed that disclosure, and no surcharge or additional fees may be charged at transfer.",
-          "A condominium assessment is a debt of the owner at the time it is made. It becomes a lien when the management body records a notice of assessment with the county recorder. The lien is prior to liens recorded after that notice, subject to exceptions the statute lists. It expires one year after recording unless it is satisfied, enforcement has begun, or the management body records an extension of no more than one additional year. It may be enforced by sale in the manner permitted for powers of sale in deeds of trust or in any other manner permitted by law."
+          "Under Idaho Code 55-1518, a condominium assessment is a debt of the owner at the time it is made. It becomes a lien when the management body records a notice of assessment with the county recorder. The lien is prior to liens recorded after that notice, subject to exceptions the statute lists. It expires one year after recording unless it is satisfied, enforcement has begun, or the management body records an extension of no more than one additional year. It may be enforced by sale in the manner permitted for powers of sale in deeds of trust or in any other manner permitted by law."
         ],
         "claims": [
           "hoa-condo-statement-of-account",
@@ -3113,12 +3117,14 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Selling with a balance or a violation open at the association",
         "body": [
-          "Tell us about the HOA, and about any unpaid dues or open violation, when you [contact us](/contact); we buy in any condition with our own capital. The purchase then closes through a local title company on a date you choose, and a three-week close is realistic.",
-          "We are not the right route for every seller. If your account is current and the house is in good shape, listing it on the open market may bring you more than a direct sale. We cannot dispute a fee or a fine for you, negotiate with your association, or tell you what your covenants mean. An Idaho attorney can."
+          "Ask for the statement of account first. It is free, and it turns a disagreement about dues into a figure the association is bound by. If the account is current and the house shows well, the open market will usually return more, and the association's records go to that buyer the same way.",
+          "If dues are behind, a fine is in dispute or a lien has been recorded, a sale with the balance known is one route. Tell us what the statement shows when you [contact us](/contact). We cannot dispute a fee or a fine for you, negotiate with your association, or tell you what your covenants mean. An Idaho attorney can."
         ],
-        "claims": []
+        "claims": [
+          "ln-hoa-statement-of-account"
+        ]
       }
     ]
   },
@@ -3625,7 +3631,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-fire-damaged-house-in-ada-county": {
     "intro": [
       "Idaho's seller disclosure form has no line that names fire or water damage, but it asks about basement water, the foundation, the roof, plumbing, drainage, electrical, heating, hazardous materials and any other problems the seller knows of, so a loss the seller knows about can fall under several questions. An open insurance claim is governed by the policy, and the Idaho Department of Insurance tells owners to ask their insurer how a claim is paid. Boise and Star each exempt from impact fees a rebuild of the same floor space after a fire, if it is ready for occupancy within two years.",
-      "This page describes what Idaho statutes, the Idaho Department of Insurance, the CFPB and city sources say. It is not legal, tax or insurance advice, and it does not apply any of it to your house, your policy or your loan. We are a direct buyer of property. We cannot read your policy, deal with your insurer or your lender, or tell you what to write on a disclosure form. An Idaho attorney, your insurer and the Department of Insurance can."
+      "This page describes what Idaho statutes, the Idaho Department of Insurance, the CFPB and city sources say. It is not legal, tax or insurance advice, and it does not apply any of it to your house, your policy or your loan. As a buyer of houses, we cannot read your policy, deal with your insurer or your lender, or tell you what to write on a disclosure form. An Idaho attorney, your insurer and the Department of Insurance can."
     ],
     "sections": [
       {
@@ -3648,17 +3654,14 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "The disclosure covers what the seller actually knows. Idaho Code 55-2507 says the form is a statement of conditions and information actually known by the seller, that it is not a warranty of any kind, and that it is not a substitute for any inspections.",
           "The form's own purpose statement says that, apart from having lived at or owned the property, the seller has no greater knowledge than a careful inspection by the buyer could obtain. It also says that unless otherwise advised, the seller has not inspected generally inaccessible areas such as the foundation or roof. The form encourages the buyer to get professional inspections, and it ends with the seller certifying that the information is true and correct to the best of the seller's knowledge.",
-          "That language does not let a seller leave out something the seller does know. Every disclosure must be made in good faith, which the act defines as honesty in fact. A person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages.",
-          "The duty continues after the form is signed. If the seller discovers before closing that information on the form has changed, the seller must amend it. A buyer who receives the form after signing a purchase agreement may rescind within three business days of receiving it, based on a specific objection to a disclosure. After an amendment, the buyer's right to rescind is limited to the amendments."
+          "That language does not let a seller leave out something the seller does know. The good-faith duty, liability for a buyer's damages and the duty to amend the form if a loss spreads before closing are set out in the guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is)."
         ],
         "claims": [
           "id-disclosure-actual-knowledge-not-warranty",
           "fd-form-no-greater-knowledge-inaccessible-areas",
           "cv-form-seller-certification-and-purpose",
           "id-disclosure-good-faith-honesty-in-fact",
-          "id-disclosure-failure-actual-damages",
-          "id-disclosure-amend-before-closing",
-          "id-disclosure-rescission-three-days"
+          "id-disclosure-amend-before-closing"
         ]
       },
       {
@@ -3738,14 +3741,15 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "What decides whether a rebuild is worth carrying",
         "body": [
-          "A house after a fire or water loss is one we can buy as it stands, since we buy in any condition and with our own capital. Purchases close through a local title company, the seller chooses the closing date, and a three-week close is realistic. Whether Idaho's disclosure form applies to your sale is a question of the Idaho Code 55-2505 exemptions, and an attorney can say whether one fits. We cannot advise on an insurance claim, deal with your insurer or servicer, or tell you what a claim is worth.",
-          "If the insurance claim will pay for repairs and you have time to finish them, repairing and listing may net more. If you want to sell before repairs, ask your insurer and your servicer how a sale affects the claim, and talk to an Idaho attorney, before you sign a contract with anyone. Our [as-is page](/sell-house-as-is-idaho) explains how a direct sale works, and you can [contact us](/contact) when you are ready."
+          "The claim decides most of this. Whether the policy pays Replacement Cost, how the servicer releases the money as work is done, and whether Boise or Star would exempt a same-size rebuild from impact fees all bear on whether a rebuild is worth carrying. Selling before the repairs, and how the insurance money, the servicer and any city order bear on that sale, is covered in [selling a fire-damaged house](/sell-fire-damaged-house-idaho)."
         ],
         "claims": [
-          "id-disclosure-sixteen-exemptions",
-          "id-disclosure-required-1-to-4-units"
+          "fd-doi-replacement-cost-vs-actual-cash-value",
+          "fd-cfpb-insurance-check-mortgage-company",
+          "fd-boise-impact-fee-fire-rebuild-exemption",
+          "star-impact-fee-replacement-exemption"
         ]
       }
     ]
@@ -3901,7 +3905,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-house-in-a-flood-zone-in-ada-county": {
     "intro": [
       "A house in a FEMA special flood hazard area can be sold like any other house, but two rules follow it. Federal law bars regulated and federal agency lenders from making a loan on a building in a mapped special flood hazard area unless it carries flood insurance, so a financed buyer will have to buy a policy. Separately, each city and Ada County set their own limits on large improvements to buildings in the floodplain, and the thresholds differ: Garden City and Star use 50 percent of the building's value, while Eagle uses 40 percent.",
-      "This page describes what federal law, FEMA, Idaho's disclosure statute and local codes say. It is not legal or insurance advice and it is not applied to your property. We are a direct buyer of property. We cannot tell you which flood zone your house is in, how to answer a disclosure question, or what a policy will cost. The floodplain office for your address, a licensed insurance agent and an Idaho attorney can."
+      "This page describes what federal law, FEMA, Idaho's disclosure statute and local codes say. It is not legal or insurance advice and it is not applied to your property. Our business is buying houses, and we cannot tell you which flood zone your house is in, how to answer a disclosure question, or what a policy will cost. The floodplain office for your address, a licensed insurance agent and an Idaho attorney can."
     ],
     "sections": [
       {
@@ -3925,7 +3929,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Which flood map is current in Ada County?",
         "body": [
-          "Ada County says it adopted new FEMA Flood Insurance Rate Maps in June 2020. Eagle's flood ordinance adopts FEMA's Flood Insurance Study for Ada County, Idaho and Incorporated Areas, dated June 19, 2020, with its maps. Boise's floodplain page says FEMA issued new maps and a new study on December 19, 2019.",
+          "The countywide FEMA study and maps are dated June 19, 2020. Eagle's flood ordinance adopts FEMA's Flood Insurance Study for Ada County, Idaho and Incorporated Areas, with that date, together with its maps, and Ada County says it adopted new FEMA Flood Insurance Rate Maps in June 2020. Boise's floodplain page gives an earlier date as background: it says FEMA issued new maps and a new study on December 19, 2019.",
           "A countywide date does not settle a single parcel. FEMA can change a map for one property or area by letter. FloodSmart says owners may request a Letter of Map Amendment or a Letter of Map Revision through FEMA's online application. Garden City says FEMA requires the city to review map-change requests before they go to FEMA. FloodSmart and Ada County both point to FEMA's Map Service Center for the map itself, and Meridian points owners there to check for Letters of Map Revision.",
           "Flooding here does not come only from the Boise River. Boise names foothills gulches and intermittent channels on the upper bench. Eagle names Dry Creek. Meridian names Fivemile, Eightmile, Ninemile and Tenmile Creeks, all mapped by FEMA as special flood hazard areas."
         ],
@@ -3962,9 +3966,9 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Does Idaho's disclosure form ask about flooding?",
         "body": [
           "Not by name. The seller property disclosure form printed in Idaho Code 55-2508 has no question that uses the word flood or asks about a flood zone. Question 5 asks the seller to specify problems with a list of items that includes basement water and drainage. Question 9 asks for any other problems, legal, physical or other, that the seller knows about.",
-          "Idaho Code 55-2504 requires the form for most sales of residential property with one to four units unless the transfer is exempt. None of the exemptions in Idaho Code 55-2505 depends on the house being sold as-is. The form records what the seller actually knows. It is not a warranty and not a substitute for inspections.",
+          "Idaho Code 55-2504 requires the form for most sales of residential property with one to four units unless the transfer is exempt. None of the exemptions in Idaho Code 55-2505 depends on the house being sold as-is. The form is a record of what the seller actually knows. It is not a warranty and not a substitute for inspections.",
           "The disclosure act also states that it does not limit any duty to disclose that arises under another section of Idaho Code or under Idaho common law. If information on the form changes before closing, the seller must amend it.",
-          "How any of this applies to a particular flood history is a question for an Idaho attorney. Our guide to [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form in more detail."
+          "How any of this applies to a particular flood history is a question for an Idaho attorney. Our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form in more detail."
         ],
         "claims": [
           "fz-form-q5-basement-water-drainage",
@@ -4020,13 +4024,13 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "What is the substantial improvement rule in each city?",
         "body": [
           "Each jurisdiction writes its own, and the numbers differ. A rule in one city does not apply across the line in the next.",
-          "Garden City: in its special flood hazard area, any reconstruction, rehabilitation, addition or other improvement equal to or more than 50 percent of the building's value must meet the same standards as new development. Garden City also requires a city floodplain application before work in the floodplain or floodway.",
+          "Garden City: improvements worth 50 percent or more of the building's value must meet new-development standards, and [selling in Garden City](/sell-my-house-fast-garden-city-id) sets out how the city measures that value.",
           "Star: its flood ordinance defines substantial improvement as work costing 50 percent or more of the structure's market value before construction starts. New residential construction and substantial improvements in special flood hazard areas must have the lowest floor at or above the base flood elevation plus two feet. Star says development in certain flood zones needs a Flood Plain Development Permit.",
           "Eagle: its code sets the line at 40 percent of the structure's market value before construction starts. It also counts substantial damage at 40 percent, or flood damage on two occasions in ten years averaging 20 percent or more each time. New construction and substantial improvement of a home must have the lowest finished floor at the base flood elevation plus two feet, and the lowest floor, including basement and crawl space, at least one foot above the base flood elevation.",
           "Boise: the city's residential building code says construction in flood hazard areas, including substantial improvement and repair of substantial damage, must follow the Flood Hazard regulations of the Boise Development Code. We did not locate Boise's threshold, so this page states none. Ask Boise Planning and Development Services.",
           "Unincorporated Ada County: any development in the floodplain needs a Floodplain Development Permit. The county says the lowest floor, including basements and crawlspaces, generally must stay at least one foot above the base flood elevation. In the floodway, an Idaho-licensed professional engineer must show the work will not raise the flood elevation. We did not locate the county's improvement threshold.",
           "Meridian and Kuna: we did not locate a threshold for either city. Ask the city's floodplain staff.",
-          "These rules matter to a seller because they shape what a buyer can do with the house after closing. Garden City's code is the one that defines how the building's value is measured, and its page sets that out in [selling in Garden City](/sell-my-house-fast-garden-city-id). This page does not calculate a threshold for any property."
+          "These rules matter to a seller because they shape what a buyer can do with the house after closing. This page does not calculate a threshold for any property."
         ],
         "claims": [
           "gardencity-floodplain-50-percent-improvement-rule",
@@ -4041,10 +4045,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "A financed buyer or a cash sale for a house in a flood zone",
         "body": [
-          "We buy in flood zones, including in mapped Special Flood Hazard Areas. We buy with our own capital, so a sale to us does not depend on a buyer's lender or on the flood insurance a lender would require. We buy in any condition, purchases close through a local title company, and you choose the closing date. A three-week close is realistic. The Idaho Code 55-2505 exemptions decide whether the disclosure form applies, and an attorney can check your transfer against them. You can read [how it works](/how-it-works) or [contact us](/contact).",
-          "A buyer who finances can still buy a house in a flood zone by carrying flood insurance, and an existing NFIP policy can go with the house. If the house is in good shape and you have time, listing it with an agent may bring a higher price. If you are weighing an as-is sale, our page on [selling a house as-is in Idaho](/sell-house-as-is-idaho) explains what that does and does not change."
+          "A buyer who finances can still buy a house in a special flood hazard area by carrying flood insurance, and an existing NFIP policy can go with the house. For a house in good repair, with a policy in force, that keeps the open market a workable route.",
+          "Where the lender's insurance requirement, a past flood or a city's substantial improvement rule is what puts financed buyers off, a cash sale is the other route. We buy in mapped special flood hazard areas with our own capital, so no buyer's lender, and no lender's flood insurance condition, stands in that sale. The Idaho Code 55-2505 exemptions decide whether the disclosure form applies either way, and an attorney can check your transfer against them."
         ],
         "claims": [
           "id-disclosure-sixteen-exemptions",

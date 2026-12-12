@@ -120,15 +120,15 @@ export const guides: Guide[] = [
   {
     slug: "idaho-seller-disclosure-when-selling-as-is",
     title: "Idaho Seller Disclosure Form: Who Must Fill It Out",
-    h1: "Idaho seller disclosure when you sell a house as-is",
+    h1: "Idaho's seller disclosure form: who must fill it out, and when",
     description:
-      "Selling as-is does not remove Idaho's seller disclosure form. Who must disclose, the 16 exemptions, the 10-day and 3-business-day deadlines, and lead paint.",
+      "Idaho's property condition disclosure form: which sellers must complete it, the 16 exempt transfers, the 10-day and 3-business-day deadlines, and lead paint.",
     cluster: "disclosure",
     published: "2026-09-12",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-house-as-is-idaho"],
     handoff:
-      "If you would rather sell without making repairs, a direct sale is one option. The disclosure rules on this page still apply.",
+      "If the defects you are disclosing are ones you would rather not repair before a sale, a direct sale is one option, and the form is still owed.",
   },
   {
     slug: "selling-a-house-during-a-divorce-in-idaho",
@@ -340,13 +340,15 @@ export const guides: Guide[] = [
   {
     slug: "selling-a-house-with-unpermitted-work-in-ada-county",
     title: "Unpermitted Work and Code Cases: Ada County Permit Offices",
-    h1: "Selling a house with unpermitted work or an open code case in Ada County",
+    h1: "Unpermitted work and open code cases in Ada County: what the form asks and which office handles it",
     description:
       "What Idaho's disclosure form asks about permits, which Ada County office handles permits and code cases for your address, and what an as-is sale changes.",
     cluster: "disclosure",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-house-code-violations-idaho", "sell-house-as-is-idaho"],
+    handoff:
+      "If the building department cannot permit the work as it was built, a direct sale with the work disclosed is one option.",
   },
   {
     slug: "selling-a-house-with-an-hoa-in-idaho",
@@ -358,7 +360,7 @@ export const guides: Guide[] = [
     published: "2026-11-26",
     updated: "2026-11-26",
     sell: ["sell-house-with-liens-idaho", "sell-house-as-is-idaho"],
-    handoff: "If unpaid dues or an open HOA violation is holding up a sale, a direct sale can price it in rather than wait for it to be cleared.",
+    handoff: "If unpaid dues or an open violation with the association is part of why you want to sell, a direct sale is one option once you have the statement of account in hand.",
   },
   {
     slug: "squatters-and-unauthorized-occupants-in-idaho",
@@ -414,8 +416,10 @@ export const guides: Guide[] = [
       "What Idaho's disclosure form asks, what the Department of Insurance says about claims, and the Boise and Star fee rules for rebuilding after a fire.",
     cluster: "disclosure",
     published: "2026-11-26",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sell: ["sell-fire-damaged-house-idaho", "sell-house-as-is-idaho"],
+    handoff:
+      "If the claim will not cover a rebuild, or you would rather not carry the house through one, a direct sale before repairs is one option.",
   },
   {
     slug: "selling-an-idaho-house-from-out-of-state",
@@ -430,14 +434,16 @@ export const guides: Guide[] = [
   },
   {
     slug: "selling-a-house-in-a-flood-zone-in-ada-county",
-    title: "Selling a House in a Flood Zone",
+    title: "Selling a House in a Flood Zone in Ada County",
     h1: "Selling a house in a FEMA flood zone in Ada County",
     description:
       "How to look up a flood zone in Ada County, what Idaho's disclosure form asks, when a buyer's lender must require flood insurance, and each city's rebuild rule.",
     cluster: "disclosure",
     published: "2026-11-26",
-    updated: "2026-11-26",
-    sell: ["sell-house-as-is-idaho", "sell-house-code-violations-idaho"],
+    updated: "2026-12-11",
+    sell: ["sell-house-as-is-idaho", "sell-fire-damaged-house-idaho"],
+    handoff:
+      "If a buyer's lender and its flood insurance requirement are what stand between you and a sale, a direct sale does not depend on either.",
   },
   {
     slug: "selling-a-house-with-a-co-owner-in-idaho",
