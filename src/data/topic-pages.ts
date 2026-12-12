@@ -1067,7 +1067,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy Boise and Ada County houses with judgment, tax, HOA or mechanic's liens on title. How each lien is paid at closing and what the title search shows.",
     published: "2026-11-13",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["liens-and-judgments-when-selling-in-idaho", "how-a-property-sale-closes-in-idaho"],
     intro: [
       "Yes, we buy houses in Boise and across Ada County that have liens or judgments recorded against them. A lien is a claim against the property for a debt. In a sale it is paid out of the price at closing, so the first question is whether the price covers what is owed. Older problems, such as a loan paid off but never released, are covered in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho). We buy with our own capital, the purchase closes through a local title company, and you choose the date.",
@@ -1075,9 +1075,9 @@ export const TOPIC_PAGES: TopicPage[] = [
     ],
     sections: [
       {
-        heading: "Can you sell a house that has a lien on it",
+        heading: "Can you sell a house that has a lien on it?",
         body: [
-          "Nothing in the Idaho statutes this page draws on forbids selling a house that has a lien against it. Idaho Code 55-613 defines encumbrances to include taxes, assessments and all liens on real property. They are part of the title a buyer looks at, and they are dealt with as part of the sale.",
+          "Yes. A lien is paid from the price at closing, and the question is whether the price covers it. Idaho Code 55-613 defines encumbrances to include taxes, assessments and all liens on real property, so they are part of the title a buyer looks at and are settled as part of the sale.",
           "The Ada County Recorder's Office keeps the documents related to property ownership in the county, and recorded documents are open to public inspection. Some types, deeds among them, are currently blocked from viewing or downloading online and have to be requested from the office. A lien that has been recorded is in that record, where any title company will find it.",
         ],
         claims: ["cl-encumbrances-include-taxes-liens", "ada-recorder-maintains-ownership-documents", "cl-ada-deeds-blocked-online"],
@@ -1085,33 +1085,24 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "What the title search shows, and when",
         body: [
-          "Idaho bars a title insurer from issuing a policy on Idaho real property until a search and examination of the title has been made. Because our purchases close through a local title company, that search happens before every closing we are part of.",
-          "The result is a written list of what is recorded against the property, and you see it. Sellers are often surprised in both directions: a judgment they had forgotten, or a lien they feared that has already expired. Until that list exists, any figure for what you will keep is an estimate, and we will say so. How the title company then moves the money is in our guide to [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
+          "Idaho bars a title insurer from issuing a policy on Idaho real property until a search and examination of the title has been made, so a sale that closes with title insurance starts from that search.",
+          "The result is a written list of what is recorded against the property, and you see it. The list can include a judgment you had forgotten, or an old claim whose status needs checking with the court file. Until that list exists, any figure for what you will keep is an estimate. How the title company then moves the money is in our guide to [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
         ],
         claims: ["cl-title-search-before-policy"],
       },
       {
-        heading: "Which liens are filed with the Secretary of State instead of the county?",
+        heading: "Not every lien is in the county record",
         body: [
-          "Liens filed by three state agencies. The Idaho Secretary of State receives state liens under Title 45, chapter 19 of the Idaho Code from the Department of Labor, the Department of Health and Welfare and the State Tax Commission. It says Health and Welfare's liens are generally to recover unpaid child support, to recover Medicaid, or for estate recovery. The Tax Commission says its notice of lien is recorded at the Secretary of State's office and attaches to all property the debtor owns in Idaho, including land and a house.",
-          "Those filings can be searched online at sosbiz.idaho.gov, separately from the Ada County record. A federal tax lien on real property is handled differently: Idaho Code 45-202 has notices of federal liens on real property, and the certificates affecting them, recorded with the recorder of the county where the property sits. The two separate tracks for child-support liens are in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho). If you know of a state agency debt, say so at the start, so the payoff can be requested in time.",
+          "Three state agencies file their liens with the Idaho Secretary of State instead: the Department of Labor, the Department of Health and Welfare and the State Tax Commission. Those filings can be searched at sosbiz.idaho.gov, separately from the Ada County record. A notice of federal tax lien on real property, by contrast, is recorded with the county recorder. If you know of a state agency debt, say so at the start, so the payoff can be requested in time. The filing rules for each agency are in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho).",
         ],
-        claims: ["ls-sos-state-liens-three-agencies", "ls-istc-lien-filed-with-sos-attaches-to-house", "ls-federal-lien-real-property-county-recorder"],
+        claims: ["ls-sos-state-liens-three-agencies", "ls-federal-lien-real-property-county-recorder"],
       },
       {
         heading: "Judgment liens",
         body: [
-          "A money judgment becomes a lien on Idaho real property only once it is recorded with the county recorder, and the lien generally lasts ten years from the date of the judgment. How each kind of lien attaches and ends is in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho).",
+          "A money judgment becomes a lien on Idaho real property only once it is recorded with the county recorder, and the lien generally lasts ten years from the date of the judgment. The creditor signs the satisfaction when the judgment is paid from the sale. If the creditor cannot be found, Idaho Code 10-1115 lets the amount due be paid to the court clerk instead, and the [liens guide](/guides/liens-and-judgments-when-selling-in-idaho) explains that route and how each kind of lien attaches and ends.",
         ],
-        claims: ["ln-judgment-lien-arises-on-recording", "ln-judgment-lien-ten-years"],
-      },
-      {
-        heading: "What if a judgment creditor cannot be found to sign a release?",
-        body: [
-          "Idaho Code 10-1115 gives another way to satisfy a money judgment. Anyone against whom the judgment exists, or anyone interested in property on which it is a lien, may pay the amount due to the clerk of the court that rendered it. The clerk then releases and satisfies the judgment on the records of that court and the county, and the money goes to whoever the court determines is entitled to it.",
-          "If the judgment was also recorded in another county, a certified copy of the release can be recorded there. The statute does not say how the amount due is calculated, and that is a question for an Idaho attorney before closing.",
-        ],
-        claims: ["ls-judgment-satisfied-by-paying-court-clerk"],
+        claims: ["ln-judgment-lien-arises-on-recording", "ln-judgment-lien-ten-years", "ls-judgment-satisfied-by-paying-court-clerk"],
       },
       {
         heading: "Mechanic's liens from unpaid work",
@@ -1123,67 +1114,60 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Homeowner's association liens",
         body: [
-          "If the house is in an association, ask for a statement of your assessment account in writing ([selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers the rest of the Act). An Idaho homeowner's association must provide it free within five business days, listing all outstanding assessments, charges and fees, and the association is bound by the amounts in that statement. It is the fastest way to turn a worry about dues into a number.",
+          "If the house is in an association, ask in writing for a statement of your assessment account. An Idaho homeowner's association must provide it free within five business days, and it is bound by the amounts in it, so the statement turns a worry about dues into a number. [Selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers the rest of the Act.",
         ],
         claims: ["ln-hoa-statement-of-account"],
       },
       {
         heading: "Tax, irrigation and utility charges that stay with the land",
         body: [
-          "Idaho property taxes are a first and prior lien on the property, discharged only by payment or cancellation, so unpaid tax is settled ahead of everything else. If the tax has gone delinquent, a separate three-year clock is running; our page on [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho) covers it.",
-          "Irrigation district assessments are also a first lien, superior to a mortgage, until they are paid, so an unpaid assessment is normally settled at closing. [In Meridian](/sell-my-house-fast-meridian-id), debt for city utility services is the property owner's responsibility regardless of who used them. Charges like these show up in the arithmetic even when nothing is recorded under your name.",
+          "Idaho property taxes are a first and prior lien on the property, discharged only by payment or cancellation. If the tax has gone delinquent, a separate three-year clock is running; our page on [selling a house with delinquent property taxes](/sell-house-delinquent-property-taxes-idaho) covers it.",
+          "Irrigation district assessments are also a first lien, superior to a mortgage, and a buyer takes the property subject to any annual assessment still unpaid. How it is handled at closing is set by the contract. [In Meridian](/sell-my-house-fast-meridian-id), debt for city utility services is the property owner's responsibility regardless of who used them. Charges like these show up in the arithmetic even when nothing is recorded under your name.",
         ],
         claims: ["ln-property-tax-first-lien-perpetual", "id-tax-deed-three-year-delinquency", "id-irrigation-assessment-lien-survives-sale", "meridian-utility-debt-stays-with-property"],
       },
       {
-        heading: "How is an Idaho state tax lien cleared when the house sells?",
+        heading: "A state tax lien is paid at closing, and the release follows",
         body: [
-          "By payment, then a release filed with the Secretary of State. The State Tax Commission says that to sell or refinance, the owner must pay off the tax lien to get a clear title, and that when a lien is satisfied it records a Release of State Lien at the Secretary of State's office. Idaho Code 45-1908 gives the filing agency thirty days after satisfaction to file that release. The same thirty days applies to Health and Welfare once a child-support delinquency is satisfied.",
-          "Full payment is not the only route the statute allows. Idaho Code 63-3055 lets the Tax Commission release all or any portion of the property from an income tax lien where, among other grounds, all or part of the tax has been paid, and its certificate of release is conclusive evidence of the release. Whether it will do that for a given sale is the Commission's decision.",
-          "Two more points from the Commission. A tax lien is valid for five years unless a continuation is filed before it expires, and the continuation adds another five. When a married couple's tax debt is a joint liability, it records a lien against both spouses, and paying the one debt releases both.",
+          "The State Tax Commission says that to sell, the owner must pay off its tax lien to get a clear title. In a sale that payoff comes out of the price like any other lien. Idaho Code 45-1908 then gives the agency thirty days after the lien is satisfied to file its release with the Secretary of State, so the release can be filed after the closing that paid it.",
+          "Whether the Commission will release the house for less than the full balance is its own decision under Idaho Code 63-3055, and that request belongs well before a closing date is set. A joint debt between spouses carries a lien against each of them. The [liens guide](/guides/liens-and-judgments-when-selling-in-idaho) sets out the rules.",
         ],
-        claims: ["ls-istc-lien-filed-with-sos-attaches-to-house", "ls-istc-lien-five-years-and-release", "ls-state-lien-release-thirty-days", "ls-istc-partial-release-income-tax-lien", "ls-istc-joint-liability-both-spouses"],
+        claims: ["ls-istc-lien-filed-with-sos-attaches-to-house", "ls-state-lien-release-thirty-days", "ls-istc-partial-release-income-tax-lien", "ls-istc-joint-liability-both-spouses"],
       },
       {
-        heading: "Federal tax liens need lead time",
+        heading: "Federal tax liens: working back from the closing date",
         body: [
-          "The IRS can remove its lien from one specific property with a Certificate of Discharge. IRS Publication 783 says the application is made on Form 14135 and should be submitted at least 45 days before the date the certificate is needed. Where the debt is paid in full instead, the IRS says it releases the lien within 30 days of payment.",
+          "The IRS can remove its lien from one property with a Certificate of Discharge, and the timing runs backwards from the closing. IRS Publication 783 asks for the application, on Form 14135, at least 45 days before the date the certificate is needed. The application draws on the sale itself: it asks for the proposed sales contract, a title report and the proposed closing statement. So the price and terms are agreed first, and the 45 days run from there.",
+          "If the IRS approves, it sends a conditional commitment letter. Where part of the tax is paid from the sale, the certificate issues after the IRS receives the agreed payment, proof that the taxpayer has given up title, and the final settlement statement. Where the debt is paid in full instead, the IRS says it releases the lien within 30 days of payment.",
           "That lead time is the reason to mention a federal tax lien at the start. You set the closing date in a sale to us, so the date can be placed far enough out for the IRS to answer. A tax professional should handle the application.",
         ],
-        claims: ["ln-irs-discharge-apply-45-days", "ln-irs-discharge-subordination-withdrawal", "ln-irs-release-thirty-days"],
+        claims: ["ln-irs-discharge-apply-45-days", "ls-irs-discharge-application-attachments", "ls-irs-conditional-commitment-and-certificate", "ln-irs-release-thirty-days"],
       },
       {
-        heading: "What the IRS asks to see before it discharges a lien for a sale",
+        heading: "Who signs what when liens are paid at closing",
         body: [
-          "The sale itself, on paper. Publication 783's instructions for Form 14135 ask whether the proposed sales contract or purchase agreement, a title report and the proposed closing statement are attached, and ask for an appraisal by a disinterested third party. Without a title report, the applicant lists the encumbrances that have priority over the federal lien. Without a closing statement, the applicant itemizes the proposed costs, commissions and expenses of the sale.",
-          "If the application is approved, the applicant receives a conditional commitment letter. Where part of the tax is to be paid from the sale, the publication says not to send payment with the application. The certificate then issues after the IRS receives the agreed payment, proof that the taxpayer has been divested of title, and a copy of the final settlement statement. Under Idaho Code 45-202, certificates affecting a federal lien on real property are recorded with the county recorder.",
+          "The seller signs the deed. Idaho Code 55-601 lets a conveyance be made by a written instrument subscribed by the party disposing of the property, or by that party's agent authorized in writing.",
+          "Each lienholder signs its own release. Idaho Code 55-805 requires an instrument to be acknowledged by the person who executed it before it can be recorded, so a release meant for the record, such as a lender's release or a judgment creditor's satisfaction, is signed and acknowledged by the lienholder. For a deed of trust, the trustee reconveys on the beneficiary's written request. Some releases come from a public office instead: the Tax Commission files its own, the IRS issues its certificate, and a judgment paid into court under 10-1115 is released by the clerk.",
+          "Idaho law also allows a signer to appear before a notary by sight-and-sound communication technology, under Idaho Code 51-114A. Whether a given closing offers that is the closing agent's decision. The Ada County Recorder has no blank forms and points people to title companies for the forms to record. Once a loan is paid off, the Recorder does not send a deed or title. An old loan paid off but never released is a title problem rather than a lien, covered in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho).",
         ],
-        claims: ["ls-irs-discharge-application-attachments", "ls-irs-conditional-commitment-and-certificate", "ln-irs-discharge-partial-payment-or-no-value", "ls-federal-lien-real-property-county-recorder"],
+        claims: ["cl-deed-writing-subscribed-grantee-address", "cl-acknowledgment-required-to-record", "sk-reconveyance-on-performance", "ls-istc-lien-five-years-and-release", "ls-judgment-satisfied-by-paying-court-clerk", "cl-remote-notarization-satisfies-appearance", "sp-rec-ada-erecording-title-companies", "sp-rec-ada-no-title-sent-after-payoff"],
       },
       {
-        heading: "After the payoff: clearing the record",
+        heading: "How the liens are paid from the price",
         body: [
-          "Once a loan is paid at closing, Idaho Code 45-1514 has the trustee reconvey the deed of trust, and the Ada County Recorder does not send a deed or title after a payoff. An old loan paid off but never released is a title problem rather than a lien.",
+          "If you accept an offer, the title company runs its search, gathers a payoff figure from each lienholder and pays the liens from the price at closing. You receive what is left, and the closing statement shows each payment. Three weeks is realistic when the liens are simple. You pick the date, so it can be later when a lienholder needs time. The method behind our number is on [how we calculate an offer](/how-we-calculate-an-offer).",
         ],
-        claims: ["sk-reconveyance-on-performance", "sp-rec-ada-no-title-sent-after-payoff"],
       },
       {
         heading: "If the liens come to more than the house is worth",
         body: [
           "Then a sale at market price cannot pay them all, and we cannot make a lien go away. Whether a lienholder will accept less than it is owed is that lienholder's decision, and the conversation belongs with an Idaho attorney. Where the debt is the mortgage itself, our guide to [short sales and deeds in lieu](/guides/short-sale-vs-deed-in-lieu-in-idaho) explains what the lender has to agree to.",
-          "We will tell you early if the numbers do not work. A clear no in the first week is worth more to you than a contract that falls apart in the fourth.",
         ],
       },
       {
-        heading: "What a sale with liens looks like with us",
+        heading: "When listing beats a direct sale with liens",
         body: [
-          "Send the address and tell us what you know is recorded against it, or call (208) 779-4247. We come back with a number and the arithmetic behind it, in any condition and with nothing repaired first. If you accept, the title company runs its search, gathers the payoff figures and pays the liens from the price at closing. You receive what is left, and the closing statement shows each payment. Three weeks is realistic when the liens are simple; you pick the date, so it can be later when a lienholder needs time. The method behind the number is on [how we calculate an offer](/how-we-calculate-an-offer).",
-        ],
-      },
-      {
-        heading: "When you should list it instead",
-        body: [
-          "A lien does not lower what a house is worth. If the house is in good condition and the liens are small next to its value, listing it will usually leave you with more after they are paid, and we will say so.",
+          "A lien does not lower what a house is worth. If the house is in good condition and the liens are small next to its value, listing it will usually leave you with more after they are paid. Selling direct makes more sense when the house needs repairs you cannot fund before listing, or when a lienholder's deadline makes a fixed closing date worth more than the extra price.",
         ],
       },
     ],
@@ -1198,7 +1182,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Behind on Ada County property taxes? We buy the house before a tax deed issues, the tax is paid from the proceeds at closing, and you choose the date.",
     published: "2026-11-13",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["idaho-property-taxes-when-you-sell", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "We buy Boise and Ada County houses with property taxes owing, in any condition. The delinquent tax is paid to the county out of the price at closing, and you keep what is left. Idaho gives an owner three years from the date of delinquency before the county can take a tax deed, so there is usually time to choose, and the choice gets more expensive each month.",
@@ -1208,18 +1192,10 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "How long you have before a tax deed",
         body: [
-          "If Idaho real property with a delinquency is not redeemed within three years from the date of delinquency, the county tax collector must issue a tax deed in favour of the county. That can happen only after a notice of pending issue of tax deed has been given, by certified mail to record owners and parties in interest, no more than five months and no less than two months before the deed is set to issue.",
-          "The Ada County Treasurer describes its side of that: each January 1, real property with a three-year delinquency may be considered for tax deed. If you have received the certified letter, the three years are nearly spent and the date in it is the one that matters.",
+          "Three years from the date of delinquency. If the delinquency is not redeemed in that time, the county tax collector must issue a tax deed in favour of the county, after a notice of pending issue sent by certified mail two to five months before the deed is set to issue. The Ada County Treasurer considers three-year delinquencies each January 1 and holds a public hearing before a deed is recorded. If you have received the certified letter, the three years are nearly spent and the date in it is the one that matters.",
+          "Partial payments are accepted before the hearing, but they do not stop the tax deed process. The full sequence, and how it compares with a mortgage foreclosure, is in [tax deed vs foreclosure in Idaho](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
         ],
-        claims: ["id-tax-deed-three-year-delinquency", "id-tax-deed-notice-service", "sp-tx-ada-january-review-partial-payments"],
-      },
-      {
-        heading: "The Ada County tax deed steps",
-        body: [
-          "The Treasurer's own summary runs: a notice of pending issue of tax deed by certified mail two to five months before a hearing; a hearing open to the public and entered into the county minutes, where record owners and parties in interest may give evidence and testify; then, if the statutory requirements are met, a tax deed recorded in favour of the county.",
-          "One line on that page deserves attention. Partial payments are accepted before the hearing, but they do not stop the tax deed process. Paying part of the balance does not end it.",
-        ],
-        claims: ["sp-tx-ada-hearing-and-evidence", "sp-tx-ada-january-review-partial-payments"],
+        claims: ["id-tax-deed-three-year-delinquency", "id-tax-deed-notice-service", "sp-tx-ada-january-review-partial-payments", "sp-tx-ada-hearing-and-evidence"],
       },
       {
         heading: "Paying this year's bill does not pause an older year",
@@ -1234,7 +1210,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "What waiting costs",
         body: [
           "Idaho property taxes are due by December 20, or in two halves with the second due by June 20. The Ada County Treasurer states that a missed December installment draws a 2% late charge plus interest at 1% per month from the following January 1.",
-          "The Treasurer also applies payments to the oldest tax balance first. A partial payment therefore goes to the earliest delinquent year, which is the year the three-year clock is counting from. Our guide to [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) covers how the bill is split at a normal closing.",
+          "Because the Treasurer applies payments to the oldest tax balance first, a partial payment goes to the earliest delinquent year, which is the year the three-year clock is counting from. Our guide to [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell) covers the billing calendar, the exemption and deferrals when a house sells.",
         ],
         claims: ["pt-taxes-due-dec-20-two-halves", "pt-ada-late-charge-and-interest-rates", "id-tax-deed-three-year-delinquency"],
       },
@@ -1257,39 +1233,25 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "The tax is a lien on the house",
         body: [
-          "Idaho property tax is a first lien on the house, ahead of the mortgage, and it does not expire until it is paid. So a sale clears it at closing out of the proceeds. How property tax is handled at closing generally is in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell).",
+          "Idaho property tax is a first lien on the house, ahead of the mortgage, and it does not expire until it is paid or cancelled. In a sale the title company pays it from the price, provided the price covers it. How the year's bill is divided on the closing statement is in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho).",
         ],
         claims: ["ln-property-tax-first-lien-perpetual"],
       },
       {
-        heading: "If the tax deed has already issued",
+        heading: "If the tax deed has already issued, talk to an attorney first",
         body: [
-          "The record owner may still redeem after a tax deed issues to the county, but only until the county commissioners enter a contract of sale or transfer the property by county deed, and in any event no later than fourteen months from the date the deed issued.",
-          "The Treasurer says the public auction is held within 14 months of the tax deed, with a minimum bid that covers the delinquent taxes, late charges, interest and costs. Any excess goes first to parties in interest in lien priority, and what remains is returned to the record owners at the time the deed issued. That is a long way round compared with a sale you arrange. At that stage speak to an Idaho attorney before anything else.",
+          "The record owner can still redeem for a limited time by paying the delinquency, late charges, interest and costs, together with the taxes that kept accruing while the county held the deed. The right ends once the county contracts to sell or transfers the property, and no later than fourteen months after the deed issued. A sale at that stage has to fit around a redemption, which is for an Idaho attorney and the title company to work out. The redemption rules, and who is paid from any excess after a county auction, are in [the tax deed guide](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
         ],
-        claims: ["id-tax-deed-redemption-fourteen-months", "sp-tx-ada-auction-and-excess-proceeds"],
-      },
-      {
-        heading: "What redeeming after a tax deed puts back in your name",
-        body: [
-          "Redemption ends the county's interest. Under Idaho Code 63-1007, once the delinquency, late charges, accrued interest and costs are paid, the county tax collector issues a redemption deed in the name of the person redeeming, and the rights, title and interest the county acquired cease. Section 63-1010 adds that the tax deed, the delinquency it rests on, and all delinquencies for prior years then become null and void.",
-          "Taxes keep accruing while the county holds the deed. The statute has them extended on a valuation the assessor gives, including the current calendar year at the previous year's levies until the new levies are set. So the redemption figure covers the years since the deed as well. How a sale fits around a redemption is for an Idaho attorney and the title company to work out.",
-        ],
-        claims: ["tx-redemption-deed-and-later-taxes", "tx-redemption-deed-voids-tax-deed", "id-tax-deed-redemption-fourteen-months"],
-      },
-      {
-        heading: "Tax delinquency and mortgage foreclosure run on different clocks",
-        body: [
-          "A tax delinquency and a mortgage foreclosure are separate processes on very different timetables. The two are compared side by side in [tax deed vs foreclosure in Idaho](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
-        ],
+        claims: ["id-tax-deed-redemption-fourteen-months", "tx-redemption-deed-and-later-taxes"],
       },
       {
         heading: "Check the relief programs before you sell",
         body: [
-          "If you want to stay in the house, look at Idaho's property tax reduction first. It ranges from $250 up to a maximum of $1,500 depending on income, and it is open to owners in listed categories such as being 65 or older, widowed, blind or disabled. The Ada County Assessor says applications must be received between January 1 and April 15, and that applicants must apply every year.",
-          "Idaho also has a property tax deferral. It is not a way to hold the house and sell later without paying: a deferral ends on a sale, and the deferred tax and interest must be paid to the State Tax Commission within 180 days.",
+          "If you want to stay in the house, look at Idaho's property tax reduction first. It ranges from $250 up to a maximum of $1,500 depending on income, and it is open to owners in listed categories such as being 65 or older, widowed, blind or disabled. The Ada County Assessor says applications must be received between January 1 and April 15, and that applicants must apply every year. An owner whose home's current assessed value exceeds the greater of $400,000 or 200% of the county median for homes with the homeowner's exemption is referred to the deferral program instead.",
+          "Idaho's property tax deferral can now take in back taxes. Since a 2025 amendment to Idaho Code 63-714, a qualified owner may defer delinquencies along with their interest, late charges, costs and fees, and an application that includes more than two delinquent years is due by the first Monday in September. No deferral is granted without sufficient equity. The house must not secure a reverse mortgage, a home equity loan or line of credit, or a similar loan, and the encumbrances ahead of the deferral lien, plus any tax already deferred, must not exceed 80% of the current year's market value for assessment purposes.",
+          "A deferral is not a way to hold the house and sell later without paying. It ends on a sale, and the deferred tax and interest must be paid to the State Tax Commission within 180 days. The deferral rules are set out in full in [tax deed vs foreclosure in Idaho](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
         ],
-        claims: ["pt-circuit-breaker-max-and-value-threshold", "pt-circuit-breaker-claimant-categories", "pt-ada-circuit-breaker-apply-each-year", "pt-deferral-ends-on-sale-180-days"],
+        claims: ["pt-circuit-breaker-max-and-value-threshold", "pt-circuit-breaker-claimant-categories", "pt-ada-circuit-breaker-apply-each-year", "fvt-deferral-may-include-delinquencies", "fvt-deferral-sufficient-equity", "pt-deferral-ends-on-sale-180-days"],
       },
       {
         heading: "Can Ada County cancel delinquent taxes for hardship?",
@@ -1300,15 +1262,15 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["tx-hardship-cancellation-discretionary", "tx-ada-hardship-application-form", "tx-hardship-appeal-thirty-days"],
       },
       {
-        heading: "What a sale with back taxes looks like with us",
+        heading: "Closing ahead of a tax deed hearing",
         body: [
-          "Send the address, and the date on any Treasurer's notice, or call (208) 779-4247. We look at the parcel record and the house and come back with a number and the working behind it. We buy with our own capital and in any condition. If you accept, the purchase closes through a local title company on the date you choose. Three weeks is realistic, which can put the closing ahead of a hearing date. The title company pays the county from the price, and the closing statement shows the amount. The method is on [how we calculate an offer](/how-we-calculate-an-offer).",
+          "The date on a Treasurer's notice is the one to plan around. A sale to us closes through a local title company on the date you choose, in any condition, and three weeks is realistic, which can put the closing ahead of a hearing date. The title company pays the county from the price, and the closing statement shows the amount. How the offer figure is built is on [how we calculate an offer](/how-we-calculate-an-offer).",
         ],
       },
       {
-        heading: "When selling to us is the wrong answer",
+        heading: "When paying the county or listing serves you better",
         body: [
-          "If the only problem is the tax bill and the house is in good shape, paying the county or listing the house will usually leave you with more than our offer would. A direct sale earns its place when the house also needs work you cannot fund, or when the date on a notice is close. We will tell you which side of that line we think you are on.",
+          "If the only problem is the tax bill and the house is in good shape, paying the county or listing the house will usually leave you with more than our offer would. A direct sale fits when the house also needs work you cannot fund, or when the date on a notice is close. If keeping the house is the goal, the reduction, deferral and hardship routes on this page come first.",
         ],
       },
     ],
