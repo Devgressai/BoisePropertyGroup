@@ -8,7 +8,7 @@ import { CONSENT_CONTACT } from "@/lib/lead";
 const TITLE = "Privacy Policy";
 const DESCRIPTION =
   "What Boise Property Group collects when you ask for an offer, how we use it, who it goes to, and how calls and texts work.";
-const UPDATED = "November 13, 2026";
+const UPDATED = "December 11, 2026";
 
 export const metadata: Metadata = pageMetadata({ path: "/privacy-policy", title: TITLE, description: DESCRIPTION });
 
@@ -93,7 +93,7 @@ export default function PrivacyPolicy() {
       h: "Calls and text messages",
       body: (
         <>
-          <p>Sending the form requires your agreement to this:</p>
+          <p>The form offers an optional box for calls and texts. Ticking it is not a condition of an offer. If you tick it, you agree to this:</p>
           <blockquote>{CONSENT_CONTACT}</blockquote>
           <p>
             Reply STOP to any text and we will stop texting you. To stop calls as well, tell us on the

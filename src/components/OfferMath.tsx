@@ -15,8 +15,11 @@ import {
   ARV_MAX,
   ARV_DEFAULT,
   CONDITION_DEFAULT,
+  OFFER_RATES,
   type ConditionKey,
 } from "@/lib/offer-math";
+
+const pctOf = (r: number) => `${+(r * 100).toFixed(2)}%`;
 
 /**
  * "How an offer is calculated": the four lines, as a working tool, plus what
@@ -104,13 +107,13 @@ export default function OfferMath({ compact = false }: { compact?: boolean } = {
     },
     {
       t: "List it as it stands",
-      sub: `No work first · about ${asIs.months + 1}–${asIs.months + 2} months`,
+      sub: `No work first · about ${asIs.months} months`,
       net: asIs.net,
       rows: [["Sale price", asIs.price, false], ["Commission", asIs.commission, true], ["Your closing costs", asIs.closing, true], [`Holding it ~${asIs.months} months`, asIs.carrying, true]] as const,
     },
     {
       t: "Do the work, then list",
-      sub: `Full value · about ${reno.months}–${reno.months + 2} months`,
+      sub: `Full value · about ${reno.months} months`,
       net: reno.net,
       rows: [["Sale price", reno.price, false], ["Repairs you pay first", reno.repairs, true], ["Commission", reno.commission, true], ["Your closing costs", reno.closing, true], [`Holding it ~${reno.months} months`, reno.carrying, true]] as const,
     },
@@ -282,11 +285,10 @@ export default function OfferMath({ compact = false }: { compact?: boolean } = {
             <p className="mt-4 max-w-[46rem] text-sm leading-relaxed">
             Each &ldquo;you keep&rdquo; figure is before any mortgage payoff, liens and taxes on the
             sale, which come out of the same number at closing. The ranges are the figure plus or
-            minus 4%, to avoid false precision; they are not a forecast. Listing figures assume a
-            5% commission and 1% seller closing costs. Both are assumptions for the example:
-            commissions are negotiable and yours may differ. The first column shows no listing
-            commission because no listing agent is involved, and any closing costs that fall to
-            you in a sale to us are stated in the written offer.
+            minus {pctOf(OFFER_RATES.rangeBand)}, to avoid false precision; they are not a forecast. Listing figures assume a{" "}
+            {pctOf(OFFER_RATES.commission)} commission and {pctOf(OFFER_RATES.sellerClosing)} seller closing costs. Both are assumptions for the example,
+            and your own listing agreement states the commission you actually agree. The first column
+            shows no listing commission because no listing agent is involved.
           </p>
           )}
         </div>

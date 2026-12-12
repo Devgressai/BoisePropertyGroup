@@ -79,7 +79,7 @@ export default function EvidenceAppendix({
             "Every factual statement above is traced to a published source, quoted below in the source's own words. Statutes and county practice change; each entry carries the date we last checked it."}
         </p>
 
-        <div className="mt-9 space-y-10">
+        <div className="mt-9 space-y-7">
           {grouped.map(({ source, entries }) => (
             <div key={source.url}>
               <h3 className="text-[1rem] font-semibold leading-snug text-[var(--bpg-ink)]">
@@ -113,6 +113,17 @@ export default function EvidenceAppendix({
                   </details>
                 );
               })()}
+              {/*
+               * Collapsed per source (audit 2026-12-11). Expanded, the appendix
+               * ran longer than the article on most guides (4,586 words against
+               * 1,616 on one) and each entry re-stated the body. The verbatim
+               * quotes stay in the HTML and one click away; the visible page is
+               * the article plus a source list.
+               */}
+              <details className="mt-3">
+                <summary className="cursor-pointer text-[0.85rem] text-[var(--bpg-muted)] underline decoration-[var(--bpg-border-strong)] underline-offset-4">
+                  {entries.length === 1 ? "The quoted text" : `The quoted text (${entries.length} passages)`}
+                </summary>
               <ul className="mt-4 space-y-5">
                 {entries.map((c) => (
                   <li key={c.id}>
@@ -134,6 +145,7 @@ export default function EvidenceAppendix({
                   </li>
                 ))}
               </ul>
+              </details>
             </div>
           ))}
         </div>

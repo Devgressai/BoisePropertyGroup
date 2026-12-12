@@ -57,6 +57,8 @@ export interface TopicPage {
  * model comes from src/lib/offer-math.ts, the same file the worksheet runs on.
  * If the owner changes a rate there, these sentences change with it.
  */
+const monthsWord = (n: number) => (["zero", "one", "two", "three", "four", "five", "six"][n] ?? String(n));
+
 export const EXAMPLE_ARV = 400_000;
 const pct = (r: number) => `${+(r * 100).toFixed(2)}%`;
 const tier = (k: ConditionKey) => CONDITION_TIERS.find((t) => t.key === k)!;
@@ -97,7 +99,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling an inherited house in Boise or Ada County: after distribution, with a mortgage or reverse mortgage, taxes, and several heirs. Any condition, your date.",
     published: "2026-11-12",
-    updated: "2026-11-26",
+    updated: "2026-12-10",
     guides: ["selling-an-inherited-house-in-idaho", "selling-a-house-in-probate-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho", "reverse-mortgage-after-the-borrower-dies-in-idaho"],
     intro: [
       "Yes. We buy inherited houses in Boise and across Ada County in whatever condition the estate finds them, and whoever is selling sets the closing date. The first question is not the price but who has authority to sign: the personal representative while the estate is open, or the heir once the house has been distributed. Which questions follow, from a mortgage still on the house to heirs who want different things, is what this page covers.",
@@ -200,7 +202,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy probate houses in Boise and Ada County, in any condition, with our own capital. The personal representative signs; the estate picks the closing date.",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-10",
     guides: ["selling-a-house-in-probate-in-idaho", "selling-an-inherited-house-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho"],
     intro: [
       "Yes, a house can be sold while it is in probate in Idaho, and we buy probate houses in Boise and across Ada County in whatever condition the estate finds them. The person who signs is the appointed personal representative, once letters have issued, and in most estates that person can sell without a court order unless the will or a formal proceeding says otherwise. The estate sets the closing date.",
@@ -337,7 +339,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling a house as-is in Idaho? We buy in Boise and across Ada County with no repairs. What Idaho disclosure still asks of you, and how condition is priced.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["idaho-seller-disclosure-when-selling-as-is", "selling-a-house-with-unpermitted-work-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county", "how-a-property-sale-closes-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
       "Yes. You can sell a house as-is in Idaho, and we buy houses in Boise and the rest of Ada County in any condition without asking for a single repair. As-is decides who fixes the house: nobody. It does not switch off Idaho's disclosure law. The seller of a one-to-four unit home still owes the property condition disclosure form unless the transfer is one of the statutory exemptions. A house damaged by fire or water is covered in [selling a fire-damaged house in Ada County](/guides/selling-a-fire-damaged-house-in-ada-county).",
@@ -468,7 +470,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy rentals with tenants in place in Boise and across Ada County, up to a fourplex. What Idaho law says happens to the lease, the deposit and notice.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["selling-a-rental-with-tenants-in-idaho"],
     intro: [
       "Yes. You can sell an Idaho rental with the tenants still living in it, and we buy occupied and vacant rentals up to a fourplex in Boise and across Ada County. A sale does not end a tenancy by itself. When an Idaho rental changes hands during a tenancy, the new owner becomes liable for refunding the tenants' security deposits, so the deposits are part of the deal rather than an afterthought.",
@@ -586,7 +588,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Behind on payments in Boise or Ada County? We buy before the trustee's sale, the loan is paid off at closing, and you pick the date. Any condition.",
     published: "2026-11-12",
-    updated: "2026-12-08",
+    updated: "2026-12-10",
     guides: ["how-to-avoid-foreclosure-in-idaho", "idaho-foreclosure-timeline", "short-sale-vs-deed-in-lieu-in-idaho", "after-a-foreclosure-sale-in-idaho", "foreclosure-rescue-scams-in-idaho", "bankruptcy-and-foreclosure-in-idaho", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "If a house in Boise or elsewhere in Ada County is heading toward a trustee's sale, selling it before the sale date is one option the owner still has. If the property is worth more than what is owed, it is the option that can leave the difference with the owner rather than at the auction. Idaho requires notice of a trustee's sale at least 120 days before the sale, so the clock is real but not instant.",
@@ -831,7 +833,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy manufactured homes on their own land in Boise and Ada County. Real or personal property, where the title went, and what to check before you sell.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["selling-a-manufactured-home-in-idaho"],
     intro: [
       "We buy manufactured homes on their own land in Boise and across Ada County, in any condition. The first thing to establish is whether the home has been converted to real property, because in Idaho that decides how it is sold, how it is assessed, where its title went, and whether it can legally be moved.",
@@ -948,7 +950,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy houses in a Boise or Ada County divorce, in any condition, with one closing date both spouses set at a local title company. Both must sign.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["selling-a-house-during-a-divorce-in-idaho"],
     intro: [
       "When both spouses agree to sell, we buy the house directly, in any condition, with a closing date you both set, through a local title company. If the house is community real estate, Idaho requires both spouses to join in the sale agreement and the deed, so [in Boise](/sell-my-house-fast-boise-id) or anywhere else in the state a sale only works when you are both ready to sign.",
@@ -1069,7 +1071,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy Boise and Ada County houses with judgment, tax, HOA or mechanic's liens on title. How each lien is paid at closing and what the title search shows.",
     published: "2026-11-13",
-    updated: "2026-12-08",
+    updated: "2026-12-10",
     guides: ["liens-and-judgments-when-selling-in-idaho", "how-a-property-sale-closes-in-idaho"],
     intro: [
       "Yes, we buy houses in Boise and across Ada County that have liens or judgments recorded against them. A lien is a claim against the property for a debt. In a sale it is paid out of the price at closing, so the first question is whether the price covers what is owed. Older problems, such as a loan paid off but never released, are covered in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho). We buy with our own capital, the purchase closes through a local title company, and you choose the date.",
@@ -1200,7 +1202,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Behind on Ada County property taxes? We buy the house before a tax deed issues, the tax is paid from the proceeds at closing, and you choose the date.",
     published: "2026-11-13",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["idaho-property-taxes-when-you-sell", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "We buy Boise and Ada County houses with property taxes owing, in any condition. The delinquent tax is paid to the county out of the price at closing, and you keep what is left. Idaho gives an owner three years from the date of delinquency before the county can take a tax deed, so there is usually time to choose, and the choice gets more expensive each month.",
@@ -1433,7 +1435,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling an empty house in Boise or Ada County: the homeowner's exemption, utility bills that stay with the property, taxes, disclosure, and a direct sale.",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-10",
     guides: ["utilities-when-you-sell-a-house-in-ada-county", "idaho-property-taxes-when-you-sell", "selling-an-inherited-house-in-idaho"],
     intro: [
       "Yes, we buy vacant houses in Boise and across Ada County as they stand, and you choose the closing date. An empty house keeps costing money while it waits: in Idaho the homeowner's exemption is tied to occupying the home, and in most Ada County cities an unpaid utility balance stays with the property rather than the person who used the service. This page sets out those rules before you decide how to sell.",
@@ -1654,7 +1656,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "The formula behind our Boise cash offers, line by line: repair cost by condition, holding and resale costs, our margin, and how it compares with listing.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     guides: ["how-a-property-sale-closes-in-idaho"],
     intro: [
       "Every offer we make on a house is built from four numbers: what the house would be worth after the work it needs, what that work costs, what it costs us to hold and resell the property, and the margin we run on. The offer is the first number minus the other three. We state the rates we use, you set the value and the condition in the worksheet on this page, and the arithmetic does the rest.",
@@ -1724,8 +1726,8 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "How the worksheet sets this against listing",
         body: [
           `The worksheet also shows two listing routes for the same house, on stated assumptions: a ${pct(OFFER_RATES.commission)} commission and ${pct(OFFER_RATES.sellerClosing)} of seller closing costs. Those are the model's assumptions, not market rates. Your listing agreement states the commission you actually agree.`,
-          `Listing as it stands prices the house below its finished value by the cost of the work and by a further discount for selling it unfinished (${asIsDiscounts()}), then takes off the commission, closing costs and two months of holding at the same monthly rate. Doing the work first and then listing takes off the work, the commission and closing costs on the full value, and holding for two months longer than our own estimate for that condition.`,
-          "The worksheet shows what you keep on each route as a band of 4% either side, to avoid false precision. It is not a forecast. [Direct sale or listing](/cash-offer-vs-listing-idaho) runs the comparison on an example house and says when listing wins.",
+          `Listing as it stands prices the house below its finished value by the cost of the work and by a further discount for selling it unfinished (${asIsDiscounts()}), then takes off the commission, closing costs and ${monthsWord(OFFER_RATES.asIsListingMonths)} months of holding at the same monthly rate. Doing the work first and then listing takes off the work, the commission and closing costs on the full value, and holding for ${monthsWord(OFFER_RATES.listingExtraMonths)} months longer than our own estimate for that condition.`,
+          `The worksheet shows what you keep on each route as a band of ${pct(OFFER_RATES.rangeBand)} either side, to avoid false precision. It is not a forecast. [Direct sale or listing](/cash-offer-vs-listing-idaho) runs the comparison on an example house and says when listing wins.`,
         ],
       },
       {

@@ -45,6 +45,11 @@ const MARGIN_RATE = 0.09;
 /** Listing side: agent commission and the seller's own closing costs. */
 const COMMISSION_RATE = 0.05;
 const SELLER_CLOSING_RATE = 0.01;
+/** Months of holding on the list-it-as-it-stands route, and extra months when you do the work first. */
+const AS_IS_LISTING_MONTHS = 2;
+const LISTING_EXTRA_MONTHS = 2;
+/** The ± band every "you keep" figure is shown in, so nothing reads as false precision. */
+const RANGE_BAND = 0.04;
 
 /**
  * The same rates, read-only, so page prose that states them is generated from
@@ -56,6 +61,9 @@ export const OFFER_RATES = {
   margin: MARGIN_RATE,
   commission: COMMISSION_RATE,
   sellerClosing: SELLER_CLOSING_RATE,
+  asIsListingMonths: AS_IS_LISTING_MONTHS,
+  listingExtraMonths: LISTING_EXTRA_MONTHS,
+  rangeBand: RANGE_BAND,
 } as const;
 
 /** Bounds of the worksheet's value input. Outside them the model is not meant to be read. */
@@ -93,7 +101,7 @@ export function calculateAsIsListing(rawArv: number, condition: ConditionKey) {
   const price = Math.round(arv * (1 - tier.repairRate - tier.asIsDiscount));
   const commission = Math.round(price * COMMISSION_RATE);
   const closing = Math.round(price * SELLER_CLOSING_RATE);
-  const months = 2;
+  const months = AS_IS_LISTING_MONTHS;
   const carrying = Math.round(arv * MONTHLY_CARRY_RATE * months);
   return { price, commission, closing, carrying, months, net: price - commission - closing - carrying };
 }
@@ -108,13 +116,13 @@ export function calculateListing(rawArv: number, condition: ConditionKey) {
   const repairs = Math.round(arv * tier.repairRate);
   const commission = Math.round(arv * COMMISSION_RATE);
   const closing = Math.round(arv * SELLER_CLOSING_RATE);
-  const months = tier.months + 2;
+  const months = tier.months + LISTING_EXTRA_MONTHS;
   const carrying = Math.round(arv * MONTHLY_CARRY_RATE * months);
   return { price: arv, repairs, commission, closing, carrying, months, net: arv - repairs - commission - closing - carrying };
 }
 
 /** A ± band around a figure, so nothing reads as false precision. */
-export function range(value: number, pct = 0.04) {
+export function range(value: number, pct = RANGE_BAND) {
   const d = Math.round(value * pct);
   return { low: value - d, high: value + d };
 }

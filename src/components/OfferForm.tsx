@@ -225,7 +225,7 @@ export default function OfferForm({
             Change
           </button>
         </p>
-        <p className="mt-1 text-xs text-[var(--bpg-muted)]">Step 2 of 2. Name, phone and the consent box are required; everything else is optional.</p>
+        <p className="mt-1 text-xs text-[var(--bpg-muted)]">Step 2 of 2. Name and phone are required; the call and text box and everything else are optional.</p>
 
         <div className="mt-5 grid gap-4">
           <div>

@@ -110,7 +110,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             {/* Guides are where search lands, so the selling page is offered up top, once, plainly. */}
             {sellPages.length > 0 && (
               <aside aria-labelledby="sell-as-is" className="mt-9 max-w-[44rem] border-l-2 border-[var(--bpg-brass)] pl-5">
-                <p id="sell-as-is" className="eyebrow text-[var(--bpg-warm)]">If you would rather sell as-is</p>
+                <p id="sell-as-is" className="eyebrow text-[var(--bpg-warm)]">If you would rather sell</p>
                 <p className="mt-3 leading-relaxed text-[var(--bpg-ink)]">
                   {g.handoff ?? DEFAULT_HANDOFF} {AS_IS_FACTS}
                 </p>

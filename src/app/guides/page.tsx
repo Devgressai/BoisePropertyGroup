@@ -45,9 +45,13 @@ export default function GuidesHub() {
                 <ol className="grid gap-x-12 md:grid-cols-2">
                   {list.map((g) => (
                     <li key={g.slug} className="border-b border-[var(--bpg-border)]">
-                      <Link href={`/guides/${g.slug}`} className="group block h-full py-7 no-underline">
-                        <h3 className="display-md text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-brass)] group-hover:underline-offset-4">{g.h1}</h3>
-                        <p className="mt-2.5 leading-relaxed text-[var(--bpg-muted)]">{g.description}</p>
+                      {/*
+                       * Short title only (audit 2026-12-11). Cards used to repeat each guide's
+                       * H1 and meta description, so the hub matched every guide's own query
+                       * and Google showed it above the FSBO guide for that guide's query.
+                       */}
+                      <Link href={`/guides/${g.slug}`} className="group block h-full py-5 no-underline">
+                        <h3 className="text-[1.15rem] font-semibold leading-snug text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-brass)] group-hover:underline-offset-4">{g.title}</h3>
                       </Link>
                     </li>
                   ))}
