@@ -25,7 +25,7 @@ const CITED = [...new Set([...ASSETS, ...EXPLAINERS].flatMap((p) => lineFor(p.sl
 
 const TITLE = "We Buy Commercial Property in Ada County, Idaho";
 const DESCRIPTION =
-  "We buy multifamily, industrial and mixed-use commercial property across Ada County with our own capital, closing through a local title company.";
+  "We buy industrial, multifamily, office, retail and mixed-use property and commercial land across Ada County with our own capital, closing through a local title company.";
 
 export const metadata: Metadata = pageMetadata({ path: "/commercial", title: TITLE, description: DESCRIPTION });
 
@@ -57,13 +57,13 @@ export default function CommercialHub() {
             <div className="mt-8 max-w-[42rem] space-y-4">
               <p className="lede text-[var(--bpg-muted)]">
                 Above four units, and across office, industrial and retail, a property stops
-                being valued by comparison to its neighbours and starts being valued on the
-                income it produces. That single change is behind almost everything else that
-                is different about selling one.
+                being valued mainly by comparison to its neighbours and starts being valued
+                mainly on the income it produces. That single change is behind almost everything
+                else that is different about selling one.
               </p>
               <p className="lede text-[var(--bpg-muted)]">
-                We buy industrial, multifamily from five units up, office and commercial land
-                in Boise and across Ada County.
+                We buy industrial, multifamily from five units up, office, retail, mixed-use and
+                commercial land in Boise and across Ada County.
               </p>
             </div>
           </div>
@@ -134,10 +134,9 @@ export default function CommercialHub() {
               share the districts page above.
             </p>
             <p className="leading-relaxed">
-              We buy commercial and development land as well, and have not written a page
-              about it: almost everything we hold that touches land is an overlay applying to
-              every asset class equally, which distinguishes nothing. If you own commercial
-              ground and want to talk about it, the form is the same one. Tell us the address.
+              Commercial and development land is covered on{" "}
+              <Link href="/sell-land-idaho" className="underline decoration-[var(--bpg-border-strong)] underline-offset-4">selling land in Ada County</Link>.
+              The form is the same one. Tell us the address.
             </p>
           </div>
         </div>

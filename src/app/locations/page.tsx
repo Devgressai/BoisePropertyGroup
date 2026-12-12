@@ -58,6 +58,11 @@ export default function Locations() {
               child, each resting on claims the child page carries in full. */}
           <section aria-labelledby="countywide">
             <h2 id="countywide" className="display-lg text-[var(--bpg-ink)]">The same everywhere in the county</h2>
+            <p className="mt-4 max-w-[46rem] leading-relaxed">
+              Six things work the same way wherever the parcel is in the county. The{" "}
+              <Link href="/sell-my-house-fast-ada-county" className="underline decoration-[var(--bpg-border-strong)] underline-offset-4">Ada County page</Link>{" "}
+              sets each one out in full.
+            </p>
             <ul className="mt-6 grid max-w-[52rem] gap-x-10 sm:grid-cols-2">
               {LOCATIONS_COUNTYWIDE.map((l) => (
                 <li key={l.slug} className="border-t border-[var(--bpg-border)] py-4 leading-relaxed">

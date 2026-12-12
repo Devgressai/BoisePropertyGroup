@@ -509,11 +509,47 @@ export function guideBySlug(slug: string): Guide | undefined {
  * cluster in the Guide type belongs to exactly one group, so a new guide
  * appears under a heading without an edit here.
  */
-export const GUIDE_GROUPS: { id: string; h: string; clusters: Guide["cluster"][] }[] = [
-  { id: "distress", h: "Foreclosure and missed payments", clusters: ["distress"] },
-  { id: "estate", h: "Inherited property and probate", clusters: ["estate", "probate"] },
-  { id: "money", h: "Liens and taxes", clusters: ["liens", "property-tax"] },
-  { id: "sale", h: "Disclosure and closing", clusters: ["disclosure", "closing"] },
-  { id: "people", h: "Divorce and tenants", clusters: ["divorce", "tenants"] },
-  { id: "land", h: "Land, wells and manufactured homes", clusters: ["land", "well-septic", "manufactured"] },
+export const GUIDE_GROUPS: { id: string; h: string; intro: string; clusters: Guide["cluster"][] }[] = [
+  {
+    id: "distress",
+    h: "Foreclosure and missed payments",
+    intro: "Which guide you need depends on what was missed, the mortgage or the property tax, and how far the process has gone. The options narrow sharply once a trustee's sale has happened.",
+    clusters: ["distress"],
+  },
+  {
+    id: "estate",
+    h: "Inherited property and probate",
+    intro: "Start with how the property is leaving the owner's name: through the court, through a trust, by survivorship, or not yet at all. That decides who can sign the deed. A house shared with a living co-owner sits here too, because the same question of who signs applies.",
+    clusters: ["estate", "probate"],
+  },
+  {
+    id: "money",
+    h: "Liens and taxes",
+    intro: "These cover what comes out of the price before you see it and what the sale may cost afterwards: recorded liens and judgments, the year's property tax, and federal and state tax on the gain.",
+    clusters: ["liens", "property-tax"],
+  },
+  {
+    id: "condition",
+    h: "Disclosure and property condition",
+    intro: "Idaho's disclosure duty turns on who is selling and what kind of property it is. The condition guides cover problems with rules of their own in Ada County: work done without a permit, fire and water damage, and a flood zone.",
+    clusters: ["disclosure"],
+  },
+  {
+    id: "closing",
+    h: "Closing, costs and title",
+    intro: "The mechanics of the sale itself, from what the house might fetch to what is left after costs, and the title, HOA and utility steps that are cleared before the deed records. Selling without an agent, or from another state, changes who handles each step.",
+    clusters: ["closing"],
+  },
+  {
+    id: "people",
+    h: "Divorce, tenants and occupants",
+    intro: "Here the question is who else has a right to be in the house or on the deed: a spouse in a divorce, a tenant with a lease, or someone living there with no right at all.",
+    clusters: ["divorce", "tenants"],
+  },
+  {
+    id: "land",
+    h: "Land, wells and manufactured homes",
+    intro: "Property that is not a house on a city lot: raw land and acreage, a home on a private well or septic system, and a manufactured home that may count as real or personal property.",
+    clusters: ["land", "well-septic", "manufactured"],
+  },
 ];

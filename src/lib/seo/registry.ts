@@ -57,7 +57,7 @@ const PLACE_UPDATED: Record<string, string> = {
   "sell-my-house-fast-ada-county": "2026-11-26",
 };
 const placeUpdated = (slug: string) => PLACE_UPDATED[slug] ?? PLACE_CONTENT_UPDATED;
-const COMMERCIAL_CONTENT_UPDATED = "2026-11-26";
+const COMMERCIAL_CONTENT_UPDATED = "2026-12-11";
 
 /** Place pages that have earned an index — the SAME gate the route uses. */
 export function publishedPlaces() {
@@ -101,8 +101,8 @@ export function registry(): PageEntry[] {
     { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-08" },
     { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-11" },
     { path: "/locations", label: "Areas we buy in", kind: "hub", stage: "bofu", parent: "/", updated: "2026-11-18" },
-    { path: "/guides", label: "Guides", kind: "hub", stage: "tofu", parent: "/", updated: "2026-11-26" },
-    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-11-26" },
+    { path: "/guides", label: "Guides", kind: "hub", stage: "tofu", parent: "/", updated: "2026-12-11" },
+    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-12-11" },
   ];
 
   if (contentFor(county.slug)) {
@@ -158,12 +158,16 @@ export function nextSteps(path: string): NextStep[] {
 
   const compare = { href: "/cash-offer-vs-listing-idaho", label: "Direct sale or listing?", note: "An honest comparison, and when to list." };
   const offerMath = { href: "/how-we-calculate-an-offer", label: "How we calculate an offer", note: "The four numbers, all shown to you." };
+  // Commercial readers get commercial next steps, not the residential listing comparison.
+  const commercialValue = { href: "/commercial/how-value-is-determined", label: "How commercial value is determined", note: "Income, the assessor's number, and why a deed shows no price." };
+  const commercialHub = { href: "/commercial", label: "Commercial property we buy", note: "Industrial, multifamily, office and retail." };
   // A guide hands its reader to the situation page that buys what it explains.
   const situation = e.kind === "guide" ? situationForGuide(path.replace("/guides/", "")) : undefined;
   const sell = situation ? { href: `/${situation.slug}`, label: situation.h1, note: "When you are ready to sell." } : undefined;
 
   const pick =
-    e.stage === "tofu" ? [...(sell ? [sell] : []), compare, howItWorks, whatWeBuy]
+    path.startsWith("/commercial") ? [commercialValue, commercialHub, whatWeBuy]
+    : e.stage === "tofu" ? [...(sell ? [sell] : []), compare, howItWorks, whatWeBuy]
     : e.kind === "situation" ? [offerMath, compare, about]
     : e.kind === "decision" ? [whatWeBuy, offerMath, areas]
     : e.stage === "mofu" ? [compare, whatWeBuy, guidesHub]

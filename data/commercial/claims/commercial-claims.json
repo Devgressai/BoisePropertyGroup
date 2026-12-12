@@ -2055,6 +2055,118 @@
       ],
       "jurisdiction": "unincorporated Ada County, Idaho",
       "notes": "Ordinance No. 1002 Tables 8-2-19-1, 8-2-20-1, 8-2-21-1, read row by row: height 50', frontage 30', interior side 0' / 15' abutting residential, rear 0' / 15' abutting residential, identical across M1, M2 and M3. The county's residential adjacency rule is a flat 15 feet, unlike Boise's acreage-scaled 30/50/100. ⚠️ Tabled figures are the unconstrained case; the notes refer to Table 8-2-2-1 and Chapter 4 use standards."
+    },
+    {
+      "id": "boise-r2-allows-multiple-family",
+      "claim": "Boise's R-2 Residential Compact district is intended to provide a flexible mix of compact detached, attached and multiple-family housing as well as civic, community and limited commercial uses. Its codified table states no maximum density and caps building height at four stories not to exceed 45 feet.",
+      "quotedLanguage": "The R-2 district is intended to provide a flexible mix of compact detached, attached, and Multiple-Family housing as well as civic, community, and limited commercial uses. ... D Building Height 4 stories not to exceed 45 ft.",
+      "assetClass": [
+        "multifamily",
+        "land"
+      ],
+      "entity": [
+        "city:boise-city"
+      ],
+      "topic": [
+        "zoning",
+        "multifamily",
+        "differentiation"
+      ],
+      "sourceIds": [
+        "boise-code-11-02-11-r3"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Boise, Idaho",
+      "temporalStatus": "CURRENT",
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "freshnessClass": "SLOW-CHANGING",
+      "notes": "Added 2026-12-11 (audit batch I) to give the multifamily page apartment-only material in place of text it had duplicated from the valuation and districts pages. Verified 2026-12-11 against the cached codified capture accessed 2026-09-10; amlegal still returns a bot challenge to the fetcher, so no fresh capture was possible. The R-2 table (11-02.9) sits on the same codified page as R-3 (11-02.11). Its density cell reads N/A with no marker, like R-3. ⚠️ No stated maximum density is not unlimited density: lot area, setbacks and the height cap still bind.",
+      "verificationFlag": null
+    },
+    {
+      "id": "boise-r3-purpose-and-third-story-side-setback",
+      "claim": "Boise's R-3 Residential Urban district is intended to provide predominantly residential development near retail, employment, transit and other concentrated uses. Its interior side setback is 5 feet, or 10 feet for the third story or higher of a building when abutting a single-story building.",
+      "quotedLanguage": "The R-3 district is intended to provide predominantly residential development near retail, employment, transit, and other concentrated uses, as well as supportive civic, public, institutional uses, and limited commercial uses. ... [3] For the third story or higher of a building when abutting a single-story building.",
+      "assetClass": [
+        "multifamily",
+        "land"
+      ],
+      "entity": [
+        "city:boise-city"
+      ],
+      "topic": [
+        "zoning",
+        "multifamily",
+        "differentiation"
+      ],
+      "sourceIds": [
+        "boise-code-11-02-11-r3"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Boise, Idaho",
+      "temporalStatus": "CURRENT",
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "freshnessClass": "SLOW-CHANGING",
+      "notes": "Added 2026-12-11 (audit batch I) to give the multifamily page apartment-only material in place of text it had duplicated from the valuation and districts pages. Verified 2026-12-11 against the cached codified capture accessed 2026-09-10; amlegal still returns a bot challenge to the fetcher, so no fresh capture was possible. The table reads 'Interior Side [2] 5 ft. or 10 ft. [3]'; note [2] removes the setback between single-family attached dwellings and note [3] is quoted. The same note appears on the R-2 table.",
+      "verificationFlag": null
+    },
+    {
+      "id": "eagle-multifamily-prohibited-r1-to-r5-unless-pud",
+      "claim": "Eagle sets gross density in an R district by the numeral following the R, which designates the maximum number of dwelling units per acre, and prohibits multi-family and two-family units or developments in R-1 through R-5 unless approved as part of a planned unit development.",
+      "quotedLanguage": "Gross density in an R district shall be determined according to the numeral following the R. The numeral designates the maximum number of dwelling units per acre. Multi-family and two-family units/developments are prohibited in R-1, R-2, R-3, R-4 and R-5 zoning districts, unless approved as part of a planned unit development (PUD).",
+      "assetClass": [
+        "multifamily",
+        "land"
+      ],
+      "entity": [
+        "city:eagle"
+      ],
+      "topic": [
+        "zoning",
+        "multifamily",
+        "differentiation"
+      ],
+      "sourceIds": [
+        "eagle-code-8-2-1"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "freshnessClass": "SLOW-CHANGING",
+      "notes": "Added 2026-12-11 (audit batch I) to give the multifamily page apartment-only material in place of text it had duplicated from the valuation and districts pages. Verified 2026-12-11 against the cached codified capture accessed 2026-09-10; amlegal still returns a bot challenge to the fetcher, so no fresh capture was possible. From the R RESIDENTIAL DISTRICT purpose in 8-2-1. Says nothing about R districts numbered above 5; do not extend it to them.",
+      "verificationFlag": null
+    },
+    {
+      "id": "eagle-multifamily-conditional-only-cbd-mu",
+      "claim": "Eagle's official schedule of district regulations lists a multi-family dwelling as a conditional use in two districts only, CBD Central Business and MU Mixed Use, and leaves every other column blank. Under the schedule's own rule a conditional use needs a conditional use permit and/or a development agreement, and a use with no letter in a district's column is prohibited there.",
+      "quotedLanguage": "if \"C\" appears, the use is only allowed upon the issuance of a conditional use permit and/or a development agreement upon rezone to an MU or BP zoning designation; if no letter appears the use is prohibited.",
+      "assetClass": [
+        "multifamily",
+        "land"
+      ],
+      "entity": [
+        "city:eagle"
+      ],
+      "topic": [
+        "zoning",
+        "multifamily",
+        "differentiation"
+      ],
+      "sourceIds": [
+        "eagle-code-8-2-4"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Eagle, Idaho",
+      "temporalStatus": "CURRENT",
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "freshnessClass": "SLOW-CHANGING",
+      "notes": "Added 2026-12-11 (audit batch I) to give the multifamily page apartment-only material in place of text it had duplicated from the valuation and districts pages. Verified 2026-12-11 against the cached codified capture accessed 2026-09-10; amlegal still returns a bot challenge to the fetcher, so no fresh capture was possible. The schedule is 8-2-3; amlegal renders the whole chapter, so the 8-2-4 capture carries it. The CBD and MU columns were read from the table's cell positions in the cached HTML (16 district columns A, A-R, R-E, R, L-O, C-A, C-1, C-2, C-3, CBD, M-1, BP, M-2, M-3, PS, MU; 'C' in columns 10 and 16 only). The planned-unit-development row is a separate route and is conditional in most districts; do not say multi-family is impossible elsewhere.",
+      "verificationFlag": null
     }
   ]
 }
