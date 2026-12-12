@@ -18,6 +18,7 @@ import NextSteps from "@/components/NextSteps";
 import Inline from "@/lib/content/Inline";
 import { sellPagesForGuide, publishedTopics } from "@/lib/seo/registry";
 import { placesForGuide } from "@/lib/seo/internalLinks";
+import { NOT_ADVICE } from "@/data/topic-pages";
 
 export const dynamicParams = false;
 
@@ -106,6 +107,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               {content.intro.map((p) => (
                 <p key={p.slice(0, 40)} className="lede text-[var(--bpg-muted)]"><Inline text={p} /></p>
               ))}
+              <p className="text-sm leading-relaxed text-[var(--bpg-muted)]">{NOT_ADVICE}</p>
             </div>
             {/* Guides are where search lands, so the selling page is offered up top, once, plainly. */}
             {sellPages.length > 0 && (

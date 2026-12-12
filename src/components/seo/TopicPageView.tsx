@@ -8,7 +8,7 @@ import NextSteps from "@/components/NextSteps";
 import EvidenceAppendix from "@/components/seo/EvidenceAppendix";
 import Inline from "@/lib/content/Inline";
 import ArticleBody, { LinkList } from "@/components/seo/ArticleBody";
-import type { TopicPage } from "@/data/topic-pages";
+import { NOT_ADVICE, type TopicPage } from "@/data/topic-pages";
 import { guideBySlug } from "@/data/guides";
 import { guideContentFor } from "@/data/guide-content";
 import { citedClaims } from "@/lib/seo/topicIndexation";
@@ -53,6 +53,7 @@ export default function TopicPageView({ page }: { page: TopicPage }) {
                   <Inline text={p} />
                 </p>
               ))}
+              <p className="text-sm leading-relaxed text-[var(--bpg-muted)]">{NOT_ADVICE}</p>
             </div>
             {page.kind === "situation" && (
               <div className="mt-9 flex flex-wrap gap-3">

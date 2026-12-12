@@ -16,7 +16,7 @@ export const guideContent: Record<string, GuideContent> = {
   "idaho-seller-disclosure-when-selling-as-is": {
     intro: [
       "Idaho's seller disclosure form is owed by most sellers of a home with one to four dwelling units, rentals included, unless the transfer is one of sixteen exempt kinds. It goes to the buyer within ten days of accepting the offer, and it records what the seller actually knows. The rules sit in the Idaho Property Condition Disclosure Act, Idaho Code 55-2501 onward, and a federal rule adds a lead-paint disclosure for older houses.",
-      "This page describes what those statutes, and the federal lead-paint rule that sits beside them, say. It is not legal advice and it is not applied to your situation. If a disclosure question is live in your sale, an Idaho attorney should look at it.",
+      "This page describes what those statutes, and the federal lead-paint rule that sits beside them, say. If a disclosure question is live in your sale, an Idaho attorney should look at it.",
     ],
     sections: [
       {
@@ -106,7 +106,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-an-inherited-house-in-idaho": {
     intro: [
       "Once the personal representative signs a deed of distribution to you under Idaho Code 15-3-907, you sell the house in your own name, as its owner. A buyer from you takes title free of the other heirs' claims under 15-3-910, whether or not the distribution was proper. Until that deed exists, the estate's personal representative is the one who signs.",
-      "This page describes what Idaho statutes say. It is not legal advice and it is not applied to your situation. An estate is specific, and yours should be looked at by an attorney.",
+      "This page describes what Idaho statutes say. An estate is specific, and yours should be looked at by an attorney.",
     ],
     sections: [
       {
@@ -372,7 +372,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-manufactured-home-in-idaho": {
     intro: [
       "An Idaho manufactured home sells with a deed, as real property, only if three things are all true under Idaho Code 63-304: the running gear is removed, the home is permanently affixed to a foundation on land the owner owns or is buying (or leases under qualifying financing), and a statement of intent is recorded with the county. Otherwise it is personal property and sells by transferring its title. Which of the two it is decides almost everything else: who will lend against it, how it is taxed, and whether it can be moved at all.",
-      "The conversion from personal property to real property is a filing. The reversal is not. This page describes what the Idaho statutes say. It is not legal advice and it is not applied to your situation.",
+      "The conversion from personal property to real property is a filing. The reversal is not. This page describes what the Idaho statutes say.",
     ],
     sections: [
       {
@@ -487,7 +487,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Domestic water and irrigation water are different things carried by different infrastructure, and on Ada County ground the irrigation side is crowded. The county's own irrigation districts map identifies twenty-seven separate entities operating in the county: irrigation districts, ditch companies, lateral associations, water companies and a drainage district.",
           "Which one matters to a parcel depends on where it sits. Settlers Irrigation District delivers to 13,187 acres across western Ada County, in the West Boise, Meridian and South Eagle areas. The Boise Project Board of Control is the operating agent for five separate districts: Boise-Kuna, Big Bend, Nampa & Meridian, New York and Wilder.",
           "Title to the Boise Project's transferred works remains with the United States. Those works run from Diversion Dam on the Boise River and include the New York Canal, the Lake Lowell embankments and roughly 1,500 miles of canals, laterals and drains. So a Boise Project lateral crossing a parcel belongs to works the United States holds title to, even though a local board operates them.",
-          "What can be built near a lateral is limited by statute. Idaho Code 42-1205 bars roads, utilities, fences, gates, pipelines, structures, landscaping, trees and similar encroachments onto an irrigation entity's easement or right-of-way without the entity's written permission, which may not be unreasonably withheld. An unpermitted encroachment that unreasonably or materially interferes must, on the entity's request, be removed or modified at the expense of whoever caused or permitted it.",
+          "What can be built near a lateral is limited by statute. Idaho Code 42-1205 bars roads, utilities, fences, gates, pipelines, structures, landscaping, trees and similar encroachments onto an irrigation entity's easement or right-of-way without the entity's written permission, which may not be unreasonably withheld. If an encroachment goes in without that permission and unreasonably or materially interferes with the ditch or canal, the entity can require it removed or changed, and the cost falls on whoever put it there or allowed it.",
           "An irrigation district's assessments are a lien on the land itself. How they are billed, and when each district's calendar makes them delinquent, is in our guide to [utilities and irrigation assessments at a sale](/guides/utilities-when-you-sell-a-house-in-ada-county).",
         ],
         claims: ["ada-27-irrigation-entities", "settlers-district-coverage", "boise-project-five-districts", "boise-project-federal-title", "ws-irrigation-encroachment-written-permission", "ld2-irrigation-district-assessment-first-lien"],
@@ -555,7 +555,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-house-during-a-divorce-in-idaho": {
     "intro": [
       "Yes, a house can be sold while an Idaho divorce is underway, but if it is community real estate, Idaho Code 32-912 says neither spouse may sell, convey or encumber it unless the other joins in signing the sale agreement and the deed. Whether the house is community or separate property is set by Idaho Code 32-903 and 32-906, and once a case is filed the court can be asked for temporary orders or an injunction that bear on the property.",
-      "This page describes what Idaho statutes and the Idaho Rules of Family Law Procedure say. It is not legal advice and it is not applied to your situation. Whether your house is community or separate property, and whether it can be sold now, are questions for an Idaho family law attorney who has seen your documents."
+      "This page describes what Idaho statutes and the Idaho Rules of Family Law Procedure say. Whether your house is community or separate property, and whether it can be sold now, are questions for an Idaho family law attorney who has seen your documents."
     ],
     "sections": [
       {
@@ -700,7 +700,7 @@ export const guideContent: Record<string, GuideContent> = {
   "liens-and-judgments-when-selling-in-idaho": {
     "intro": [
       "Each kind of lien on an Idaho house attaches and ends under its own rule: property taxes are a first lien discharged only by payment or cancellation; most recorded judgment liens run ten years from the judgment unless satisfied or renewed; a mechanic's lien stops binding the property six months after filing unless a court action to enforce it is started or a payment or credit extension is endorsed on the record; and the IRS releases a federal tax lien within 30 days of full payment, or can discharge it from a specific property.",
-      "This page describes what Idaho Code and IRS publications say, quoted from the official sources. It is not legal or tax advice and it is not applied to your situation. If a lien or judgment is on your property, an Idaho attorney, and for a federal tax lien a tax professional, should look at it before you sign anything."
+      "This page describes what Idaho Code and IRS publications say, quoted from the official sources. If a lien or judgment is on your property, an Idaho attorney, and for a federal tax lien a tax professional, should look at it before you sign anything."
     ],
     "sections": [
       {
@@ -1235,7 +1235,7 @@ export const guideContent: Record<string, GuideContent> = {
   "how-a-property-sale-closes-in-idaho": {
     "intro": [
       "At an Idaho closing the seller signs a written deed naming the buyer and the buyer's mailing address, the signature is acknowledged before a notary so the deed can be recorded, and the deed is recorded with the recorder of the county where the property sits, which is what protects the buyer against later purchasers and mortgagees. Around that core, Idaho's title insurance statutes regulate the escrow and closing work of title companies, and federal rules decide who reports the sale to the IRS and when tax must be withheld from a foreign seller.",
-      "This page describes what Idaho statutes, Ada County and the IRS say. It is not legal or tax advice and it is not applied to your situation. If anything about your sale is in question, an Idaho attorney or a tax professional should look at it."
+      "This page describes what Idaho statutes, Ada County and the IRS say. If anything about your sale is in question, an Idaho attorney or a tax professional should look at it."
     ],
     "sections": [
       {
@@ -1941,7 +1941,7 @@ export const guideContent: Record<string, GuideContent> = {
   "short-sale-vs-deed-in-lieu-in-idaho": {
     "intro": [
       "In a short sale you sell the house to a buyer for less than you owe, and the lender agrees to accept the proceeds. In a deed in lieu of foreclosure you hand ownership of the house to the lender to avoid the foreclosure process. Both need the lender's agreement, and neither one automatically releases you from the unpaid balance or from federal income tax on canceled debt, so the written terms matter more than the label.",
-      "This page describes what the Consumer Financial Protection Bureau, HUD, Idaho Code and the IRS say, quoted from the official sources and read on November 13, 2026. It is not legal or tax advice and it is not applied to your situation. Before you sign a short sale agreement or a deed in lieu, have an Idaho attorney and a tax professional read the documents."
+      "This page describes what the Consumer Financial Protection Bureau, HUD, Idaho Code and the IRS say, quoted from the official sources and read on November 13, 2026. Before you sign a short sale agreement or a deed in lieu, have an Idaho attorney and a tax professional read the documents."
     ],
     "sections": [
       {
@@ -2068,7 +2068,7 @@ export const guideContent: Record<string, GuideContent> = {
   "after-a-foreclosure-sale-in-idaho": {
     "intro": [
       "Idaho Code 45-1508 says a trustee's sale ends the interest of everyone who was given notice of it, and that those people have no right to redeem the property from the purchaser. Under Idaho Code 45-1506(11) the purchaser is entitled to possession on the tenth day following the sale. The sale money is applied in the order set by Idaho Code 45-1507, with any surplus going to the borrower, and under Idaho Code 45-1512 the lender has 3 months to ask a court for a money judgment on any balance, limited by the property's fair market value.",
-      "This page describes what Idaho Code and federal law say, quoted from the official sources. It is not legal or tax advice and it is not applied to your situation. If a trustee's sale of your home has happened or is about to, talk to an Idaho attorney. We cannot stop a foreclosure, reverse a sale, or negotiate with a lender."
+      "This page describes what Idaho Code and federal law say, quoted from the official sources. If a trustee's sale of your home has happened or is about to, talk to an Idaho attorney. We cannot stop a foreclosure, reverse a sale, or negotiate with a lender."
     ],
     "sections": [
       {
@@ -2196,7 +2196,7 @@ export const guideContent: Record<string, GuideContent> = {
   "foreclosure-rescue-scams-in-idaho": {
     "intro": [
       "A foreclosure rescue scam takes an upfront fee, a deed or a home's equity on a false promise of saving the owner from foreclosure. Federal Regulation O makes it a violation for a mortgage relief company to collect any fee before you have signed a written agreement with your own lender or servicer. Idaho Code 45-1602 and 45-1603 require a written warning notice with any contract that transfers an interest in a home during the foreclosure period, and give the owner five business days to cancel a contract about the property.",
-      "This page describes what those statutes, regulations and agency pages say. It is not legal advice and it is not applied to your situation. We are a direct buyer of houses. We cannot stop a foreclosure, negotiate with your lender or tell you what your rights are in a specific contract. An Idaho attorney can, and a HUD-approved housing counselor can explain your options with the loan."
+      "This page describes what those statutes, regulations and agency pages say. We are a direct buyer of houses. We cannot stop a foreclosure, negotiate with your lender or tell you what your rights are in a specific contract. An Idaho attorney can, and a HUD-approved housing counselor can explain your options with the loan."
     ],
     "sections": [
       {
@@ -2352,7 +2352,7 @@ export const guideContent: Record<string, GuideContent> = {
   "inheriting-a-house-with-a-mortgage-in-idaho": {
     "intro": [
       "When an Idaho homeowner dies, the lien stays on the house and the payments keep falling due. A federal statute, 12 U.S.C. 1701j-3(d), bars a lender from calling the loan due under a due-on-sale clause because a home with fewer than five dwelling units passed to a relative on the borrower's death. The person who inherits can keep paying and ask to take over the loan, sell the house and pay the loan off, or let the house go. If payments stop, the lender keeps its right to foreclose.",
-      "This page describes what federal statute, federal mortgage servicing rules, the Consumer Financial Protection Bureau and Idaho Code say, quoted from the official sources. It is not legal or tax advice and it is not applied to your loan or your family. We buy property; we have no say over the lender, the servicer or the estate, and we cannot stop a foreclosure or promise how it ends. An Idaho attorney and a HUD-approved housing counselor are the people to ask about your own situation."
+      "This page describes what federal statute, federal mortgage servicing rules, the Consumer Financial Protection Bureau and Idaho Code say, quoted from the official sources. It is not legal or tax advice and it is not applied to your loan or your family. We buy property; we have no say over the lender, the servicer or the estate, and we cannot stop a foreclosure or promise how it ends. For the loan itself, an heir's best first calls are to an Idaho attorney and to a HUD-approved housing counselor."
     ],
     "sections": [
       {
@@ -2494,7 +2494,7 @@ export const guideContent: Record<string, GuideContent> = {
   "reverse-mortgage-after-the-borrower-dies-in-idaho": {
     "intro": [
       "For a Home Equity Conversion Mortgage (HECM), the FHA-insured reverse mortgage, federal regulation 24 CFR 206.27 says the loan balance becomes due and payable in full when a borrower dies and the home is not the principal residence of at least one surviving borrower. Under 24 CFR 206.125 the lender then sends a due and payable notice to the estate and heirs, who have 30 days from the date of that notice to pay the balance, sell the home, or give the lender a deed in lieu of foreclosure. The CFPB says heirs can satisfy a HECM by selling the home for at least 95 percent of its appraised value when the balance is higher than the home's value, and that the timeline might be extended up to six months.",
-      "This page describes what the federal HECM regulation, the CFPB, HUD and Idaho Code say, quoted from the official sources. It is not legal or tax advice and it is not applied to your situation. The loan documents and the servicer's letters control the dates on a particular loan. Talk to an Idaho attorney or a HUD-approved housing counseling agency. We cannot stop a foreclosure, negotiate with a lender or servicer, or extend a deadline."
+      "This page describes what the federal HECM regulation, the CFPB, HUD and Idaho Code say, quoted from the official sources. The loan documents and the servicer's letters control the dates on a particular loan. Talk to an Idaho attorney or a HUD-approved housing counseling agency. We cannot stop a foreclosure, negotiate with a lender or servicer, or extend a deadline."
     ],
     "sections": [
       {
@@ -3209,7 +3209,7 @@ export const guideContent: Record<string, GuideContent> = {
   "squatters-and-unauthorized-occupants-in-idaho": {
     "intro": [
       "Idaho Code 6-310A lets a property owner or authorized agent ask the county sheriff to remove people unlawfully occupying a residential dwelling, using a verified complaint signed under penalty of perjury. It applies only when eight conditions are all met, and it excludes current or former tenants, the owner's immediate family and anyone the owner is already in litigation with over the property. Those situations go through the courts instead.",
-      "This page describes what the statutes and the Ada County Sheriff's pages say. It is not legal advice and it is not applied to your situation. We are a direct buyer of property. We cannot tell you whether someone in your house is a tenant, a guest or a trespasser, or which process fits. An Idaho attorney can, and the Ada County Sheriff's Office and your local police handle the law enforcement side."
+      "This page describes what the statutes and the Ada County Sheriff's pages say. We are a direct buyer of property. We cannot tell you whether someone in your house is a tenant, a guest or a trespasser, or which process fits. An Idaho attorney can, and the Ada County Sheriff's Office and your local police handle the law enforcement side."
     ],
     "sections": [
       {
@@ -3832,7 +3832,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-an-idaho-house-from-out-of-state": {
     "intro": [
       "Idaho law lets a deed signed and acknowledged in another state or country be recorded in Idaho, and it allows an Idaho notary to notarize a signature over live audio and video for a signer located elsewhere. An agent can also sign under a power of attorney, but Idaho Code 55-806 says the deed cannot be recorded until the power of attorney is recorded in the same county office. Idaho taxes a nonresident's income from Idaho sources, and the statute counts the sale of Idaho real property as an Idaho source.",
-      "This page describes what the statutes and agencies say. It is not legal or tax advice and it is not applied to your situation. We are a direct buyer of property. We cannot tell you whether a document is valid, whether you owe tax, or which signing method your closing will use. An Idaho attorney, a tax professional and the title company handling your closing can answer those questions."
+      "This page describes what the statutes and agencies say. We are a direct buyer of property. We cannot tell you whether a document is valid, whether you owe tax, or which signing method your closing will use. An Idaho attorney, a tax professional and the title company handling your closing can answer those questions."
     ],
     "sections": [
       {
@@ -4131,7 +4131,7 @@ export const guideContent: Record<string, GuideContent> = {
   "selling-a-house-with-a-co-owner-in-idaho": {
     "intro": [
       "When every co-owner agrees, an Idaho house is sold the ordinary way, with each owner signing. When one co-owner will not sell, Idaho Code 6-501 lets one or more co-owners who hold and are in possession of the property bring a partition action, and under 6-512 the court divides the property or, if it cannot be divided without great prejudice to the owners, may order it sold. A court-ordered sale is made by referees at public auction to the highest bidder under 6-524.",
-      "This page describes what Idaho statutes and IRS instructions say. It is not legal or tax advice, and none of it is applied to your house. Whether you can force a sale, what your share is worth, and what a court would order are questions for an Idaho attorney who has read your deed."
+      "This page describes what Idaho statutes and IRS instructions say. Whether you can force a sale, what your share is worth, and what a court would order are questions for an Idaho attorney who has read your deed."
     ],
     "sections": [
       {

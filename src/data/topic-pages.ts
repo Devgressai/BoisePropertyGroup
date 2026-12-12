@@ -102,8 +102,13 @@ function worksheetExample(): string {
   return `For a house needing ${tier(k).label.toLowerCase()}, worth ${usd(EXAMPLE_ARV)} once they are done, that is ${usd(o.arv)} minus ${usd(o.repairs)} for the work, minus ${usd(o.holding)} for ${o.months} months of holding and the resale, minus ${usd(o.margin)} of margin: ${usd(o.offer)}.`;
 }
 
-const NOT_ADVICE =
-  "Where this page describes Idaho law it says what the statute says, with the source at the foot of the page. It is not legal advice and is not applied to your situation.";
+/**
+ * Rendered once by the page templates, never typed into page prose: a disclaimer
+ * repeated inside 13 intros read as a duplicated sentence across the site
+ * (audit 2026-12-11) and counted toward each page's body words.
+ */
+export const NOT_ADVICE =
+  "Where a page here describes Idaho law, it says what the source says, and the sources are listed at the foot of the page. It is not legal advice and it is not applied to your situation.";
 
 export const TOPIC_PAGES: TopicPage[] = [
   // ───────────────────────────── BOFU ─────────────────────────────
@@ -120,7 +125,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-an-inherited-house-in-idaho", "selling-a-house-in-probate-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho", "reverse-mortgage-after-the-borrower-dies-in-idaho"],
     intro: [
       "Yes. We buy inherited houses in Boise and across Ada County in whatever condition the estate finds them, and whoever is selling sets the closing date. The first question is who has authority to sign: the personal representative while the estate is open, or the heir once the house has been distributed. Any mortgage or reverse mortgage still on the house is paid off from the sale proceeds at closing.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -222,7 +226,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-a-house-in-probate-in-idaho", "selling-an-inherited-house-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho"],
     intro: [
       "Yes, a house can be sold while it is in probate in Idaho, and we buy probate houses in Boise and across Ada County in whatever condition the estate finds them. The person who signs is the appointed personal representative, once letters have issued, and unless the will or a formal proceeding says otherwise, that person can sell without a court order. The estate sets the closing date.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -357,7 +360,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["idaho-seller-disclosure-when-selling-as-is", "selling-a-house-with-unpermitted-work-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county", "how-a-property-sale-closes-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
       "Yes. You can sell a house as-is in Idaho, and we buy houses in Boise and the rest of Ada County in any condition without asking for a single repair. As-is decides who fixes the house: nobody. It does not switch off Idaho's disclosure law, and the lender rules below explain why condition narrows the field of buyers. A house hurt by a fire or a burst pipe is covered in [selling a fire- or water-damaged house](/sell-fire-damaged-house-idaho). If the reason for selling is [an inheritance](/sell-inherited-house-idaho), [a divorce](/sell-house-divorce-idaho) or [tenants in place](/sell-rental-property-idaho), those pages cover what that situation adds.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -449,7 +451,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-a-rental-with-tenants-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
       "Yes. You can sell an Idaho rental with the tenants still living in it, and we buy occupied and vacant rentals of one to four units in Boise and across Ada County. Idaho gives the buyer of a rented property the same remedies under the lease that the seller had, so the leases and the deposits are part of the deal rather than an afterthought.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -546,7 +547,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["how-to-avoid-foreclosure-in-idaho", "idaho-foreclosure-timeline", "short-sale-vs-deed-in-lieu-in-idaho", "after-a-foreclosure-sale-in-idaho", "foreclosure-rescue-scams-in-idaho", "bankruptcy-and-foreclosure-in-idaho", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "If a house in Boise or elsewhere in Ada County is heading toward a trustee's sale, selling it before the sale date is one option the owner still has. If the property is worth more than what is owed, a sale you arrange sets the price, rather than leaving the result to what bidders pay at the auction. Idaho requires notice of a trustee's sale at least 120 days before the sale, so the clock is real but not instant.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -650,7 +650,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-land-or-acreage-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county"],
     intro: [
       "We buy land across Ada County: raw ground, rural acreage with a well and septic, infill lots and parcels with access, easement, water or floodplain complications. Size matters less than four things: whether the parcel has water, legal access, irrigation rights, and which government decides what can be built on it. This page is about selling the parcel to us. What each of those rules says, with the statutes, is in our guide to [what decides what Ada County land can become](/guides/selling-land-or-acreage-in-ada-county).",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -755,7 +754,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-a-manufactured-home-in-idaho"],
     intro: [
       "We buy manufactured homes on their own land in Boise and across Ada County, in any condition. The first thing we establish is how the home is held, because in Idaho that decides who can finance it, how it is assessed, where its title went, and whether it can legally be moved.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -855,7 +853,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-a-house-during-a-divorce-in-idaho", "selling-a-house-with-a-co-owner-in-idaho"],
     intro: [
       "When both spouses agree to sell, we buy the house directly, in any condition, with a closing date you both set, through a local title company. If the house is community real estate, Idaho requires both spouses to join in the sale agreement and the deed, so a sale only works when you are both ready to sign.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -934,7 +931,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["liens-and-judgments-when-selling-in-idaho", "how-a-property-sale-closes-in-idaho"],
     intro: [
       "Yes, we buy houses in Boise and across Ada County that have liens or judgments recorded against them. A lien is a claim against the property for a debt. In a sale it is paid out of the price at closing, so the first question is whether the price covers what is owed. Older problems, such as a loan paid off but never released, are covered in [selling a house with title problems in Idaho](/guides/selling-a-house-with-title-problems-in-idaho). We buy with our own capital, the purchase closes through a local title company, and you choose the date.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -1049,7 +1045,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["idaho-property-taxes-when-you-sell", "idaho-foreclosure-vs-property-tax-delinquency"],
     intro: [
       "We buy Boise and Ada County houses with property taxes owing, in any condition. The delinquent tax is paid to the county out of the price at closing, and you keep what is left. Idaho gives an owner three years from the date of delinquency before the county can take a tax deed, so there is usually time to choose, and the choice gets more expensive each month.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -1153,7 +1148,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["selling-a-house-with-unpermitted-work-in-ada-county", "idaho-seller-disclosure-when-selling-as-is"],
     intro: [
       "Yes. You can sell a house in Boise or anywhere in Ada County with code violations or work that was done without a permit, and we buy those houses as they stand. Idaho's disclosure form asks the seller what they know about unpermitted additions and zoning violations, and the rules on work started without a permit are set by whichever city or county issued, or should have issued, the permit.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -1255,7 +1249,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["utilities-when-you-sell-a-house-in-ada-county", "idaho-property-taxes-when-you-sell", "selling-an-inherited-house-in-idaho"],
     intro: [
       "Yes, we buy vacant houses in Boise and across Ada County as they stand, and you choose the closing date. An empty house keeps costing money while it waits: in Idaho the homeowner's exemption is tied to occupying the home, and in Meridian, Kuna, Garden City and the Star Sewer & Water District an unpaid utility balance stays with the property rather than the person who used the service. This page sets out those rules before you decide how to sell.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -1361,7 +1354,6 @@ export const TOPIC_PAGES: TopicPage[] = [
     guides: ["idaho-seller-disclosure-when-selling-as-is", "how-a-property-sale-closes-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
       "Listing usually gets the highest price. A direct sale usually gets the most certainty. If your Boise or Ada County house is in good shape, a lender would finance it as it stands, and you have a few months, list it. If it needs work, carries a complication, or the date matters more than the last dollar, a cash offer is worth pricing next to the listing. Idaho's disclosure rules apply either way.",
-      NOT_ADVICE,
     ],
     sections: [
       {
@@ -1539,7 +1531,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         body: [
           "What we see replaces the condition you assumed on the worksheet. We buy in any condition, so condition alone does not rule a house out. Nothing on this page promises that a number given before we have seen a house will be the number in a signed agreement.",
           "Two things are worth knowing before you sign. Idaho's disclosure form records what a seller actually knows, and the statute says it is not a warranty and not a substitute for inspections; [seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form and its exemptions. Whether either side can revisit the price after signing is a term of the purchase agreement itself. The Real Estate Commission says it cannot enforce, modify or cancel purchase and sale agreements, so a question about those terms is one for an Idaho attorney before you sign.",
-          "One thing that does not stand between signing and closing is a lender's appraisal. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. We buy with our own capital, so our purchase has no lender.",
+          "One thing that does not stand between signing and closing is a lender's appraisal. A buyer who borrows usually has to get past the lender's appraisal first, as the [value guide](/guides/how-to-estimate-a-house-value-in-idaho) explains. We buy with our own capital, so our purchase has no lender.",
         ],
         claims: ["id-disclosure-actual-knowledge-not-warranty", "vb-irec-investigates-unlicensed-practice", "dc-cfpb-lender-appraisal-and-repairs"],
       },
