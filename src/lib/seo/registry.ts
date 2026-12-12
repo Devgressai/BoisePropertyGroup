@@ -48,13 +48,13 @@ export interface PageEntry {
 const PLACE_CONTENT_UPDATED = "2026-09-12";
 /** Place pages whose substance changed after PLACE_CONTENT_UPDATED. */
 const PLACE_UPDATED: Record<string, string> = {
-  "sell-my-house-fast-kuna-id": "2026-12-08",
-  "sell-my-house-fast-boise-id": "2026-12-08",
-  "sell-my-house-fast-meridian-id": "2026-12-08",
-  "sell-my-house-fast-eagle-id": "2026-12-10",
-  "sell-my-house-fast-garden-city-id": "2026-12-10",
-  "sell-my-house-fast-star-id": "2026-11-26",
-  "sell-my-house-fast-ada-county": "2026-11-26",
+  "sell-my-house-fast-kuna-id": "2026-12-11",
+  "sell-my-house-fast-boise-id": "2026-12-11",
+  "sell-my-house-fast-meridian-id": "2026-12-11",
+  "sell-my-house-fast-eagle-id": "2026-12-11",
+  "sell-my-house-fast-garden-city-id": "2026-12-11",
+  "sell-my-house-fast-star-id": "2026-12-11",
+  "sell-my-house-fast-ada-county": "2026-12-11",
 };
 const placeUpdated = (slug: string) => PLACE_UPDATED[slug] ?? PLACE_CONTENT_UPDATED;
 const COMMERCIAL_CONTENT_UPDATED = "2026-12-11";
