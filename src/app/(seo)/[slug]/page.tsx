@@ -38,9 +38,14 @@ const placeSearchDescription = (name: string, slug?: string) =>
  */
 const PLACE_SPECIFICS: Record<string, string> = {
   "sell-my-house-fast-star-id": "Covers the sewer district's bill at closing, 2026 impact fees and Star's flood rules.",
-  "sell-my-house-fast-ada-county": "Covers deed recording, property tax at closing and the homeowner's exemption.",
+  // Rewritten 2026-12-11: the page now covers unincorporated county ground and the Recorder.
+  "sell-my-house-fast-ada-county": "Covers county zoning and permits outside the cities, and the Recorder.",
   "sell-my-house-fast-boise-id": "Covers sewer deferrals, city utility bills at closing and permit records.",
   "sell-my-house-fast-meridian-id": "Covers utility debt at closing, irrigation districts and impact fees.",
+  // 2026-12-11: Eagle, Kuna and Garden City had the generic fallback, identical but for the name.
+  "sell-my-house-fast-eagle-id": "Covers the two water utilities, the sewer district's lien and Dry Creek floods.",
+  "sell-my-house-fast-kuna-id": "Covers the city bill at the title company, utility liens and city irrigation.",
+  "sell-my-house-fast-garden-city-id": "Covers the 50 percent flood rule, the city bill and Greenbelt fences.",
 };
 
 /**
@@ -92,7 +97,7 @@ function resolve(slug: string) {
       indexable: county.indexable,
       stats: [
         { label: "Residents", value: "535,799", note: "Census Bureau, Population Estimates Vintage 2024" },
-        { label: "Incorporated cities", value: "6", note: "plus unincorporated county — Census place file" },
+        { label: "Incorporated cities", value: "6", note: "plus unincorporated county; Census place file" },
         { label: "Irrigation entities", value: "27", note: "Ada County irrigation districts map" },
       ],
     };
@@ -115,7 +120,11 @@ function resolve(slug: string) {
     eyebrow: `${place.name} · Ada County, Idaho`,
     content,
     links: [...linksForPlace(place), ...knowledgeLinksForPlace(place)],
-    caveat: place.spansMultipleCounties ? place.caveat : null,
+    // geography.ts `caveat` is an internal authoring note ("Never describe as
+    // wholly within Ada County…"), and it was rendering verbatim on the Star
+    // page (audit 2026-12-11). The two-county fact is in the page's own copy
+    // and the County stat tile, so no note is shown to readers.
+    caveat: null,
     indexable: decision.indexable,
     stats: [
       place.population2024Census
