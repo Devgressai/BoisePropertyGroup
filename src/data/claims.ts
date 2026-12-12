@@ -717,7 +717,7 @@ export const claims: Claim[] = [
   {
     "id": "id-disclosure-rescission-three-days",
     "claim": "An Idaho buyer who receives the property condition disclosure form after entering a transfer agreement may rescind within three business days of receiving it, based on a specific objection identified in the notice, and is entitled to the return of deposits; the right is waived if no signed notice is delivered in that window.",
-    "quote": "a rescission of a transfer agreement may only occur if the transferee's written, signed and dated document of rescission is delivered to the transferor or his agent or subagent within three (3) business days following the date on which the transferee or his agent receives the property disclosure form prescribed under section 55-2508, Idaho Code. If no signed notice of rescission is received by the transferor within the three (3) day period, transferee's right to rescind is waived.",
+    "quote": "Transferee's rescission must be based on a specific objection to a disclosure in the disclosure statement. The notice of rescission shall specifically identify the disclosure objected to by the transferee. ... Upon the rescission of the transfer agreement the transferee is entitled to the return of, and the transferor shall return, any deposits made by the transferee in connection with the proposed transfer of the residential real property. ... a rescission of a transfer agreement may only occur if the transferee's written, signed and dated document of rescission is delivered to the transferor or his agent or subagent within three (3) business days following the date on which the transferee or his agent receives the property disclosure form prescribed under section 55-2508, Idaho Code. If no signed notice of rescission is received by the transferor within the three (3) day period, transferee's right to rescind is waived.",
     "entities": [
       "state:id"
     ],
@@ -2481,7 +2481,7 @@ export const claims: Claim[] = [
   {
     "id": "star-building-permit-triggers",
     "claim": "The City of Star requires building permits for, among other things, re-roofing, replacing more than 100 square feet of siding, replacing windows or doors where the openings are enlarged or reduced, decks 30 or more inches above grade, sheds or outbuildings of 200 square feet or larger, fences over 6 feet, retaining walls over 4 feet, setting manufactured homes, and demolition. No building permit is required for a concrete slab.",
-    "quote": "Replacement of windows or doors where the openings are enlarged or reduced",
+    "quote": "Re-roofing projects Fences over 6 ft. tall ... Replacement of windows or doors where the openings are enlarged or reduced Decks 30 or more inches above grade Demolition",
     "entities": [
       "city:star"
     ],
@@ -2833,7 +2833,7 @@ export const claims: Claim[] = [
   {
     "id": "kuna-permit-triggers-include-fences",
     "claim": "Kuna requires a residential building permit for, among other things, a new residence, mobile home or accessory dwelling unit; accessory structures such as garages or residential storage structures, though detached storage buildings under 200 square feet are exempt; improvements and additions to existing residences or accessory structures; decks over 30 inches above grade; retaining walls over 4 feet including footing; the installation of fences; heating, air-conditioning, fireplaces, wood stoves and ventilation systems; and relocating or demolishing a structure.",
-    "quote": "Detached storage buildings less than 200 square feet in area are exempt",
+    "quote": "Detached storage buildings less than 200 square feet in area are exempt ... Improvements and additions to existing residences or accessory structures Decks over 30 inches above grade Retaining walls over 4 feet in height, including footing Installation of fences ... Relocation or demolition of a structure",
     "entities": [
       "city:kuna"
     ],
@@ -3542,7 +3542,7 @@ export const claims: Claim[] = [
   {
     "id": "fed-lead-paint-pre-1978-seller-disclosure",
     "claim": "For housing built before 1978, federal rules require the seller, before the buyer is obligated under the contract, to give the buyer an EPA-approved lead hazard pamphlet and disclose any known lead-based paint or lead-based paint hazards and any available records or reports; sales at foreclosure are excepted, as are housing for the elderly or persons with disabilities and 0-bedroom dwellings unless a child under six lives or is expected to live there.",
-    "quote": "Target housing means any housing constructed prior to 1978, except housing for the elderly or persons with disabilities or any 0-bedroom dwelling ... The following activities shall be completed before the purchaser or lessee is obligated under any contract to purchase or lease target housing ... Sales of target housing at foreclosure.",
+    "quote": "Target housing means any housing constructed prior to 1978, except housing for the elderly or persons with disabilities or any 0-bedroom dwelling ... The following activities shall be completed before the purchaser or lessee is obligated under any contract to purchase or lease target housing ... Sales of target housing at foreclosure. ... Nothing in this section implies a positive obligation on the seller or lessor to conduct any evaluation or reduction activities.",
     "entities": [
       "state:id"
     ],
@@ -23678,7 +23678,7 @@ export const claims: Claim[] = [
   {
     "id": "cv2-boise-permits-withheld-for-violations",
     "claim": "Boise's development code says no building permit or final certificate of occupancy shall be issued for a building or structure that does not fully comply with that code, and that where violations relate to permits already granted the city may withhold later permits or approvals for the development until the violations are corrected.",
-    "quote": "No Building Permit or final Certificate of Occupancy shall be issued for any building or structure that does not fully comply with the provisions of this Code. ... the City may withhold later permits or approvals for the development until the violations have been corrected.",
+    "quote": "No Building Permit or final Certificate of Occupancy shall be issued for any building or structure that does not fully comply with the provisions of this Code. ... the City may withhold later permits or approvals for the development until the violations have been corrected. ... As an alternative to withholding of permits or approvals, the City may issue later permits or approvals subject to conditions that the existing violations be cured within a stated period of time.",
     "entities": [
       "city:boise-city"
     ],

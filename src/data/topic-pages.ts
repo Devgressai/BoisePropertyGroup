@@ -339,53 +339,25 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling a house as-is in Idaho? We buy in Boise and across Ada County with no repairs. What Idaho disclosure still asks of you, and how condition is priced.",
     published: "2026-11-12",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["idaho-seller-disclosure-when-selling-as-is", "selling-a-house-with-unpermitted-work-in-ada-county", "selling-a-house-with-a-well-or-septic-in-ada-county", "how-a-property-sale-closes-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
-      "Yes. You can sell a house as-is in Idaho, and we buy houses in Boise and the rest of Ada County in any condition without asking for a single repair. As-is decides who fixes the house: nobody. It does not switch off Idaho's disclosure law. The seller of a one-to-four unit home still owes the property condition disclosure form unless the transfer is one of the statutory exemptions. A house damaged by fire or water is covered in [selling a fire-damaged house in Ada County](/guides/selling-a-fire-damaged-house-in-ada-county).",
+      "Yes. You can sell a house as-is in Idaho, and we buy houses in Boise and the rest of Ada County in any condition without asking for a single repair. As-is decides who fixes the house: nobody. It does not switch off Idaho's disclosure law, and the lender rules below explain why condition narrows the field of buyers. A house hurt by a fire or a burst pipe is covered in [selling a fire- or water-damaged house](/sell-fire-damaged-house-idaho). If the reason for selling is [an inheritance](/sell-inherited-house-idaho), [a divorce](/sell-house-divorce-idaho) or [tenants in place](/sell-rental-property-idaho), those pages cover what that situation adds.",
       NOT_ADVICE,
     ],
     sections: [
       {
-        heading: "As-is is about repairs, not about disclosure",
+        heading: "What as-is does not change",
         body: [
-          "Idaho requires the seller of residential real property of one to four dwelling units, including non-owner-occupied rentals, to complete a property condition disclosure form unless the transfer is exempt. Idaho Code 55-2505 lists sixteen kinds of exempt transfer. Selling as-is, or selling for cash, is not one of them.",
-          "The full rules and every exemption are in our guide to [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is). This page is about what that means for a sale of your house, to us or to anyone.",
+          "Selling as-is leaves Idaho's disclosure law where it was. The seller of a one-to-four unit home, rentals included, still owes the property condition disclosure form unless the transfer is one of the sixteen exempt kinds in Idaho Code 55-2505, and selling as-is or for cash is not one of them. The form records what you actually know, so nobody expects you to describe a crawlspace you have never been in. For a house built before 1978, a federal lead-paint disclosure applies as well, and any buyer, us included, will expect it.",
+          "Deadlines, exemptions and seller liability are set out in our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is). An Idaho attorney can say what a particular as-is clause does.",
         ],
-        claims: ["id-disclosure-required-1-to-4-units", "id-disclosure-sixteen-exemptions"],
-      },
-      {
-        heading: "When the form is due in an as-is sale",
-        body: [
-          "The form goes to the buyer within ten days of accepting the offer, and a buyer who receives it after signing may rescind within three business days on a specific objection. In practice an honest, early form is what keeps an as-is sale on its date.",
-        ],
-        claims: ["id-disclosure-deliver-within-ten-days", "id-disclosure-rescission-three-days"],
-      },
-      {
-        heading: "What you disclose is what you actually know",
-        body: [
-          "The form records what the seller actually knows; it is not a warranty and not a substitute for an inspection. That matters for the houses people most often sell as-is: [a rental you never lived in](/sell-rental-property-idaho), a parent's house, [a property you inherited](/sell-inherited-house-idaho). You disclose what you know, and you are not expected to describe a crawlspace you have never been in.",
-        ],
-        claims: ["id-disclosure-actual-knowledge-not-warranty"],
-      },
-      {
-        heading: "What an as-is clause leaves in place",
-        body: [
-          "Idaho's disclosure duties stay in place under an as-is clause: the act preserves any duty to disclose that arises elsewhere in the Idaho Code or under Idaho common law, and it requires every disclosure to be made in good faith, which it defines as honesty in fact. A person who willfully or negligently fails to perform the act's duties is liable for the buyer's actual damages. The [disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers the rest, and an Idaho attorney can say what a particular as-is clause does.",
-        ],
-        claims: ["id-disclosure-other-duties-preserved", "id-disclosure-good-faith-honesty-in-fact", "id-disclosure-failure-actual-damages"],
-      },
-      {
-        heading: "Houses built before 1978",
-        body: [
-          "For housing built before 1978, federal rules require the seller to give the buyer an EPA-approved lead hazard pamphlet and disclose any known lead-based paint before the buyer is obligated. The buyer also gets a 10-day period to have the property assessed or inspected unless the parties agree otherwise in writing, and the buyer may waive it in writing. Expect that paperwork from any buyer, us included.",
-        ],
-        claims: ["fed-lead-paint-pre-1978-seller-disclosure", "fed-lead-paint-ten-day-evaluation"],
+        claims: ["id-disclosure-required-1-to-4-units", "id-disclosure-sixteen-exemptions", "id-disclosure-actual-knowledge-not-warranty", "fed-lead-paint-pre-1978-seller-disclosure"],
       },
       {
         heading: "Unpermitted work in an as-is sale",
         body: [
-          "The disclosure form asks, at question 8, whether substantial additions or alterations were made without a building permit, and an old garage conversion counts if you know about it. What happens next depends on [who issues permits for the parcel](/sell-house-code-violations-idaho). For us, unpermitted work is a line in the arithmetic, not a reason to walk away.",
+          "The disclosure form asks, at question 8, whether substantial additions or alterations were made without a building permit, and an old garage conversion counts if you know about it. What happens next depends on [who issues permits for the parcel](/sell-house-code-violations-idaho). For us, unpermitted work is a cost to count, and we do not walk away over it.",
         ],
         claims: ["cv-form-q8-additions-without-permit"],
       },
@@ -410,7 +382,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "What does a VA appraisal require of a house sold as-is?",
         body: [
           "It requires the house to meet VA's Minimum Property Requirements before VA guarantees the loan. VA's Lenders Handbook says those requirements help ensure a property is safe, structurally sound and sanitary, and the appraiser prepares the appraisal subject to the completion of any MPR repairs that appear to be needed.",
-          "Chapter 12 of the handbook says conditions that impair the safety, sanitation or structural soundness of the dwelling make the property unacceptable until they have been remedied. Its examples are defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay and termites. The same chapter tells appraisers not to recommend repairs of cosmetic items, minor deferred maintenance or normal wear and tear,.",
+          "Chapter 12 of the handbook says conditions that impair the safety, sanitation or structural soundness of the dwelling make the property unacceptable until they have been remedied. Its examples are defective construction, poor workmanship, evidence of continuing settlement, excessive dampness, leakage, decay and termites. The same chapter tells appraisers not to recommend repairs of cosmetic items, minor deferred maintenance or normal wear and tear.",
           "There is a narrow exception. After the Notice of Value is issued, VA will consider waiving MPR repairs only if the Veteran signs the request, the lender concurs, and the property is habitable from the standpoint of safety, structural soundness and sanitation.",
         ],
         claims: ["ai-va-mprs-before-guaranty", "ai-va-defective-conditions-unacceptable", "ai-va-no-cosmetic-repairs", "ai-va-waiver-of-mpr-repairs"],
@@ -432,13 +404,6 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["ai-fha-mpr-safe-sound-secure", "ai-va-mprs-before-guaranty", "ai-fnm-c6-repair-to-c5", "ai-fha-203k-after-repairs"],
       },
       {
-        heading: "How we price a house that needs work",
-        body: [
-          "Our offer is built from four numbers, and we show you all of them: what the house would be worth after the work, what the work costs, what it costs us to hold and resell it, and the margin we run on. Condition moves the second number. It does not change the method.",
-          "You see the same arithmetic we use, so you can check it, argue with a line of it, or set it beside what listing would net. More detail is on [how we calculate an offer](/how-we-calculate-an-offer).",
-        ],
-      },
-      {
         heading: "Title, closing and tax on an as-is sale",
         body: [
           "Idaho bars a title insurer from issuing a policy until the title has been searched and examined, so the title company runs that search before any closing we are part of. How the money and documents move is in our guide to [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
@@ -447,16 +412,12 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["cl-title-search-before-policy", "cg-irs-exclusion-250k-500k", "cg-irs-ownership-and-use-tests"],
       },
       {
-        heading: "What an as-is sale looks like with us",
+        heading: "Which houses suit an as-is sale, and which should be listed",
         body: [
-          "No repairs, no cleaning, no showings. Send the address or call (208) 779-4247; we come back with a number and the working behind it. We buy with our own capital, so there is no lender inspection or appraisal for the house to fail. If you accept, the sale closes through a local title company on the date you choose. Three weeks is realistic when you need speed, and later is fine.",
+          "An as-is sale suits a house whose defects would stop a financed buyer: a C6 rating, an FHA or VA repair list nobody intends to carry out, or a private well or septic system the lender wants surveyed. We buy those houses with our own capital, through a local title company, on the date you choose, and three weeks is realistic. Condition moves the repair figure in our number, and [how we calculate an offer](/how-we-calculate-an-offer) shows where it sits.",
+          "A house that needs paint, carpet and a clean-out is a different case. VA tells its appraisers not to recommend cosmetic repairs, and Fannie Mae accepts houses rated up to C5 in as-is condition, so a financed buyer can often close on it. With a few months and a tolerance for showings, listing that house as-is on the open market will usually return more. Send the address or call (208) 779-4247 if you want a number to set beside a listing estimate.",
         ],
-      },
-      {
-        heading: "When as-is is the wrong move",
-        body: [
-          "If the house needs only light cosmetic work, you have a few months, and you can face the showings, listing it, even as-is, will usually net more. A direct sale buys certainty and time back, and it costs some of the price. We will tell you plainly if we think the trade is wrong for you.",
-        ],
+        claims: ["ai-va-no-cosmetic-repairs", "ai-fnm-c1-to-c5-eligible-as-is", "ws-cdh-mortgage-survey-lender-request"],
       },
     ],
   },
@@ -1328,7 +1289,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling a Boise or Ada County house with code violations or unpermitted work: what the disclosure form asks, who issues permits, and how a direct sale works.",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     guides: ["selling-a-house-with-unpermitted-work-in-ada-county", "idaho-seller-disclosure-when-selling-as-is"],
     intro: [
       "Yes. You can sell a house in Boise or anywhere in Ada County with code violations or work that was done without a permit, and we buy those houses as they stand. Idaho's disclosure form asks the seller what they know about unpermitted additions and zoning violations, and the rules on work started without a permit are set by whichever city or county issued, or should have issued, the permit.",
@@ -1339,26 +1300,26 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Can you sell a house with code violations or unpermitted work in Idaho?",
         body: [
           "Yes. Nothing in the disclosure act stops the sale. What it does is make the seller say what they know. The statutory form asks, at question 8, whether any substantial additions or alterations have been made without a building permit. Question 6 asks about conditions that may affect clearing title and gives zoning violations as an example, and question 9 asks for any other legal or physical problem the seller knows of.",
-          "The form records what the seller knows, as of the date signed. It does not ask the seller to inspect. What each question means is in our guide to [selling a house with unpermitted work in Ada County](/guides/selling-a-house-with-unpermitted-work-in-ada-county).",
+          "The form records what the seller knows, as of the date signed. It does not ask the seller to inspect. Each question, and [which office handles permits and code cases](/guides/selling-a-house-with-unpermitted-work-in-ada-county) at each address, is covered in our guide.",
         ],
         claims: ["cv-form-q8-additions-without-permit", "cv-form-q6-zoning-violations-title", "cv-form-q9-other-problems-legal", "cv-form-seller-certification-and-purpose"],
       },
       {
         heading: "Who issues the permit depends on the city limit",
         body: [
-          "Idaho Code 39-4111 makes it unlawful to build, extend or alter a residence in a jurisdiction that enforces building codes without first getting a permit under that local government's ordinance. So the rule is statewide, and the office is local. Inside each of Ada County's six cities the city issues permits. Outside them, the county does.",
+          "Idaho Code 39-4111 makes it unlawful to build, extend or alter a residence in a jurisdiction that enforces building codes without first getting a permit under that local government's ordinance. So the rule is statewide, and the office is local. Inside each of Ada County's six cities the city issues building permits, and outside them the county does. Electrical and plumbing permits in Garden City and unincorporated Ada County go through the state.",
           "That matters for a sale because the consequence of work started without a permit is set by each jurisdiction, and they differ. The table sets out what each one publishes.",
         ],
-        table: {"caption": "Who issues building permits, and what happens to work started without one", "columns": ["Where the property is", "Who issues building permits", "Work started before a permit"], "rows": [["Boise", "City of Boise Building Division", "Special investigation; a fee equal to the permit fee, charged in addition, whether or not a permit issues"], ["Meridian", "City of Meridian Building Services", "Handled by the city's Building Services and Code Enforcement"], ["Eagle", "City of Eagle Building Department", "Special investigation before a permit issues, with an investigation fee in addition to the permit fee"], ["Kuna", "City of Kuna Building Department", "Handled by the city's Building Department"], ["Star", "City of Star Building Department", "Handled by the city's Building Department"], ["Garden City", "Garden City Building Division (services contracted to SAFEbuilt)", "Possible discontinuance of utilities, an infraction of up to $100, and double permit fees"], ["Unincorporated Ada County", "Ada County building division", "An investigative fee equal to the permit fee before an application is accepted"]], "note": "Each row is the jurisdiction's own published rule. Never carry one across a city limit."},
-        claims: ["cv-id-permit-required-local-jurisdiction", "cv-boise-building-division-issues-permits", "cv-meridian-building-services-scope", "cv-kuna-building-department-scope", "cv-star-building-department-scope", "cv-gardencity-building-services-contract", "cv-ada-building-code-applies-unincorporated", "cv-boise-special-investigation-fee", "cv-eagle-investigation-fee-work-before-permit", "gardencity-work-without-permit-consequences", "cv-ada-investigative-fee-work-without-permit"],
+        table: {"caption": "Who issues building permits, and what happens to work started without one", "columns": ["Where the property is", "Who issues building permits", "Work started before a permit"], "rows": [["Boise", "City of Boise Building Division", "Special investigation; a fee equal to the permit fee, charged in addition, whether or not a permit issues"], ["Meridian", "City of Meridian Building Services", "No published rule found; call the building department"], ["Eagle", "City of Eagle Building Department", "Special investigation before a permit issues, with an investigation fee in addition to the permit fee"], ["Kuna", "City of Kuna Building Department", "No published rule found; call the building department"], ["Star", "City of Star Building Department", "No published rule found; call the building department"], ["Garden City", "Garden City Building Division (services contracted to SAFEbuilt)", "Possible discontinuance of utilities, an infraction of up to $100, and double permit fees"], ["Unincorporated Ada County", "Ada County building division", "An investigative fee equal to the permit fee before an application is accepted"]], "note": "Each row is the jurisdiction's own published rule, or a note that none was found. Never carry one across a city limit."},
+        claims: ["cv-id-permit-required-local-jurisdiction", "cv-boise-building-division-issues-permits", "cv-meridian-building-services-scope", "cv-kuna-building-department-scope", "cv-star-building-department-scope", "cv-gardencity-building-services-contract", "cv-ada-building-code-applies-unincorporated", "cv-boise-special-investigation-fee", "cv-eagle-investigation-fee-work-before-permit", "gardencity-work-without-permit-consequences", "cv-ada-investigative-fee-work-without-permit", "cv-ada-electrical-plumbing-permits-state"],
       },
       {
-        heading: "What happens with an open code enforcement case?",
+        heading: "What does an open code case mean for the sale?",
         body: [
-          "Each jurisdiction runs its own process. In unincorporated Ada County a specialist who confirms a violation notifies the owner in writing and gives a time frame to cure it, and an owner who does not cure may face civil proceedings in District Court. In Star the owner or resident has fifteen days from receipt of the Zoning Administrator's letter to abate a nuisance before the matter can go to the City Council. Kuna's code enforcement is complaint-driven.",
-          "Open cases can be hard for a buyer to see. Boise's public case lookup shows closed code compliance cases only, so an active case will not appear there. That is one more reason the disclosure form asks the seller.",
+          "It means the buyer has to hear about it from you. Each city, and the county for unincorporated land, runs its own enforcement process, set out office by office in the guide linked above. Boise's public lookup lists closed cases only, so an active case reaches a buyer through the seller and questions 6 and 9 of the disclosure form.",
+          "A case that has become a bill is a different matter. Once a city certifies an unpaid abatement charge to the county tax collector, it is collected like other city taxes, and the title search Idaho requires before a title policy issues is where a charge on the property surfaces. Ask the office that sent the bill for the amount in writing before you set a closing date.",
         ],
-        claims: ["cv-ada-code-enforcement-notice-and-cure", "cv-star-code-enforcement-fifteen-days", "cv-kuna-code-enforcement-complaint-driven", "cv-boise-case-lookup-closed-cases-only"],
+        claims: ["cv-boise-case-lookup-closed-cases-only", "cv-form-q6-zoning-violations-title", "cv-form-q9-other-problems-legal", "cv2-idcode-50-1008-delinquent-to-tax-roll", "cl-title-search-before-policy"],
       },
       {
         heading: "Can the city charge cleanup costs to the property?",
@@ -1373,8 +1334,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Does a permit stay with the house when it sells?",
         body: [
-          "In unincorporated Ada County, a building division permit is issued to the owner of the property and stays tied to that property as ownership changes. In Boise, a building permit can be transferred to another party who provides a document signed by the original permit holder consenting to the transfer, with a clerical fee.",
-          "So an open permit on a half-finished project is something to raise early, with the buyer and the title company, rather than at closing.",
+          "That depends on who issued it, and the [unpermitted-work guide](/guides/selling-a-house-with-unpermitted-work-in-ada-county) sets out the Ada County and Boise rules. An open permit on a half-finished project is something to raise early, with the buyer and the title company, rather than at closing.",
         ],
         claims: ["cv-ada-permit-required-tied-to-property", "cv-boise-permit-transfer"],
       },
@@ -1382,7 +1342,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Does a code violation get recorded against the house?",
         body: [
           "We found no ordinance that records the notice of violation itself. The cost of fixing a problem can attach to the property, though. In unincorporated Ada County, the county's nuisance ordinance charges abatement costs to the owner, occupant or person in charge, including county contractors and investigation costs. Unpaid costs attach as a lien on the property. The county's notice gives 15 days to abate, and the ordinance does not apply to property zoned in a rural area district.",
-          "Eagle is the one code we read that sends a document to the Ada County Recorder. If the city restores or demolishes a damaged, dilapidated or unfinished building and the owner does not respond within 60 days, the city may file a certified copy of the assessment with the Recorder by August 1. Unpaid assessments then bear 10% interest a year. Boise files assessments for repairing or demolishing a dangerous building with the County Auditor by August 1, at the same rate. Garden City may file court-awarded costs on a chronic nuisance property as a lien with the Ada County assessor.",
+          "Eagle is the one code we read that sends a document to the Ada County Recorder. If the city restores or demolishes a damaged, dilapidated or unfinished building and the owner does not respond within 60 days, the city may file a certified copy of the assessment with the Recorder by August 1. Unpaid assessments then bear interest at 10% a year, or the current rate if higher. A building damaged by fire raises its own questions about insurance money and repair orders, covered in [selling a fire-damaged house](/sell-fire-damaged-house-idaho). Boise files assessments for repairing or demolishing a dangerous building with the County Auditor by August 1, at the same rate. Garden City may file court-awarded costs on a chronic nuisance property as a lien with the Ada County assessor.",
           "If you have a bill or an assessment notice, ask the office that sent it for the amount owed in writing.",
         ],
         claims: ["cv2-ada-nuisance-costs-lien", "cv2-ada-nuisance-scope-and-fifteen-days", "cv2-eagle-restoration-assessment-recorded", "cv2-boise-dangerous-building-assessment", "cv2-gardencity-chronic-nuisance-lien"],
@@ -1390,7 +1350,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Why buyers and insurers ask about it",
         body: [
-          "The City of Eagle states that property insurers may not cover work completed without permits and inspections. A buyer financing the purchase, or insuring it, has a reason to ask about a converted garage or a finished basement with no record behind it. That question tends to arrive late in a listed sale, after an inspection.",
+          "The City of Eagle states that property insurers may not cover work completed without permits and inspections. A buyer financing the purchase, or insuring it, has a reason to ask about a converted garage or a finished basement with no record behind it.",
         ],
         claims: ["cv-eagle-building-department-permit-faq"],
       },
@@ -1412,16 +1372,12 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["cv2-idcode-74-103-records-response-times", "cv2-ada-records-general-request-form", "cv2-ada-permit-records-archive", "cv2-gardencity-records-request-form", "boise-pds-records-center-permit-history", "meridian-permit-records-online", "star-permit-records-portal-and-retention"],
       },
       {
-        heading: "What a sale looks like with us",
+        heading: "Clearing the violation first, or selling with it open",
         body: [
-          "We buy houses with unpermitted work and open code issues as they stand. Send the address or call (208) 779-4247 and tell us what you know; we come back with a number and the working behind it, with the cost of putting the work right counted in it. We buy with our own capital, so there is no lender inspection or appraisal for the house to fail. The sale closes through a local title company on the date you choose, and three weeks is realistic.",
+          "If the unpermitted work is small, the building department will review it after the fact, and the house is otherwise ready for the market, sorting the permit out and then listing will usually return more. The same goes for a nuisance notice you can abate inside its deadline: doing the cleanup yourself keeps the city's abatement charge off the property.",
+          "Where the work cannot be permitted as built, the case has already become an assessment, or the house needs more than you want to put into it, selling with the violation disclosed is the other route. We buy those houses as they stand, with our own capital, through a local title company on the date you choose, and three weeks is realistic. Send the address or call (208) 779-4247 with any notice or assessment you have, and the cost of putting the work right is counted in the number.",
         ],
-      },
-      {
-        heading: "When fixing it first is the better move",
-        body: [
-          "If the unpermitted work is small, the city will permit it after the fact, and the house is otherwise ready for the market, sorting the permit out and then listing will usually net more. A direct sale buys certainty and time, and it costs some of the price. If that trade is wrong for you, we will say so.",
-        ],
+        claims: ["cv2-idcode-50-334-city-abatement-assessment"],
       },
     ],
   },
@@ -1955,7 +1911,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     "eyebrow": "Fire or water damage",
     "description": "Selling a fire-, smoke- or water-damaged house in Boise or Ada County: the insurance money, your servicer, city repair orders and property tax relief.",
     "published": "2026-12-10",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "guides": [
       "selling-a-fire-damaged-house-in-ada-county",
       "idaho-property-taxes-when-you-sell",
@@ -1972,7 +1928,7 @@ export const TOPIC_PAGES: TopicPage[] = [
           "Yes. None of the Idaho statutes read for this page bars a sale while a claim is open. What a sale changes is who stands where under the policy, and Idaho law answers that only in general terms.",
           "Idaho Code 41-1806 says a contract of property insurance is enforceable only for the benefit of persons having an insurable interest in the things insured as at the time of the loss. It defines an insurable interest as an actual, lawful and substantial economic interest in the safety or preservation of the property, measured by the extent to which the insured might be directly damnified by the loss.",
           "Idaho Code 41-1826 says a policy may be assignable or not assignable, as provided by its terms. Whether a seller can pass a claim, or the right to its proceeds, to a buyer is therefore a question about the policy itself, and this page does not answer it for any policy.",
-          "Timing inside the claim matters as well. The Department of Insurance describes a depreciated amount that a Replacement Cost policy commonly pays only after repairs are completed, and the fire-damage guide explains it. No source read for that guide or this page says what happens to that payment when the house is sold first, so get the insurer's answer in writing before you sign a sale contract, and have an Idaho attorney read it."
+          "Timing inside the claim matters as well. The Department of Insurance describes a depreciated amount that a Replacement Cost policy commonly pays only after repairs are completed, and the fire-damage guide explains it. No source we found says what happens to that payment when the house is sold first, so get the insurer's answer in writing before you sign a sale contract, and have an Idaho attorney read it."
         ],
         "claims": [
           "fsl-idcode-41-1806-insurable-interest-at-loss",
@@ -1984,35 +1940,33 @@ export const TOPIC_PAGES: TopicPage[] = [
         "heading": "Who controls the repair money when the house has a mortgage?",
         "body": [
           "Usually the servicer has a hand on it. How the check is made out is covered in the [fire-damage guide](/guides/selling-a-fire-damaged-house-in-ada-county). What matters for a sale is the end of the process: the CFPB says the servicer typically releases part of the settlement before work begins, more as the work progresses, and the rest once the job is finished and the home passes inspection. The last of the money is tied to finished repairs.",
-          "The Office of the Comptroller of the Currency, which regulates national banks, says the loan documents a borrower signed at closing generally give the bank authority to monitor the work and verify that repairs are complete before it sends insurance funds to the borrower. It also says banks have different policies for releasing claim funds and points borrowers to their loan documents.",
-          "Idaho's insurance code also fixes the mortgagee's place in the policy. Idaho Code 41-2401 says that a policy covering fire together with substantial coverage against other perils must incorporate the standard fire policy's provisions in relation to mortgagee interests and obligations without change."
+          "The Office of the Comptroller of the Currency, which regulates national banks, says the loan documents a borrower signed at closing generally give the bank authority to monitor the work and verify that repairs are complete before it sends insurance funds to the borrower. It also says banks have different policies for releasing claim funds and points borrowers to their loan documents."
         ],
         "claims": [
           "fsl-cfpb-settlement-check-staged-release",
-          "fsl-occ-loan-documents-monitor-repairs",
-          "fsl-idcode-41-2401-mortgagee-provisions-unchanged"
+          "fsl-occ-loan-documents-monitor-repairs"
         ]
       },
       {
         "heading": "What does the servicer need to give you before a sale can close?",
         "body": [
-          "A written payoff statement. The CFPB says the payoff amount differs from the current balance: it includes interest due through the day the loan is paid off and may include fees charged and not yet paid. For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time and no more than seven business days after a written request, with exceptions such as a loan in bankruptcy or foreclosure.",
-          "On a damaged house, put a second question in the same letter: how insurance money the servicer is holding, or has not yet released, will be handled if the house is sold before the repairs are made. Neither the CFPB page nor the OCC page read for this page answers that, and the OCC says banks' policies on releasing claim funds differ. A written reply is something you can hand to the title company and to any buyer.",
-          "The CFPB also says that a homeowner with a mortgage is still responsible for the payments while an insurance claim is paid out. If payments fall behind while the house waits, the interest and any fees charged and not yet paid become part of the payoff figure the closing has to clear."
+          "A written payoff statement, the figure the closing has to clear; how it is requested and used is covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
+          "On a damaged house, put a second question in the same letter: how insurance money the servicer is holding, or has not yet released, will be handled if the house is sold before the repairs are made. Neither the CFPB nor the OCC answers that, and the OCC says banks' policies on releasing claim funds differ. A written reply is something you can hand to the title company and to any buyer.",
+          "The payments stay due while the claim is paid out, and any that are missed add interest and unpaid fees to the payoff figure."
         ],
         "claims": [
           "sk-cfpb-payoff-differs-from-balance",
-          "sk-payoff-statement-seven-business-days",
-          "fsl-cfpb-settlement-check-staged-release"
+          "fsl-cfpb-settlement-check-staged-release",
+          "fsl-occ-loan-documents-monitor-repairs"
         ]
       },
       {
         "heading": "Do you have to secure a fire-damaged house while it is for sale?",
         "body": [
-          "It depends on which side of a city limit the house sits, and Eagle is the one code read for this page that says so outright. Eagle City Code 8-11-4 requires restoration of a damaged or dilapidated building to begin within six months of the damage, and lets the city require a damaged building that is also unoccupied to be secured, fenced or boarded up, during those six months. The zoning administrator may extend the deadline on documentation of insurance settlement delays or similar complications beyond the owner's control. Once restoration starts, it must be completed within one year.",
+          "It depends on which side of a city limit the house sits, and Eagle's code says so outright. Eagle City Code 8-11-4 requires restoration of a damaged or dilapidated building to begin within six months of the damage, and lets the city require a damaged building that is also unoccupied to be secured, fenced or boarded up, during those six months. The zoning administrator may extend the deadline on documentation of insurance settlement delays or similar complications beyond the owner's control. Once restoration starts, it must be completed within one year.",
           "Boise's nuisance code includes permitting any premises to become unsanitary or a fire menace by allowing any unsafe matter to accumulate or remain on them. A Boise nuisance notice gives the owner or agent no more than ten days to abate, after which the city removes the nuisance and assesses the cost. The City of Boise lists abandoned or vacant buildings among the issues its Code Compliance office handles.",
-          "In unincorporated Ada County, the county's nuisance ordinance counts a condition of property that creates a fire hazard or any safety hazard to the public as a public nuisance. The county's notice gives 15 days to abate, and the ordinance does not apply to property zoned in a rural area district.",
-          "We did not find a securing or board-up rule for Meridian, Kuna, Star or Garden City in the sources read for this page. Ask the city before the house sits empty."
+          "Outside the cities, a property condition that creates a fire hazard, or any safety hazard to the public, is a public nuisance under Ada County's ordinance, except on land zoned in a rural area district. The county's notice and cost rules are on [selling a house with code violations](/sell-house-code-violations-idaho).",
+          "We did not find a securing or board-up rule for Meridian, Kuna, Star or Garden City. Ask the city before the house sits empty."
         ],
         "claims": [
           "fsl-eagle-restore-within-six-months-secure",
@@ -2057,17 +2011,17 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         "heading": "Why a buyer with a mortgage may not be able to buy it as it stands",
         "body": [
-          "The buyer's lender looks at the house before it lends. The CFPB says a lender generally requires a form of appraisal, that some loan programs require the property to meet specified standards, and that where major repairs such as a new roof are needed the lender can require them before closing as a condition of the loan. That is the step a house with an open fire or water loss has to get past, and [cash offer vs listing](/cash-offer-vs-listing-idaho) sets out what it does to a listed sale."
+          "A burned roof or a water-damaged structure is the kind of major repair a buyer's lender can require before closing as a condition of the loan, and [cash offer vs listing](/cash-offer-vs-listing-idaho) sets out what that does to a listed sale."
         ],
         "claims": [
           "dc-cfpb-lender-appraisal-and-repairs"
         ]
       },
       {
-        "heading": "Selling a fire-damaged house to us",
+        "heading": "Selling before the repairs, or rebuilding first",
         "body": [
-          "We buy fire-, smoke- and water-damaged houses in any condition, with our own capital, so there is no lender's appraisal or repair condition in our purchase. The sale closes through a local title company on the date you choose, and a three-week close is realistic. If someone is still living in the house, that does not stop a sale to us. Send the address, what you know about the claim and the loan, and any city notice through [contact](/contact).",
-          "If the insurance claim will pay for the repairs, the servicer will release the money as the work is done, and you can carry the house for the months that takes, repairing and then listing will usually net more than selling it as it stands, to us or to anyone. A direct sale trades some of the price for a fixed end date. We cannot advise on the claim, deal with your insurer or your servicer, or tell you what a claim is worth."
+          "A sale before repairs fits when the claim will not cover a rebuild, when the servicer's staged release would leave you carrying the house for months, or when a city order has started a clock you cannot meet. We buy fire-, smoke- and water-damaged houses in any condition with our own capital, closing through a local title company on the date you choose, and a three-week close is realistic whether or not someone is still living there. Send the address, what you know about the claim and the loan, and any city notice through [contact](/contact).",
+          "If the insurance claim will pay for the repairs, the servicer will release the money as the work is done, and you can carry the house for the months that takes, repairing and then listing will usually net more than selling it as it stands, to us or to anyone. We cannot advise on the claim, deal with your insurer or your servicer, or tell you what a claim is worth."
         ],
         "claims": []
       }
