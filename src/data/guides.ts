@@ -62,8 +62,10 @@ export const guides: Guide[] = [
       "Selling a house you inherited in Idaho: the deed of distribution, buyer protection, the disclosure exemption, the homeowner's exemption and stepped-up basis.",
     cluster: "estate",
     published: "2026-09-10",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sell: ["sell-inherited-house-idaho"],
+    handoff:
+      "Once a recorded deed of distribution puts the house in your name, a direct sale is one way to sell it as it stands.",
   },
   {
     slug: "idaho-foreclosure-vs-property-tax-delinquency",
@@ -161,8 +163,10 @@ export const guides: Guide[] = [
       "How an Idaho estate gets a personal representative, what letters are, how the creditor clock runs, and when a house in probate can be sold in Ada County.",
     cluster: "probate",
     published: "2026-11-12",
-    updated: "2026-11-12",
+    updated: "2026-12-11",
     sell: ["sell-probate-house-idaho", "sell-inherited-house-idaho"],
+    handoff:
+      "When a personal representative with letters decides the estate's house should be sold, a direct sale is one route to weigh against a listing.",
   },
   {
     slug: "how-a-property-sale-closes-in-idaho",
@@ -298,8 +302,10 @@ export const guides: Guide[] = [
       "What happens to the mortgage when an Idaho homeowner dies: the federal due-on-sale exemption, successor in interest rights, and the choices an heir has.",
     cluster: "estate",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-inherited-house-idaho"],
+    handoff:
+      "If you would rather not keep making payments on a loan you inherited with the house, selling it and paying the loan off is one of your choices.",
   },
   {
     slug: "reverse-mortgage-after-the-borrower-dies-in-idaho",
@@ -309,8 +315,10 @@ export const guides: Guide[] = [
       "What federal HECM rules say when the last reverse mortgage borrower dies: when the loan comes due, the 30-day notice, the 95 percent sale rule, Idaho probate.",
     cluster: "estate",
     published: "2026-11-13",
-    updated: "2026-11-13",
+    updated: "2026-12-11",
     sell: ["sell-inherited-house-idaho"],
+    handoff:
+      "If the house is worth more than the reverse mortgage balance, a direct sale is one route to weigh while the notice period runs.",
   },
   {
     slug: "taxes-when-you-sell-a-house-in-idaho",
@@ -382,8 +390,10 @@ export const guides: Guide[] = [
       "How Idaho law passes a house to a surviving spouse, the summary court procedure in Idaho Code 15-3-1205, the homeowner's exemption, and the IRS rules.",
     cluster: "estate",
     published: "2026-11-26",
-    updated: "2026-11-26",
-    sell: ["sell-inherited-house-idaho", "sell-probate-house-idaho", "sell-house-divorce-idaho"],
+    updated: "2026-12-11",
+    sell: ["sell-inherited-house-idaho", "sell-probate-house-idaho"],
+    handoff:
+      "If you decide not to stay in the home you shared, a direct sale can wait until the title or court step after your spouse's death is finished.",
   },
   {
     slug: "selling-a-house-in-a-living-trust-in-idaho",
@@ -393,8 +403,10 @@ export const guides: Guide[] = [
       "Who signs when an Idaho house is in a revocable trust, what the trustee powers statute says, how a certification of trust works, and recording in Ada County.",
     cluster: "estate",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-inherited-house-idaho", "sell-house-as-is-idaho"],
+    handoff:
+      "If you are the trustee and the trust allows a sale, a direct sale is one option to weigh against listing on the beneficiaries' behalf.",
   },
   {
     slug: "selling-a-house-with-title-problems-in-idaho",

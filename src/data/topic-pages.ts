@@ -116,10 +116,10 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling an inherited house in Boise or Ada County: after distribution, with a mortgage or reverse mortgage, taxes, and several heirs. Any condition, your date.",
     published: "2026-11-12",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["selling-an-inherited-house-in-idaho", "selling-a-house-in-probate-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho", "reverse-mortgage-after-the-borrower-dies-in-idaho"],
     intro: [
-      "Yes. We buy inherited houses in Boise and across Ada County in whatever condition the estate finds them, and whoever is selling sets the closing date. The first question is not the price but who has authority to sign: the personal representative while the estate is open, or the heir once the house has been distributed. Which questions follow, from a mortgage still on the house to heirs who want different things, is what this page covers.",
+      "Yes. We buy inherited houses in Boise and across Ada County in whatever condition the estate finds them, and whoever is selling sets the closing date. The first question is who has authority to sign: the personal representative while the estate is open, or the heir once the house has been distributed. Any mortgage or reverse mortgage still on the house is paid off from the sale proceeds at closing.",
       NOT_ADVICE,
     ],
     sections: [
@@ -141,70 +141,69 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "What an heir sells under if nobody opened an estate",
         body: [
-          "Idaho's small estate affidavit does not give an heir anything to sell a house under. Idaho Code 15-3-1201 lets a successor collect debts owed to the person who died, tangible personal property and instruments such as stock, 30 days after the death, where the estate subject to probate, \"less liens and encumbrances, does not exceed one hundred thousand dollars ($100,000).\" Ada County's Court Assistance Office says the affidavit may be used if the person \"did not own real estate.\"",
-          "So an heir's title to the house usually comes from an estate: a deed of distribution from the personal representative, as above. Where a surviving spouse is the sole devisee or heir, 15-3-1205 offers a court decree that has the same effect as a formal decree of distribution, and the spouse who chooses it takes on the estate's debts. A house held in survivorship or in a trust passes another way, through the guides linked further down.",
+          "An heir's title to the house usually comes from an estate, through a deed of distribution signed by the personal representative. The small estate affidavit is no help with the house, since Ada County's Court Assistance Office limits it to people who did not own real estate, and [the probate guide](/guides/selling-a-house-in-probate-in-idaho) sets out its conditions. A surviving spouse who is the only heir has a separate court route, covered in [selling a house after a spouse dies](/guides/selling-a-house-after-a-spouse-dies-in-idaho), and a house titled in a trust is sold by the trustee, as [selling a house in a living trust](/guides/selling-a-house-in-a-living-trust-in-idaho) explains.",
         ],
-        claims: ["pb-small-estate-affidavit-conditions", "pb-ada-small-estate-affidavit-no-real-estate", "pb-deed-of-distribution", "pb-surviving-spouse-summary"],
+        claims: ["pb-deed-of-distribution", "pb-ada-small-estate-affidavit-no-real-estate", "pb-surviving-spouse-summary"],
+      },
+      {
+        heading: "Before an heir signs a purchase agreement",
+        body: [
+          "Settle whether you want the house at all before you sign. Idaho lets an heir renounce an inheritance in writing, but Idaho Code 15-2-801 bars that right once the heir assigns, conveys, encumbers or transfers the property, and the list includes \"any contract therefor.\" An heir who might renounce should raise it with an attorney before signing any agreement to sell. The nine-month filing window and what happens to a renounced share are in [selling an inherited house in Idaho](/guides/selling-an-inherited-house-in-idaho).",
+        ],
+        claims: ["ig-renunciation-barred-by-transfer-or-contract", "ig-renunciation-nine-months-where-filed"],
       },
       {
         heading: "If there is a mortgage or a reverse mortgage",
         body: [
-          "For a residential loan on property of less than five dwelling units, federal law bars a lender from using its due-on-sale clause because of a transfer to a relative resulting from the borrower's death. That stops the loan being called because of the inheritance. It does not stop a foreclosure for missed payments, which is why the payments matter while the estate is open. Our guide to [inheriting a house with a mortgage](/guides/inheriting-a-house-with-a-mortgage-in-idaho) covers the servicer side.",
+          "For a residential loan on property of less than five dwelling units, federal law bars a lender from using its due-on-sale clause because of a transfer to a relative resulting from the borrower's death. That stops the loan being called because of the inheritance. It does not stop a foreclosure for missed payments, which is why the payments matter while the estate is open. Once the servicer has confirmed an heir as a successor in interest, federal servicing rules entitle that heir to request a payoff statement for the loan, whether or not they sign the servicer's acknowledgment form. Our guide to [inheriting a house with a mortgage](/guides/inheriting-a-house-with-a-mortgage-in-idaho) covers the servicer side.",
           "A reverse mortgage runs on a different clock. The CFPB says heirs who receive a due and payable notice on a HECM have 30 days to buy, sell or turn the home over, and that it might be possible to extend that up to six months to sell. If that notice has arrived, the date on it is the one to plan the sale around. See [a reverse mortgage after the borrower dies](/guides/reverse-mortgage-after-the-borrower-dies-in-idaho).",
         ],
-        claims: ["im-garn-exempt-transfers-on-death", "rv-cfpb-heirs-30-days-up-to-six-months"],
+        claims: ["im-garn-exempt-transfers-on-death", "im-regx-successor-may-request-payoff-and-information", "rv-cfpb-heirs-30-days-up-to-six-months"],
+      },
+      {
+        heading: "If Medicaid paid for the owner's care",
+        body: [
+          "Find out before closing whether Idaho Medicaid paid for care after the person who died turned 55. Idaho Code 56-218 lets the state recover that cost from the estate, makes a transfer of estate property before the claim is satisfied voidable by an action in district court, and lets the Department of Health and Welfare file a notice of lien against estate property. For recovery, the estate includes property that passed outside probate, such as by survivorship or through a living trust.",
+          "Who is exempt and how the waivers work are set out in [selling an inherited house in Idaho](/guides/selling-an-inherited-house-in-idaho). Whether a claim has been made against this estate is a question for the estate's attorney before the deed is signed.",
+        ],
+        claims: ["ig-medicaid-recovery-age-55-after-both-deaths", "ig-medicaid-claim-preference-transfer-voidable-pr-notice", "ig-medicaid-lien-and-foreclosure-without-probate", "ig-medicaid-estate-includes-nonprobate-transfers"],
       },
       {
         heading: "Property tax and income tax after a death",
         body: [
           "An Idaho homestead that qualified the year before keeps its exemption through the year of the owner's death and the following tax year, as long as it stays part of the estate. After that the next owner has to qualify in their own right. If the estate has stopped paying the tax, Idaho issues a tax deed to the county when a delinquency is not redeemed within three years; our guide on [foreclosure and tax delinquency](/guides/idaho-foreclosure-vs-property-tax-delinquency) sets out that clock.",
-          "For income tax, IRS Publication 523 says the basis of an inherited home is generally its fair market value on the date of death, or on the alternate valuation date if the personal representative chooses it. That can be higher or lower than what the owner paid. A tax professional should apply it to the estate.",
+          "For income tax, an heir's gain is generally measured from the house's value at the date of death, and [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho) explains the rule. Living in another state does not take an heir's gain outside Idaho tax, because the Idaho State Tax Commission taxes a nonresident on Idaho source income, which it defines to include income from property in Idaho. A tax professional should apply both to your share.",
         ],
-        claims: ["pt-homestead-death-carryover", "id-tax-deed-three-year-delinquency", "cg-irs-inherited-home-basis-pub523"],
+        claims: ["pt-homestead-death-carryover", "id-tax-deed-three-year-delinquency", "cg-irs-inherited-home-basis-pub523", "cg-istc-idaho-source-income-property"],
       },
       {
-        heading: "When several heirs want different things",
+        heading: "The disclosure form when an heir sells",
         body: [
-          "If the house was held with a spouse who has died, [selling a house after a spouse dies in Idaho](/guides/selling-a-house-after-a-spouse-dies-in-idaho) covers community property and survivorship first, and a house titled in a trust is sold by the trustee, as [selling a house in a living trust](/guides/selling-a-house-in-a-living-trust-in-idaho) explains. A house cannot be split five ways; money can. That is often the whole reason an estate sells. What helps most at that stage is one number every heir can check, with the arithmetic laid out, and a closing date that suits the estate rather than the buyer.",
-          "We deal with the personal representative, because that is who signs. If heirs want to see how the number was built, we will walk through it with them too.",
+          "An heir who sells in their own name is outside Idaho's disclosure form only when both parts of the inheritance exemption in Idaho Code 55-2505 fit: the house came through inheritance or devise, and the heir has not lived in it as a personal residence within the year before the transfer. An heir who moved in during that year fills in the form. The estate's own exemptions stop applying once the house is distributed, and every other duty to disclose stays in place; [the guide to Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) has the full rules.",
         ],
+        claims: ["id-disclosure-sixteen-exemptions", "id-disclosure-exempt-estate-fiduciary", "id-disclosure-other-duties-preserved"],
       },
       {
-        heading: "When the deed of distribution names several heirs",
+        heading: "When the house went to several heirs",
         body: [
-          "A house distributed to several heirs is owned by all of them together, so a sale of the whole house is a sale of every heir's share. Idaho Code 55-508 says every interest in real estate \"granted or devised to two (2) or more persons, other than executors or trustees, as such constitutes a tenancy in common, unless expressly declared in the grant or devise to be otherwise.\" Read the deed of distribution itself for how it vests title.",
-          "Idaho has a court route for heirs who cannot agree, and its timing matters. Before the estate is closed, 15-3-911 lets the personal representative or any one of the heirs ask the probate court to partition property in which several heirs are entitled to undivided interests. The court \"may direct the personal representative to sell any property which cannot be partitioned without prejudice to the owners and which cannot conveniently be allotted to any one party.\"",
-          "After distribution the heirs are co-owners like any others. Idaho Code 6-501 lets one or more co-tenants bring an action for partition, and for a sale \"if it appears that a partition cannot be made without great prejudice to the owners.\" Both are lawsuits. An Idaho attorney should weigh either one against simply agreeing a sale, and the [probate guide](/guides/selling-a-house-in-probate-in-idaho) explains how the estate stage works.",
+          "Every heir named on the deed of distribution owns a share, so every one of them signs the purchase agreement and the deed. While the estate is still open, the personal representative signs and the heirs do not; once the house is distributed, the heirs on the deed sign.",
+          "Heirs who cannot agree have two court routes, and both are lawsuits. Before the estate closes, the personal representative or any heir can ask the probate court to partition, as [the probate guide](/guides/selling-a-house-in-probate-in-idaho) explains. After distribution the heirs are co-owners, and a partition action between them is covered in [selling a house with a co-owner in Idaho](/guides/selling-a-house-with-a-co-owner-in-idaho). An Idaho attorney should weigh either against agreeing a sale.",
+          "The title company reports the sale on a separate Form 1099-S for each heir, so agree how the proceeds are split before closing; the co-owner guide explains the reporting rule. Heirs who want to see how a direct-sale number is reached can read the model on [how we calculate an offer](/how-we-calculate-an-offer).",
         ],
-        claims: ["sv-cointerests-in-common-unless-declared", "ih-partition-for-distribution", "ih-cotenant-partition-action"],
-      },
-      {
-        heading: "Each heir who sells gets a Form 1099-S",
-        body: [
-          "The title company closing the sale reports it to the IRS on Form 1099-S, and with several heirs it files one for each of them. IRS instructions say that for multiple transferors of the same real estate the filer \"must file a separate Form 1099-S for each transferor,\" and must ask the transferors, at or before closing, how the gross proceeds are split among them. That request and the answer do not have to be in writing.",
-          "The split the heirs give is the one reported. If no allocation comes back, or the heirs give conflicting ones, the instructions say to report the total unallocated gross proceeds on each heir's form. The filer must also ask each seller for a taxpayer identification number no later than closing. Agreeing the split before the closing date keeps each heir's form matched to what that heir received. What each heir then owes, if anything, starts from the date-of-death basis above and is a question for a tax professional.",
-        ],
-        claims: ["cl-1099s-reports-real-estate-sales", "ih-1099s-multiple-transferors-allocation", "ih-1099s-unallocated-proceeds-each-form", "cl-1099s-tin-requested-at-closing", "cg-irs-inherited-home-basis-pub523"],
+        claims: ["pb-deed-of-distribution", "sv-cointerests-in-common-unless-declared", "ih-partition-for-distribution", "ih-cotenant-partition-action", "cl-1099s-reports-real-estate-sales", "co-1099s-multiple-transferors-allocation"],
       },
       {
         heading: "Selling an inherited house with someone still living in it",
         body: [
           "Nobody has to move out before you ask us for a number. We buy inherited houses with an occupant still in them, whether that is a relative who lived with the person who died, a tenant or someone with no right to be there.",
-          "While the estate is open, Idaho lets the personal representative leave real property with the person presumptively entitled to it until the representative judges that possession is needed for administration. The same section requires the personal representative to pay taxes on, and take reasonable steps to manage, protect and preserve, the estate in their possession.",
-          "Who the occupant is decides which rules apply. A tenant with a lease is covered in [selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho). Someone living there without permission is covered in [squatters and unauthorized occupants](/guides/squatters-and-unauthorized-occupants-in-idaho), which sets out the sheriff's process and the cases that have to go through the courts instead. An heir who co-owns the house is in neither group, which is where the partition rules above apply.",
-        ],
-        claims: ["pb-pr-possession-and-taxes"],
-      },
-      {
-        heading: "What selling an inherited house to us looks like",
-        body: [
-          "Whoever holds title sends the address or calls (208) 779-4247: the heir, every heir together if the house was distributed to several, or the personal representative if the estate is still open. We come back with a number and the working behind it, with any mortgage or reverse mortgage paid from the proceeds at closing. Nothing has to be cleared, cleaned or repaired, and the sale closes through a local title company on the date you choose. The steps are on [how it works](/how-it-works).",
+          "Who the occupant is decides which rules apply. A tenant with a lease is covered in [selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho). Someone living there without permission is covered in [squatters and unauthorized occupants](/guides/squatters-and-unauthorized-occupants-in-idaho), which sets out the sheriff's process and the cases that have to go through the courts instead. An heir who lives in the house and is named on the deed is a co-owner, and the partition routes above apply. While the estate is still open, possession is the personal representative's call, which [selling a probate house in Boise](/sell-probate-house-idaho) covers.",
         ],
       },
       {
-        heading: "When you should list it instead",
+        heading: "Selling an inherited house directly, listing it, or buying out an heir",
         body: [
-          "If the heirs agree, the house is tidy and nobody needs the money quickly, listing it will usually net more, even after commission. If one heir wants to keep the house and buy the others out, that can be cheaper for everyone than any sale. A direct sale suits heirs who want one checkable number and a fixed date. We would rather say so than let you find out afterwards.",
+          "Whoever holds title sends the address or calls (208) 779-4247: the heir, or every heir together if the house was distributed to several. Nothing has to be cleared, cleaned or repaired first, and the steps are on [how it works](/how-it-works).",
+          "Listing tends to pay more when the heirs agree, the house shows well and nobody needs the money soon. Where one heir wants to keep the house, buying the others out can cost the family less than any sale. A direct sale suits heirs who want a fixed date and a house sold as it stands.",
         ],
       },
     ],
@@ -219,10 +218,10 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy probate houses in Boise and Ada County, in any condition, with our own capital. The personal representative signs; the estate picks the closing date.",
     published: "2026-11-26",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["selling-a-house-in-probate-in-idaho", "selling-an-inherited-house-in-idaho", "inheriting-a-house-with-a-mortgage-in-idaho"],
     intro: [
-      "Yes, a house can be sold while it is in probate in Idaho, and we buy probate houses in Boise and across Ada County in whatever condition the estate finds them. The person who signs is the appointed personal representative, once letters have issued, and in most estates that person can sell without a court order unless the will or a formal proceeding says otherwise. The estate sets the closing date.",
+      "Yes, a house can be sold while it is in probate in Idaho, and we buy probate houses in Boise and across Ada County in whatever condition the estate finds them. The person who signs is the appointed personal representative, once letters have issued, and unless the will or a formal proceeding says otherwise, that person can sell without a court order. The estate sets the closing date.",
       NOT_ADVICE,
     ],
     sections: [
@@ -230,18 +229,16 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Who can sell a house in probate in Idaho",
         body: [
           "Idaho gives an appointed personal representative the same power over the title to estate property that an absolute owner would have, held in trust for creditors and others interested in the estate, and says that power may be used without notice, hearing or court order. The transactions Idaho Code 15-3-715 authorises include selling real property of the estate for cash or credit.",
-          "Three limits travel with that. The power belongs to an appointed personal representative: to acquire it a person must be appointed, qualify and be issued letters, so being named executor in a will is not enough on its own. It is subject to any restriction in the will or an order in a formal proceeding, and to the statutory priorities for claims. And it is a power held for the benefit of the people interested in the estate. Our guide to [selling a house in probate in Idaho](/guides/selling-a-house-in-probate-in-idaho) sets out the statutes.",
+          "Conditions travel with that power. It belongs to an appointed personal representative: to acquire it a person must be appointed, qualify and be issued letters, so being named executor in a will is not enough on its own. It is subject to any restriction in the will or an order in a formal proceeding, and to the statutory priorities for claims. And it is a power held for the benefit of the people interested in the estate. Our guide to [selling a house in probate in Idaho](/guides/selling-a-house-in-probate-in-idaho) sets out the statutes.",
         ],
         claims: ["id-pr-power-over-title", "pb-pr-may-sell-real-property", "pb-letters-required", "id-pr-powers-limited-by-will"],
       },
       {
-        heading: "Can the personal representative buy the house from the estate?",
+        heading: "If the personal representative wants to buy the house",
         body: [
-          "It can, but the sale is open to challenge by the other people interested in the estate. Idaho Code 15-3-713 says \"Any sale or encumbrance to the personal representative, his spouse, agent or attorney, or any corporation or trust in which he has a substantial beneficial interest, or any transaction which is affected by a substantial conflict of interest on the part of the personal representative, is voidable by any person interested in the estate except one (1) who has consented after fair disclosure.\"",
-          "The section names two further exits: the will or a contract the person who died signed \"expressly authorized the transaction,\" or \"the transaction is approved by the court after notice to interested persons.\" This comes up most often when the sibling serving as personal representative wants to keep the house and buy out the others. Which exit fits, and how to document it, is for the estate's attorney.",
-          "Under 15-3-712, a personal representative who exercises a power improperly is liable to interested persons for the resulting loss, to the same extent as a trustee of an express trust, and a purchaser's rights are decided under 15-3-713 and 15-3-714.",
+          "A sale to the personal representative, or to their spouse, agent or attorney, can be undone. Idaho Code 15-3-713 makes it voidable by any interested person who did not consent after fair disclosure, unless the will or a contract signed by the person who died expressly authorized it, or the court approved it after notice. A sibling serving as personal representative who wants to keep the house should settle the route with the estate's attorney before anyone signs, and [the probate guide](/guides/selling-a-house-in-probate-in-idaho) quotes the section and the liability that goes with it.",
         ],
-        claims: ["ps-conflict-sale-to-pr-voidable", "ps-improper-exercise-liability", "pb-good-faith-buyer-protected"],
+        claims: ["ps-conflict-sale-to-pr-voidable", "ps-improper-exercise-liability"],
       },
       {
         heading: "Where an Ada County probate is opened",
@@ -253,30 +250,30 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Which family member gets appointed",
         body: [
-          "Idaho Code 15-3-203 sets who has priority to be appointed, starting with the person named in a probated will. Where several heirs share a priority, they must agree on one person to act, and that is the person who signs our purchase agreement. The full order is in our [Idaho probate guide](/guides/selling-a-house-in-probate-in-idaho).",
+          "Idaho Code 15-3-203 sets who has priority to be appointed, starting with the person named in a probated will. Where several heirs share a priority, those who do not renounce must agree, either on nominating one person to act or on applying for appointment together, and whoever is appointed signs our purchase agreement. The full order is in our [Idaho probate guide](/guides/selling-a-house-in-probate-in-idaho).",
         ],
         claims: ["pb-appointment-priority"],
       },
       {
-        heading: "When two or more personal representatives serve together",
+        heading: "If two or more personal representatives were appointed",
         body: [
-          "Siblings are sometimes appointed jointly, and then a majority has to agree to the sale. Idaho Code 15-3-717 says that, unless the will provides otherwise, \"the concurrence of a majority is required on all acts connected with the administration and distribution of the estate.\" Idaho's text says a majority, so with two corepresentatives that means both.",
-          "The section lists exceptions: receiving property due the estate, emergency action to preserve the estate when everyone cannot be reached in time, and a corepresentative delegated to act for the others. It also protects a person dealing with a corepresentative who is \"actually unaware that another has been appointed to serve with him,\" or who is told that the representative may act alone for one of those reasons. Which of them signs the purchase agreement and the deed is worth settling with the title company before the contract, not at closing.",
+          "Unless the will says otherwise, Idaho Code 15-3-717 needs a majority of co-representatives to agree on acts of administration, so where two serve, both have to agree to the sale. Settle with the title company which of them signs the purchase agreement and the deed before the contract, not at closing. The exceptions to the majority rule are in [the probate guide](/guides/selling-a-house-in-probate-in-idaho).",
         ],
-        claims: ["ps-corepresentatives-majority", "ps-corepresentative-dealer-protected"],
+        claims: ["ps-corepresentatives-majority"],
       },
       {
         heading: "Selling before the creditor period ends",
         body: [
           "The sale does not have to wait for the creditor period to run out: the power to sell is not written as conditional on it, though that period controls when the estate can close. When to sell relative to it is a decision for the personal representative and the estate's attorney, and the [probate guide](/guides/selling-a-house-in-probate-in-idaho) sets out the clock.",
+          "One claim deserves a check before signing. Where Idaho Medicaid paid for the owner's care from age 55, Idaho Code 56-218 makes a transfer of estate property voidable until the state's recovery claim is satisfied, so tell the estate's attorney before the purchase agreement; [selling an inherited house in Idaho](/guides/selling-an-inherited-house-in-idaho) sets out how recovery works.",
         ],
-        claims: ["pb-creditor-notice-four-months", "pb-close-no-earlier-six-months"],
+        claims: ["pb-creditor-notice-four-months", "pb-close-no-earlier-six-months", "ig-medicaid-recovery-age-55-after-both-deaths", "ig-medicaid-claim-preference-transfer-voidable-pr-notice"],
       },
       {
         heading: "What the personal representative owes the heirs on the sale",
         body: [
           "The personal representative sells as a fiduciary for everyone interested in the estate. Idaho Code 15-3-703 says a personal representative \"shall observe the standards of care applicable to trustees as described by section 15-7-302,\" and must settle the estate \"as expeditiously and efficiently as is consistent with the best interests of the estate.\" Section 15-7-302 sets that standard as what \"would be observed by a prudent man dealing with the property of another.\"",
-          "Neither section names a price, requires an appraisal or requires the house to be listed. They set the standard the sale is measured against, which is one reason we show the arithmetic behind our number. Whether a given price meets the standard is a question for the estate's attorney, and listing is weighed against a direct sale at the foot of this page.",
+          "Neither section names a price, requires an appraisal or requires the house to be listed. They set the standard the sale is measured against, which is one reason our offer model is published on [how we calculate an offer](/how-we-calculate-an-offer). Whether a given price meets the standard is a question for the estate's attorney, and listing is weighed against a direct sale at the foot of this page.",
         ],
         claims: ["ps-pr-fiduciary-trustee-standard", "ps-trustee-prudent-man-standard"],
       },
@@ -295,18 +292,16 @@ export const TOPIC_PAGES: TopicPage[] = [
         ],
       },
       {
-        heading: "If the estate is under supervised administration",
+        heading: "If a court supervises the estate",
         body: [
-          "A supervised personal representative can usually still sell without a separate order. Idaho Code 15-3-504 says that, unless restricted by the court, a supervised personal representative has \"without interim orders approving exercise of a power, all powers of personal representatives,\" but \"shall not exercise his power to make any distribution of the estate without prior order of the court.\"",
-          "Any other restriction the court orders \"must be indorsed on his letters of appointment and, unless so indorsed, is ineffective as to persons dealing in good faith with the personal representative.\" An endorsed restriction does bind a buyer, so what is written on the face of the letters matters, not only the appointment date.",
-          "Supervision is not the default. Under 15-3-502 an interested person or the personal representative may ask for it at any time. The court orders it if the will directs it, unless circumstances have changed and there is no necessity. If the will directs unsupervised administration, the court orders supervision only on a finding that it is necessary to protect the people interested in the estate.",
+          "A supervised personal representative can usually still sell without a separate order, but a restriction the court endorses on the letters binds a buyer, so the face of the letters matters at closing as well as the appointment date. When a court orders supervision is covered in [the probate guide](/guides/selling-a-house-in-probate-in-idaho).",
         ],
-        claims: ["ps-supervised-powers-and-endorsed-restrictions", "ps-supervised-when-ordered", "pb-supervised-administration", "pb-good-faith-buyer-protected"],
+        claims: ["ps-supervised-powers-and-endorsed-restrictions", "pb-supervised-administration"],
       },
       {
         heading: "The small estate affidavit does not reach the house",
         body: [
-          "Idaho's small estate affidavit collects debts and personal property, and Ada County says it does not transfer real estate. If a house is in the estate, plan on an appointment, and open it within three years of the death.",
+          "Ada County describes the small estate affidavit as a tool for estates with no real estate. If a house is in the estate, plan on an appointment. The three-year limit on opening one has exceptions, which the [probate guide](/guides/selling-a-house-in-probate-in-idaho) covers.",
         ],
         claims: ["pb-ada-small-estate-affidavit-no-real-estate", "pb-probate-three-year-limit"],
       },
@@ -318,30 +313,32 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-disclosure-exempt-estate-fiduciary", "id-disclosure-other-duties-preserved"],
       },
       {
-        heading: "If nobody is administering the estate",
+        heading: "If an heir goes to court during the sale",
         body: [
-          "Sometimes an owner dies and no family member steps forward. The Ada County Treasurer serves as ex officio public administrator, responsible for administering the estates of decedents with no one else to administer them. That is the office the question ultimately reaches.",
-        ],
-        claims: ["ada-treasurer-ex-officio-public-administrator"],
-      },
-      {
-        heading: "If an heir asks the court to stop the sale",
-        body: [
-          "An heir who objects can go to the court, and two Idaho sections can pause a sale that is under way. Under 15-3-607, anyone who appears to have an interest in the estate can petition for a temporary order restraining the personal representative from specified acts. The court can grant it if the representative \"may take some action which would jeopardize unreasonably the interest\" of an interested person. \"Persons with whom the personal representative may transact business may be made parties,\" and the hearing is set within ten days unless the parties agree otherwise.",
-          "Under 15-3-611, an interested person may petition at any time to remove the personal representative for cause. Once the representative receives notice of removal proceedings, unless the court orders otherwise under 15-3-607, the representative \"shall not act except to account, to correct maladministration or preserve the estate.\" If either petition is filed after a purchase agreement is signed, the timing of the closing becomes a question for the court and the estate's attorney.",
+          "An interested person can ask the court under Idaho Code 15-3-607 for a temporary order that restrains the personal representative, or under 15-3-611 for removal. Once the representative has notice of a removal petition, they may act only to account, correct maladministration or preserve the estate, unless the court orders otherwise. If either petition is filed after the purchase agreement is signed, the closing date waits on the court and the estate's attorney.",
         ],
         claims: ["ps-restraining-order-on-pr", "ps-removal-petition-limits-pr-acts"],
       },
       {
-        heading: "What a probate sale looks like with us",
+        heading: "Selling a probate house with someone living in it",
         body: [
-          "Once letters have issued, the personal representative sends the address or calls (208) 779-4247, and we come back with a number and the working behind it. We buy with our own capital, so the estate is not waiting on a buyer's lender while the creditor period runs. The deed the personal representative signs is recorded through a local title company on the date the estate chooses, and three weeks is realistic once the paperwork is in hand.",
+          "An occupant does not stop an estate sale, and we buy probate houses with a relative, a tenant or an unauthorized occupant still living there. Idaho Code 15-3-709 lets the personal representative leave the house with whoever is presumptively entitled to it until the representative judges that possession is necessary to administer the estate, and requires the representative to pay taxes on, and take reasonable steps to protect and preserve, the estate in their possession.",
+          "A tenant's lease and an unauthorized occupant follow different rules, set out in [selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho) and [squatters and unauthorized occupants](/guides/squatters-and-unauthorized-occupants-in-idaho).",
         ],
+        claims: ["pb-pr-possession-and-taxes"],
       },
       {
-        heading: "When you should list it instead",
+        heading: "If the estate's house has a mortgage",
         body: [
-          "If the estate has months left in its creditor period anyway, and the house is tidy enough to finance, listing it will usually net the estate more, even after commission. A direct sale is worth its discount when the estate needs certainty or the house needs work nobody wants to fund. We will say which we think it is.",
+          "The creditor deadline leaves a mortgage or other lien on the house in place. Idaho Code 15-3-814 lets the personal representative pay an encumbrance on an estate asset, in whole or in part, where that appears to be in the estate's best interest, whether or not the lender has presented a claim. The servicer side is in [inheriting a house with a mortgage in Idaho](/guides/inheriting-a-house-with-a-mortgage-in-idaho).",
+        ],
+        claims: ["pb-claims-barred-three-years", "im-idaho-pr-may-pay-or-convey-encumbered-asset"],
+      },
+      {
+        heading: "Selling a probate house directly or listing it",
+        body: [
+          "Once letters have issued, the personal representative sends the address or calls (208) 779-4247. We buy with our own capital, so there is no buyer's mortgage to approve while the creditor period runs, and the estate picks the closing date.",
+          "Listing usually nets the estate more when the creditor period has months left anyway and the house is tidy enough for a buyer's lender. A direct sale earns its discount when the estate needs a fixed date or the house needs work nobody wants to fund.",
         ],
       },
     ],
