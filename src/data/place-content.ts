@@ -99,7 +99,7 @@ export const placeContent: Record<string, PlaceContent> = {
         heading: "Building a new Eagle house means seven kinds of impact fee",
         body: [
           "Eagle collects development impact fees on new development for seven kinds of public facility, all due when the building permit or manufactured home installation permit is issued. The city's own fee funds police, park and pathway facilities. A fire impact fee goes to the Eagle Fire District or the Star Fire Protection District. Since Ordinance 955 of November 17, 2025, the city also collects jail, coroner and emergency medical services impact fees on all new development in the city and passes them to Ada County.",
-          "Replacing a house is treated differently from adding one. Eagle City Code 7-6-3 exempts replacing an existing home, a manufactured or mobile home included, with another on the same lot when the number of service units does not increase. Remodels that add none are exempt, and so is rebuilding the same floor space within two years of a fire. The exemption has to be claimed when the building permit is applied for, or it is deemed waived.",
+          "Replacing a house is treated differently from adding one. Eagle City Code 7-6-3 exempts replacing an existing home, a manufactured or mobile home included, with another on the same lot when the number of service units does not increase. Remodels that add none are exempt, and so is [rebuilding the same floor space within two years of a fire](/guides/selling-a-fire-damaged-house-in-ada-county). The exemption has to be claimed when the building permit is applied for, or it is deemed waived.",
           "The amounts are in the city's fee schedule. The point for a seller is the gap between buyers: one replacing a tired house can claim the exemption, and one adding units to the same lot cannot. That difference shows up in what each can offer.",
         ],
         claims: ["eg2-impact-fees-city-park-pathway-police", "eg2-impact-fees-fire-two-districts", "eg2-impact-fees-county-jail-coroner-ems", "eg2-impact-fee-replacement-exemption-must-be-claimed"],
@@ -183,7 +183,7 @@ export const placeContent: Record<string, PlaceContent> = {
         heading: "What the zone allows, and who gets told",
         body: [
           "Kuna assigns a zone to every property inside city limits, and Kuna Municipal Code 5-3-2 holds the Official Land Use Table. A use marked 'P' is permitted, 'S' needs a Special Use Permit, and a use that is not listed is prohibited in that zone.",
-          "When something needs a public hearing, Kuna notifies property owners within 300 feet of the subject property in writing, at least fifteen days beforehand. If you own near a parcel being rezoned or developed, that notice is how you would hear about it; if you are selling land for development, it is part of the timeline your buyer faces.",
+          "When something needs a public hearing, Kuna notifies property owners within 300 feet of the subject property in writing, at least fifteen days beforehand. If you own near a parcel being rezoned or developed, that notice is how you would hear about it; if you are [selling land](/sell-land-idaho) for development, it is part of the timeline your buyer faces.",
         ],
         claims: ["kuna-land-use-table-convention", "kuna-hearing-notice-300ft-15days"],
       },
@@ -360,7 +360,7 @@ export const placeContent: Record<string, PlaceContent> = {
         heading: "Zoning, and an overlay worth checking",
         body: [
           "Garden City's Planning Division handles annexation, zoning, conditional use permits, design review, signage and subdivisions inside the city.",
-          "The uses allowed in each zoning district are set out in Garden City Code Table 8-2B-1, with further conditions on some uses under Code 8-2C. A property can also sit in the Neighborhood Commercial Node overlay district, whose allowed uses are in Table 8-3A-1. District letters here mean what Garden City's code says they mean, and they do not carry over from neighbouring cities.",
+          "The uses allowed in each [zoning district](/commercial/commercial-districts) are set out in Garden City Code Table 8-2B-1, with further conditions on some uses under Code 8-2C. A property can also sit in the Neighborhood Commercial Node overlay district, whose allowed uses are in Table 8-3A-1. District letters here mean what Garden City's code says they mean, and they do not carry over from neighbouring cities.",
         ],
         claims: ["gardencity-zoning-table-and-ncn-overlay", "gardencity-planning-scope"],
       },
@@ -718,7 +718,7 @@ export const placeContent: Record<string, PlaceContent> = {
       {
         heading: "Flood zone does not mean no building permit",
         body: [
-          "Star's planning department addresses this directly: development within certain flood zones requires a Flood Plain Development Permit and must meet the City's Flood Hazard Ordinance. Being in a flood zone does not by itself prevent a building permit. The city asks owners to make an appointment with the planning department to have a property evaluated for flood zone location rather than determining it themselves.",
+          "Star's planning department addresses this directly: development within certain flood zones requires a Flood Plain Development Permit and must meet the City's Flood Hazard Ordinance. Being [in a flood zone](/guides/selling-a-house-in-a-flood-zone-in-ada-county) does not by itself prevent a building permit. The city asks owners to make an appointment with the planning department to have a property evaluated for flood zone location rather than determining it themselves.",
           "The standard is set high. Star's flood ordinance treats work costing half or more of the building's pre-project market value as a substantial improvement, and a home built or substantially improved in a special flood hazard area, a manufactured home included, has to put its lowest floor at the flood protection elevation, which Star defines as the base flood elevation plus two feet. A buyer planning a major renovation of an older house in a mapped zone is pricing that elevation work too.",
         ],
         claims: ["star-flood-zone-building-permit-question", "star-flood-substantial-improvement-and-freeboard"],

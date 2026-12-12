@@ -1,5 +1,27 @@
 import { site, isSet, hasAddress } from "@/data/site";
 
+type Source = { title: string; url: string; publisher: string };
+type Law = { name: string; url: string; jurisdiction: string };
+
+/** CreativeWork citations: the sources listed in the page's evidence appendix. */
+const citationNodes = (sources: Source[]) =>
+  sources.map((s) => ({
+    "@type": "CreativeWork",
+    name: s.title,
+    url: s.url,
+    publisher: { "@type": "Organization", name: s.publisher },
+  }));
+
+/** Legislation the visible body cites, each linked in the text to the same url. */
+const lawNodes = (laws: Law[]) =>
+  laws.map((l) => ({
+    "@type": "Legislation",
+    name: l.name,
+    legislationIdentifier: l.name,
+    legislationJurisdiction: l.jurisdiction,
+    url: l.url,
+  }));
+
 /**
  * Structured data must reflect VISIBLE, TRUE content.
  *
@@ -144,12 +166,16 @@ export function webPageSchema({
   description,
   updated,
   type = "WebPage",
+  citation,
+  mentions,
 }: {
   path: string;
   name: string;
   description?: string;
   updated?: string;
   type?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage";
+  citation?: Source[];
+  mentions?: Law[];
 }) {
   const url = path === "/" ? site.url : `${site.url}${path}`;
   return {
@@ -162,6 +188,8 @@ export function webPageSchema({
     inLanguage: "en-US",
     isPartOf: { "@id": `${site.url}/#website` },
     publisher: { "@id": `${site.url}/#organization` },
+    ...(citation?.length ? { citation: citationNodes(citation) } : {}),
+    ...(mentions?.length ? { mentions: lawNodes(mentions) } : {}),
   };
 }
 
@@ -178,13 +206,15 @@ export function articleSchema({
   published,
   updated,
   sources,
+  mentions = [],
 }: {
   path: string;
   headline: string;
   description: string;
   published: string;
   updated: string;
-  sources: { title: string; url: string; publisher: string }[];
+  sources: Source[];
+  mentions?: Law[];
 }) {
   const url = `${site.url}${path}`;
   return {
@@ -199,12 +229,8 @@ export function articleSchema({
     author: { "@id": `${site.url}/#organization` },
     publisher: { "@id": `${site.url}/#organization` },
     image: `${site.url}/og.jpg`,
-    citation: sources.map((s) => ({
-      "@type": "CreativeWork",
-      name: s.title,
-      url: s.url,
-      publisher: { "@type": "Organization", name: s.publisher },
-    })),
+    citation: citationNodes(sources),
+    ...(mentions.length ? { mentions: lawNodes(mentions) } : {}),
   };
 }
 

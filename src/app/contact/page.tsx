@@ -10,7 +10,7 @@ import { site, hasPhone, hasEmail, hasAddress } from "@/data/site";
 
 const TITLE = "Get an Offer on Your Ada County Property";
 const DESCRIPTION =
-  "Houses, land or commercial property in Ada County, Idaho. Start with the address and we come back with a number and the working behind it.";
+  "Houses, land or commercial property in Ada County, Idaho. Start with the address and we come back with a number.";
 
 export const metadata: Metadata = pageMetadata({ path: "/contact", title: TITLE, description: DESCRIPTION });
 
@@ -34,7 +34,7 @@ export default function Contact() {
               <h1 className="display-xl mt-4 max-w-[16ch] text-[var(--bpg-ink)]">Start with the address</h1>
               <p className="lede mt-6 max-w-[38rem] text-[var(--bpg-muted)]">
                 Houses, land, multifamily of five units and up, office or industrial. Tell us where it is and
-                we will come back with a number and the working behind it.
+                we will come back with a number.
               </p>
 
               {/* Only owner-confirmed facts (2026-09-13). No response-time promise. */}

@@ -12,6 +12,7 @@ import { claim as residentialClaim } from "@/data/claims";
 import { guides, guideBySlug, AS_IS_FACTS, DEFAULT_HANDOFF } from "@/data/guides";
 import { guideContentFor } from "@/data/guide-content";
 import { articleSchema } from "@/lib/seo/schema";
+import { legislationCited } from "@/lib/content/citations";
 import { pageMetadata, metaDescription } from "@/lib/seo/meta";
 import PageSchema from "@/components/seo/PageSchema";
 import NextSteps from "@/components/NextSteps";
@@ -78,6 +79,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     published: g.published,
     updated: g.updated,
     sources: [...sources.values()],
+    mentions: legislationCited([...content.intro, ...content.sections.flatMap((s) => s.body)]),
   });
   const fmt = (d: string) =>
     new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });

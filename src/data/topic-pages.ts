@@ -687,7 +687,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Access, septic and floodplain",
         body: [
-          "A single countywide highway district is responsible for public rights-of-way inside every Ada County city, which is where road access questions start. Central District Health permits septic systems and reviews land development applications. Any development within the floodplain in Ada County needs a Floodplain Development Permit.",
+          "A single countywide highway district is responsible for public rights-of-way inside every Ada County city, which is where road access questions start. Central District Health permits septic systems and reviews land development applications. Any [development within the floodplain](/guides/selling-a-house-in-a-flood-zone-in-ada-county) in Ada County needs a Floodplain Development Permit.",
           "None of these is a reason we will not buy. Each is a line in what the land is worth to a buyer, and the [Ada County land guide](/guides/selling-land-or-acreage-in-ada-county) explains how each one binds, including who decides a lot split.",
         ],
         claims: ["achd-responsibility-within-cities", "ada-septic-authority-cdh", "ada-floodplain-development-permit"],
@@ -720,7 +720,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Development ground and commercial land",
         body: [
-          "Larger parcels and land zoned for commercial or industrial use are valued on what can legally be built, and the district letters do not mean the same thing from one city to the next. Our page on [commercial districts](/commercial/commercial-districts) explains why. We look at that land too; the arithmetic is different from a residential lot.",
+          "Larger parcels and land zoned for commercial or [industrial use](/commercial/industrial) are valued on what can legally be built, and the district letters do not mean the same thing from one city to the next. Our page on [commercial districts](/commercial/commercial-districts) explains why. We look at that land too; the arithmetic is different from a residential lot.",
         ],
       },
       {
@@ -1106,7 +1106,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "Check the relief programs before you sell",
         body: [
           "If you want to stay in the house, look at Idaho's property tax reduction first. It ranges from $250 up to a maximum of $1,500 depending on income, and it is open to owners in listed categories such as being 65 or older, widowed, blind or disabled. The Ada County Assessor says applications must be received between January 1 and April 15, and that applicants must apply every year. An owner whose home's current assessed value exceeds the greater of $400,000 or 200% of the county median for homes with the homeowner's exemption is referred to the deferral program instead.",
-          "Idaho's property tax deferral can now take in back taxes. Since a 2025 amendment to Idaho Code 63-714, a qualified owner may defer delinquencies along with their interest, late charges, costs and fees, and an application that includes more than two delinquent years is due by the first Monday in September. No deferral is granted without sufficient equity. The house must not secure a reverse mortgage, a home equity loan or line of credit, or a similar loan, and the encumbrances ahead of the deferral lien, plus any tax already deferred, must not exceed 80% of the current year's market value for assessment purposes.",
+          "Idaho's property tax deferral can now take in back taxes. Since a 2025 amendment to Idaho Code 63-714, a qualified owner may defer delinquencies along with their interest, late charges, costs and fees, and an application that includes more than two delinquent years is due by the first Monday in September. No deferral is granted without sufficient equity. The house must not secure [a reverse mortgage](/guides/reverse-mortgage-after-the-borrower-dies-in-idaho), a home equity loan or line of credit, or a similar loan, and the encumbrances ahead of the deferral lien, plus any tax already deferred, must not exceed 80% of the current year's market value for assessment purposes.",
           "A deferral is not a way to hold the house and sell later without paying. It ends on a sale, and the deferred tax and interest must be paid to the State Tax Commission within 180 days. The deferral rules are set out in full in [tax deed vs foreclosure in Idaho](/guides/idaho-foreclosure-vs-property-tax-delinquency).",
         ],
         claims: ["pt-circuit-breaker-max-and-value-threshold", "pt-circuit-breaker-claimant-categories", "pt-ada-circuit-breaker-apply-each-year", "fvt-deferral-may-include-delinquencies", "fvt-deferral-sufficient-equity", "pt-deferral-ends-on-sale-180-days"],
@@ -1387,7 +1387,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "The same steps in a direct sale",
         body: [
-          "Disclosure does not go away. Idaho's property condition disclosure applies to one-to-four unit residential property whether you list it or sell it direct, and none of the sixteen exemptions in Idaho Code 55-2505 turns on the house being sold as-is or for cash. If the house was built before 1978, the federal lead-paint disclosure applies too. A direct buyer is not a way around disclosure, and anyone who suggests otherwise is telling you something Idaho law does not say.",
+          "Disclosure does not go away. Idaho's property condition disclosure applies to one-to-four unit residential property whether you list it or sell it direct, and none of the sixteen exemptions in Idaho Code 55-2505 turns on the house being [sold as-is](/sell-house-as-is-idaho) or for cash. If the house was built before 1978, the federal lead-paint disclosure applies too. A direct buyer is not a way around disclosure, and anyone who suggests otherwise is telling you something Idaho law does not say.",
           "What changes is the lender. We buy with our own capital, so there is no buyer's mortgage to approve and no lender asking for repairs before closing. We buy in any condition, the purchase closes through a local title company, and you choose the closing date.",
           "Read any inspection or due-diligence period in a direct buyer's contract the same way you would read one in a listing offer: how long it lasts, and what lets the buyer walk away. That applies to ours as well.",
         ],
@@ -1417,7 +1417,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "When a direct sale is worth pricing",
         body: [
-          "The house needs work you cannot or do not want to fund, or work a lender would require before closing. It is inherited and the estate wants a clean exit. It has tenants or other occupants in place. A foreclosure or another deadline sets the date. The property is land, a manufactured home or something else the open market finances badly.",
+          "The house needs work you cannot or do not want to fund, or work a lender would require before closing. It is inherited and the estate wants a clean exit. It has tenants or other occupants in place. A foreclosure or another deadline sets the date. The property is land, [a manufactured home](/sell-manufactured-home-idaho) or something else the open market finances badly.",
           "In those cases the asking price is not the number that matters. What matters is what you would actually clear, and when.",
         ],
       },
@@ -1516,7 +1516,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Commercial property is different",
         body: [
-          "Above four units, and for office and industrial buildings, value comes from income rather than comparable sales, and the method changes. That is explained on [how commercial value is determined](/commercial/how-value-is-determined). Land is worked out differently too.",
+          "Above four units, and for office and [industrial buildings](/commercial/industrial), value comes from income rather than comparable sales, and the method changes. That is explained on [how commercial value is determined](/commercial/how-value-is-determined). Land is worked out differently too.",
         ],
       },
       {

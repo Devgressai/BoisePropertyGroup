@@ -7,6 +7,7 @@ import OfferMath from "@/components/OfferMath";
 import NextSteps from "@/components/NextSteps";
 import EvidenceAppendix from "@/components/seo/EvidenceAppendix";
 import Inline from "@/lib/content/Inline";
+import OfferForm from "@/components/OfferForm";
 import ArticleBody, { LinkList } from "@/components/seo/ArticleBody";
 import { NOT_ADVICE, type TopicPage } from "@/data/topic-pages";
 import { guideBySlug } from "@/data/guides";
@@ -56,10 +57,16 @@ export default function TopicPageView({ page }: { page: TopicPage }) {
               <p className="text-sm leading-relaxed text-[var(--bpg-muted)]">{NOT_ADVICE}</p>
             </div>
             {page.kind === "situation" && (
-              <div className="mt-9 flex flex-wrap gap-3">
-                <Link href="#offer" className="btn btn-primary">Request an offer</Link>
-                <Link href="/how-we-calculate-an-offer" className="btn btn-secondary">How we price it</Link>
-              </div>
+              <>
+                {/* The address bar sits in the hero, as on the place pages: on a
+                    1,300-word page the full form is several screens down. */}
+                <div data-offer-form className="mt-9 max-w-[34rem]">
+                  <OfferForm bar />
+                </div>
+                <p className="mt-4 text-sm text-[var(--bpg-muted)]">
+                  <Link href="/how-we-calculate-an-offer" className="underline underline-offset-4 hover:text-[var(--bpg-ink)]">How we price an offer</Link>
+                </p>
+              </>
             )}
           </div>
         </header>

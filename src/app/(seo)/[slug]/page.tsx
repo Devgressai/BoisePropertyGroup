@@ -7,6 +7,12 @@ import { linksForPlace, linksForCounty, knowledgeLinksForPlace } from "@/lib/seo
 import { pageMetadata, metaDescription } from "@/lib/seo/meta";
 import PageSchema from "@/components/seo/PageSchema";
 import { serviceSchema, articleSchema } from "@/lib/seo/schema";
+import { legislationCited } from "@/lib/content/citations";
+import { claim as residentialClaim } from "@/data/claims";
+
+type Src = { title: string; url: string; publisher: string };
+const uniqueSources = (list: Src[]) => [...new Map(list.map((x) => [x.url, x])).values()];
+const bodyText = (c: { intro?: string[]; sections: { body: string[] }[] }) => [...(c.intro ?? []), ...c.sections.flatMap((x) => x.body)];
 import { citedClaims } from "@/lib/seo/topicIndexation";
 import PlacePage from "@/components/seo/PlacePage";
 import TopicPageView from "@/components/seo/TopicPageView";
@@ -173,6 +179,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           path={`/${slug}`}
           name={topic.title}
           description={metaDescription(topic.description)}
+          citation={topic.kind === "situation" ? uniqueSources(citedClaims(topic).flatMap((c) => c.sources)) : undefined}
+          mentions={topic.kind === "situation" ? legislationCited(bodyText(topic)) : undefined}
           extra={
             topic.kind === "situation"
               ? [serviceSchema({ path: `/${slug}`, name: topic.h1, description: topic.description })]
@@ -183,7 +191,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                     description: topic.description,
                     published: topic.published,
                     updated: topic.updated,
-                    sources: [...new Map(citedClaims(topic).flatMap((c) => c.sources).map((s) => [s.url, s])).values()],
+                    sources: uniqueSources(citedClaims(topic).flatMap((c) => c.sources)),
+                    mentions: legislationCited(bodyText(topic)),
                   }),
                 ]
           }
@@ -208,6 +217,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         path={`/${slug}`}
         name={placeSearchTitle(r.name)}
         description={placeSearchDescription(r.name, slug)}
+        citation={uniqueSources(
+          [...new Set(r.content.sections.flatMap((x) => x.claims ?? []))]
+            .map((id) => residentialClaim(id))
+            .flatMap((c) => c?.sources ?? []),
+        )}
+        mentions={legislationCited(bodyText(r.content))}
         extra={[
           serviceSchema({
             path: `/${slug}`,

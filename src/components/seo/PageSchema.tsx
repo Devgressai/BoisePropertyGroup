@@ -12,12 +12,18 @@ export default function PageSchema({
   description,
   type,
   extra = [],
+  citation,
+  mentions,
 }: {
   path: string;
   name: string;
   description?: string;
   type?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage";
   extra?: Record<string, unknown>[];
+  /** Sources from the page's evidence appendix (pages without an Article node). */
+  citation?: { title: string; url: string; publisher: string }[];
+  /** Legislation the body cites, from legislationCited(). */
+  mentions?: { name: string; url: string; jurisdiction: string }[];
 }) {
   const entry = entryFor(path);
   const chain: { label: string; href?: string }[] = [];
@@ -25,7 +31,7 @@ export default function PageSchema({
     chain.unshift({ label: e.label, href: e.path });
   }
   const nodes: Record<string, unknown>[] = [
-    webPageSchema({ path, name, description, updated: entry?.updated, type }),
+    webPageSchema({ path, name, description, updated: entry?.updated, type, citation, mentions }),
   ];
   if (chain.length > 1) nodes.push(breadcrumbSchema(chain));
   nodes.push(...extra);

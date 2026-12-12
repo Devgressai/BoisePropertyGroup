@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Inline from "@/lib/content/Inline";
+import { linkCitations } from "@/lib/content/citations";
 import DataTable, { type ArticleTable } from "@/components/seo/DataTable";
 
 /**
@@ -17,7 +18,7 @@ export default function ArticleBody({
   sections,
   children,
   offerLabel = "Request an offer",
-  offerNote = "Start with the address. We come back with a number and the working behind it.",
+  offerNote = "Start with the address. We come back with a number, and there is no obligation.",
 }: {
   sections: { heading: string; body: string[]; table?: ArticleTable }[];
   /** Anything that follows the sections inside the reading column. */
@@ -25,10 +26,11 @@ export default function ArticleBody({
   offerLabel?: string;
   offerNote?: string;
 }) {
+  const linked = linkCitations(sections);
   return (
     <div className="wrap grid gap-14 py-16 sm:py-20 lg:grid-cols-[minmax(0,46rem)_15rem] lg:justify-between">
       <article className="min-w-0">
-        {sections.map((s, i) => (
+        {linked.map((s, i) => (
           <section
             key={s.heading}
             aria-labelledby={anchor(s.heading)}
@@ -38,8 +40,8 @@ export default function ArticleBody({
               {s.heading}
             </h2>
             <div className="mt-5 space-y-5 text-[1.05rem] leading-[1.75] text-[#26384A]">
-              {s.body.map((p) => (
-                <p key={p.slice(0, 40)}><Inline text={p} /></p>
+              {s.body.map((p, j) => (
+                <p key={`${j}-${p.slice(0, 40)}`}><Inline text={p} /></p>
               ))}
             </div>
             {s.table && <DataTable table={s.table} />}

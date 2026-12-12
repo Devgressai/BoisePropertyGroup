@@ -195,8 +195,8 @@ export default function OfferForm({
         <p className="text-[1.05rem] font-semibold text-[var(--bpg-ink)]">Thanks{first ? `, ${first}` : ""}. Your request reached us.</p>
         <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--bpg-muted)]">
           {context === "commercial"
-            ? "We’ll pull the parcel record and the zoning district, then come back to you " + how + " with what we’d pay and the arithmetic behind it. If it produces income, we’ll ask for a rent roll and a trailing twelve months."
-            : "We’ll look at the parcel record and comparable sales, then come back to you " + how + " with a number and how we reached it. This is a request, not an offer yet, and there is no obligation either way."}
+            ? "We’ll pull the parcel record and the zoning district, then come back to you " + how + " with what we’d pay. If it produces income, we’ll ask for a rent roll and a trailing twelve months."
+            : "We’ll look at the parcel record and comparable sales, then come back to you " + how + " with a number. This is a request, not an offer yet, and there is no obligation either way."}
         </p>
         <p className="mt-3 text-sm text-[var(--bpg-muted)]">
           {address}{hasPhone && <> · Questions in the meantime: <a href={site.phoneHref} className="font-semibold text-[var(--bpg-ink)]">{site.phone}</a></>}
@@ -393,7 +393,7 @@ export default function OfferForm({
       <p className={`mt-3 text-sm leading-relaxed ${dark ? "text-[var(--bpg-on-navy-muted)]" : "text-[var(--bpg-muted)]"}`}>
         {note ??
           (context === "commercial"
-            ? "This sends the address to us. Next we ask for a name and phone number. No obligation, and we show our working."
+            ? "This sends the address to us. Next we ask for a name and phone number. No obligation."
             : "This sends the address to us. Next we ask for a name and phone number. No obligation.")}
       </p>
     </form>
