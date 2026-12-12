@@ -85,10 +85,10 @@ export const guides: Guide[] = [
     title: "Idaho Tenant Deposits and Leases When a Rental Is Sold",
     h1: "What happens to leases and deposits when an Idaho rental sells",
     description:
-      "Selling an Idaho rental with tenants: who owes the deposit after a sale, whether an unrecorded lease binds the buyer, and when a sheriff can remove occupants.",
+      "Selling an Idaho rental with tenants: who owes the deposit after a sale, whether an unrecorded lease binds the buyer, and notice to end a tenancy.",
     cluster: "tenants",
     published: "2026-09-10",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-rental-property-idaho"],
     handoff:
       "If you would rather sell with the tenants still in place than wait for a lease to end, a direct sale is one option.",
@@ -140,8 +140,10 @@ export const guides: Guide[] = [
       "Short answer: if the house is community property, Idaho Code 32-912 requires both spouses to sign. How temporary orders, injunctions and the decree fit in.",
     cluster: "divorce",
     published: "2026-11-12",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-house-divorce-idaho"],
+    handoff:
+      "If you both want the house sold and are both ready to sign, a direct sale lets the two of you set one closing date together.",
   },
   {
     slug: "liens-and-judgments-when-selling-in-idaho",
@@ -372,15 +374,15 @@ export const guides: Guide[] = [
   },
   {
     slug: "squatters-and-unauthorized-occupants-in-idaho",
-    title: "Squatters and Unauthorized Occupants",
+    title: "Squatters and Unauthorized Occupants in Idaho",
     h1: "Squatters and unauthorized occupants in an Idaho house",
     description:
       "What Idaho Code 6-310A lets an owner ask the sheriff to do, who it excludes, how it differs from eviction, and what adverse possession requires.",
     cluster: "tenants",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     sell: ["sell-vacant-house-idaho", "sell-rental-property-idaho"],
-    handoff: "If someone is living in a house you need to sell, a direct sale is one option once the occupancy question is settled.",
+    handoff: "If someone is living in a house you need to sell, a direct sale with the occupant still there is one option.",
   },
   {
     slug: "selling-a-house-after-a-spouse-dies-in-idaho",
@@ -467,7 +469,7 @@ export const guides: Guide[] = [
       "When Idaho co-owners disagree about selling: tenancy in common, who can file for partition under Idaho Code 6-501, court-ordered sales, costs and proceeds.",
     cluster: "estate",
     published: "2026-12-10",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sell: ["sell-inherited-house-idaho", "sell-house-divorce-idaho"],
     handoff:
       "When every co-owner is ready to sign, a direct sale through a local title company is one option to compare with listing the house.",

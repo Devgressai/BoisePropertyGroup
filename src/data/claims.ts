@@ -30843,6 +30843,114 @@ export const claims: Claim[] = [
     "temporalStatus": "CURRENT",
     "jurisdiction": "Eagle, Idaho",
     "amendmentHistory": null
+  },
+  {
+    "id": "aud-pub504-marital-status-last-day",
+    "claim": "IRS Publication 504 (2025) says the filing status a taxpayer can choose depends partly on marital status on the last day of the tax year; a taxpayer with a final decree of divorce or separate maintenance by that day is unmarried for the whole year, and one who is separated without a final decree by that day is married for the whole year. An interlocutory decree is not a final decree.",
+    "quote": "The filing status you can choose depends partly on your marital status on the last day of your tax year. ... You have obtained a final decree of divorce or separate maintenance by the last day of your tax year. You must follow your state law to determine if you’re divorced or legally separated. ... You are married for the whole year if you are separated but you haven’t obtained a final decree of divorce or separate maintenance by the last day of your tax year. An interlocutory decree isn’t a final decree.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "divorce",
+      "federal-tax",
+      "timing"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Publication 504 (2025), Divorced or Separated Individuals",
+        "url": "https://www.irs.gov/publications/p504",
+        "publisher": "Internal Revenue Service",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "United States (federal)",
+    "amendmentHistory": null
+  },
+  {
+    "id": "aud-escrow-defined-written-instructions",
+    "claim": "Idaho's Escrow Act, Idaho Code 30-902(4), defines an escrow as a transaction in which a person, to effect a sale or transfer of property, delivers a written instrument, money, evidence of title or other thing of value to a third person, who holds it until a specified event happens or a prescribed condition is performed and then delivers it to the named parties pursuant to written instructions.",
+    "quote": "\"Escrow\" means any transaction in which any person, for the purpose of effecting the sale, transfer, encumbrance, or lease of real or personal property to another person, delivers any written instrument, money, evidence of title to real or personal property, or other thing of value to a third person to be held by that third person until the happening of a specified event or the performance of a prescribed condition, when the instrument, money, evidence of title or thing of value is then to be delivered by the third person to a grantee, grantor, promisee, promisor, obligee, obligor, bailee, bailor, or any agent or employee of any of the latter, pursuant to written instructions.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "closing",
+      "escrow",
+      "divorce"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Idaho Code § 30-902 (Idaho Escrow Act definitions)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch9/sect30-902/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[30-902, added 2005, ch. 236, sec. 2, p. 717.]"
+  },
+  {
+    "id": "aud-hud-hap-assignment-needs-pha-consent",
+    "claim": "HUD's Housing Choice Voucher HAP contract (form HUD-52641, 4/2023) says the owner may not assign the HAP contract to a new owner without the PHA's prior written consent, and that an owner who asks for consent must supply the information the PHA requires about the proposed assignment.",
+    "quote": "Assignment of the HAP Contract ... The owner may not assign the HAP contract to a new ... owner without the prior written consent of the PHA. ... If the owner requests PHA consent to assign the HAP",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "tenants",
+      "rental",
+      "housing-choice-voucher"
+    ],
+    "confidence": "MEDIUM",
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Housing Assistance Payments (HAP) Contract, Section 8 Tenant-Based Assistance, Housing Choice Voucher Program (form HUD-52641, 4/2023)",
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52641.pdf",
+        "publisher": "U.S. Department of Housing and Urban Development",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "United States (federal)",
+    "amendmentHistory": null
+  },
+  {
+    "id": "aud-hud-hap-new-owner-agrees-in-writing",
+    "claim": "Under the standard HAP contract (form HUD-52641, Part B section 14(g)), a new owner must agree in writing, in a form acceptable to the PHA, to be bound by and comply with the HAP contract, and must give the PHA a copy of the executed agreement.",
+    "quote": "The new owner must agree to be bound by and comply ... with the HAP contract. The agreement must be in ... writing, and in a form acceptable to the PHA. The new ... owner must give the PHA a copy of the executed",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "tenants",
+      "rental",
+      "housing-choice-voucher"
+    ],
+    "confidence": "MEDIUM",
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Housing Assistance Payments (HAP) Contract, Section 8 Tenant-Based Assistance, Housing Choice Voucher Program (form HUD-52641, 4/2023)",
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52641.pdf",
+        "publisher": "U.S. Department of Housing and Urban Development",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "United States (federal)",
+    "amendmentHistory": null
   }
 ];
 
