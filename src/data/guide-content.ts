@@ -956,7 +956,7 @@ export const guideContent: Record<string, GuideContent> = {
 
   "selling-a-house-by-owner-in-idaho": {
     intro: [
-      "You can sell your own house in Idaho without an agent. Idaho's license law is aimed at people acting for others, and the steps an owner has to handle alone are set by statute: the property condition disclosure form within ten days of accepting an offer, the federal lead paint disclosure for a house built before 1978, a deed signed before a notary, and recording with the county. Most owners open escrow with a title company, which holds the earnest money, searches the title and runs the closing.",
+      "You can sell your own house in Idaho without an agent. Idaho's license law is aimed at people acting for others, and the steps an owner has to handle alone are set by statute: the property condition disclosure form within ten days of accepting an offer, the federal lead paint disclosure for a house built before 1978, a deed signed before a notary, and recording with the county. An owner can open escrow with a title company, which can hold the earnest money, search the title and run the closing.",
       "This page describes what the statutes and agency rules say. It is not legal advice, and a contract question is one for an Idaho attorney.",
     ],
     sections: [
@@ -972,7 +972,7 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "Can you pay an agent for part of the job and still sell it yourself?",
         body: [
           "Idaho's license law allows it, on terms the statute sets. The law says no license is needed for an owner to dispose of its own property, though that exception may not be used to evade the chapter. A seller is not represented by a brokerage unless the two agree to representation in a separate written document, and no representation can be assumed or created orally or by implication.",
-          "The statute's word for a seller without that agreement is \"customer\", and the brokerage helping is a nonagent. Idaho Code 54-2086 still gives that seller duties: to perform ministerial acts to assist the sale, with honesty, good faith, reasonable skill and care; to account properly for money or property placed with the brokerage; and to disclose to the seller all adverse material facts the licensee actually knew or reasonably should have known. The statute defines ministerial acts as the reasonably necessary and customary acts licensees perform in assisting a transaction to its closing. Those duties are mandatory and cannot be waived by agreement.",
+          "The statute's word for a seller without that agreement is \"customer\", and the brokerage helping is a nonagent. Idaho Code 54-2086 still makes the brokerage owe that seller duties: to perform ministerial acts to assist the sale, with honesty, good faith, reasonable skill and care; to account properly for money or property placed with the brokerage; and to disclose to the seller all adverse material facts the licensee actually knew or reasonably should have known. The statute defines ministerial acts as the reasonably necessary and customary acts licensees perform in assisting a transaction to its closing. Those duties are mandatory and cannot be waived by agreement.",
           "The same section says nothing in it prohibits a brokerage from charging a separate fee or commission for each service it provides. It also says a nonagent brokerage owes the seller no duty to investigate the buyer's financial condition, so that check stays with you. The Real Estate Commission's License Lookup confirms that a licensee is licensed in Idaho and shows formal disciplinary actions from the last five years.",
         ],
         claims: ["vb-own-account-exception-no-evasion", "fs2-representation-only-by-separate-writing", "fs2-nonagent-duties-to-customer", "fs2-customer-and-ministerial-acts-defined", "fs2-separate-fee-per-service-duties-mandatory", "fs2-nonagent-no-duty-to-check-buyer-finances", "vb-irec-license-lookup"],
@@ -990,7 +990,7 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "What disclosure does an Idaho owner have to give?",
         body: [
           "Selling without an agent does not change the disclosure rule. Idaho requires a seller of residential property with one to four dwelling units, including a rental the owner does not live in, to complete a property condition disclosure form. The form records what the seller actually knows. It is not a warranty and not a substitute for an inspection.",
-          "The timing is set by statute. The seller must deliver a signed and dated copy to each prospective buyer within ten days of accepting the buyer's offer. A buyer who receives the form after signing the agreement can rescind within three business days of receiving it, on a specific objection, and get the deposit back. Delivering the form before an offer is accepted avoids that window entirely. What the form asks, and the exemptions, are in our guide to [seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is).",
+          "The timing is set by statute. The seller must deliver a signed and dated copy to each prospective buyer within ten days of accepting the buyer's offer. A buyer who receives the form after signing the agreement can rescind within three business days of receiving it, on a specific objection, and get the deposit back. The statute ties that window to a form received after the agreement is signed, so whether delivering it earlier changes anything for your sale is a question for an attorney. What the form asks, and the exemptions, are in our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is).",
         ],
         claims: ["id-disclosure-required-1-to-4-units", "id-disclosure-actual-knowledge-not-warranty", "id-disclosure-deliver-within-ten-days", "id-disclosure-rescission-three-days"],
       },
@@ -1013,18 +1013,17 @@ export const guideContent: Record<string, GuideContent> = {
       {
         heading: "How do you price it when sale prices are not on the deed?",
         body: [
-          "This is the step an owner selling alone finds hardest. An Idaho county assessor describes Idaho as a non-disclosure state and says its office depends heavily on the public to provide sales information. And the statute that sets out what a deed must contain does not list the sale price among its elements.",
-          "So recorded deeds show who bought, not what they paid, and the sold prices an agent quotes come from listing data rather than public records. An owner pricing without that data is working from asking prices and an appraisal, if they pay for one. What each of those sources is, and what an assessor's value, a broker price opinion and a licensed appraisal can tell you, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
+          "Start from more than one source. An Idaho deed does not have to state the price, so the county record will not tell you what nearby houses sold for, and [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho) sets out what an assessor's value, a broker price opinion and a licensed appraisal can each tell you.",
         ],
-        claims: ["cl-idaho-non-disclosure-state", "cl-deed-writing-subscribed-grantee-address"],
+        claims: ["cl-deed-writing-subscribed-grantee-address"],
       },
       {
-        heading: "Who holds the earnest money and runs the closing?",
+        heading: "What does a title company handle for an owner selling alone?",
         body: [
-          "In most Idaho sales a title company does. The business of title insurance in Idaho is defined to include a title insurer's or agent's handling of escrows, settlements and closings, and the Idaho Escrow Act's licensing requirements do not apply to licensed title insurance agents. When brokers are involved, money they have been told in writing to pass to a title or escrow company is not treated as entrusted to them.",
-          "A title company also has to search the title before it can insure it: Idaho bars a title policy until the insurer or its agent has searched and examined the title. For an owner selling alone, opening escrow with a title company is the practical way to get earnest money held, the title checked and the closing run by someone licensed to do it.",
+          "It can hold the earnest money, search the title and run the closing. The business of title insurance in Idaho is defined to include a title insurer's or agent's handling of escrows, settlements and closings, and the Idaho Escrow Act's licensing requirements do not apply to licensed title insurance agents. When brokers are involved, money they have been told in writing to pass to a title or escrow company is not treated as entrusted to them. Idaho also bars a title policy until the insurer or its agent has searched and examined the title.",
+          "The deed still has to meet Idaho's rules. It is a writing signed by the seller, or by an agent authorised in writing, showing the buyer's name and complete mailing address, and the signature must be acknowledged before a notary so the deed can be recorded in the county where the property sits. The person responsible for closing reports the sale to the IRS on Form 1099-S, and a seller who is a foreign person faces FIRPTA withholding. The full sequence is in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho), the recording fees are in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho), and the tax side is in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho).",
         ],
-        claims: ["cl-title-business-includes-escrow-closing", "vb-escrow-exempt-title-agents", "vb-earnest-money-at-title-not-entrusted", "cl-title-search-before-policy"],
+        claims: ["cl-title-business-includes-escrow-closing", "vb-escrow-exempt-title-agents", "vb-earnest-money-at-title-not-entrusted", "cl-title-search-before-policy", "cl-deed-writing-subscribed-grantee-address", "cl-acknowledgment-required-to-record", "cl-record-in-county-where-situated", "cl-1099s-reports-real-estate-sales", "cl-firpta-buyer-withholds-15-percent"],
       },
       {
         heading: "How do you keep closing money from being wired to a fraudster?",
@@ -1034,21 +1033,6 @@ export const guideContent: Record<string, GuideContent> = {
           "If money has gone to the wrong account, the alert says time is of the essence. First ask your financial institution to recall the funds. Then report the transfer to your local FBI office, and file a complaint at ic3.gov whatever the amount.",
         ],
         claims: ["fs2-ic3-real-estate-participants-targeted", "vb-irec-wire-diversion-warning", "fs2-ic3-listing-sites-and-check-to-wire", "fs2-ic3-verify-changes-second-channel", "fs2-ic3-recall-funds-and-report"],
-      },
-      {
-        heading: "What has to be on the deed, and where is it recorded?",
-        body: [
-          "An Idaho deed is a written instrument subscribed by the seller, or by an agent authorised in writing, and it must show the buyer's name and complete mailing address. Before it can be recorded, the seller's signature has to be acknowledged, which in practice means signed in front of a notary.",
-          "The deed is recorded by the recorder of the county where the property sits. In Ada County a deed falls in a predictable-fee category of $15.00 for the first 30 pages, with $3.00 for each page beyond that. The Ada County Assessor updates its ownership records from those recordings. The full sequence is in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
-        ],
-        claims: ["cl-deed-writing-subscribed-grantee-address", "cl-acknowledgment-required-to-record", "cl-record-in-county-where-situated", "cl-ada-deed-recording-fee", "ada-assessor-ownership-from-recordings"],
-      },
-      {
-        heading: "Which tax forms come up at closing?",
-        body: [
-          "The IRS directs that Form 1099-S be filed to report a sale of real estate, by the person responsible for closing, which is normally the settlement agent named on the settlement statement. If the seller is a foreign person, FIRPTA requires withholding of 15% of the amount realized, and in most cases the buyer is the withholding agent. Our guide to [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho) covers the rest.",
-        ],
-        claims: ["cl-1099s-reports-real-estate-sales", "cl-firpta-buyer-withholds-15-percent"],
       },
     ],
   },
@@ -1160,12 +1144,28 @@ export const guideContent: Record<string, GuideContent> = {
     ],
     "sections": [
       {
+        "heading": "The steps of an Idaho closing, in order",
+        "body": [
+          "A closing moves from the title search to the payoff, the settlement statement, the signed deed, the recording and the report to the IRS, and a rule sits behind each step. First, the title company searches the title: Idaho Code 41-2708(1) bars a title policy until the insurer or its agent has searched and examined the title and decided it is insurable.",
+          "Next comes the payoff. Any mortgage is paid out of the proceeds, so the closing agent asks the servicer for a payoff statement. For a loan secured by a dwelling, 12 CFR 1026.36(c)(3) requires the servicer to send an accurate one within a reasonable time and no more than seven business days after a written request, with more time allowed in listed cases such as a loan in bankruptcy or foreclosure.",
+          "When the buyer is borrowing, 12 CFR 1026.19(f)(4) requires the settlement agent to give the seller the seller's side of the Closing Disclosure no later than the day of closing. The seller then signs the deed before a notary, because Idaho Code 55-805 requires a deed to be acknowledged before it can be recorded. Under 55-809 the deed counts as recorded once it is deposited with the county recorder, and the person responsible for closing reports the sale on Form 1099-S. The sections below take each step in turn.",
+        ],
+        "claims": [
+          "cl-title-search-before-policy",
+          "sk-payoff-statement-seven-business-days",
+          "scc-ecfr-1026-19-seller-closing-disclosure",
+          "cl-acknowledgment-required-to-record",
+          "cl-deemed-recorded-on-deposit",
+          "cl-1099s-reports-real-estate-sales"
+        ]
+      },
+      {
         "heading": "What an Idaho deed has to contain",
         "body": [
           "Idaho Code 55-601 is short. A conveyance of real property \"may be made by an instrument in writing, subscribed by the party disposing of the same, or by his agent thereunto authorized by writing. The name of the grantee and his complete mailing address must appear on such instrument.\" In plain terms: it is in writing, the seller (or an agent authorised in writing) signs it, and the buyer's name and full mailing address are on it.",
           "Notice what the section does not list. The sale price is not among the elements it requires. The statute neither requires a price nor forbids one, and some deeds do recite what was paid. That silence matters later on this page, when we get to whether Idaho sale prices are public.",
           "The words in a deed carry weight of their own. Under Idaho Code 55-612, using the word \"grant\" in a conveyance of a fee simple implies two promises by the seller, \"and none other,\" unless the deed expressly says otherwise: that the seller has not already conveyed the same estate or any interest in it to someone else, and that the estate is free from encumbrances \"done, made or suffered by the grantor, or any person claiming under him.\" The next section, 55-613, defines encumbrances to include \"taxes, assessments, and all liens upon real property.\"",
-          "The second promise is narrower than it sounds. It covers encumbrances the seller, or someone claiming under the seller, created or allowed — not every problem the property has ever had. What a particular deed form promises beyond that depends on its own wording, and that is a question for the attorney or title company preparing it."
+          "The second promise is narrower than it sounds. It covers encumbrances the seller, or someone claiming under the seller, created or allowed, and not every problem the property has ever had. What a particular deed form promises beyond that depends on its own wording, and that is a question for the attorney or title company preparing it."
         ],
         "claims": [
           "cl-deed-writing-subscribed-grantee-address",
@@ -1176,9 +1176,9 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Why the seller signs in front of a notary",
         "body": [
-          "A deed can be valid without being recorded — Idaho Code 55-815 says \"An unrecorded instrument is valid as between the parties thereto and those who have notice thereof.\" But a buyer wants the deed recorded, and recording has a gate. Under Idaho Code 55-805, \"Before an instrument may be recorded, unless it is otherwise expressly provided, its execution must be acknowledged by the person executing it,\" or proved, with the acknowledgment certified substantially as Idaho's notary law in chapter 1, title 51 prescribes. A deed acknowledged in another state or country under that place's laws is also entitled to record.",
+          "A deed can be valid without being recorded. Idaho Code 55-815 says \"An unrecorded instrument is valid as between the parties thereto and those who have notice thereof.\" But a buyer wants the deed recorded, and recording has a gate. Under Idaho Code 55-805, \"Before an instrument may be recorded, unless it is otherwise expressly provided, its execution must be acknowledged by the person executing it,\" or proved, with the acknowledgment certified substantially as Idaho's notary law in chapter 1, title 51 prescribes. A deed acknowledged in another state or country under that place's laws is also entitled to record.",
           "Idaho's notary law sets what the notary must check. A notary taking an acknowledgment must determine, \"from personal knowledge or satisfactory evidence of the identity of the individual,\" that the person in front of them is who they claim to be and that the signature is theirs (Idaho Code 51-105). The signer must \"appear personally before the notary public\" (51-106).",
-          "Personal appearance does not always mean the same room. Idaho Code 51-114A lets a remotely located individual satisfy 51-106 \"by appearing before a notary public by means of communication technology\" — technology that lets the notary and the signer communicate simultaneously by sight and sound — provided the Idaho notary meets the section's identity, record-confirmation and audio-visual recording conditions. The statute permits remote notarisation; whether a particular closing offers it is up to the title company or closing agent handling it."
+          "Personal appearance does not always mean the same room. Idaho Code 51-114A lets a remotely located individual satisfy 51-106 \"by appearing before a notary public by means of communication technology\", meaning technology that lets the notary and the signer communicate simultaneously by sight and sound, provided the Idaho notary meets the section's identity, record-confirmation and audio-visual recording conditions. The statute permits remote notarisation; whether a particular closing offers it is up to the title company or closing agent handling it."
         ],
         "claims": [
           "cl-unrecorded-valid-between-parties",
@@ -1191,10 +1191,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Recording is what protects the buyer against everyone else",
         "body": [
-          "The deed goes to the recorder of the county where the property is, not the city: Idaho Code 55-808 requires instruments to be recorded \"by the county recorder of the county in which the real property affected thereby is situated.\" For a property anywhere in Ada County — Boise, Meridian, Eagle, Kuna, Star, Garden City or unincorporated land — that is the Ada County Recorder, which maintains all documents related to property ownership in the county.",
-          "Under 55-809, an acknowledged instrument \"is deemed to be recorded when\" it is deposited in the recorder's office with the proper officer for record. From the time it is filed, 55-811 makes a recorded conveyance \"constructive notice of the contents thereof to subsequent purchasers and mortgag(e)es\" — the compiler's text, odd spelling included.",
+          "The deed goes to the recorder of the county where the property is, not the city: Idaho Code 55-808 requires instruments to be recorded \"by the county recorder of the county in which the real property affected thereby is situated.\" For a property anywhere in Ada County, whether in Boise, Meridian, Eagle, Kuna, Star, Garden City or on unincorporated land, that is the Ada County Recorder, which maintains all documents related to property ownership in the county.",
+          "Under 55-809, an acknowledged instrument \"is deemed to be recorded when\" it is deposited in the recorder's office with the proper officer for record. From the time it is filed, 55-811 makes a recorded conveyance \"constructive notice of the contents thereof to subsequent purchasers and mortgag(e)es\" (the compiler's text, odd spelling included).",
           "The reason the order matters is in 55-606 and 55-812. A conveyance is conclusive against the seller and everyone later claiming under the seller, \"except a purchaser or encumbrancer, who in good faith, and for a valuable consideration, acquires a title or lien by an instrument or valid judgment lien that is first duly recorded.\" And 55-812 makes an unrecorded conveyance (other than a lease of one year or less) void against a later good-faith purchaser or mortgagee for value whose own conveyance is recorded first. Whether any particular person counts as a good-faith purchaser is a fact question for counsel; the mechanism is what the statutes describe.",
-          "Ada County publishes its recording fees. Any deed transferring or affecting ownership falls in a predictable-fee category of $15.00 covering the first 30 pages, with $3.00 per page after that, and a document that cannot take a recording label needs a cover sheet that may increase the fee. That is the county's fee for recording the deed document itself — it says nothing about who pays it, which is a matter for the purchase contract. Redacting personal identifying information such as Social Security numbers before recording is the submitter's responsibility, not the Recorder's."
+          "What recording costs is set out in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho). Redacting personal identifying information such as Social Security numbers before recording is the submitter's responsibility, not the Recorder's."
         ],
         "claims": [
           "cl-record-in-county-where-situated",
@@ -1203,7 +1203,6 @@ export const guideContent: Record<string, GuideContent> = {
           "cl-recorded-conveyance-constructive-notice",
           "cl-bona-fide-purchaser-first-recorded",
           "id-recording-act-lease-one-year-carveout",
-          "cl-ada-deed-recording-fee",
           "ada-recorder-pii-redaction-is-submitter-duty"
         ]
       },
@@ -1211,14 +1210,13 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Will my sale price become public?",
         "body": [
           "Idaho's recorded documents are open. Idaho Code 31-2419 requires that \"All books of record, maps, charts, surveys and other papers on file in the recorder's office, must, during office hours, be open for the inspection of any person who may desire to inspect them, and may be inspected without charge.\" Ada County cites the same section for its statement that recorded documents are open for public inspection.",
-          "What is not there, as a rule, is the price. The deed statute does not require one, and Idaho is described by its own county assessors as a non-disclosure state. Canyon County's assessor puts it this way: \"Since Idaho is a non-disclosure state, the Assessor's office depends heavily on the public to provide sales information when property is bought and sold.\" That is Canyon County describing Idaho law generally, not an Ada County statement.",
-          "So the accurate framing is not that Idaho hides sale prices. The record of who owns what is public and free to inspect; the price is simply not a required part of the deed. One Ada County detail is worth knowing: the Recorder currently blocks deeds, among other document types, from viewing or downloading online, and asks that copy requests go to the office directly. The record is still public — the online view of deeds is what is restricted, and the county calls that restriction current, so it can change."
+          "The price is the part that need not be there. The deed statute does not require one, so a recorded deed shows who bought without having to show what they paid. What that means when you need a value is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
+          "One Ada County detail limits who sees the deed itself. The Recorder currently blocks deeds, among other document types, from viewing or downloading online, and asks that copy requests go to the office directly. The deeds remain public records and only the online view is restricted. The county calls that restriction current, so it can change."
         ],
         "claims": [
           "cl-recorder-records-open-without-charge",
           "ada-recorder-maintains-ownership-documents",
           "cl-deed-writing-subscribed-grantee-address",
-          "cl-idaho-non-disclosure-state",
           "cl-ada-deeds-blocked-online"
         ]
       },
@@ -1239,12 +1237,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "What Idaho requires before a title policy is issued",
         "body": [
-          "Title insurance on Idaho real property cannot be issued, under Idaho Code 41-2708(1), \"unless and until the title insurer or its agent\" owns or leases tract indexes and abstract records for the county where the property is, and \"Has caused to be made a search and examination of the title and a determination of insurability of title in accordance with sound title underwriting practices.\" The statute requires a search and an underwriting decision. It does not promise that a search finds everything, and the policy itself — not this page — sets out what is covered.",
-          "Title insurance pricing is filed with the state. Every title insurer must file its schedule of rates with the Director of the Department of Insurance (41-2707), and under 41-2708(3) no title company or agent may \"quote or make any charge for title insurance to any person less than the currently filed rate for such risk with the department of insurance.\" The section carves out one narrow exception for a bona fide employee's residence. We have not sourced any actual rate, so this page does not quote one."
+          "Title insurance on Idaho real property cannot be issued, under Idaho Code 41-2708(1), \"unless and until the title insurer or its agent\" owns or leases tract indexes and abstract records for the county where the property is, and \"Has caused to be made a search and examination of the title and a determination of insurability of title in accordance with sound title underwriting practices.\" The statute requires a search and an underwriting decision. It does not promise that a search finds everything, and the policy itself, not this page, sets out what is covered. What the policy costs, and how Idaho regulates its price, is in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho)."
         ],
         "claims": [
-          "cl-title-search-before-policy",
-          "cl-title-filed-rate-floor"
+          "cl-title-search-before-policy"
         ]
       },
       {
@@ -1252,7 +1248,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "The IRS instructions are direct: \"File Form 1099-S, Proceeds From Real Estate Transactions, to report the sale or exchange of real estate.\" The person who files it is \"the person responsible for closing the transaction,\" and where a Closing Disclosure or other settlement statement lists a settlement agent, that is the person listed. The instructions also allow a written agreement at or before closing designating who files.",
           "To file, the closing agent needs the seller's taxpayer identification number. The instructions say \"You must request the transferor's TIN no later than the time of closing,\" and the seller \"is required to furnish their complete, non-truncated TIN and to certify that the TIN is correct.\"",
-          "There is a reporting exception for some home sales. A filer does not have to report the sale of a residence for $250,000 or less — $500,000 if the certification includes an assurance that the seller is married — if it receives an acceptable written certification, signed by each seller under penalties of perjury, that the home is the seller's principal residence and the full gain is excludable under section 121, with the further assurances the instructions list. Without the certification, the instructions say, \"you must file and furnish Form 1099-S.\" This is an exception to reporting, not a statement about whether any tax is owed; that is a question for a tax professional."
+          "There is a reporting exception for some home sales. A filer does not have to report the sale of a residence for $250,000 or less ($500,000 if the certification includes an assurance that the seller is married) if it receives an acceptable written certification, signed by each seller under penalties of perjury, that the home is the seller's principal residence and the full gain is excludable under section 121, with the further assurances the instructions list. Without the certification, the instructions say, \"you must file and furnish Form 1099-S.\" This is an exception to reporting, not a statement about whether any tax is owed; that is a question for a tax professional."
         ],
         "claims": [
           "cl-1099s-reports-real-estate-sales",
@@ -1272,10 +1268,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Who runs the closing on a sale to us",
         "body": [
-          "On a sale to us, the steps above, from the acknowledged deed to the recording and the federal forms, are handled by a local title company working under the Idaho statutes described on this page. We buy in Ada County with our own capital and in any condition; you choose the closing date, and a three-week close is realistic. If you want to see how an offer from us works, [how it works](/how-it-works) lays it out, and you can [contact us](/contact) when you are ready. If your sale also raises disclosure questions, our [seller disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers what Idaho requires.",
-          "A direct sale is not always the right one. If the property is in good shape and you have time, listing it with an agent will often net more, and the deed, notary and recording rules above apply either way. If an estate, a title problem or a tax question is involved, talk to an attorney or a tax professional before you sign anything — ours included."
+          "A local title company does, working under the statutes on this page from the title search to the recorded deed and the Form 1099-S, on the closing date you choose.",
+          "These steps are the same in a direct sale. If the property is ready for the market and you have time, an agent's listing will often bring more, and the deed, notary and recording rules above apply the same way. If you may count as a foreign person under FIRPTA, or an estate or a title question sits behind the sale, have an Idaho attorney or a tax professional look at the paperwork before closing day."
         ]
       }
     ]
@@ -4200,7 +4196,7 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "It is meant to be market value, within a tolerance the law itself sets. Idaho Code 63-205 requires taxable property to be assessed every year at market value for assessment purposes as of 12:01 a.m. on January 1. The Ada County Assessor says that value comes from an appraisal process that includes analyzing construction costs, reviewing recent sales data, and may require a personal visit to the property. The Assessor also says it does not set a value: it estimates what a typical buyer would reasonably pay on January 1.",
           "The Assessor's glossary defines market value as the most probable price, as of a specified date, for which the property should sell after reasonable exposure in a competitive market, with buyer and seller each acting prudently and knowledgeably and neither under undue duress.",
-          "Two statutes explain why the result is an estimate. Idaho Code 63-208 requires the median ratio of assessed value to market value, for each category of property tested, to fall within 90% to 110% of market value. That is a test of a whole category, so one house can sit outside it while the county complies. Idaho Code 63-314 requires each property to be appraised at least once every five years, and in the years between, property not appraised is indexed to current market value using market transactions."
+          "Two statutes explain why the figure for your own house is an estimate. Idaho Code 63-208 requires the median ratio of assessed value to market value, for each category of property tested, to fall within 90% to 110% of market value. The test is run on a category, so your house can sit outside that band while the county still complies. Idaho Code 63-314 adds that each year, property not appraised that year is indexed to current market value using market transactions, so in a given year your figure may come from an index rather than from anyone looking at the house."
         ],
         "claims": [
           "pt-assessment-as-of-jan-1",
@@ -4214,20 +4210,18 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "What does your Ada County assessment notice tell you about value?",
         "body": [
-          "It gives three years of the county's opinion of your own parcel. Idaho Code 63-308 requires the notice to be mailed by the first Monday in June, stating the current year's market value for assessment purposes and the right to appeal, together with the previous two years' values. The Ada County Assessor says owners can view and download their notices from its online property records.",
+          "It gives three years of the county's opinion of your own parcel. Idaho Code 63-308 requires the notice to state the current year's market value for assessment purposes together with the previous two years' values, so you can see which way the county's figure has moved. The Ada County Assessor says owners can view and download their notices from its online property records.",
           "If you think the figure is higher than the house would probably sell for, the Assessor encourages you to submit market information and says the appraiser assigned to the property will consider it. It lists the typical kinds: a realtor's comparative market analysis, copies of independent appraisals done for sales or refinance, and repair estimates.",
-          "The formal route is the county Board of Equalization. Under Idaho Code 63-501A, an appeal of a value on the property roll must be filed by the end of normal business hours on the fourth Monday of June, and the Ada County Assessor says the appeal addresses only market value, not taxes. The burden of proof, the tax bill and what an appeal means in the year of a sale are in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
+          "The formal appeal, its June deadline and what it means in the year of a sale are in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
         ],
         "claims": [
           "pt-assessment-notice-first-monday-june",
           "pt-ada-notices-online",
-          "hv-ada-market-evidence-types",
-          "pt-appeal-deadline-fourth-monday-june",
-          "pt-ada-appeal-filed-with-commissioners"
+          "hv-ada-market-evidence-types"
         ]
       },
       {
-        "heading": "What the FHFA House Price Index says about the Boise area",
+        "heading": "What the FHFA House Price Index can and cannot tell you",
         "body": [
           "It tells you how prices have moved, not what one house is worth. The Federal Housing Finance Agency describes its House Price Index as a broad measure of the movement of single-family house prices. It is a weighted, repeat-sales index: it measures average price changes in repeat sales or refinancings of the same properties, using single-family mortgages bought or securitized by Fannie Mae or Freddie Mac since January 1975.",
           "FHFA says it publishes indexes for every metropolitan statistical area in the United States, and its all-transactions metro file carries a series labelled \"Boise City, ID\". The type of index matters. FHFA's flagship index leaves out non-conforming and non-conventional mortgages, and its sample excludes condominiums, cooperatives, multi-unit properties and planned unit developments. The all-transactions index adds appraisal values from refinance mortgages to that purchase data.",
@@ -4283,9 +4277,9 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Where a direct offer sits beside these estimates",
         "body": [
-          "We make offers, not valuations. Our number is what we would pay for the house as it stands, and the method behind it is set out on [how we calculate an offer](/how-we-calculate-an-offer). It is not an appraisal or an opinion of what the house would bring on the open market. We buy in any condition with our own capital, purchases close through a local title company, you choose the closing date, and a three-week close is realistic.",
+          "A direct offer is a price to buy, not a valuation. Our number is what we would pay for the house as it stands, and the method behind it is set out on [how we calculate an offer](/how-we-calculate-an-offer). It is not an appraisal or an opinion of what the house would bring on the open market, so set it beside the estimates on this page rather than in place of them.",
           "If you need an independent opinion of value, that is what the Appraisers Act calls an appraisal assignment, and it is work for a licensed or certified appraiser. If the house is in good shape and you have time, listing it will often bring more than a direct sale, and a licensee's opinion of price is the usual starting point. [Direct sale or listing](/cash-offer-vs-listing-idaho) sets the two routes side by side."
         ],
         "claims": [
@@ -4320,12 +4314,11 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "What does it cost to pay off the mortgage at closing?",
         "body": [
           "Usually a different figure from the balance on your last statement. The CFPB says the payoff amount is what it takes to satisfy the loan and pay off the debt completely, that it differs from the current balance, that it includes interest due through the day the loan is paid off, and that it may include fees charged and not yet paid.",
-          "For a loan secured by a dwelling, federal rules require the servicer to send an accurate payoff statement within a reasonable time, and no more than seven business days after a written request from the borrower or someone acting on the borrower's behalf. The rule allows longer, within a reasonable time, for listed cases such as a loan in bankruptcy or foreclosure.",
+          "The figure comes from the servicer's payoff statement, and how quickly the servicer must send one is covered in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho).",
           "Some loans add a prepayment penalty. The CFPB says it is a fee some lenders charge when a borrower pays off all or part of a mortgage early, that a borrower who has one agreed to it at closing, and that not all mortgages have one. It says a penalty typically applies only when the whole balance is paid off within a specific number of years, for example because the home is sold or refinanced. The loan documents say whether yours has one."
         ],
         "claims": [
           "sk-cfpb-payoff-differs-from-balance",
-          "sk-payoff-statement-seven-business-days",
           "scc-cfpb-prepayment-penalty"
         ]
       },
@@ -4393,7 +4386,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "How is property tax handled when an Idaho house sells mid-year?",
         "body": [
           "The year's tax attaches early and is billed late. The Ada County Assessor gives January 1 as the lien date for real property. Under Idaho Code 63-903, the tax is due in full by December 20 of the year it is levied, or in two halves, the first by December 20 and the second by June 20, if the first half is paid in full on time.",
-          "Ada County's Treasurer adds the detail that matters at a closing: both installments pay for the same tax year. Its table for the 2025 tax year shows the December 20, 2025 installment covering the first half of 2025, January to June, and the June 20, 2026 installment covering the second half, July to December 2025. A house that sells in the spring can close with last year's second half still open and the current year's tax not yet billed.",
+          "Ada County's Treasurer adds the detail that matters at a closing: both installments pay for the same tax year. Its own table shows the pattern: the installment due December 20 covers January to June of that tax year, and the installment due the following June 20 covers July to December of the same year. A house that sells in the spring can close with last year's second half still open and the current year's tax not yet billed.",
           "The Treasurer says a missed December installment draws a 2% late charge plus interest at 1% per month from the following January 1. No statute read for this page divides the year between seller and buyer; the purchase contract does. The exemption, the billing calendar and delinquent taxes are covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell)."
         ],
         "claims": [
@@ -4406,21 +4399,20 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Which HOA and city utility balances come out of the proceeds?",
         "body": [
-          "Any the association or the city is owed. An Idaho homeowner's association must give a member, or the member's agent, a free statement of the member's assessment account within five business days of a written request. The statement lists outstanding assessments, charges and fees, including any transfer fee, and the association is bound by the amounts in it. An HOA may charge a transfer fee only if its declaration of covenants expressly authorizes one. [Selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers liens and fines.",
+          "Any the association or the city is owed. An Idaho HOA's statement of a member's account is free and binds the association to its amounts, and [selling a house with an HOA in Idaho](/guides/selling-a-house-with-an-hoa-in-idaho) covers the statement, transfer fees, liens and fines.",
           "City utility balances can stay with the house as well. Meridian says any debt at the property for city services is the owner's, whoever used the services. Garden City says utility debts stay with the property, and that the title company gives the city the new owner's name and the closing date so it can report any outstanding balance. Other cities and districts in Ada County set their own rules."
         ],
         "claims": [
           "ln-hoa-statement-of-account",
-          "hoa-transfer-fee-only-if-ccrs-authorize",
           "meridian-utility-debt-stays-with-property",
           "gardencity-utility-debt-stays-transfer-at-closing"
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Which of these costs a direct sale changes",
         "body": [
-          "We are a direct buyer of property in Ada County. We buy with our own capital and in any condition, so a sale to us has no buyer's lender, no lender's appraisal and no listing agent. The purchase closes through a local title company on the date you choose, and a three-week close is realistic. Any closing costs that fall to you in a sale to us are stated in the written offer, so you can set them beside the line items above.",
-          "If the house is in good order, a buyer's lender would accept it as it stands, and you have a few months, listing it will usually net more, even after the commission and the costs on this page. [Cash offer vs listing](/cash-offer-vs-listing-idaho) shows that arithmetic. We cannot tell you which costs a contract should put on you, check a payoff figure, or tell you what tax you will owe on the sale. An Idaho attorney, the title company and a tax professional can."
+          "The commission line can drop out, when no agent is involved on either side. The payoff, the recording fees, the property tax and any HOA or utility balances are settled at closing whoever buys the house, and on a sale to us that happens through a local title company on the date you choose. Ask any buyer, us included, to put the closing costs you would pay in writing, so you can set them beside the line items above.",
+          "When the house would pass a buyer's inspection and a lender's appraisal without a repair list, and you can wait out a listing, a listing is likely to leave you more even after the commission. [Cash offer vs listing](/cash-offer-vs-listing-idaho) runs that arithmetic. Which costs a contract should put on you, whether a payoff figure is right, and what tax the sale leaves you owing are questions for an Idaho attorney, the title company or a tax professional, not for a buyer."
         ],
         "claims": []
       }

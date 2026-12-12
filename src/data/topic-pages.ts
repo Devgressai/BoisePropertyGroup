@@ -79,6 +79,23 @@ function exampleLine(k: ConditionKey): string {
   return `${tier(k).label}: our worksheet offer is ${usd(offer.offer)}. Listing it as it stands nets about ${usd(asIs.net)}, ${vs(asIs.net)}. Paying ${usd(reno.repairs)} for the work first and then listing nets about ${usd(reno.net)}, ${vs(reno.net)}, over roughly ${reno.months} months and only if you can fund the work and the wait.`;
 }
 
+/** The "when listing wins" comparison, generated so it cannot drift from the example lines above it. */
+function listingWinsLine(): string {
+  const c = exampleRoutes("cosmetic");
+  const m = exampleRoutes("major");
+  const gap = (a: number, b: number) => usd(Math.abs(a - b));
+  const sound =
+    c.asIs.net > c.offer.offer
+      ? `On a sound house, listing usually wins on money, and the example above shows it on our own numbers: listing the house needing ${tier("cosmetic").label.toLowerCase()} as it stands nets about ${gap(c.asIs.net, c.offer.offer)} more than our offer.`
+      : `On our own numbers, even the house needing ${tier("cosmetic").label.toLowerCase()} nets less listed as it stands than our offer, by about ${gap(c.asIs.net, c.offer.offer)}.`;
+  const reno =
+    m.reno.net > m.offer.offer
+      ? `On the house needing ${tier("major").label.toLowerCase()}, doing the work and then listing nets about ${gap(m.reno.net, m.offer.offer)} more on paper, so against that route a direct sale does not pay more.`
+      : `On the house needing ${tier("major").label.toLowerCase()}, doing the work and then listing nets about ${gap(m.reno.net, m.offer.offer)} less than our offer.`;
+  const asIs = `Against listing it as it stands, the two are about ${gap(m.asIs.net, m.offer.offer)} apart, with our offer ${m.offer.offer >= m.asIs.net ? "the higher" : "the lower"}.`;
+  return `${sound} ${reno} ${asIs} What a direct sale removes is the need to fund the work, wait the months and absorb a contract that ends at the inspection or the appraisal.`;
+}
+
 function worksheetExample(): string {
   const k: ConditionKey = "significant";
   const o = calculateOffer(EXAMPLE_ARV, k);
@@ -1521,7 +1538,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     kind: "decision",
     tool: "offer-math",
     title: "Sell to a Cash Buyer or List? Boise Cash Offer vs Listing",
-    h1: "Direct sale or listing: an honest comparison",
+    h1: "Direct sale or listing in Idaho: what each one nets",
     eyebrow: "Deciding how to sell",
     description:
       "Cash offer vs listing in Boise and Ada County: Idaho disclosure duties, inspection and appraisal contingencies, the net arithmetic, and when listing wins.",
@@ -1543,7 +1560,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "The steps of a listed sale in Idaho",
         body: [
-          "It starts with a listing agreement. Idaho Code 54-2050 requires every brokerage representation agreement to be in writing, with definite beginning and expiration dates, and a seller's agreement must state the price and terms and all fees or commissions. The section requires the commission to be written down. It does not set a rate.",
+          "It starts with a written listing agreement that states the commission. Idaho law sets no rate, and the other line items a seller pays are in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho).",
           "When you accept an offer, the disclosure clock starts. Idaho Code 55-2509 requires the seller to deliver a signed and dated copy of the completed property condition disclosure form to the buyer or the buyer's agent within ten days of accepting the offer. A buyer who receives the form after signing may rescind within three business days on a specific objection, and gets the deposit back. If the house was built before 1978, the federal lead-paint rules add a pamphlet, disclosure of any known lead hazards, and a 10-day window for the buyer to have the house assessed, which the buyer may waive in writing.",
           "Then come the buyer's contingencies, which are terms of the purchase contract rather than of Idaho law. The CFPB tells buyers that if a contract is contingent on a satisfactory inspection, the buyer can cancel without penalty if not satisfied with the results, and that the buyer may negotiate with the seller over who makes or pays for repairs.",
           "A financed buyer also brings a lender. The CFPB says a lender generally requires a form of appraisal, that some loan programs require the property to meet specified standards, and that where major repairs such as a new roof are needed the lender can require them before closing as a condition of the loan. If the appraisal comes in below the price, the CFPB says the buyer can often use it to negotiate the price down, and may want to cancel if the seller will not move.",
@@ -1565,7 +1582,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "The same steps in a direct sale",
         body: [
           "Disclosure does not go away. Idaho's property condition disclosure applies to one-to-four unit residential property whether you list it or sell it direct, and none of the sixteen exemptions in Idaho Code 55-2505 turns on the house being sold as-is or for cash. If the house was built before 1978, the federal lead-paint disclosure applies too. A direct buyer is not a way around disclosure, and anyone who suggests otherwise is telling you something Idaho law does not say.",
-          "What changes is the lender. We buy with our own capital, so there is no lender's appraisal and no lender asking for repairs before closing. We buy in any condition. The purchase closes through a local title company, you choose the closing date, and a three-week close is realistic when you want one.",
+          "What changes is the lender. We buy with our own capital, so there is no buyer's mortgage to approve and no lender asking for repairs before closing. We buy in any condition, the purchase closes through a local title company, and you choose the closing date.",
           "Read any inspection or due-diligence period in a direct buyer's contract the same way you would read one in a listing offer: how long it lasts, and what lets the buyer walk away. That applies to ours as well.",
         ],
         claims: [
@@ -1580,47 +1597,38 @@ export const TOPIC_PAGES: TopicPage[] = [
           `Take a house worth ${usd(EXAMPLE_ARV)} once the work is done, run through the same model as the worksheet below. These are our worksheet's assumptions, not market figures: a ${pct(OFFER_RATES.commission)} commission and ${pct(OFFER_RATES.sellerClosing)} of seller closing costs on a listing. Your listing agreement has to state the commission, so put your agent's figure in its place. The worksheet lets you change the value and the condition.`,
           exampleLine("cosmetic"),
           exampleLine("major"),
-          "Each figure is before any mortgage payoff, liens and taxes on the sale, which come out of every route the same way. No listing commission appears in the direct-sale figure because no listing agent is involved, and any closing costs that fall to you in a sale to us are stated in the written offer.",
+          "Each figure is before any mortgage payoff, liens and taxes on the sale, which come out of every route the same way. No listing commission appears in the direct-sale figure because no listing agent is involved. Before you compare, get the closing costs you would pay from any direct buyer, us included, in writing.",
         ],
       },
       {
         heading: "When listing wins",
         body: [
-          "On a sound house, listing usually wins on money, and the example above shows it on our own numbers. Even on the house needing major work, doing the work and then listing nets more on paper. The case for a direct sale there is not that it pays more. It is that the listing figure assumes you can fund the work, wait the months and absorb a contract that ends at the inspection or the appraisal.",
-          "List it if any of these is true. The house is tidy and would get through a lender's appraisal and a buyer's inspection without a long repair list. You can live with showings, the disclosure and contingency steps, and a few months of uncertainty. You already have a strong offer from a financed buyer. In any of those cases, listing will usually net more even after commission, and we will tell you so.",
-          "Listing also wins when the right buyer for the house is a household that will pay for its location or its finish. A single cash buyer prices the house as a project. The open market prices it as a home. If you want the open market without a commission, [selling a house by owner in Idaho](/guides/selling-a-house-by-owner-in-idaho) sets out the forms and steps you would handle yourself.",
+          listingWinsLine(),
+          "List it if any of these is true. The house is tidy and would get through a lender's appraisal and a buyer's inspection without a long repair list. You can live with showings, the disclosure and contingency steps, and a few months of uncertainty. You already have a strong offer from a financed buyer. In any of those cases, listing will usually net more even after commission.",
+          "Listing also wins when the right buyer for the house is a household that will pay for its location or its finish. A single cash buyer prices the house as a project. The open market prices it as a home. If you want the open market without a commission, [selling without an agent in Idaho](/guides/selling-a-house-by-owner-in-idaho) sets out the forms and steps you would handle yourself.",
         ],
       },
       {
         heading: "When a direct sale is worth pricing",
         body: [
-          "The house needs work you cannot or do not want to fund, or work a lender would require before closing. It is inherited and the estate wants a clean exit. It has tenants, title or permit problems that make a financed buyer nervous. A foreclosure or another deadline sets the date. The property is land, a manufactured home or something else the open market finances badly.",
+          "The house needs work you cannot or do not want to fund, or work a lender would require before closing. It is inherited and the estate wants a clean exit. It has tenants or other occupants in place. A foreclosure or another deadline sets the date. The property is land, a manufactured home or something else the open market finances badly.",
           "In those cases the asking price is not the number that matters. What matters is what you would actually clear, and when.",
         ],
       },
       {
-        heading: "How to compare the two numbers honestly",
+        heading: "How to compare the two numbers",
         body: [
           "Compare what you would clear, not the headline price. For a listing that means the expected sale price, minus the commission in your listing agreement, minus the repairs and preparation a financed buyer and the buyer's lender will want, minus the cost of carrying the house (mortgage, tax, insurance, utilities) for the months it is on the market, with some allowance for a contract that ends at the inspection or the appraisal.",
           "For a direct offer it is the offer, minus your share of closing costs. We show our arithmetic so you can put the two side by side. See [how we calculate an offer](/how-we-calculate-an-offer).",
+          "Ask both sides for the sales behind the expected price. An Idaho deed does not have to state what was paid, so neither you nor a buyer can read the house next door's price off the county record, and [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho) explains what to use instead.",
         ],
+        claims: ["idaho-deed-content-requirement-omits-price"],
       },
       {
-        heading: "Questions to ask any direct buyer",
+        heading: "Check any direct buyer before you compare",
         body: [
-          "Whose money is it? A buyer using its own capital does not need a lender to approve the deal. A buyer who needs to find funding or another buyer may not close on the date promised.",
-          "Which title company, and when does earnest money go in? A purchase that closes through a local title company, with the deposit held there, is one you can check at every step.",
-          "Can I see how you got to the number? A buyer who will not show the working is asking you to trust a figure you have no way to test.",
-          "Who sets the date? If the closing date suits the buyer rather than you, you have traded the price for less certainty than you thought.",
-          "Idaho gives you ways to check the answers: the Secretary of State's business records, the licensing rules for title and escrow, and a cancellation right on certain foreclosure-related contracts. They are set out in [how to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho).",
+          "A direct offer is only worth comparing if the buyer can close on it, so check who the buyer is, whose money pays for the house, and which title company will hold the deposit. The checks, and the Idaho records that answer them, are in [how to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho).",
         ],
-      },
-      {
-        heading: "Idaho does not publish sale prices",
-        body: [
-          "One thing makes the comparison harder here than in many states. Idaho is a non-disclosure state: recorded documents are open to anyone, but the sale price is not among the elements a deed must contain. So neither you nor a buyer can simply look up what the house next door sold for. That is a reason to ask any buyer, or any agent, to show the basis of their number.",
-        ],
-        claims: ["idaho-recorded-documents-are-public", "idaho-deed-content-requirement-omits-price"],
       },
     ],
   },
@@ -1629,7 +1637,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     slug: "how-we-calculate-an-offer",
     kind: "decision",
     tool: "offer-math",
-    title: "How Cash Home Buyers Calculate an Offer: Our Exact Formula",
+    title: "How Cash Home Buyers Calculate an Offer: Our Formula",
     h1: "How we calculate an offer",
     eyebrow: "Our arithmetic",
     description:
@@ -1646,38 +1654,23 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "The formula in one line",
         body: [
           `Offer = value after the work, minus the work, minus holding and reselling, minus our margin. Every rate below is a share of the value after the work, so the whole calculation scales with one number. ${worksheetExample()}`,
-          "What we state is the rates. What you set is the value and the condition. A written offer for your address replaces both of those with the facts of your house.",
+          "What we state is the rates. What you set is the value and the condition. An offer for your address uses the facts of your house in place of both.",
         ],
       },
       {
         heading: "1. The value after the work",
         body: [
           `We start with what the house would sell for once the work is done, the after-repair value. On a house that is how value is found: by comparison with similar houses that have sold nearby. On the worksheet you set it yourself, anywhere from ${usd(ARV_MIN)} to ${usd(ARV_MAX)}. Outside that range the model is not meant to be read.`,
-          "In Idaho that is harder than it sounds. Recorded documents are open to the public, but the sale price is not among the elements a deed must contain, so comparable sales are not something you can read off the county record. In a written offer we tell you which sales we relied on and why, so you can push back if you know the street better than we do.",
+          "In Idaho that is harder than it sounds. Recorded documents are open to the public, but the sale price is not among the elements a deed must contain, so comparable sales are not something you can read off the county record. Ask us which sales a number rests on, and push back if you know the street better than we do.",
+          "The county record still fixes what is being valued. The recorded deed describes the property, and the Ada County Assessor's glossary describes a lot as land identified by reference to a recorded plat or by definite boundaries; the Assessor makes its subdivision and survey data available free. Because the offer is for the property your deed describes, a survey or plat you already hold is worth sending with the address. How an owner can work toward a value from the same records is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
         ],
-        claims: ["idaho-recorded-documents-are-public", "idaho-deed-content-requirement-omits-price"],
-      },
-      {
-        heading: "Which public records describe a house when the deed carries no price?",
-        body: [
-          "The county record describes the property even where it does not give a price. Recorded documents in Idaho are open to anyone during office hours without charge, and the Ada County Assessor keeps each parcel's ownership, land and improvement characteristics and boundaries, with Records of Survey and subdivision plats on its maps.",
-          "How an owner can work toward a value from the same records, and what an assessment, a broker price opinion and an appraisal each are, is in [how to estimate a house value in Idaho](/guides/how-to-estimate-a-house-value-in-idaho).",
-        ],
-        claims: ["cl-recorder-records-open-without-charge", "ada-assessor-maintains-parcel-gis"],
-      },
-      {
-        heading: "Which documents fix the legal description of what we are buying?",
-        body: [
-          "The recorded deed does, together with the plat or survey it refers to. The Ada County Assessor's glossary defines a legal description as a statement in words or codes identifying land for all purposes of law, and describes a lot as described by reference to a recorded plat or by definite boundaries. Idaho Code 50-1302 makes lots described by number on a recorded plat good and valid descriptions in conveyances and for taxation. Land outside a plat may be described by metes and bounds, which the glossary describes as a point of beginning, the intermediate points and the direction of each.",
-          "The parcel number on a tax bill is a different thing. The Assessor's glossary calls it a code that serves as an abbreviation of, or replacement for, the legal description, used to store land data. The Assessor makes its subdivision and survey data available free online. Before a title company can insure the title, Idaho law requires the insurer or its agent to search and examine it. Our offer is for the property your deed describes, so a survey or plat you already hold is worth sending with the address.",
-        ],
-        claims: ["oc-ada-glossary-legal-description-and-lot", "ld2-plat-duty-to-survey-and-record", "oc-ada-glossary-metes-and-bounds", "oc-ada-glossary-parcel-number", "oc-ada-subdivisions-surveys-free", "cl-title-search-before-policy"],
+        claims: ["idaho-recorded-documents-are-public", "idaho-deed-content-requirement-omits-price", "oc-ada-glossary-legal-description-and-lot", "oc-ada-subdivisions-surveys-free"],
       },
       {
         heading: "2. The work the house needs",
         body: [
           `On the worksheet the work is a share of the value after the work, set by the condition you pick: ${tierRates()}.`,
-          "In a written offer the cost of the work is listed line by line: roof, systems, finishes, anything unpermitted that would need to be brought into compliance. If you think a line is wrong, that is the line to argue, and sometimes you will be right.",
+          "For your house, ask us for the work behind that figure: roof, systems, finishes, anything unpermitted that would need to be brought into compliance. If you think a line is wrong, that is the line to argue.",
         ],
       },
       {
@@ -1689,16 +1682,14 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "How taxes, utility balances and liens come off the seller's side",
         body: [
-          "They are settled out of the price at closing, not subtracted inside the formula above. The federal Closing Disclosure rules, written for purchases made with a mortgage, show the pattern. The seller's side lists amounts due from the seller, including the payoff of any first mortgage, any other lien-related payoffs, and, under adjustments for items unpaid by seller, the prorated amount of any unpaid county taxes. We buy with our own capital, so there is no buyer's loan in our purchase, but the same items still have to be cleared.",
-          "Property tax is the one every sale carries. Idaho makes it a first and prior lien that is perpetual until paid or cancelled, and Ada County bills each year's tax in November for payment in December. How the year's bill is handled at closing is covered in [Idaho property taxes when you sell](/guides/idaho-property-taxes-when-you-sell).",
-          "Unpaid water and sewer charges follow the property in Meridian, Kuna and Garden City, and with Star's water and sewer district, under their own rules; [utilities when you sell](/guides/utilities-when-you-sell-a-house-in-ada-county) goes city by city. A recorded Idaho judgment becomes a lien from the time it is recorded, and a mortgage servicer must in most cases send a payoff statement within seven business days of a written request. [Liens and judgments when selling](/guides/liens-and-judgments-when-selling-in-idaho) covers the rest.",
+          "They are settled out of the price at closing, not subtracted inside the formula above. The federal Closing Disclosure rules, written for purchases made with a mortgage, show the pattern: the seller's side lists the payoff of any mortgage, other lien payoffs and the prorated amount of any unpaid county taxes. Our purchase has no buyer's loan, but the same items still have to be cleared, and [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho) goes through them line by line.",
         ],
-        claims: ["oc-closing-disclosure-seller-side-items", "ln-property-tax-first-lien-perpetual", "pt-ada-billed-november-due-december", "meridian-utility-debt-stays-with-property", "kuna-utility-charges-lien-on-property", "gardencity-utility-debt-stays-transfer-at-closing", "star-sswd-charges-follow-property", "ln-judgment-lien-arises-on-recording", "sk-payoff-statement-seven-business-days"],
+        claims: ["oc-closing-disclosure-seller-side-items"],
       },
       {
         heading: "4. Our margin",
         body: [
-          `Finally, the spread we run on: ${pct(OFFER_RATES.margin)} of the value after the work. It pays for the risk that the work costs more, the market moves, or the house takes longer to sell. We do not hide it inside the other numbers. You see it as a line of its own, in dollars.`,
+          `Finally, the spread we run on: ${pct(OFFER_RATES.margin)} of the value after the work. It pays for the risk that the work costs more, the market moves, or the house takes longer to sell. On the worksheet it is a line of its own, in dollars, rather than folded into the other three.`,
         ],
       },
       {
@@ -1725,30 +1716,26 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "What can move the number",
         body: [
-          "Information. A recent inspection report, receipts for a new roof or furnace, a survey, leases and rent figures on a rental: each one replaces an assumption with a fact. Our assumptions on unknowns are deliberately cautious, so facts usually move the number in the seller's favour.",
+          "Information. A recent inspection report, receipts for a new roof or furnace, a survey, leases and rent figures on a rental: each one replaces an assumption with a fact. The work line is set by condition, so a document showing the house needs less work than the condition assumed lowers that line and raises the offer by the same amount.",
           "What does not move it is negotiation for its own sake. If a line is wrong, show us why and we will change it. If every line is right, the total is the total.",
         ],
       },
       {
         heading: "What changes after we have seen the house?",
         body: [
-          "What we see replaces the condition you assumed on the worksheet. We buy in any condition, so condition alone does not rule a house out, and the written offer then lists the work line by line, as described above. Nothing on this page promises that a number given before we have seen a house will be the number in a signed agreement.",
+          "What we see replaces the condition you assumed on the worksheet. We buy in any condition, so condition alone does not rule a house out. Nothing on this page promises that a number given before we have seen a house will be the number in a signed agreement.",
           "Two things are worth knowing before you sign. Idaho's disclosure form records what a seller actually knows, and the statute says it is not a warranty and not a substitute for inspections; [seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) covers the form and its exemptions. Whether either side can revisit the price after signing is a term of the purchase agreement itself. The Real Estate Commission says it cannot enforce, modify or cancel purchase and sale agreements, so a question about those terms is one for an Idaho attorney before you sign.",
           "One thing that does not stand between signing and closing is a lender's appraisal. The CFPB says a lender generally requires a form of appraisal when a buyer borrows to buy a home. We buy with our own capital, so our purchase has no lender.",
         ],
         claims: ["id-disclosure-actual-knowledge-not-warranty", "vb-irec-investigates-unlicensed-practice", "dc-cfpb-lender-appraisal-and-repairs"],
       },
       {
-        heading: "What this number is not",
+        heading: "When to take our number, and when to take the listing",
         body: [
-          "It is not an appraisal and it is not an opinion of what your house is worth on the open market. It is what we would pay, and why. The offer carries no obligation: if listing would net you more, take the listing.",
+          "Our number is what we would pay, and why. It is not an appraisal or an opinion of what the house would bring on the open market, and it carries no obligation. Take it when the work line is one you cannot fund, or the date matters more than the last dollar; the purchase closes through a local title company on the date you choose.",
+          "Take the listing when the worksheet's own listing columns come out ahead and you can carry the house for the months they assume. If you need an independent opinion of value, Idaho licenses appraisers to give one, and that work is theirs, not ours. Start with the [address](/contact) if you want the number for your house.",
         ],
-      },
-      {
-        heading: "What happens after you see the number",
-        body: [
-          "If the number works, the purchase closes through a local title company on a date you choose, and three weeks is realistic. We buy with our own capital, so nothing waits on a lender. If it does not work, that is the end of it, with no obligation. Start with the [address](/contact).",
-        ],
+        claims: ["hv-appraisal-license-required"],
       },
     ],
   },
@@ -1808,7 +1795,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         "heading": "Wholesaling: what the Real Estate Commission's guidance says",
         "body": [
-          "Sellers often hear the word wholesaling for a buyer who puts a house under contract and then markets the house, or the contract, to someone else before closing. The Idaho source that speaks to that practice most directly is the Real Estate Commission's guidance, and it is guidance, not statute.",
+          "Wholesaling usually means a buyer who puts a house under contract and then markets the house, or the contract, to someone else before closing. The Idaho source that speaks to that practice most directly is the Real Estate Commission's guidance, and it is guidance, not statute.",
           "The Idaho Real Estate Commission publishes guidelines that explain how it reads the license law. Each one says it is not a new law but the agency's interpretation of existing law. That is the right weight to give them: they are not statutes, but they are the regulator's stated view.",
           "Guideline 18 deals with options and with investors. In the Commission's reading, an option holder is not an owner and may not list, sell, negotiate, procure buyers for or otherwise broker the property without a license. The guideline goes further: whether or not an investor holds an option, it says the investor may be engaged in unlicensed practice if they list, sell or negotiate the sale of property they do not own, or procure buyers for it.",
           "Guideline 2 adds that the Commission reads procuring prospects to include any marketing or advertising designed to attract the attention of buyers or sellers.",
@@ -1867,29 +1854,21 @@ export const TOPIC_PAGES: TopicPage[] = [
         "heading": "Wire instructions and upfront fees are where to slow down",
         "body": [
           "The Real Estate Commission warns that hackers try to divert closing payments to their own accounts by sending last-minute wiring instructions that differ from those the settlement agent or real estate agent provided. Confirm any change to wiring instructions by phone with the title company, using a number you looked up yourself.",
-          "The Federal Trade Commission's guidance on mortgage relief scams adds two warnings that apply to anyone asking a homeowner for money. It says never to pay a company upfront for promises to help with mortgage relief, and that scammers may want payment only by cashier's check, wire transfer or a mobile payment app because those payments are hard to get back. If anyone on the buyer's side asks you to pay money before closing, get the reason in writing and run it past an attorney."
+          "Upfront fees are the other warning sign. In a sale the money moves from the buyer to you through the closing company, so a buyer has no reason to ask a seller for money before closing. If anyone on the buyer's side does, get the reason in writing and run it past an attorney before you pay."
         ],
         "claims": [
-          "vb-irec-wire-diversion-warning",
-          "vb-ftc-upfront-payment-methods"
+          "vb-irec-wire-diversion-warning"
         ]
       },
       {
         "heading": "If the house is in foreclosure, Idaho adds a notice and a five-business-day cancellation right",
         "body": [
-          "Idaho's Consumer Foreclosure Protection Act begins with a finding by the Legislature that some persons and businesses defraud homeowners of their title, equity or other value under the guise of stopping or postponing a foreclosure sale. It also directs that the Act not be read to inhibit transactions with legitimate lenders and investors.",
-          "Under Idaho Code 45-1602, during the foreclosure period described in Idaho Code 45-1506, a contract with the record owner involving the transfer of an interest in residential property subject to foreclosure must be in writing and must come with a statutory notice in at least 12-point boldface type. The notice warns that some individuals or businesses may say they can save a home from foreclosure, that a rescue plan may cost the owner valuable equity, and that the owner should consult an attorney or financial professional.",
-          "Idaho Code 45-1603 then gives an owner whose property is in foreclosure the right to cancel any contract relating to the property made during the foreclosure period within five business days of entering into it. The cancellation must be in writing to all other parties but need not take any particular form, and no funds or interest in the property may transfer until the five days have passed. The Act excludes banks and similar institutions, regulated lenders, licensed mortgage lenders and brokers, and close family members, and a violation exposes the violator to penalties and damages under the Idaho Consumer Protection Act.",
-          "The FTC describes what these rules are aimed at. It warns that scammers may try to get a homeowner to transfer the deed, that a homeowner who does so is not likely to get it back, and that transferring the deed does not transfer the mortgage. It also describes equity-skimming schemes in which a homeowner is promised the home back later, or is tricked into selling for cash for much less than similar homes nearby, and the scammer rents the home out while the lender forecloses. The [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline) covers the steps to an Idaho trustee's sale, and [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho) covers the warning signs."
+          "Idaho's Consumer Foreclosure Protection Act applies to a contract with the record owner, made during the foreclosure period, that transfers any interest in the house: it must be in writing and come with a statutory notice in at least 12-point boldface type. The owner may cancel any contract relating to the property made during that period within five business days, by written notice in any form, and no money or interest in the property may transfer until the five days have passed. Buyers are not among the lenders, licensed mortgage brokers and family members the Act excludes, and [foreclosure rescue scams in Idaho](/guides/foreclosure-rescue-scams-in-idaho) covers the rest of the Act and the warning signs."
         ],
         "claims": [
-          "vb-cfpa-legislative-findings",
           "vb-cfpa-written-notice-required",
           "vb-cfpa-five-business-day-rescission",
-          "vb-cfpa-exclusions",
-          "vb-cfpa-penalties-title-48",
-          "vb-ftc-deed-transfer-warning",
-          "vb-ftc-equity-skimming"
+          "vb-cfpa-exclusions"
         ]
       },
       {
@@ -1915,10 +1894,10 @@ export const TOPIC_PAGES: TopicPage[] = [
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Run these checks on us too",
         "body": [
-          "Every check on this page applies to us as much as to any other buyer, and we would rather you ran them. What we can show you is this: we buy with our own capital, our purchases close through a local title company you can look up and call yourself, you choose the closing date, and we buy in any condition. A three-week close is realistic when you want one. [How it works](/how-it-works) sets out the steps, and you can [contact us](/contact) with any of the questions above.",
-          "A direct sale is not always the right route. If you want the widest pool of buyers competing on price, listing with a licensed Idaho agent is built for that, and no single cash offer, ours included, replaces it. If your house is in foreclosure or you are unsure about a contract you have already been handed, talk to an Idaho attorney or a HUD-approved housing counselor before you sign with anyone."
+          "Every check on this page applies to us as much as to any other buyer. Ask us for the legal name that will go on the purchase agreement, the title company and proof of funds, then look each one up as this page describes; we buy with our own capital and close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
+          "A cash buyer is not always the right buyer. If you want the widest pool of buyers competing on price, listing with a licensed Idaho agent is built for that. If the house is in foreclosure, or you already hold a contract you are unsure about, the notice the Act requires points to HUD's approved housing counselors, and an Idaho attorney can read the contract before you sign with anyone."
         ],
         "claims": [
           "vb-cfpa-written-notice-required"
