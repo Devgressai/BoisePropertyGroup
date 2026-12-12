@@ -470,10 +470,10 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy rentals with tenants in place in Boise and across Ada County, up to a fourplex. What Idaho law says happens to the lease, the deposit and notice.",
     published: "2026-11-12",
-    updated: "2026-12-10",
-    guides: ["selling-a-rental-with-tenants-in-idaho"],
+    updated: "2026-12-11",
+    guides: ["selling-a-rental-with-tenants-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
-      "Yes. You can sell an Idaho rental with the tenants still living in it, and we buy occupied and vacant rentals up to a fourplex in Boise and across Ada County. A sale does not end a tenancy by itself. When an Idaho rental changes hands during a tenancy, the new owner becomes liable for refunding the tenants' security deposits, so the deposits are part of the deal rather than an afterthought.",
+      "Yes. You can sell an Idaho rental with the tenants still living in it, and we buy occupied and vacant rentals of one to four units in Boise and across Ada County. Idaho gives the buyer of a rented property the same remedies under the lease that the seller had, so the leases and the deposits are part of the deal rather than an afterthought.",
       NOT_ADVICE,
     ],
     sections: [
@@ -481,9 +481,9 @@ export const TOPIC_PAGES: TopicPage[] = [
         heading: "The deposit follows the property",
         body: [
           "Idaho Code 6-321 makes the new owner liable for refunding tenants' security deposits when a rental changes ownership during a tenancy. In a sale that means the deposits are a closing item, accounted for between seller and buyer, rather than something left to sort out later with the tenant.",
-          "The refund rules do not change with the owner. If no time is fixed by agreement a refund is due within 21 days, and in any case within 30 days of the tenant surrendering the premises. Normal wear and tear cannot be charged against it, and any refund of less than the full deposit must come with a signed, itemised statement of what was kept, why, and what it was spent on. That is the reason a buyer asks for the deposit ledger: the new owner is the one who will have to write that statement.",
+          "The refund rules do not change with the owner. If no time is fixed by agreement a refund is due within 21 days, and in any case within 30 days of the tenant surrendering the premises. Normal wear and tear cannot be charged against it, and any refund of less than the full deposit must come with a signed, itemized statement of what was kept, why, and what it was spent on. That is the reason a buyer asks for the deposit ledger: the new owner is the one who will have to write that statement.",
         ],
-        claims: ["id-deposit-liability-transfers-on-sale", "id-deposit-refund-timing", "id-deposit-no-normal-wear-and-tear", "sp-rt-deposit-itemized-statement"],
+        claims: ["id-deposit-liability-transfers-on-sale", "id-deposit-refund-timing", "id-deposit-no-normal-wear-and-tear", "sp-rt-deposit-itemized-statement", "rt2-grantee-takes-landlord-remedies"],
       },
       {
         heading: "If a property manager holds the deposits",
@@ -495,18 +495,28 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Does Idaho law say the tenants must be told about the sale?",
         body: [
-          "The deposit statute does not. Idaho Code 6-321(3) reads, in full: \"If security deposits have been made as to a particular rental or lease property, and the property changes ownership during a tenancy, the new owner shall be liable for refund of the deposits.\" It settles who owes the refund. It says nothing about notifying the tenants, moving the money, or when either happens.",
-          "The details a tenant relies on sit in the lease. The Idaho Attorney General's Landlord and Tenant Manual says a written lease should give the names, addresses and phone numbers of the landlord or management company, and of the owner where a manager is involved. It should also name the financial institution that holds the deposit. A sale changes some of those facts. How the tenants hear about it, and how the deposit money moves at closing, are written into the purchase contract. An attorney can help if a lease is unusual.",
+          "The deposit statute does not. It settles who owes the refund and says nothing about notifying the tenants, moving the money, or when either happens.",
+          "The details a tenant relies on sit in the lease. The Idaho Attorney General's Landlord and Tenant Manual says a written lease should give the names, addresses and phone numbers of the landlord or management company, and of the owner where a manager is involved. It should also name the financial institution that holds the deposit. A sale changes some of those facts. How the tenants hear about it, and how the deposit money moves at closing, are written into the purchase contract.",
+          "Whether an unrecorded lease binds a buyer is set out in [selling a rental with tenants in Idaho](/guides/selling-a-rental-with-tenants-in-idaho). Someone living in the rental with no rental agreement at all is a different case, covered in [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho).",
         ],
-        claims: ["id-deposit-liability-transfers-on-sale", "rs-ag-lease-contact-and-deposit-bank"],
+        claims: ["rs-ag-lease-contact-and-deposit-bank", "id-recording-act-lease-one-year-carveout", "id-6-310a-remove-unauthorized-persons"],
       },
       {
-        heading: "Leases, notice and the recording act",
+        heading: "Selling it occupied, or emptying it first",
         body: [
-          "Idaho's recording act makes most unrecorded conveyances of real property void against a later good-faith purchaser, but it carves out a lease for a term not exceeding one year. A tenancy at will is different again: Idaho Code 55-208 says the landlord may end it with written notice to leave within a period of not less than one month, and the tenant may end it with the same notice. Which kind of tenancy you have, and whether a sale changes anything about it, is a question for an attorney.",
-          "Our guide to [selling a rental with tenants in Idaho](/guides/selling-a-rental-with-tenants-in-idaho) sets out what each statute says. What it means for a sale to us is simpler: we want to see every lease, and we price the property with the tenancy as it actually is.",
+          "Emptying a rental before a sale takes notice and can cost deductions. Ending a tenancy at will takes written notice of not less than one month under Idaho Code 55-208, and whether a fixed-term lease can be ended early is a question for an attorney.",
+          "The tax side changes too. IRS Publication 527 says the ordinary and necessary costs of managing, conserving or maintaining a rental are deductible until it sells, but only while it is held out and available for rent. If it is listed empty and off the rental market, those costs are not deductible rental expenses.",
+          "An occupied unit is shown on the lease's terms. The Attorney General's manual says the lease should set out the landlord's right to enter to show the property to prospective purchasers at convenient times. Where it says nothing, the landlord should first tell the tenant why entry is needed, and the two can agree a reasonable time.",
         ],
-        claims: ["id-recording-act-lease-one-year-carveout", "sp-rt-tenancy-at-will-one-month"],
+        claims: ["sp-rt-tenancy-at-will-one-month", "rs-pub527-vacant-while-listed", "rt2-ag-entry-set-by-lease"],
+      },
+      {
+        heading: "If a tenant pays with a Housing Choice Voucher",
+        body: [
+          "A voucher tenancy brings a third party into the sale: the public housing agency that pays part of the rent. HUD's standard Housing Choice Voucher HAP contract says the owner may not assign the contract to a new owner without the agency's prior written consent. An owner who asks for consent must supply whatever information the agency requires about the proposed assignment.",
+          "The buyer has a step to take as well. Under the same contract, the new owner must agree in writing, in a form the agency accepts, to be bound by and comply with the HAP contract, and must give the agency a copy of the signed agreement. If any unit is let under a voucher, tell the buyer early and contact the agency that administers it, because its consent is part of the sale's timetable.",
+        ],
+        claims: ["aud-hud-hap-assignment-needs-pha-consent", "aud-hud-hap-new-owner-agrees-in-writing"],
       },
       {
         heading: "Disclosure still applies to a rental",
@@ -516,64 +526,33 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-disclosure-required-1-to-4-units", "id-disclosure-actual-knowledge-not-warranty"],
       },
       {
-        heading: "Occupants who are not tenants",
+        heading: "A tenant's unpaid utilities in Meridian",
         body: [
-          "Idaho has a limited alternative remedy that lets a residential owner ask the county sheriff to remove people unlawfully occupying a dwelling, subject to a list of conditions that, among other things, excludes current and former tenants and immediate family members. Ada County's court-assistance eviction forms, by contrast, are written only for a tenant who has not paid rent. Which route applies depends on who the occupant is, and that is a legal question.",
-          "We buy with occupants in place. The property does not need to be empty before we make an offer.",
+          "[In Meridian](/sell-my-house-fast-meridian-id), city utility accounts stay with the property and any debt for city services is the owner's responsibility regardless of who used them, so a tenant's unpaid balance is the owner's to settle. Other cities' rules are compared in [utilities when you sell a house in Ada County](/guides/utilities-when-you-sell-a-house-in-ada-county).",
         ],
-        claims: ["id-6-310a-remove-unauthorized-persons", "ada-eviction-forms-nonpayment-only"],
-      },
-      {
-        heading: "Boise and Meridian rules that follow a rental",
-        body: [
-          "Some obligations attach to the property rather than the person. [In Meridian](/sell-my-house-fast-meridian-id), city utility accounts stay with the property and any debt for city services is the owner's responsibility regardless of who used them, so a tenant's unpaid balance is the owner's to settle. [In Boise](/sell-my-house-fast-boise-id), the short-term rental license was repealed in 2026, though the city still enforces its nuisance, noise, parking, safety and occupancy rules.",
-        ],
-        claims: ["meridian-utility-debt-stays-with-property", "boise-str-license-repealed-2026"],
-      },
-      {
-        heading: "Tax on selling a former home you rented out",
-        body: [
-          "IRS Publication 523 (2025) says gain is not excludable to the extent it is allocable to periods of nonqualified use after 2008, with exceptions, and that the part of the gain equal to depreciation allowed or allowable on rental use after May 6, 1997 cannot be excluded. If the rental was once your home, those two rules affect how much of the main-home exclusion survives. A tax professional should run the numbers before you sign anything.",
-        ],
-        claims: ["cg-irs-nonqualified-use", "cg-irs-depreciation-not-excludable"],
+        claims: ["meridian-utility-debt-stays-with-property"],
       },
       {
         heading: "Can selling the rental be part of a 1031 exchange?",
         body: [
           "It can, if you set one up before closing, and the rules are the IRS's. The IRS describes a like-kind exchange as trading real property used for business or held as an investment for other business or investment property of the same type. Generally no gain or loss is recognized under Section 1031, but money or other property received in the exchange is taxed as gain to that extent. Under the Tax Cuts and Jobs Act, Section 1031 covers only real property, and property held primarily for sale does not qualify. Improved and unimproved real property are generally like-kind to each other, though U.S. property is not like-kind to property abroad.",
           "Two deadlines start the day you transfer the property you give up, which in a sale is the closing. IRS Publication 544 says the replacement must be identified within 45 days. It must be received by the 180th day or the due date of that year's tax return with extensions, whichever comes first. If you actually or constructively receive the sale money before you receive the replacement, the IRS treats the deal as a sale, not an exchange. A transfer made through a qualified intermediary is treated as an exchange.",
-          "You choose the closing date in a sale to us, so both clocks start on a day you pick. Whether an exchange suits you, and who acts as intermediary, are questions for a tax professional before you sign.",
+          "You choose the closing date in a sale to us, so both clocks start on a day you pick. Whether an exchange suits you, and who acts as intermediary, are questions for a tax professional before you sign. How the gain on a rental is taxed when there is no exchange, including the depreciation that cannot be excluded, is in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho).",
         ],
-        claims: ["rs-irs-like-kind-exchange-defined", "rs-irs-1031-real-property-only", "rs-pub544-45-and-180-days", "rs-pub544-receipt-of-money-ends-exchange"],
-      },
-      {
-        heading: "What is depreciation recapture when an Idaho rental sells?",
-        body: [
-          "It is the part of the gain the IRS taxes differently because the building was depreciated. Publication 544 says that when depreciable property is sold at a gain, part or all of the gain may have to be treated as ordinary income. A rental building is section 1250 property; the land under it is not, because land is not depreciable. Gain on section 1250 property is ordinary income to the extent of additional depreciation, which for property held over a year means depreciation above the straight-line amount. Straight-line depreciation on property held longer than a year leaves no additional depreciation, subject to the publication's other conditions.",
-          "The remaining depreciation still counts. IRS Topic 409 says the portion of any unrecaptured section 1250 gain from selling section 1250 real property is taxed at a maximum 25% rate. Publication 544 tells owners to keep permanent records of the depreciation \"allowed or allowable\" on the property, because recapture is figured from them. Idaho's own treatment of the gain is covered in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho).",
-        ],
-        claims: ["rs-pub544-recapture-records", "rs-pub544-section-1250-recapture", "cg-irs-capital-gain-rates-ty2025"],
-      },
-      {
-        heading: "Do suspended rental losses come back when you sell?",
-        body: [
-          "Generally yes, when the whole rental is sold. IRS Publication 925 says passive activity losses not yet allowed, including the current year's, are generally allowed in full in the year you dispose of your entire interest in the activity. The sale has to be one in which all realized gain or loss is recognized, and the buyer must not be related to you.",
-          "Publication 527 adds a point for a rental that sits empty while it is for sale. The ordinary and necessary costs of managing, conserving or maintaining a property held for rental are deductible until it sells. If it is not held out and available for rent while listed, those costs are not deductible rental expenses. A tax professional can say how either rule applies to your return.",
-        ],
-        claims: ["rs-pub925-losses-allowed-on-full-disposition", "rs-pub527-vacant-while-listed"],
+        claims: ["rs-irs-like-kind-exchange-defined", "rs-irs-1031-real-property-only", "rs-pub544-45-and-180-days", "rs-pub544-receipt-of-money-ends-exchange", "cg-irs-depreciation-not-excludable"],
       },
       {
         heading: "Up to four units here; five and up is commercial",
         body: [
-          "Ada County's residential appraisers value multi-family residential up to four units; apartments and higher-density residential go to commercial appraisers. We draw the same line. Duplexes, triplexes and fourplexes are bought as residential, on this page. Five units and up is priced on rent roll and income; see [multifamily](/commercial/multifamily).",
+          "Ada County's residential appraisers value multi-family residential up to four units; apartments and higher-density residential go to commercial appraisers. This page covers duplexes, triplexes and fourplexes. Five units and up is covered on [multifamily](/commercial/multifamily).",
         ],
         claims: ["ada-residential-appraisal-scope"],
       },
       {
-        heading: "What selling a rental to us looks like",
+        heading: "When a direct sale suits a tenanted rental, and when listing it is better",
         body: [
-          "Send the address, and if you have them, the leases, the rent roll and the deposit figures, or call (208) 779-4247. We come back with a number and how we built it. We buy with our own capital, so the deal does not depend on a lender's view of the tenancy, and we buy in any condition, including a unit that needs work between tenants. The sale closes through a local title company on the date you choose; three weeks is realistic.",
-          "If the rental is in good shape, fully let and you have time, listing it to another investor may well net more. We will say so if we think that is your better route.",
+          "A direct sale suits a rental when the tenants are staying, the unit needs work between tenancies, or you would rather pick the closing date than wait for a lease to end. Send the address and, if you have them, the leases, the rent roll and the deposit figures, or call (208) 779-4247. We buy in any condition with our own capital, and the sale closes through a local title company on the date you choose.",
+          "Listing it to another investor can serve you better when the rental is in good shape, fully let at market rent, and you have time. Investors on the open market compete on the rent roll, and current leases with a clean deposit ledger give them something to compete on. If a voucher agency's consent or a disputed tenancy stands in the way, deal with that first, whichever route you choose.",
         ],
       },
     ],
@@ -950,113 +929,71 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy houses in a Boise or Ada County divorce, in any condition, with one closing date both spouses set at a local title company. Both must sign.",
     published: "2026-11-12",
-    updated: "2026-12-10",
-    guides: ["selling-a-house-during-a-divorce-in-idaho"],
+    updated: "2026-12-11",
+    guides: ["selling-a-house-during-a-divorce-in-idaho", "selling-a-house-with-a-co-owner-in-idaho"],
     intro: [
-      "When both spouses agree to sell, we buy the house directly, in any condition, with a closing date you both set, through a local title company. If the house is community real estate, Idaho requires both spouses to join in the sale agreement and the deed, so [in Boise](/sell-my-house-fast-boise-id) or anywhere else in the state a sale only works when you are both ready to sign.",
+      "When both spouses agree to sell, we buy the house directly, in any condition, with a closing date you both set, through a local title company. If the house is community real estate, Idaho requires both spouses to join in the sale agreement and the deed, so a sale only works when you are both ready to sign.",
       NOT_ADVICE,
     ],
     sections: [
       {
-        heading: "Both signatures, on the contract and the deed",
+        heading: "Who signs the listing, the offer and the deed while the case is open",
         body: [
-          "Idaho Code 32-912 lets either spouse manage community property, but says neither may sell, convey or encumber community real estate unless the other joins in executing the sale agreement, deed or other instrument. It names the sale agreement, so the requirement starts with the purchase contract, not just at closing.",
-          "The same section lets one spouse give the other complete power to sell community property by an express power of attorney. Whether that route fits your situation is a question for your attorney. Our guide to [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho) sets out the statutes in full.",
+          "Both spouses sign the purchase contract and the deed when the house is community real estate. Idaho Code 32-912 names the sale agreement as well as the deed, so the rule applies from the offer onward. The [guide to who must sign in an Idaho divorce](/guides/selling-a-house-during-a-divorce-in-idaho) sets out the statute and its one alternative, an express power of attorney from one spouse to the other.",
+          "A listing is a different document. Idaho Code 54-2050 requires every seller representation agreement to be in writing, with definite beginning and expiration dates, and to state the fees or commissions. Section 32-912 does not mention listing agreements. Whether one spouse can list the house alone is therefore a question for your attorney before either of you signs one. What a listing costs is covered in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho).",
+          "Whether the house is community or separate property decides whether the two-signature rule applies at all. If that is disputed, settle it with your attorneys before a closing date is set. We can make an offer while you do, but nobody can close until the people who must sign are ready to.",
+          "Orders in the case come before any contract. Once a case is filed, either spouse can ask the court for temporary orders about the property, and an injunction in a family case can bind people other than the two of you once they have notice of it. If a motion or order names the house, the title company should have a copy before anyone signs. In a contested case, a signed purchase agreement also becomes one of the documents each of you must disclose to the other.",
         ],
-        claims: ["dv-both-spouses-join-community-real-estate", "dv-power-of-attorney-exception"],
-      },
-      {
-        heading: "Community or separate: the first question",
-        body: [
-          "The two-signature rule is written for community real estate. Idaho treats property owned before marriage, or acquired by gift or inheritance, or with the proceeds of separate property, as separate; all other property acquired after marriage is community. A deed from one spouse to the other is presumed to make the house the receiving spouse's separate property.",
-          "Which of those your house is can be obvious or genuinely disputed. If it is disputed, settle it with your attorneys first. We can make an offer while you do, but we cannot close until the people who must sign are ready to.",
-        ],
-        claims: ["dv-separate-property-defined", "dv-community-property-default", "dv-interspouse-deed-presumed-separate"],
+        claims: ["dv-both-spouses-join-community-real-estate", "dv-power-of-attorney-exception", "dc-listing-agreement-in-writing", "dc-listing-agreement-fees-element", "dv-separate-property-defined", "dv-community-property-default", "dv-irflp-temporary-order-divide-property", "ds-irflp-506-persons-bound", "dv-irflp-401-disclose-deeds"],
       },
       {
         heading: "Where an Ada County divorce runs",
         body: [
-          "Ada County's courts are part of Idaho's Fourth Judicial District. The Ada County Court Assistance Office publishes the paperwork for filing a divorce, with separate sets for couples with and without children, response paperwork, and an online questionnaire. The forms help with filing; they are not legal advice about the house.",
+          "Ada County's courts are part of Idaho's Fourth Judicial District. The Ada County Court Assistance Office publishes the paperwork for filing a divorce, with separate sets for couples with and without children, response paperwork, and an online questionnaire. The forms help with filing. They are not legal advice about the house.",
         ],
         claims: ["pb-fourth-district-ada", "sp-dv-ada-court-assistance-divorce-forms"],
       },
       {
-        heading: "What the court can order while the case is open",
+        heading: "Timing the closing against the decree",
         body: [
-          "Once a case is filed, the Idaho Rules of Family Law Procedure let a party ask the court for a temporary order, including one to divide community property or exclude a party from the residence, and set out when an injunction may stop a party disposing of property. In a contested case each party must also hand over the deeds, deeds of trust and settlement sheets for real property.",
-          "If any order touches the house, it governs the sale, and the title company will need to see it. Tell us at the start so the closing date we agree is one the court will allow.",
+          "Closing before the decree means the two of you divide money rather than a house and a mortgage. If the house is still unsold when the decree is entered, Idaho Code 32-712 lets the court assign it to either spouse, divide it, or order it sold and the proceeds divided. Whether to sell first is a decision for the two of you and your attorneys.",
+          "The loan keeps running while you decide. A payoff figure includes interest through the day the loan is paid off and may include unpaid fees, so it grows each month the house waits. Rule 504 lets either party ask the court for a temporary order for payment of debts and expenses while the case is open.",
+          "The closing date also decides how the sale is reported. The IRS instructions for Form 1099-S treat sellers who are spouses at the time of closing as one transferor. Former spouses who sell after the decree are separate transferors, and the closing agent asks how the proceeds are allocated between them, as [selling a house with a co-owner in Idaho](/guides/selling-a-house-with-a-co-owner-in-idaho) explains.",
+          "The tax year matters as well. IRS Publication 504 says filing status depends partly on marital status on the last day of the tax year. A final decree by that day makes a taxpayer unmarried for the whole year, and spouses who are separated without one are married for the whole year. IRS Topic 701 puts the larger home-sale exclusion, up to $500,000, on a joint return with a spouse. A tax professional should look at the closing year and the decree date together.",
+          "A recorded decree can reach the title too. One that provides for periodic child support or alimony is a lien, but only for payments that are delinquent or not made when due. The Ada County Recorder's fee schedule lists a divorce decree with property in its deed category, so the decree itself can end up in the record a title search reads.",
         ],
-        claims: ["dv-irflp-temporary-order-divide-property", "dv-irflp-injunction-dispose-property", "dv-irflp-401-disclose-deeds"],
+        claims: ["dv-decree-homestead-assign-or-sell", "af-cfpb-payoff-amount", "dv-irflp-temporary-order-divide-property", "ds-1099s-spouses-single-transferor", "co-1099s-multiple-transferors-allocation", "aud-pub504-marital-status-last-day", "cg-irs-exclusion-250k-500k", "ln-judgment-lien-child-support", "sp-rec-ada-notary-and-deed-category"],
       },
       {
-        heading: "Who an order about the house reaches besides the two of you",
+        heading: "How the sale money is split at the closing",
         body: [
-          "An injunction or restraining order in an Idaho family case can reach people other than the spouses. Rule 506 of the Idaho Rules of Family Law Procedure says it binds the parties, their agents, employees and attorneys, and other persons in active concert or participation with them, once they receive actual notice of it.",
-          "A motion for temporary orders can name the house too. Where monthly expenses exceed the couple's combined net income, Rule 504 requires the motion to identify each community asset available to sell or borrow against, with its fair market value. If a motion or order in your case names the house, the title company should have a copy before anyone signs a contract.",
+          "The money is paid out under written instructions, so the split between you has to be written down before closing. Idaho's Escrow Act defines an escrow as money or documents held by a third person until a specified event or condition, then delivered to the parties pursuant to written instructions. Under Idaho Code 41-2711, an escrow officer at a title insurance agent is the person whose duties include handling escrows, settlements, closings and related funds.",
+          "Debts on the house are paid from the price. The mortgage is paid off at closing from the payoff figure, and the steps are set out in [how a property sale closes in Idaho](/guides/how-a-property-sale-closes-in-idaho). A joint Idaho tax debt can sit against both of you. The State Tax Commission says it records a lien against both spouses for a joint liability, and that paying the one debt releases both liens.",
+          "What remains is divided as your written agreement or a court order directs. If the two of you cannot agree the figures, settle them with your attorneys, or through an order in the case, before the closing date. Each of you then reports your own share of any gain: IRS Publication 504 says spouses who sell jointly owned property each report their share, set by state property law.",
         ],
-        claims: ["ds-irflp-506-persons-bound", "ds-irflp-504-assets-available-to-sell"],
+        claims: ["aud-escrow-defined-written-instructions", "cl-escrow-officer-bond", "af-cfpb-payoff-amount", "ls-istc-joint-liability-both-spouses", "ds-irs-pub504-joint-sale-share-state-law"],
       },
       {
-        heading: "Selling now, or letting the decree decide",
+        heading: "When one of you buying the other out beats a sale",
         body: [
-          "If the house is not sold first, the decree deals with it. Idaho Code 32-712 directs a substantially equal division in value of community property, considering debts, unless there are compelling reasons otherwise, and allows a homestead from community property to be assigned to one spouse, divided, or sold and the proceeds divided.",
-          "A decree can also reach the house in another way. A recorded decree that provides for periodic child support or alimony is a lien, but only for payments that are delinquent or not made when due. And the Ada County Recorder's fee schedule lists a divorce decree with property in its deed category, which is a reminder that the decree itself can end up in the title record. Many couples prefer to sell before the decree so that what is divided is money rather than a house and a mortgage. That is a decision for the two of you and your attorneys.",
+          "A buyout suits a couple where one spouse wants to keep the house and can carry the loan. A sale suits a couple where neither can, or where both want the house and the mortgage finished on one date.",
+          "The two routes treat the loan differently. On a home of fewer than five units, federal law stops a lender calling the loan because of a transfer to the borrower's spouse under a divorce decree or property settlement. That leaves the departing spouse on the note. The CFPB says releasing the original borrower generally needs the spouse who stays to assume the mortgage after meeting the lender's underwriting standards. A sale pays the loan off and ends it for both of you.",
+          "They treat paperwork and tax differently too. A deed from one spouse to the other under the decree is exempt from Idaho's seller disclosure form, and a sale to a buyer is not. Under IRS Publication 504, a transfer between spouses incident to the divorce generally recognizes no gain, and the spouse who keeps the house takes over the other's adjusted basis. The [divorce guide](/guides/selling-a-house-during-a-divorce-in-idaho) covers the mortgage, the disclosure exemption and the tax rules in full.",
         ],
-        claims: ["dv-decree-substantially-equal-division", "dv-decree-homestead-assign-or-sell", "ln-judgment-lien-child-support", "sp-rec-ada-notary-and-deed-category"],
+        claims: ["ds-garn-divorce-decree-transfer-exempt", "ds-cfpb-release-requires-assumption", "id-disclosure-exempt-divorce", "id-disclosure-required-1-to-4-units", "ds-irs-pub504-transfer-incident-no-gain", "ds-irs-pub504-basis-carries-over"],
       },
       {
-        heading: "Selling to a buyer or one spouse buying the other out: the tax difference",
-        body: [
-          "IRS Publication 504 (2025) says that generally no gain or loss is recognized on a transfer of property to a spouse, or to a former spouse if the transfer is incident to the divorce, even when it is made for cash or the assumption of liabilities. A transfer is incident to the divorce if it occurs within 1 year after the marriage ends, or is made under the divorce or separation instrument within 6 years; outside those limits it is presumed not to be. The rule does not apply where the spouse is a nonresident alien.",
-          "The spouse who keeps the house keeps its tax history as well. Publication 504 says the receiving spouse's basis is the transferring spouse's adjusted basis, and Publication 523 says the spouse who transfers a home or a share of one in a divorce settlement generally has nothing to report.",
-          "A sale to an outside buyer works differently. Publication 504 says spouses who sell jointly owned property each report their share of the recognized gain or loss, with the share set by state property law. A tax professional can compare both routes.",
-        ],
-        claims: ["ds-irs-pub504-transfer-incident-no-gain", "ds-irs-pub504-incident-to-divorce-defined", "ds-irs-pub504-basis-carries-over", "ds-irs-pub523-transfer-to-spouse-nothing-to-report", "ds-irs-pub504-joint-sale-share-state-law"],
-      },
-      {
-        heading: "What a buyout does to the mortgage, and what it leaves in place",
-        body: [
-          "Under 12 U.S.C. 1701j-3(d), on a loan secured by residential property of less than five dwelling units, a lender may not exercise a due-on-sale clause on a transfer resulting from a divorce decree, legal separation agreement or incidental property settlement agreement by which the borrower's spouse becomes an owner. That stops the loan being called because of the transfer. It does not change who signed the note.",
-          "Releasing the departing spouse is a separate step from the deed. The CFPB says a homeowner who wants the original borrower released from liability, as courts often order in divorces, will generally need to assume the mortgage after meeting the lender or investor's underwriting standards, and generally does not need to refinance to do it. A sale to an outside buyer pays the loan off from the price at closing instead.",
-        ],
-        claims: ["ds-garn-divorce-decree-transfer-exempt", "ds-cfpb-release-requires-assumption"],
-      },
-      {
-        heading: "If one of you has already moved away",
+        heading: "Signing when one of you lives out of state",
         body: [
           "A deed has to be acknowledged before a notary before it can be recorded, which is where a spouse in another city or state can slow a closing down. Idaho law allows the personal-appearance requirement to be met by appearing before a notary through communication technology that carries sight and sound at once, subject to identity and recording conditions. Whether a particular closing offers that is up to the title company handling it, so raise it early.",
         ],
         claims: ["cl-acknowledgment-required-to-record", "cl-remote-notarization-satisfies-appearance"],
       },
       {
-        heading: "Disclosure and tax still apply",
+        heading: "When a direct sale suits a divorcing couple, and when it does not",
         body: [
-          "Idaho exempts a transfer between spouses under a decree or property settlement from the seller disclosure form. A sale by both spouses to an outside buyer is not that transfer, so the ordinary disclosure rules for one-to-four unit residential property apply.",
-          "On tax, IRS Topic 701 says a seller may qualify to exclude up to $250,000 of gain on a main home, or up to $500,000 on a joint return. Publication 523 (2025) adds that on a joint return each spouse must meet the residence requirement for the couple to get the full exclusion. When the sale happens relative to the divorce can therefore matter. Ask a tax professional before you set the date.",
-        ],
-        claims: ["id-disclosure-exempt-divorce", "id-disclosure-required-1-to-4-units", "cg-irs-exclusion-250k-500k", "cg-irs-pub523-joint-return-tests"],
-      },
-      {
-        heading: "If one spouse moved out before the sale",
-        body: [
-          "Moving out does not always cost a spouse the residence test. Publication 523 (2025) says a seller who was separated or divorced before the sale can treat the home as their residence if they are a sole or joint owner and the spouse or former spouse is allowed to live there under a divorce or separation instrument and uses it as their main home. A decree, a written instrument incident to one, or a written separation agreement can qualify as that instrument.",
-          "Publication 523 also lists a seller's, spouse's or co-owner's divorce or legal separation among the unforeseeable events that can support a partial exclusion. The IRS instructions for Form 1099-S treat sellers who are spouses at the time of closing as one transferor, and other co-sellers separately. These rules turn on dates, so have a tax professional check them before the closing date is fixed.",
-        ],
-        claims: ["ds-irs-pub523-former-spouse-use", "ds-irs-pub523-divorce-unforeseeable-event", "cg-irs-partial-exclusion", "ds-1099s-spouses-single-transferor"],
-      },
-      {
-        heading: "Is a spouse's share of the sale money protected from creditors?",
-        body: [
-          "Only on narrow terms. Idaho Code 55-1008 exempts the homestead from execution or forced sale for the owner's debts up to the amount in 55-1003, which caps it at $175,000. Proceeds of a voluntary sale made in good faith to acquire a new homestead are exempt up to that amount for one year from receipt.",
-          "Under 55-1005 the homestead stays subject to forced sale on judgments for debts secured by a deed of trust signed by both spouses or recorded before the homestead took effect. This creditor exemption is a different statute from the property tax homeowner's exemption. Whether either applies to your share is a question for your attorney.",
-        ],
-        claims: ["bk-homestead-exempt-from-forced-sale", "id-homestead-creditor-175k", "bk-homestead-subject-to-deeds-of-trust"],
-      },
-      {
-        heading: "What a sale looks like with us when you are separating",
-        body: [
-          "We send the same offer, with the same arithmetic, to both of you, and there are no side conversations. Either of you can call (208) 779-4247. Nothing needs fixing, cleaning or staging, and nobody has to keep the house show-ready while living through a separation. We buy with our own capital, so the date does not depend on a buyer's lender. The sale closes through a local title company, which pays off the mortgage and splits nothing itself: the proceeds go where your agreement or the court directs. Three weeks is realistic if you need it; later is fine.",
-          "If the house is in good shape and you can cooperate through a listing, the open market will usually net more. We would rather say so than buy it from you cheaply.",
+          "A direct sale suits a divorce when you both want the house sold, both are ready to sign, and both want to pick the date together. We buy in any condition with our own capital, and the sale closes through a local title company on the date the two of you choose. Either of you can call (208) 779-4247. Because both of you sign, both of you see the offer and the contract. Nobody has to keep the house ready for showings while living through a separation.",
+          "Another route serves you better in three cases. If one of you will not sign, only an agreement or the court can move the sale, and that is work for your attorneys. If one of you wants to stay, a buyout keeps the house without any sale. And if the house shows well and you can agree on a list price, showings and offers for the weeks a listing takes, a listing will probably bring more money than we would pay.",
         ],
       },
     ],
@@ -1435,10 +1372,10 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Selling an empty house in Boise or Ada County: the homeowner's exemption, utility bills that stay with the property, taxes, disclosure, and a direct sale.",
     published: "2026-11-26",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["utilities-when-you-sell-a-house-in-ada-county", "idaho-property-taxes-when-you-sell", "selling-an-inherited-house-in-idaho"],
     intro: [
-      "Yes, we buy vacant houses in Boise and across Ada County as they stand, and you choose the closing date. An empty house keeps costing money while it waits: in Idaho the homeowner's exemption is tied to occupying the home, and in most Ada County cities an unpaid utility balance stays with the property rather than the person who used the service. This page sets out those rules before you decide how to sell.",
+      "Yes, we buy vacant houses in Boise and across Ada County as they stand, and you choose the closing date. An empty house keeps costing money while it waits: in Idaho the homeowner's exemption is tied to occupying the home, and in Meridian, Kuna, Garden City and the Star Sewer & Water District an unpaid utility balance stays with the property rather than the person who used the service. This page sets out those rules before you decide how to sell.",
       NOT_ADVICE,
     ],
     sections: [
@@ -1455,7 +1392,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         body: [
           "It can, if the Assessor decides the exemption was claimed or approved improperly. Under Idaho Code 63-602G(6), the assessor then notifies the taxpayer in writing and assesses a recovery of the tax. The recovery covers each year the exemption was improperly claimed or approved, up to seven years, plus costs, late charges and interest at the rates for delinquent property tax.",
           "A recovery can reach the title. Thirty days after notifying the taxpayer, the assessor records a notice of intent to attach a lien. Recovered tax left unpaid becomes a lien on the property in the same manner as property taxes. The Ada County Assessor adds that, outside a recovery case, an exemption is not removed during the current assessment year if the owner met the requirements on January 1.",
-          "Two empty-house situations are handled by separate rules. After an owner's death, the exemption continues through that year and the next tax year while the house remains part of the estate. For Idaho's property tax reduction program, a different benefit, a claimant living in a care facility still counts the house as a primary dwelling as long as nobody pays to live there. The homeowner's exemption section defines primary dwelling place for itself and borrows only the meaning of occupied from that program. It does not repeat the care-facility wording. Whether an exemption was proper on a particular house is a question for the Ada County Assessor or an attorney.",
+          "Two empty-house situations are handled by separate rules. After an owner's death, the exemption continues through that year and the next tax year while the house remains part of the estate. For Idaho's property tax reduction program, a different benefit, a claimant living in a care facility still counts the house as a primary dwelling as long as nobody pays to live there. Whether a house left empty while the owner is in care still qualifies for the homeowner's exemption is not settled by that wording, so ask the Ada County Assessor or an attorney.",
         ],
         claims: ["vs-homestead-recovery-seven-years", "vs-homestead-recovery-lien", "vs-ada-exemption-not-removed-current-year", "pt-homestead-death-carryover", "vs-property-tax-reduction-care-facility", "vs-602g-borrows-only-occupied-definition"],
       },
@@ -1469,7 +1406,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         heading: "Who owes the utility bills on an empty house?",
         body: [
-          "In most of Ada County, the owner does, whoever ran them up. Meridian says debt for city services is the property owner's regardless of who used them. Kuna keeps the owner responsible even when a tenant receives the bills and may record a lien after 90 days. Star's water and sewer district says a previous owner's unpaid final bill becomes the new owner's. Garden City says utility debts stay with the property.",
+          "In Meridian, Kuna, Garden City and the Star Sewer & Water District, the owner does, whoever ran them up. Meridian says debt for city services is the property owner's regardless of who used them. Kuna keeps the owner responsible even when a tenant receives the bills and may record a lien after 90 days. Star's water and sewer district says a previous owner's unpaid final bill becomes the new owner's. Garden City says utility debts stay with the property.",
           "So an old balance on a house that has sat empty does not disappear at sale. It is settled at closing. The city-by-city detail is in [utilities when you sell a house in Ada County](/guides/utilities-when-you-sell-a-house-in-ada-county).",
         ],
         claims: ["meridian-utility-debt-stays-with-property", "kuna-utility-charges-lien-on-property", "star-sswd-charges-follow-property", "gardencity-utility-debt-stays-transfer-at-closing"],
@@ -1482,7 +1419,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["cv-boise-code-compliance-scope"],
       },
       {
-        heading: "Who has to keep the weeds down on an empty lot?",
+        heading: "Who has to keep the weeds down around an empty house?",
         body: [
           "The owner, everywhere we checked, though each city writes the rule its own way. Statewide, Idaho Code 22-2407 makes it the duty of every landowner to control noxious weeds and makes the cost the landowner's. A landowner who does not comply with a five-day notice reimburses the county control authority for the work.",
           "City rules reach ordinary overgrowth as well. Boise's nuisance chapter covers letting premises become unsanitary or a fire menace by allowing unsafe matter to grow or accumulate, and the city's Code Compliance office lists weeds and open areas of dry vegetation among its common complaints. Meridian's code enforcement brochure says city code prohibits weed growth over eight inches. Eagle's code defines nuisance weeds to include growth over eight inches or growth dry enough to be a fire hazard, and its officers may report noxious weeds to Ada County.",
@@ -1504,14 +1441,13 @@ export const TOPIC_PAGES: TopicPage[] = [
           "Boise can inspect it and, through a set process, require repairs. Under the city's amendments to the Uniform Housing Code, before entering an unoccupied building the Building Director must first make a reasonable effort to find the owner or whoever has charge of it and ask for entry. If entry is refused, the city has every remedy the law provides to secure it. The same provision keeps every owner responsible for keeping the building structurally sound.",
           "The housing code treats an attractive nuisance that may harm children as a nuisance, in a building or on an unoccupied lot. Its examples include an abandoned well, basement or excavation, an abandoned refrigerator, and a structurally unsound fence or structure. Boise's dangerous buildings chapter exists so that buildings endangering the public or their occupants may be required to be repaired, vacated or demolished. A decision under it can be appealed in writing to the City Council within ten calendar days. Civil penalties run up to $200 for a first offense and up to $1,000 for each one after.",
           "These are Boise rules. In [Eagle](/sell-my-house-fast-eagle-id), the nuisance code separately names a building so dilapidated that it menaces public health or safety through fire or other hazard. How cleanup costs and liens work in each city is on [selling a house with code violations](/sell-house-code-violations-idaho).",
-          "An empty house can also draw people with no right to be there. Idaho Code 6-310A gives a residential owner a narrow route to ask the sheriff to remove unlawful occupants, and [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) sets out its conditions. We buy with an occupant still in the house, including one who is there without permission.",
         ],
-        claims: ["vs-boise-housing-code-unoccupied-entry", "vs-boise-attractive-nuisance-unoccupied-lot", "vs-boise-dangerous-buildings-repair-vacate-demolish", "vs-eagle-dilapidated-building-nuisance", "id-6-310a-remove-unauthorized-persons"],
+        claims: ["vs-boise-housing-code-unoccupied-entry", "vs-boise-attractive-nuisance-unoccupied-lot", "vs-boise-dangerous-buildings-repair-vacate-demolish", "vs-eagle-dilapidated-building-nuisance"],
       },
       {
         heading: "Do you still fill out the disclosure form on an empty house?",
         body: [
-          "Usually, yes. Idaho Code 55-2505 lists sixteen kinds of transfer exempt from the disclosure requirement, and a house being vacant is not one of them. One exemption does cover a common vacant-house case: a transfer of inherited property by a seller who has not lived there within the prior year. Our [as-is disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) lists the others.",
+          "Usually, yes. Idaho Code 55-2505 lists sixteen kinds of transfer exempt from the disclosure requirement, and a house being vacant is not one of them. One exemption does cover a common vacant-house case: a transfer of inherited property by a seller who has not lived there within the prior year. Our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) lists the others.",
         ],
         claims: ["id-disclosure-sixteen-exemptions"],
       },
@@ -1523,15 +1459,10 @@ export const TOPIC_PAGES: TopicPage[] = [
         claims: ["id-tax-deed-three-year-delinquency", "id-tax-deed-redemption-fourteen-months"],
       },
       {
-        heading: "What a sale looks like with us",
+        heading: "When a direct sale suits an empty house, and when listing it is better",
         body: [
-          "If you live outside Idaho, [selling an Idaho house from out of state](/guides/selling-an-idaho-house-from-out-of-state) covers powers of attorney and notarizing from elsewhere. If someone has moved into the empty house without permission, read [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) before anything else. We buy vacant houses in any condition, including ones that have sat empty for years with the contents still inside. Send the address or call (208) 779-4247. Nothing has to be cleared, cleaned or repaired. The sale closes through a local title company on the date you choose. We buy with our own capital, so there is no lender to wait on, and three weeks is realistic.",
-        ],
-      },
-      {
-        heading: "When listing it is the better move",
-        body: [
-          "If the house is in good order, you can keep it insured and maintained, and you have time, listing it will usually net more, even after commission. A direct sale buys certainty and ends the holding costs sooner, and it costs some of the price. We will tell you plainly if we think the trade is wrong for you.",
+          "A direct sale suits an empty house when the holding costs above are running and nobody is there to manage them: the lost exemption, the base utility fees Boise charges even on vacancy status, weeds to cut, and code notices arriving by certified mail at an address you may not check. We buy vacant houses in any condition, contents and all, with our own capital, and the sale closes through a local title company on the date you choose. To start, send the address or call (208) 779-4247.",
+          "Listing serves you better when the house is in good order and someone can keep it cut, checked and ready for showings through the months a listing can take. Then the open market is likely to pay more than a direct buyer, even after commission. If you live outside Idaho, [selling an Idaho house from out of state](/guides/selling-an-idaho-house-from-out-of-state) covers powers of attorney and notarizing from elsewhere. If someone has moved into the empty house without permission, read [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) before anything else.",
         ],
       },
     ],

@@ -15846,7 +15846,8 @@
         "ds-irs-pub504-transfer-incident-no-gain",
         "ds-irs-pub504-incident-to-divorce-defined",
         "ds-irs-pub504-basis-carries-over",
-        "ds-irs-pub504-joint-sale-share-state-law"
+        "ds-irs-pub504-joint-sale-share-state-law",
+        "aud-pub504-marital-status-last-day"
       ],
       "entitiesSupported": [
         "state:id"
@@ -18719,6 +18720,60 @@
       ],
       "entitiesSupported": [
         "city:eagle"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-30-902",
+      "title": "Idaho Code § 30-902 (Idaho Escrow Act definitions)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch9/sect30-902/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "closing",
+        "escrow"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2005",
+      "accessedDate": "2026-12-11",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, raw HTML cached via scripts/research/fetch-source.mjs (data/idaho/raw/cache/0a3925027c7a0ca4.html). Added 2005 ch. 236; no later amendment shown and no future-dated version.",
+      "stalenessRisk": "LOW. Definition section unchanged since 2005.",
+      "claimsSupported": [
+        "aud-escrow-defined-written-instructions"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "hud-form-52641",
+      "title": "Housing Assistance Payments (HAP) Contract, Section 8 Tenant-Based Assistance, Housing Choice Voucher Program (form HUD-52641, 4/2023)",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "organizationType": "federal-government",
+      "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52641.pdf",
+      "sourceTier": 1,
+      "jurisdiction": "United States",
+      "topic": [
+        "tenants",
+        "rental",
+        "housing-choice-voucher"
+      ],
+      "publicationDate": "2023-04",
+      "updatedDate": null,
+      "accessedDate": "2026-12-11",
+      "freshnessClass": "SLOW-CHANGING",
+      "authorityNotes": "HUD's standard HAP contract form, PDF cached (data/idaho/raw/cache/f8a3d8d708398167.pdf) and extracted to committed text (data/idaho/raw/extracted/f8a3d8d708398167.txt, pdftotext -layout). The two-column layout interleaves columns in the extraction, so quotes are joined with ellipses at line breaks. The form's own instructions name 24 CFR Part 982 as the main regulation.",
+      "stalenessRisk": "MEDIUM. The OMB block reads 'exp. 4/30/2026'; HUD may reissue the form. Re-read before relying on section numbers.",
+      "claimsSupported": [
+        "aud-hud-hap-assignment-needs-pha-consent",
+        "aud-hud-hap-new-owner-agrees-in-writing"
+      ],
+      "entitiesSupported": [
+        "state:id"
       ],
       "status": "VERIFIED"
     }

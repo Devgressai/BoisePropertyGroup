@@ -310,7 +310,7 @@ export const guideContent: Record<string, GuideContent> = {
 
   "selling-a-rental-with-tenants-in-idaho": {
     intro: [
-      "Yes, an Idaho rental can be sold with tenants in place. Under Idaho Code 6-321(3) the new owner becomes liable for refunding the security deposits. Under 55-812 a lease of one year or less is not void against a buyer merely because it was never recorded. And a rental of one to four units still needs the seller's property condition disclosure. Idaho answers the deposit question clearly, the lease question partly, and the question of someone who will not leave narrowly.",
+      "Yes, an Idaho rental can be sold with tenants in place. Under Idaho Code 6-321(3) the new owner becomes liable for refunding the security deposits. Under 55-812 a lease of one year or less is not void against a buyer merely because it was never recorded. And a rental of one to four units still needs the seller's property condition disclosure.",
       "This page describes the statutes. It is not legal advice, and an occupancy dispute in particular is a matter for an attorney.",
     ],
     sections: [
@@ -318,9 +318,9 @@ export const guideContent: Record<string, GuideContent> = {
         heading: "Who owes the security deposit after an Idaho rental sells?",
         body: [
           "Idaho Code 6-321(3): \"If security deposits have been made as to a particular rental or lease property, and the property changes ownership during a tenancy, the new owner shall be liable for refund of the deposits.\"",
-          "That cuts both ways and both matter. A seller does not discharge the deposit obligation by selling. A buyer inherits it, whether or not the money was ever transferred at closing — which is why the deposit should be an explicit line in the transaction rather than an assumption. That is how a direct sale handles it too: [selling a rental with tenants in place](/sell-rental-property-idaho) covers the deposits and leases from the buyer's side.",
-          "The same section sets the refund terms: within 21 days if no time is fixed by agreement, and within 30 days in any event after the tenant surrenders the premises. Any partial refund must come with a signed statement itemising what was retained, why, and a detailed list of expenditures.",
-          "A landlord \"shall not retain any part of a security deposit to cover normal wear and tear,\" which the statute defines as deterioration from the use the unit is intended for, without negligence, carelessness, accident, misuse or abuse. A tired unit is not a damaged one.",
+          "The statute puts the refund liability on the new owner. It does not say whether the seller is released, so that is a question for an attorney. It also makes no exception for deposits that were never handed over at closing, which is why the deposit should be an explicit line in the transaction rather than an assumption. [Selling a rental with tenants in place](/sell-rental-property-idaho) covers how the deposits and leases are handled in a sale.",
+          "The same section sets the refund terms: within 21 days if no time is fixed by agreement, and within 30 days in any event after the tenant surrenders the premises. Any partial refund must come with a signed statement itemizing what was retained, why, and a detailed list of expenditures.",
+          "A landlord \"shall not retain any part of a security deposit to cover normal wear and tear,\" which the statute defines as deterioration from the use the unit is intended for, without negligence, carelessness, accident, misuse or abuse.",
         ],
         table: {"caption": "Selling an Idaho rental with tenants in place: three questions", "columns": ["Question", "What Idaho law says", "Idaho Code"], "rows": [["Who refunds the security deposit?", "The new owner becomes liable for refunding deposits made on the property", "6-321(3)"], ["Does an unrecorded lease bind the buyer?", "A lease for a term of one year or less is not void against a later purchaser merely for being unrecorded", "55-812"], ["Is the disclosure form required?", "Yes, for residential property of one to four units, including non-owner-occupied rentals", "55-2504"]]},
         claims: ["id-deposit-liability-transfers-on-sale", "id-deposit-refund-timing", "id-deposit-no-normal-wear-and-tear"],
@@ -330,7 +330,7 @@ export const guideContent: Record<string, GuideContent> = {
         body: [
           "Idaho Code 55-812 provides that \"Every conveyance of real property other than a lease for a term not exceeding one (1) year, is void as against any subsequent purchaser or mortgagee of the same property … in good faith and for a valuable consideration, whose conveyance is first duly recorded.\"",
           "The carve-out is the important part. A lease for a term of one year or less sits outside that rule, so it is not void against a later purchaser merely for being unrecorded. A lease longer than one year that was never recorded falls inside it.",
-          "That is the statutory mechanism, not an answer about any particular lease. Whether a specific lease binds a specific buyer turns on facts the section does not resolve — notably whether the purchaser took in good faith, which a tenant's visible possession can bear on. Anyone stating flatly that a lease always survives a sale, or that a buyer can always terminate an unrecorded one, has skipped past the part that decides it.",
+          "That is the statutory mechanism, not an answer about any particular lease. Whether a specific lease binds a specific buyer turns on facts the section does not resolve, notably whether the purchaser took in good faith, which a tenant's visible possession can bear on. Anyone stating flatly that a lease always survives a sale, or that a buyer can always terminate an unrecorded one, has skipped past the part that decides it.",
         ],
         claims: ["id-recording-act-lease-one-year-carveout"],
       },
@@ -369,22 +369,14 @@ export const guideContent: Record<string, GuideContent> = {
         claims: ["rt2-ag-entry-set-by-lease"],
       },
       {
-        heading: "What can an owner do about an unauthorised occupant in Idaho?",
-        body: [
-          "Idaho Code 6-310A lets a property owner ask the county sheriff to immediately remove people unlawfully occupying a residential dwelling. It is genuinely fast, and it is genuinely narrow — eight conditions must all be met.",
-          "Three of them rule out most of what sellers mean by the word squatter. The occupants must not be \"current or former tenants pursuant to a written or oral rental agreement authorized by the property owner.\" They must not be immediate family members of the owner. And there must be no pending litigation about the property between the owner and any known unauthorised occupant.",
-          "A holdover tenant, a relative who will not leave, or anyone you are already in litigation with is outside this section entirely. The full procedure is in [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho). Those go through ordinary eviction. Treating 6-310A as a shortcut around that process is a mistake, and the Ada County Court Assistance Office is explicit that its own eviction forms cover non-payment only.",
-        ],
-        claims: ["id-6-310a-remove-unauthorized-persons", "ada-eviction-forms-nonpayment-only"],
-      },
-      {
         heading: "What happens if a tenant stays after the lease ends?",
         body: [
           "A tenant who stays after the lease term without the landlord's permission is guilty of unlawful detainer under Idaho Code 6-303(1), and the remedy is a court case. The Attorney General's manual says that when a lease is silent about its end, it \"simply expires, and the tenant becomes a 'holdover' tenant,\" and that unless the landlord agrees to continue the tenancy or a new lease is signed, \"the landlord can start eviction proceedings.\"",
           "Section 6-303(1) adds that a tenancy at will \"must first be terminated by notice.\" Idaho Code 6-304 sets how notices under 6-303 are served: in person, or, if the tenant is away from home and work, by leaving a copy with a person of suitable age and discretion and mailing a copy. Posting on the property is the fallback, together with delivery to a resident if one can be found and mailing.",
           "Idaho Code 6-317 says that if a landlord or a tenant recovers damages for unlawful entry on, or detention of, a building or land, \"judgment may be entered for three (3) times the amount at which the actual damages are assessed.\" The word is may, and the section applies to both sides.",
+          "A former tenant, even one on an oral agreement, is outside Idaho's sheriff-removal statute for unauthorized occupants, 6-310A, which [squatters and unauthorized occupants in Idaho](/guides/squatters-and-unauthorized-occupants-in-idaho) explains. The Ada County Court Assistance Office's self-help eviction forms cover only a tenant who has not paid rent, so a holdover case is one to take to an attorney.",
         ],
-        claims: ["sq-unlawful-detainer-tenant", "rt2-ag-holdover-tenant", "rt2-notice-service-methods", "rt2-treble-damages-unlawful-detention"],
+        claims: ["sq-unlawful-detainer-tenant", "rt2-ag-holdover-tenant", "rt2-notice-service-methods", "rt2-treble-damages-unlawful-detention", "id-6-310a-remove-unauthorized-persons", "ada-eviction-forms-nonpayment-only"],
       },
       {
         heading: "Do fair housing and Boise renter rules apply when ending a tenancy to sell?",
@@ -396,10 +388,10 @@ export const guideContent: Record<string, GuideContent> = {
         claims: ["rt2-hud-fair-housing-protected-classes", "rt2-ag-discriminatory-termination", "rt2-boise-retaliation-ordinance", "rt2-boise-notice-to-new-tenants-and-complaints", "rt2-no-local-rent-fee-deposit-regulation"],
       },
       {
-        heading: "Selling occupied, in practice",
+        heading: "When selling with the tenants in place fits, and when waiting for the lease is better",
         body: [
-          "We buy occupied rentals in Ada County and we do not require a property to be delivered vacant. Where there is a lease we expect to take it subject to its terms, and where there is a deposit we expect it accounted for at closing rather than waved at.",
-          "If the tenancy is the problem rather than the property, that is worth saying out loud early. It changes what the property is worth to any buyer, ourselves included.",
+          "Selling with tenants in place fits when the lease has a long way to run, when a tenancy has become the problem, or when you want the sale done on a date that does not depend on a lease ending. We buy occupied rentals in any condition with our own capital, with the tenants still living there.",
+          "Waiting can serve you better. If a lease ends soon and the unit is in good order, listing it empty opens the sale to buyers who want to live there as well as to investors. If the tenants are paying, the rent keeps coming while you decide. And if a tenancy is in dispute, an attorney should look at the notice and eviction questions above before any buyer does.",
         ],
       },
     ],
@@ -591,10 +583,10 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Do both spouses have to sign to sell a house in an Idaho divorce?",
         "body": [
-          "Idaho Code 32-912 gives each spouse the right to manage and control community property, and lets either one bind it by contract — with one exception that matters for a house. The statute says \"neither the husband nor wife may sell, convey or encumber the community real estate unless the other joins in executing the sale agreement, deed or other instrument of conveyance by which the real estate is sold, conveyed or encumbered\".",
+          "Idaho Code 32-912 gives each spouse the right to manage and control community property, and lets either one bind it by contract, with one exception that matters for a house. The statute says \"neither the husband nor wife may sell, convey or encumber the community real estate unless the other joins in executing the sale agreement, deed or other instrument of conveyance by which the real estate is sold, conveyed or encumbered\".",
           "Two details in that sentence are easy to miss. It names the sale agreement, not only the deed, so the requirement reaches the purchase contract as well as the closing documents. And it covers encumbering the real estate, not only selling it.",
           "The same section has one stated alternative to both signatures: a spouse \"may by express power of attorney give to the other the complete power to sell, convey or encumber community property, either real or personal.\" The word the statute uses is express. Whether a particular power of attorney is sufficient for a particular closing is a question for your attorney and the title company handling the sale.",
-          "The statute does not say what happens to a contract one spouse signs alone, and this page does not either. If that has already happened, it is a question for counsel."
+          "The statute does not say what happens to a contract one spouse signs alone, and this page does not either. If that has already happened, it is a question for counsel. When you are both ready to sign, [selling the house in a Boise or Ada County divorce](/sell-house-divorce-idaho) covers who signs the listing and the offer, timing the closing against the decree, and how the money is split at closing."
         ],
         "claims": [
           "dv-both-spouses-join-community-real-estate",
@@ -606,8 +598,8 @@ export const guideContent: Record<string, GuideContent> = {
         "body": [
           "The signature rule in 32-912 is written for community real estate, so the first question is which kind of property the house is. Idaho answers it in two statutes that have to be read together.",
           "Idaho Code 32-903 lists what is a spouse's separate property: property \"owned by him or her before marriage, and that acquired afterward by either by gift, bequest, devise or descent, or that which either he or she shall acquire with the proceeds of his or her separate property\". That property, the statute says, \"shall remain his or her sole and separate property.\"",
-          "Idaho Code 32-906(1) then says \"All other property acquired after marriage by either husband or wife is community property.\" The word other is doing real work — it means property outside the 32-903 categories. Read without 32-903, the sentence is easy to misread as saying everything bought during the marriage is community, which is not what it says.",
-          "The same subsection adds a rule about income that surprises people: the income, \"including the rents, issues and profits, of all property, separate or community, is community property\" unless the deed by which the property was acquired, or a written agreement of both spouses specifically so providing, says otherwise. That matters for anyone with a rental, but how it applies to a given property is not something a statute summary can settle.",
+          "Idaho Code 32-906(1) then says \"All other property acquired after marriage by either husband or wife is community property.\" The word other refers to property outside the 32-903 categories. Read without 32-903, the sentence can look as if everything bought during the marriage is community, and that is a misreading.",
+          "The same subsection adds a rule about income: the income, \"including the rents, issues and profits, of all property, separate or community, is community property\" unless the deed by which the property was acquired, or a written agreement of both spouses specifically so providing, says otherwise. That matters for anyone with a rental, but how it applies to a given property is not something a statute summary can settle.",
           "These sections state categories. They do not answer what happens when a house bought before marriage was refinanced, paid down with wages earned during the marriage, or re-deeded, and this page does not try to. Those are exactly the facts an attorney needs to see."
         ],
         "claims": [
@@ -619,7 +611,7 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Deeds between spouses, trusts and written agreements can change the picture",
         "body": [
           "Three other provisions bear on who owns the house and who signs, and each is narrower than it first looks.",
-          "A deed from one spouse to the other. Idaho Code 32-906(2) says property conveyed by one spouse to the other \"shall be presumed to be the sole and separate estate of the grantee and only the grantor spouse need execute and acknowledge the deed\", notwithstanding 32-912. It is a presumption — the statute's own word — not a final answer, and the same subsection says income from that property is not the grantee's separate property unless the deed specifically says so.",
+          "A deed from one spouse to the other. Idaho Code 32-906(2) says property conveyed by one spouse to the other \"shall be presumed to be the sole and separate estate of the grantee and only the grantor spouse need execute and acknowledge the deed\", notwithstanding 32-912. The statute calls this a presumption, so it can be contested, and the same subsection says income from that property is not the grantee's separate property unless the deed specifically says so.",
           "A house held in a revocable trust. Idaho Code 32-906A says community property a couple transfers into a revocable trust that meets the section's conditions stays community property during the marriage \"unless the trust otherwise expressly provides.\" It also says the section does not stop the trustee \"from conveying any trust property, real or personal, in accordance with the provisions of the trust without the consent of the husband or wife unless the trust expressly required the consent of one or both spouses.\" For a trust-held house, the trust document itself is where the signing question is answered.",
           "A written marriage settlement agreement. Idaho Code 32-916 says spouses' property rights are governed by the community property chapter \"unless there is a marriage settlement agreement entered into during marriage containing stipulations contrary thereto\", and 32-917 says such contracts \"must be in writing, and executed and acknowledged or proved in like manner as conveyances of land\". If you signed one, it belongs on the table when anyone looks at the house."
         ],
@@ -636,12 +628,16 @@ export const guideContent: Record<string, GuideContent> = {
           "Rule 504 covers motions for temporary orders, made while the case is pending. It contemplates a motion \"requesting a temporary order to exclude a party from a residence, to divide community property, or to order payment of debt and expenses,\" and requires that motion to \"state the specific relief requested, including the proposed division of property\". A temporary order is something a party asks for by motion; the rule does not make one automatic.",
           "Rule 506 covers injunctions and restraining orders. Among the grounds on which it says a preliminary injunction may be granted is \"when it appears, by affidavit, that the responding party is about to remove or to dispose of the responding party's property with intent to defraud the moving party\". That ground is tied to intent to defraud, and it is one of several grounds the rule lists; it is not a general ban on selling.",
           "Rule 401 sets mandatory disclosure in contested cases. Unless the spouses have a written agreement disposing of all property issues, or no property is at issue, each must give the other copies of \"all deeds, deeds of trust, purchase agreements, escrow documents, settlement sheets, and all other documents that disclose the ownership, legal description, purchase price, and encumbrances of all real property owned by any party\". A purchase agreement for the house is one of the documents named.",
+          "Rule 506 also says whom an injunction or restraining order binds. Under Rule 506(d)(2) it binds only those who receive actual notice of it by personal service or otherwise: the parties, their officers, agents, servants, employees and attorneys, and other persons in active concert or participation with them.",
+          "A motion for temporary orders can name the house as well. Where the couple's reasonable monthly expenses exceed their combined net income, Rule 504(a)(2) requires the motion to identify each community asset available to sell or borrow against to meet the parties' needs, with a statement of its fair market value. That is a disclosure inside a motion. The rule does not give the court a separate power to order a sale.",
           "Whether any order already exists in your case, and what it says, is something only the case file and your attorney can tell you. If an order is in place, it governs, and a buyer and title company will need to know about it."
         ],
         "claims": [
           "dv-irflp-temporary-order-divide-property",
           "dv-irflp-injunction-dispose-property",
-          "dv-irflp-401-disclose-deeds"
+          "dv-irflp-401-disclose-deeds",
+          "ds-irflp-506-persons-bound",
+          "ds-irflp-504-assets-available-to-sell"
         ]
       },
       {
@@ -650,18 +646,63 @@ export const guideContent: Record<string, GuideContent> = {
           "If the spouses do not sell first, the house is dealt with in the decree. Idaho Code 32-712 directs that community property \"must be assigned by the court in such proportions as the court, from all the facts of the case and the condition of the parties, deems just,\" and that \"Unless there are compelling reasons otherwise, there shall be a substantially equal division in value, considering debts, between the spouses.\"",
           "That is not a rule that every asset is split down the middle. The statute says substantially equal in value, considering debts, and it lists factors that \"may bear upon whether a division shall be equal, or the manner of division,\" including the duration of the marriage, any antenuptial agreement, each spouse's needs and earning capability, and retirement benefits. The list is expressly not exhaustive.",
           "For the home itself, 32-712 gives the court several options. A homestead selected from community property \"may be assigned to either party, either absolutely, provided such assignment is considered in distribution of the community property, or for a limited period, subject in the latter case to the future disposition of the court; or it may be divided or be sold and the proceeds divided.\" A homestead selected from one spouse's separate property \"must be assigned to the former owner of such property, subject to the power of the court to assign it for a limited period to the other spouse.\"",
-          "So a sale is one of the outcomes the statute names, not the only one. Which one a court chooses in a particular case is not something this page, or any page, can predict."
+          "So a sale is one of several outcomes the statute names. Which one a court chooses in a particular case is something this page, or any page, cannot predict.",
+          "If the decree leaves the two of you owning the house together, [selling a house with a co-owner in Idaho](/guides/selling-a-house-with-a-co-owner-in-idaho) covers how co-owners sell and what a partition action does when they cannot agree. Whether a spouse's share of the sale money is protected from creditors turns on a separate homestead statute with a $175,000 cap, explained in [Idaho foreclosure vs property tax delinquency](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
         ],
         "claims": [
           "dv-decree-substantially-equal-division",
-          "dv-decree-homestead-assign-or-sell"
+          "dv-decree-homestead-assign-or-sell",
+          "id-homestead-creditor-175k"
+        ]
+      },
+      {
+        "heading": "What happens to the mortgage when one spouse keeps the house?",
+        "body": [
+          "The loan stays where it is, and the lender cannot call it just because of the divorce transfer. Under 12 U.S.C. 1701j-3(d), on a loan secured by residential property of less than five dwelling units, a lender may not exercise a due-on-sale clause on a transfer resulting from a divorce decree, legal separation agreement or incidental property settlement agreement by which the borrower's spouse becomes an owner. That stops the loan being called because of the transfer. It does not change who signed the note, and it does not prevent foreclosure for a missed payment.",
+          "Releasing the departing spouse is a separate step from the deed. The CFPB says a homeowner who wants the original borrower released from liability, as courts often order in divorces, will generally need to assume the mortgage after meeting the lender or investor's underwriting standards, and generally does not need to refinance to do it. A sale to an outside buyer pays the loan off from the price at closing instead.",
+          "The property-tax homeowner's exemption is tied to ownership too. Ada County's rule is that once the exemption is approved, an owner only needs to reapply \"if you move or if ownership of the property changes.\" A spouse who keeps the house under a new deed, or one who moves out, should check where the exemption stands rather than assume it carried over."
+        ],
+        "claims": [
+          "ds-garn-divorce-decree-transfer-exempt",
+          "ds-cfpb-release-requires-assumption",
+          "ada-homeowners-exemption-deadline"
+        ]
+      },
+      {
+        "heading": "Is a buyout between spouses taxed differently from a sale to a buyer?",
+        "body": [
+          "Yes. IRS Publication 504 (2025) says that generally no gain or loss is recognized on a transfer of property to a spouse, or to a former spouse if the transfer is incident to the divorce, even when it is made for cash or the assumption of liabilities. A transfer is incident to the divorce if it occurs within 1 year after the marriage ends, or is made under the divorce or separation instrument within 6 years; outside those limits it is presumed not to be. The rule does not apply where the spouse is a nonresident alien.",
+          "The spouse who keeps the house keeps its tax history as well. Publication 504 says the receiving spouse's basis is the transferring spouse's adjusted basis, and Publication 523 says the spouse who transfers a home or a share of one in a divorce settlement generally has nothing to report.",
+          "A sale to an outside buyer works differently. Publication 504 says spouses who sell jointly owned property each report their share of the recognized gain or loss, with the share set by state property law. A tax professional can compare both routes before either of you signs."
+        ],
+        "claims": [
+          "ds-irs-pub504-transfer-incident-no-gain",
+          "ds-irs-pub504-incident-to-divorce-defined",
+          "ds-irs-pub504-basis-carries-over",
+          "ds-irs-pub523-transfer-to-spouse-nothing-to-report",
+          "ds-irs-pub504-joint-sale-share-state-law"
+        ]
+      },
+      {
+        "heading": "Can a spouse who has moved out still use the home-sale exclusion?",
+        "body": [
+          "Sometimes. IRS Topic 701 says a seller may qualify to exclude up to $250,000 of gain on a main home, or up to $500,000 on a joint return. Publication 523 (2025) adds that on a joint return each spouse must meet the residence requirement for the couple to get the full exclusion, so a spouse who left the house long before the sale can affect the joint figure.",
+          "Moving out does not always cost a spouse the residence test. Publication 523 says a seller who was separated or divorced before the sale can treat the home as their residence if they are a sole or joint owner and the spouse or former spouse is allowed to live there under a divorce or separation instrument and uses it as their main home. A decree, a written instrument incident to one, or a written separation agreement can qualify as that instrument.",
+          "Publication 523 also lists a seller's, spouse's or co-owner's divorce or legal separation among the unforeseeable events that can support a partial exclusion. These rules turn on dates, so have a tax professional check them before a closing date is fixed. Idaho's own treatment of the gain is in [taxes when you sell a house in Idaho](/guides/taxes-when-you-sell-a-house-in-idaho)."
+        ],
+        "claims": [
+          "cg-irs-exclusion-250k-500k",
+          "cg-irs-pub523-joint-return-tests",
+          "ds-irs-pub523-former-spouse-use",
+          "ds-irs-pub523-divorce-unforeseeable-event",
+          "cg-irs-partial-exclusion"
         ]
       },
       {
         "heading": "Does selling during a divorce still need the disclosure form?",
         "body": [
-          "Idaho requires a seller of residential property with one to four dwelling units to complete a property condition disclosure form unless the transfer is exempt. One of the listed exemptions in Idaho Code 55-2505 is for divorce — but read it closely. It covers \"A transfer between spouses or former spouses as a result of a decree of divorce, dissolution of marriage, annulment, or legal separation or as a result of a property settlement agreement incidental to\" one.",
-          "That exemption is for a transfer between the spouses, such as one spouse deeding the house to the other under the decree. A divorcing couple selling the house to a third party is not exempt on that ground, and should expect to complete the form. The [seller disclosure guide](/guides/idaho-seller-disclosure-when-selling-as-is) covers what the form asks and the deadlines that follow it."
+          "Idaho requires a seller of residential property with one to four dwelling units to complete a property condition disclosure form unless the transfer is exempt. One of the listed exemptions in Idaho Code 55-2505 is for divorce, and it is narrow. It covers \"A transfer between spouses or former spouses as a result of a decree of divorce, dissolution of marriage, annulment, or legal separation or as a result of a property settlement agreement incidental to\" one.",
+          "That exemption is for a transfer between the spouses, such as one spouse deeding the house to the other under the decree. A divorcing couple selling the house to a third party is not exempt on that ground, and should expect to complete the form. Our guide to [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) covers what the form asks and the deadlines that follow it."
         ],
         "claims": [
           "id-disclosure-required-1-to-4-units",
@@ -669,21 +710,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "What the county sees when ownership changes",
+        "heading": "When a direct sale fits a divorce, and when the court or a buyout comes first",
         "body": [
-          "Whether the house is sold to a buyer or deeded from one spouse to the other, the change of ownership ends up in the county record. The Ada County Recorder's Office maintains all documents related to property ownership in the county, and under Idaho Code 31-2419 recorded documents are open to public inspection.",
-          "The property-tax homeowner's exemption is also tied to ownership. Ada County's rule is that once the exemption is approved, an owner only needs to reapply \"if you move or if ownership of the property changes.\" A spouse who keeps the house under a new deed, or one who moves out, should check where the exemption stands rather than assume it carried over."
-        ],
-        "claims": [
-          "ada-recorder-maintains-ownership-documents",
-          "ada-homeowners-exemption-deadline"
-        ]
-      },
-      {
-        "heading": "Where we fit, and where we do not",
-        "body": [
-          "When both spouses want the house sold and settled, and both are ready to sign, the date can matter as much as the price: the sellers choose it, the purchase closes through a local title company, and a three-week close is realistic. We buy in Ada County with our own capital and in any condition. [Selling the house in a Boise or Ada County divorce](/sell-house-divorce-idaho) covers how that works with us, or you can [contact us](/contact).",
-          "What we cannot do is solve the legal questions above, and we will not try. If one spouse does not agree to sell, if an order in the case restricts the property, or if the house's character is disputed, those come first and they belong with your attorneys. And if the house is in good shape and there is time to list it, the open market will often bring a higher price; when that is the better route for you, we would rather say so."
+          "A direct sale fits when both spouses want the house sold, the house is plainly community property or its status is agreed, and no order in the case restricts it. Then the two of you sign together and choose the closing date, and we buy in any condition with our own capital through a local title company.",
+          "The legal questions above come first, and we will not try to answer them. If one spouse does not agree to sell, if an order in the case restricts the property, or if the house's character is disputed, those belong with your attorneys and the court. If one of you wants to keep the house, a buyout and an assumption of the loan may serve you better than any sale. And if the house is in good shape and you can cooperate through the weeks a listing takes, an agent is likely to bring a higher price."
         ]
       }
     ]
@@ -3077,7 +3107,7 @@ export const guideContent: Record<string, GuideContent> = {
 
   "squatters-and-unauthorized-occupants-in-idaho": {
     "intro": [
-      "Idaho Code 6-310A lets a property owner or authorized agent ask the county sheriff to remove people unlawfully occupying a residential dwelling, using a verified complaint signed under penalty of perjury. It applies only when eight conditions are all met, and it excludes current or former tenants, the owner's immediate family and anyone the owner is already in litigation with over the property. Those situations go through an eviction in court.",
+      "Idaho Code 6-310A lets a property owner or authorized agent ask the county sheriff to remove people unlawfully occupying a residential dwelling, using a verified complaint signed under penalty of perjury. It applies only when eight conditions are all met, and it excludes current or former tenants, the owner's immediate family and anyone the owner is already in litigation with over the property. Those situations go through the courts instead.",
       "This page describes what the statutes and the Ada County Sheriff's pages say. It is not legal advice and it is not applied to your situation. We are a direct buyer of property. We cannot tell you whether someone in your house is a tenant, a guest or a trespasser, or which process fits. An Idaho attorney can, and the Ada County Sheriff's Office and your local police handle the law enforcement side."
     ],
     "sections": [
@@ -3087,7 +3117,7 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho Code 6-310A covers people who have \"unlawfully entered and remain or continue to reside\" on an owner's property that includes a residential dwelling. The section opens with the legislature's finding that existing remedies \"fail to adequately protect the rights of the property owner,\" and states its intent \"to quickly restore possession of residential real property to the lawful owner of the property when the property is being unlawfully occupied.\" It gives no number of days.",
           "The statute lists eight conditions, and all of them must be met. The requester must be the owner or the owner's authorized agent. The property must include a residential dwelling. The occupants must have entered unlawfully and remained. The property must not have been open to the public when they entered. The owner must have told them to leave.",
           "The last three conditions are the ones that most often decide the question. The occupants must not be \"current or former tenants pursuant to a written or oral rental agreement authorized by the property owner.\" They must not be immediate family members of the owner. There must be no pending litigation over the property between the owner and any known occupant.",
-          "A person who once rented the house, even on a spoken agreement, falls outside this section by its own words. So does a relative of the owner. Those cases go through the court eviction process described below."
+          "A person who once rented the house, even on a spoken agreement, falls outside this section by its own words. So does a relative of the owner. Those cases go through the court processes described below."
         ],
         "claims": [
           "id-6-310a-remove-unauthorized-persons",
@@ -3197,12 +3227,14 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "Selling a house with someone still in it: when a direct sale fits",
         "body": [
-          "We can buy with an occupant still in place, including one who has no right to be there. Purchases use our own capital, cover any condition, and close through a local title company on a date the seller chooses. A three-week close is realistic. We cannot remove anyone from a property, sign a complaint for you, or tell you which process applies. How the occupancy is resolved, before or after the sale, is a question for your attorney and the title company. You can [contact us](/contact) to talk through timing.",
-          "If the occupants leave and the house is in good shape, listing it with an agent may serve you better than a direct sale. If the people in the house are tenants, the eviction route and the rental guide apply instead of 6-310A. An Idaho attorney is the right first call in either case."
+          "A direct sale fits when you want to sell and the occupancy question would otherwise hold the sale up. We can buy with an occupant still in place, including one who has no right to be there, in any condition and with our own capital. We cannot remove anyone, sign a complaint for you, or tell you which process applies. How the occupancy is resolved, before or after the sale, is a question for your attorney and the title company.",
+          "Other routes come first in some cases. If you are unsure whether the person is a tenant, a guest or a trespasser, an Idaho attorney is the right first call, because a wrongful 6-310A complaint carries the damages described above. If the people in the house are tenants, the eviction route and the [guide to selling a rental with tenants](/guides/selling-a-rental-with-tenants-in-idaho) apply instead of 6-310A. And if the occupants leave and the house is in good shape, listing it with an agent may bring a higher price than a direct sale."
         ],
-        "claims": []
+        "claims": [
+          "sq-6-310a-wrongful-removal-damages"
+        ]
       }
     ]
   },
@@ -4049,12 +4081,11 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "Can one co-owner buy the others out, or sell only their own share?",
         "body": [
-          "Idaho statutes treat a co-owner's share as something that can be dealt with on its own. The partition chapter speaks of a person having a conveyance of the property \"or of some part of it\" in 6-503, and in 6-518 of a lien on \"an undivided interest\" of one owner, which after a partition becomes a charge only on the share assigned to that owner.",
-          "A buyout between co-owners is one of the transfers Idaho exempts from the seller property disclosure form. Idaho Code 55-2505 lists \"A transfer from one (1) co-owner to one (1) or more other co-owners\". A sale of the whole house to an outside buyer is a different transfer, and the ordinary disclosure rules in [Idaho seller disclosure when selling as-is](/guides/idaho-seller-disclosure-when-selling-as-is) apply to it.",
+          "The partition chapter assumes one owner's share can carry its own lien. Under Idaho Code 6-518, a lien on the undivided interest of one co-owner becomes, if the property is partitioned, a charge only on the share assigned to that owner, after that share's part of the partition costs.",
+          "A buyout between co-owners is one of the transfers Idaho exempts from the seller property disclosure form. Idaho Code 55-2505 lists \"A transfer from one (1) co-owner to one (1) or more other co-owners\". A sale of the whole house to an outside buyer is a different transfer, and the ordinary rules for [Idaho's seller disclosure form](/guides/idaho-seller-disclosure-when-selling-as-is) apply to it.",
           "What a buyer of a single share can do afterwards, and what that share is worth, are outside what these statutes say. Ask an attorney before anyone signs a deed for one share."
         ],
         "claims": [
-          "co-lienholders-of-record-parties",
           "co-lien-on-undivided-interest",
           "id-disclosure-sixteen-exemptions"
         ]
@@ -4138,10 +4169,10 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Where we fit, and where we do not",
+        "heading": "When co-owners agree, and when a buyout or the court comes first",
         "body": [
-          "We buy a house when every owner on title is ready to sign, in any condition, with our own capital. The purchase closes through a local title company on a date the sellers choose, and three weeks is realistic. We also buy from trustees and co-trustees, and with an occupant still living in the house.",
-          "We cannot make a co-owner sign, and a sale to us does not replace a partition action or an attorney. If the owners can agree and the house is in good shape, listing it on the open market will usually net more, and we would rather say so. A buyout between the co-owners is another route worth raising with your attorney before anyone sells."
+          "A direct sale fits co-owners who already agree: every owner on title is ready to sign, and what you need is a buyer and a date that suits all of you. We buy in any condition with our own capital, and the sale closes through a local title company on a date the owners choose together.",
+          "When the owners do not agree, a sale to us cannot fix that. We cannot make a co-owner sign, and a direct sale does not replace a partition action or an attorney. A buyout between the co-owners may settle it without any outside buyer, and it is worth raising with your attorney before a partition case is filed. And if the owners can agree and the house is in good shape, putting it on the open market should net the owners more than a direct sale would."
         ]
       }
     ]

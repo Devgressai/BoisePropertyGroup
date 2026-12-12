@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "id": "aud-pub504-marital-status-last-day",
+      "claim": "IRS Publication 504 (2025) says the filing status a taxpayer can choose depends partly on marital status on the last day of the tax year; a taxpayer with a final decree of divorce or separate maintenance by that day is unmarried for the whole year, and one who is separated without a final decree by that day is married for the whole year. An interlocutory decree is not a final decree.",
+      "quotedLanguage": "The filing status you can choose depends partly on your marital status on the last day of your tax year. ... You have obtained a final decree of divorce or separate maintenance by the last day of your tax year. You must follow your state law to determine if you’re divorced or legally separated. ... You are married for the whole year if you are separated but you haven’t obtained a final decree of divorce or separate maintenance by the last day of your tax year. An interlocutory decree isn’t a final decree.",
+      "entity": ["state:id"],
+      "topic": ["divorce", "federal-tax", "timing"],
+      "sourceIds": ["irs-pub-504"],
+      "confidence": "HIGH",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "notes": "2025 edition of Pub 504. Use only to say that the year-end marital status sets the filing status, which bears on a joint return (and so on the joint-return exclusion in cg-irs-exclusion-250k-500k). Never tell a reader which year to close in or which status to file; point to a tax professional."
+    },
+    {
+      "id": "aud-escrow-defined-written-instructions",
+      "claim": "Idaho's Escrow Act, Idaho Code 30-902(4), defines an escrow as a transaction in which a person, to effect a sale or transfer of property, delivers a written instrument, money, evidence of title or other thing of value to a third person, who holds it until a specified event happens or a prescribed condition is performed and then delivers it to the named parties pursuant to written instructions.",
+      "quotedLanguage": "\"Escrow\" means any transaction in which any person, for the purpose of effecting the sale, transfer, encumbrance, or lease of real or personal property to another person, delivers any written instrument, money, evidence of title to real or personal property, or other thing of value to a third person to be held by that third person until the happening of a specified event or the performance of a prescribed condition, when the instrument, money, evidence of title or thing of value is then to be delivered by the third person to a grantee, grantor, promisee, promisor, obligee, obligor, bailee, bailor, or any agent or employee of any of the latter, pursuant to written instructions.",
+      "entity": ["state:id"],
+      "topic": ["closing", "escrow", "divorce"],
+      "sourceIds": ["idcode-30-902"],
+      "confidence": "HIGH",
+      "jurisdiction": "Idaho",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": "[30-902, added 2005, ch. 236, sec. 2, p. 717.]",
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "notes": "A definition, not a duty: it describes what an escrow is. Title insurance companies and agents are exempt from the Act's LICENSING (cl-escrow-act-exempts-title-companies), so do not say the Act regulates the title company. Safe use: money held at closing is paid out under written instructions, so how divorcing sellers split net proceeds has to be in those instructions (agreed or set by an order). Do NOT say a title company will hold disputed proceeds, refuse to close, or split them itself; no source says so (see w9-divorce-sell NOTES)."
+    },
+    {
+      "id": "aud-hud-hap-assignment-needs-pha-consent",
+      "claim": "HUD's Housing Choice Voucher HAP contract (form HUD-52641, 4/2023) says the owner may not assign the HAP contract to a new owner without the PHA's prior written consent, and that an owner who asks for consent must supply the information the PHA requires about the proposed assignment.",
+      "quotedLanguage": "Assignment of the HAP Contract ... The owner may not assign the HAP contract to a new ... owner without the prior written consent of the PHA. ... If the owner requests PHA consent to assign the HAP",
+      "entity": ["state:id"],
+      "topic": ["tenants", "rental", "housing-choice-voucher"],
+      "sourceIds": ["hud-form-52641"],
+      "confidence": "MEDIUM",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "notes": "Part B, section 14 of the standard HAP contract. The PDF is two-column, so the extracted text interleaves the columns and the quote is joined with ellipses at line breaks. The form's OMB block reads 'exp. 4/30/2026' but it is the edition HUD still posts. Applies only where a tenant's rent is paid in part under a Housing Choice Voucher HAP contract; say 'if a tenant uses a voucher'. Do not say the PHA will or will not consent, or how long it takes."
+    },
+    {
+      "id": "aud-hud-hap-new-owner-agrees-in-writing",
+      "claim": "Under the standard HAP contract (form HUD-52641, Part B section 14(g)), a new owner must agree in writing, in a form acceptable to the PHA, to be bound by and comply with the HAP contract, and must give the PHA a copy of the executed agreement.",
+      "quotedLanguage": "The new owner must agree to be bound by and comply ... with the HAP contract. The agreement must be in ... writing, and in a form acceptable to the PHA. The new ... owner must give the PHA a copy of the executed",
+      "entity": ["state:id"],
+      "topic": ["tenants", "rental", "housing-choice-voucher"],
+      "sourceIds": ["hud-form-52641"],
+      "confidence": "MEDIUM",
+      "jurisdiction": "United States (federal)",
+      "temporalStatus": "CURRENT",
+      "amendmentHistory": null,
+      "futureDatedAmendment": false,
+      "approvedForPublication": true,
+      "verifiedOn": "2026-12-11",
+      "notes": "Same form and layout caveat as aud-hud-hap-assignment-needs-pha-consent. This is the contract's requirement on an assignee; it does not say what happens to the voucher tenancy if no assignment is made. Do not go beyond it."
+    }
+  ]
+}
