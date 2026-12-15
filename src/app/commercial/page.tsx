@@ -25,7 +25,7 @@ const CITED = [...new Set([...ASSETS, ...EXPLAINERS].flatMap((p) => lineFor(p.sl
 
 const TITLE = "We Buy Commercial Property in Ada County, Idaho";
 const DESCRIPTION =
-  "We buy industrial, multifamily, office, retail and mixed-use property and commercial land across Ada County with our own capital, closing through a local title company.";
+  "We buy industrial, multifamily, office, retail and mixed-use property and land in Ada County with our own capital, closing through a local title company.";
 
 export const metadata: Metadata = pageMetadata({ path: "/commercial", title: TITLE, description: DESCRIPTION });
 

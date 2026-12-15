@@ -17,7 +17,7 @@ import { LOCATIONS_INTRO, LOCATIONS_COUNTYWIDE, LOCATIONS_COUNTY_LINE, LOCATIONS
 
 const TITLE = "Areas We Buy In: Ada County, Idaho";
 const DESCRIPTION =
-  "Where we buy in Ada County, Idaho, and what changes at each city limit: water, sewer and irrigation providers, liens at sale, flood sources and who keeps the permit file.";
+  "Where we buy in Ada County, Idaho, and what changes at each city limit: water and sewer providers, liens at sale, flood sources and permit files.";
 
 export const metadata: Metadata = pageMetadata({ path: "/locations", title: TITLE, description: DESCRIPTION });
 

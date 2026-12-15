@@ -149,7 +149,7 @@ export default function PrivacyPolicy() {
 
   return (
     <>
-      <Navbar />
+      <Navbar offerHref="/contact#offer" />
       <main id="main">
         <header className="glow border-b border-[var(--bpg-border)] py-16 sm:py-20">
           <div className="wrap">

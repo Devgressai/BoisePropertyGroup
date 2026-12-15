@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -6,6 +7,9 @@ import Footer from "@/components/Footer";
  * A real 404 (Next serves it with status 404 and noindex). It was Next's
  * unstyled default — no navigation, so a reader who followed a dead link left.
  */
+/** Overrides the site-wide `index, follow` default, which was printed beside Next's own noindex. */
+export const metadata: Metadata = { robots: { index: false, follow: true } };
+
 export default function NotFound() {
   const routes = [
     { href: "/", label: "Home" },

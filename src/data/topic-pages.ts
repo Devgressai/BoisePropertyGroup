@@ -1350,7 +1350,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "Cash offer vs listing in Boise and Ada County: Idaho disclosure duties, inspection and appraisal contingencies, the net arithmetic, and when listing wins.",
     published: "2026-11-12",
-    updated: "2026-11-18",
+    updated: "2026-12-11",
     guides: ["idaho-seller-disclosure-when-selling-as-is", "how-a-property-sale-closes-in-idaho", "taxes-when-you-sell-a-house-in-idaho"],
     intro: [
       "Listing usually gets the highest price. A direct sale usually gets the most certainty. If your Boise or Ada County house is in good shape, a lender would finance it as it stands, and you have a few months, list it. If it needs work, carries a complication, or the date matters more than the last dollar, a cash offer is worth pricing next to the listing. Idaho's disclosure rules apply either way.",
@@ -1449,7 +1449,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "The formula behind our Boise cash offers, line by line: repair cost by condition, holding and resale costs, our margin, and how it compares with listing.",
     published: "2026-11-12",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     guides: ["how-a-property-sale-closes-in-idaho"],
     intro: [
       "Every offer we make on a house is built from four numbers: what the house would be worth after the work it needs, what that work costs, what it costs us to hold and resell the property, and the margin we run on. The offer is the first number minus the other three. We state the rates we use, you set the value and the condition in the worksheet on this page, and the arithmetic does the rest.",
@@ -1553,7 +1553,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     "eyebrow": "Before you sign",
     "description": "Check any Idaho cash home buyer before you sign: business records, proof of funds, title company escrow, Real Estate Commission guidance and foreclosure rights.",
     "published": "2026-11-12",
-    "updated": "2026-11-18",
+    "updated": "2026-12-11",
     "guides": ["how-a-property-sale-closes-in-idaho", "foreclosure-rescue-scams-in-idaho"],
     "intro": [
       "Before you sign, look up the buyer's entity on the Idaho Secretary of State's free business search, confirm that the title or escrow company closing the sale holds an Idaho Department of Insurance or Department of Finance license, ask for proof of funds in the buyer's own name, and ask in writing whether the buyer is purchasing for its own account. Idaho's real estate license law, the Real Estate Commission's guidance and the Consumer Foreclosure Protection Act tell you what those answers mean.",

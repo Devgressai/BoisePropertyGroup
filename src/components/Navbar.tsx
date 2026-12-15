@@ -11,7 +11,12 @@ const NAV = [
   { label: "About", href: "/about" },
 ];
 
-export default function Navbar() {
+/**
+ * `offerHref`: where "Request an Offer" goes. Every page with an offer form
+ * carries id="offer"; a page without one (the privacy policy) passes
+ * "/contact#offer" so the button is never a dead anchor.
+ */
+export default function Navbar({ offerHref = "#offer" }: { offerHref?: string } = {}) {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--bpg-border)] bg-white/95 backdrop-blur">
       <nav className="wrap relative flex h-[72px] items-center justify-between gap-4" aria-label="Primary">
@@ -51,7 +56,7 @@ export default function Navbar() {
           )}
           {/* Wrapped: .btn is unlayered CSS, so a display utility on it would lose. */}
           <span className="max-[480px]:hidden">
-            <Link href="#offer" className="btn btn-primary !min-h-[46px] whitespace-nowrap !px-5 !text-[0.94rem]">
+            <Link href={offerHref} className="btn btn-primary !min-h-[46px] whitespace-nowrap !px-5 !text-[0.94rem]">
               Request an Offer
             </Link>
           </span>
