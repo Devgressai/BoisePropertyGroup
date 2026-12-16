@@ -311,8 +311,8 @@ h3.serif, dt.serif { font-weight: 700; }
    column over a long ramp, so there is no seam between headline and picture. */
 @media (min-width: 1280px) {
   .hero-photo-mask {
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 12%, #000 36%);
-            mask-image: linear-gradient(to right, transparent 0%, transparent 12%, #000 36%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 20%, #000 40%);
+            mask-image: linear-gradient(to right, transparent 0%, transparent 20%, #000 40%);
   }
 }
 

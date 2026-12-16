@@ -38,9 +38,11 @@ export default function Hero() {
     <section className="relative isolate overflow-hidden bg-white">
       {/* Wide screens: the photograph fills the right of the band and fades into
           the white copy column. Decorative here; the stacked layout below
-          carries the alt text once. */}
+          carries the alt text once. `sizes` is wider than the box on purpose:
+          object-cover enlarges the picture to the band's height, so a file
+          sized to the box arrives soft. */}
       <div aria-hidden="true" className="hero-photo-mask absolute inset-y-0 right-0 -z-10 hidden w-[66%] xl:block">
-        <Image src={PHOTO} alt="" fill priority sizes="(min-width: 1280px) 66vw, 1px" className="object-cover object-[72%_42%]" />
+        <Image src={PHOTO} alt="" fill priority sizes="(min-width: 1280px) 120vw, 1px" className="object-cover object-[72%_42%]" />
       </div>
 
       <div className="wrap pt-10 sm:pt-14 xl:pt-20">

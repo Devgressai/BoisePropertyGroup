@@ -26,7 +26,7 @@ export default function HowItWorks() {
             alt="Two people at a kitchen table looking over paperwork together and smiling"
             fill
             sizes="(min-width: 1024px) 42vw, 100vw"
-            className="object-cover object-[58%_center]"
+            className="object-cover object-[50%_center]"
           />
         </div>
 
