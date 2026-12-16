@@ -53,7 +53,7 @@ export default function WhenNotToSell() {
           <Link href="/cash-offer-vs-listing-idaho" className="btn btn-secondary">
             Compare the two for your property
           </Link>
-          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="text-sm font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="text-sm font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             How to check any cash buyer
           </Link>
         </div>

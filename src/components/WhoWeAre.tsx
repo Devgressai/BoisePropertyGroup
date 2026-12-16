@@ -57,13 +57,13 @@ export default function WhoWeAre() {
               {site.phone}
             </a>
           )}
-          <Link href="/about" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/about" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             About us
           </Link>
-          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             How to check any cash buyer
           </Link>
-          <Link href="/privacy-policy" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/privacy-policy" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             Privacy policy
           </Link>
         </p>

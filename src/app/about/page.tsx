@@ -41,7 +41,7 @@ export default function About() {
           <div className="border-b border-[var(--bpg-border)]">
             <section className="grid gap-x-12 gap-y-4 border-t border-[var(--bpg-border)] py-10 md:grid-cols-[15rem_1fr]">
               <h2 className="display-md text-[var(--bpg-ink)]">What we are</h2>
-              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                 <p className="leading-relaxed">
                   We buy property directly in Ada County and the Treasure Valley: houses and small
                   rentals, multifamily of five units and up, office and industrial, and land with
@@ -58,7 +58,7 @@ export default function About() {
 
             <section className="grid gap-x-12 gap-y-4 border-t border-[var(--bpg-border)] py-10 md:grid-cols-[15rem_1fr]">
               <h2 className="display-md text-[var(--bpg-ink)]">Why Ada County</h2>
-              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                 <p className="leading-relaxed">
                   Because the county is several property markets inside one assessor&rsquo;s
                   jurisdiction: Star grew 61.4% between the 2020 census and the 2024 estimate, while
@@ -70,7 +70,7 @@ export default function About() {
 
             <section className="grid gap-x-12 gap-y-4 border-t border-[var(--bpg-border)] py-10 md:grid-cols-[15rem_1fr]">
               <h2 className="display-md text-[var(--bpg-ink)]">How we work</h2>
-              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                 <p className="leading-relaxed">
                   Every figure about Idaho law or Ada County names its source, and each one was
                   checked against a stored copy of the source page rather than remembered. Example
@@ -89,7 +89,7 @@ export default function About() {
 
             <section className="grid gap-x-12 gap-y-4 border-t border-[var(--bpg-border)] py-10 md:grid-cols-[15rem_1fr]">
               <h2 className="display-md text-[var(--bpg-ink)]">What we will not claim</h2>
-              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                 <p className="leading-relaxed">
                   We will not claim transactions we have not closed, reviews nobody wrote, or awards
                   nobody gave us. We would rather show you the arithmetic than manufacture a track
@@ -104,7 +104,7 @@ export default function About() {
 
             <section className="grid gap-x-12 gap-y-4 border-t border-[var(--bpg-border)] py-10 md:grid-cols-[15rem_1fr]">
               <h2 className="display-md text-[var(--bpg-ink)]">Reaching us</h2>
-              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+              <div className="max-w-[44rem] space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                 {hasPhone && (
                   <p className="leading-relaxed">
                     Call or text{" "}

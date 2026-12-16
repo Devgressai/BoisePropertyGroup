@@ -54,3 +54,35 @@ Nothing is sent to our server on keystroke or blur. Address suggestions go to Go
 
 ## Rollback
 The work is one branch. Do not merge it, or revert the merge commit. Removed images remain in git history.
+
+---
+
+# Reskin, 2026-12-16 (supersedes the photography rule and the palette above)
+
+The owner asked for the homepage to feel happy and vibrant, with people in it, using the green and white palette and the smiling-people photography of the Sierra Siding site. That request reverses two decisions recorded above: "no photograph" and "none may be generated".
+
+## What changed
+- **Palette F "Evergreen"** replaces Palette E "Title" sitewide. Token names are unchanged (`navy` is now the deep green band, `brass` the mint fill); only the values in `src/app/globals.css` moved. `tests/palette.test.ts` still computes every contrast pair.
+- **Display face** is Manrope extra-bold in place of Source Serif 4. `.serif` is a legacy class name for "the display face".
+- **Homepage**: photo hero (full-bleed and faded from 1280px, stacked below that), the four owner-confirmed facts as a raised strip with icons, photo cards on "What we buy", a photograph beside the four steps, and a photograph in the closing band. The copy is unchanged. The example offer worksheet left the hero; the calculator section still shows the same four lines.
+- Section heads lost the numbered left-margin block and are now stacked.
+- Favicon and share image redrawn in the new palette.
+
+## Asset manifest
+| Asset | Provenance | Use |
+|---|---|---|
+| `public/images/home/hero-couple.webp` | Generated 2026-12-16 | Homepage hero, share image |
+| `public/images/home/people-kitchen.webp` | Generated 2026-12-16 | "The process" |
+| `public/images/home/people-moving.webp` | Generated 2026-12-16 | Homepage closing band |
+| `public/images/home/buy-house.webp`, `buy-manufactured.webp`, `buy-land.webp`, `buy-commercial.webp` | Generated 2026-12-16 | "What we buy" cards |
+
+Made with `scripts/design/generate-home-images.mjs`; the prompts are in that file.
+
+## The rule that replaces "none may be generated"
+The pictures are illustrations. The people do not exist, the buildings are not properties this business bought, and none is a view of a named place. So:
+- no caption, name, job title or location on any of them;
+- alt text says only what is in the frame;
+- never presented as sellers, as reviews, as staff or as a purchase;
+- no generated portrait in "Who you are dealing with". That section still waits for a real name or photograph from the owner.
+
+A real photograph from the owner replaces the matching generated one as soon as it exists.

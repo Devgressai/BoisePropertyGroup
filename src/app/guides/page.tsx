@@ -52,7 +52,7 @@ export default function GuidesHub() {
                        * and Google showed it above the FSBO guide for that guide's query.
                        */}
                       <Link href={`/guides/${g.slug}`} className="group block h-full py-5 no-underline">
-                        <h3 className="text-[1.15rem] font-semibold leading-snug text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-brass)] group-hover:underline-offset-4">{g.title}</h3>
+                        <h3 className="text-[1.15rem] font-semibold leading-snug text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-accent)] group-hover:underline-offset-4">{g.title}</h3>
                       </Link>
                     </li>
                   ))}

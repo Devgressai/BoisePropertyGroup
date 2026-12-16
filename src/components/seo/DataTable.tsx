@@ -39,7 +39,7 @@ export default function DataTable({ table }: { table: ArticleTable }) {
                       {cell}
                     </th>
                   ) : (
-                    <td key={i} className="px-4 py-3 text-[#26384A]">
+                    <td key={i} className="px-4 py-3 text-[#28372F]">
                       {cell}
                     </td>
                   ),

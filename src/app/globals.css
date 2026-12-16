@@ -2,71 +2,69 @@
 
 /* ============================================================================
    BOISE PROPERTY GROUP — design tokens
-   Palette E "Title", 2026-11-12, superseding Palette D "Sky" (2026-09-16).
-   The brief: premium, high-trust, and one unmistakable action.
+   Palette F "Evergreen", 2026-12-16, superseding Palette E "Title" (2026-11-12).
+   The owner's brief: happy, vibrant, with people in it. Green and white, taken
+   from the Sierra Siding site, with photographs carrying the colour.
 
-     NAVY   — ink, the closing band and the footer. Stability; the colour of
-              the institutions a seller already trusts with money.
-     IVORY  — the alternate band. Warm paper, not screen grey.
-     BRASS  — the ONLY saturated colour. On light pages it draws hairlines,
-              numerals and labels; on navy bands it is the button. Buttons on
-              light surfaces are solid navy with white text.
+     GREEN  — the action colour: buttons, links, eyebrows, numerals.
+     DEEP   — the dark bands: calculator, closing band. The footer is one
+              step darker so the two never merge.
+     MINT   — the pale band, and the bright fill for a button on a deep band.
 
-   Layout rule (2026-11-12): editorial, not cards. Sections are left-aligned
-   and lists are divided by hairlines (.rule-list). A grid of icon cards is
-   the single strongest "template" signal and is not used on the homepage.
-
-   Restraint is the premium signal: the pastel set (blue / mint / lilac /
-   amber) is gone, and those token names now resolve to neutrals.
+   TOKEN NAMES ARE LEGACY. "navy" is the deep green band, "brass" is the mint
+   fill, "warm" is green small text, "sand" is the mint-white band. The names
+   were kept so every component re-skins from this one block; only the values
+   changed.
 
    Every ratio is COMPUTED (WCAG 2.x) and ENFORCED by tests/palette.test.ts,
    which reads this file — a token that fails contrast fails CI.
    ========================================================================== */
 :root {
-  --bpg-ink:           #0E2238; /* headlines and body — 16.1:1 on white */
-  --bpg-navy:          #0E2238; /* dark bands: closing CTA, footer, trust strip */
-  --bpg-navy-soft:     #183252; /* cards and rules on navy */
-  --bpg-on-navy:       #FFFFFF; /* headings on navy — 16.1:1 */
-  --bpg-on-navy-muted: #B9C5D3; /* body on navy — 9.19:1 */
-  --bpg-primary:       #0E2238; /* button fill on light — white on it 16.1:1 */
-  --bpg-primary-dark:  #1D3A5C; /* hover — white on it 11.6:1 */
-  --bpg-brass:         #E3B44B; /* button fill on NAVY bands — navy text 8.35:1 */
-  --bpg-brass-dark:    #D6A53A; /* hover — navy on it 7.13:1 */
+  --bpg-ink:           #15231C; /* headlines and body — 16.2:1 on white */
+  --bpg-navy:          #0E4F2F; /* deep green bands: calculator, closing CTA */
+  --bpg-navy-soft:     #0B3D25; /* panels and rules on the deep band */
+  --bpg-navy-deep:     #0B2C1C; /* footer: one step darker than the band above it */
+  --bpg-on-navy:       #FFFFFF; /* headings on deep green — 9.64:1 */
+  --bpg-on-navy-muted: #CFE3D6; /* body on deep green — 7.17:1 */
+  --bpg-primary:       #15693F; /* button fill on light — white on it 6.72:1 */
+  --bpg-primary-dark:  #0E4F2F; /* hover — white on it 9.64:1 */
+  --bpg-brass:         #7BD0A0; /* mint: button fill on DEEP bands — ink on it 8.82:1 */
+  --bpg-brass-dark:    #62C28D; /* hover — ink on it 7.46:1 */
   --bpg-surface:       #FFFFFF; /* card and panel surface */
   --bpg-background:    #FFFFFF; /* page background */
-  --bpg-sand:          #F7F4EE; /* alternate band — warm ivory */
-  --bpg-tint:          #EFF3F7; /* cool pale band, icon chips */
+  --bpg-sand:          #F4F8F5; /* alternate band — mint white */
+  --bpg-tint:          #EAF3ED; /* stronger pale band, icon chips */
   --bpg-tint-res:      #FFFFFF; /* legacy names: one neutral now, not three hues */
   --bpg-tint-land:     #FFFFFF;
   --bpg-tint-com:      #FFFFFF;
-  --bpg-border:        #E2E0DA; /* DECORATIVE dividers only — no WCAG minimum */
-  --bpg-border-strong: #6B7A8A; /* input + control boundaries — 3.94:1 on tint */
-  --bpg-text:          #0E2238;
-  --bpg-muted:         #4A5868; /* secondary text — 6.52:1 on the darkest tint */
+  --bpg-border:        #E3E8E4; /* DECORATIVE dividers only — no WCAG minimum */
+  --bpg-border-strong: #6B7B71; /* input + control boundaries — 3.95:1 on tint */
+  --bpg-text:          #15231C;
+  --bpg-muted:         #4C5B52; /* secondary text — 6.34:1 on the darkest tint */
 
-  /* accent      brass — LARGE text, rules, icons (3.47:1 on the darkest tint)
-     accent-ink  deep blue — links and small text on light (7.59:1)           */
-  --bpg-accent:        #A67A1E;
-  --bpg-accent-ink:    #1B4E86;
-  --bpg-sky:           #E3B44B; /* decorative only (legacy name) */
-  --bpg-teal:          #A67A1E; /* decorative only (legacy name) */
+  /* accent      mid green — LARGE text, rules, icons, underlines (3.79:1 on the darkest tint)
+     accent-ink  deep green — links and small text on light (6.72:1)                          */
+  --bpg-accent:        #2F8A57;
+  --bpg-accent-ink:    #136039;
+  --bpg-sky:           #7BD0A0; /* decorative only (legacy name) */
+  --bpg-teal:          #2F8A57; /* decorative only (legacy name) */
 
-  /* warm        small text and icons on light — 5.49:1 on the darkest tint
-     warm-bright the brass fill; navy sits on it, it is never text on light  */
-  --bpg-warm:          #85590B;
-  --bpg-warm-bright:   #E3B44B;
-  --bpg-warm-tint:     #FBF5E9;
-  --bpg-mint:          #F7F4EE;
-  --bpg-lilac:         #EFF3F7;
+  /* warm        small text and icons on light — 6.72:1 on the darkest tint
+     warm-bright the mint fill; ink sits on it, it is never text on light    */
+  --bpg-warm:          #136039;
+  --bpg-warm-bright:   #7BD0A0;
+  --bpg-warm-tint:     #EAF6EF;
+  --bpg-mint:          #F4F8F5;
+  --bpg-lilac:         #EAF3ED;
 
   --bpg-success:       #2F6B4F;
   --bpg-warning:       #8A6212;
 
   --bpg-maxw: 1200px;
-  --bpg-radius: 14px;
-  --bpg-shadow: 0 1px 2px rgba(14, 34, 56, 0.05), 0 12px 32px -14px rgba(14, 34, 56, 0.14);
-  --bpg-shadow-lift: 0 2px 4px rgba(14, 34, 56, 0.06), 0 26px 50px -20px rgba(14, 34, 56, 0.28);
-  --bpg-shadow-form: 0 2px 6px rgba(14, 34, 56, 0.06), 0 40px 80px -30px rgba(14, 34, 56, 0.38);
+  --bpg-radius: 10px;
+  --bpg-shadow: 0 1px 2px rgba(11, 44, 28, 0.05), 0 12px 32px -14px rgba(11, 44, 28, 0.16);
+  --bpg-shadow-lift: 0 2px 4px rgba(11, 44, 28, 0.06), 0 26px 50px -20px rgba(11, 44, 28, 0.3);
+  --bpg-shadow-form: 0 2px 6px rgba(11, 44, 28, 0.06), 0 40px 80px -30px rgba(11, 44, 28, 0.36);
 }
 
 @theme inline {
@@ -84,7 +82,7 @@
   --color-accent: var(--bpg-accent);
   --color-accent-ink: var(--bpg-accent-ink);
   --color-warm: var(--bpg-warm);
-  --font-display: var(--font-display-face), Georgia, serif;
+  --font-display: var(--font-display-face), var(--font-inter), system-ui, sans-serif;
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
@@ -104,7 +102,7 @@ body {
   outline-offset: 3px;
   border-radius: 4px;
 }
-/* On navy the accent ring is ~1.8:1 (WCAG 1.4.11 wants 3:1); brass is 8.35:1. */
+/* On the deep bands the green ring disappears (WCAG 1.4.11 wants 3:1); mint is 5.22:1. */
 [class*="bg-[var(--bpg-navy)]"] :focus-visible,
 footer :focus-visible {
   outline-color: var(--bpg-brass);
@@ -112,35 +110,36 @@ footer :focus-visible {
 ::selection { background: var(--bpg-navy); color: #fff; }
 
 /* ── Display scale ──────────────────────────────────────────────────────────
-   Source Serif 4, semi-bold. A serif headline over a sans body is the
-   register of a title company or a private bank, not an app. Clamped so the hero never
-   overflows a 320px viewport.                                                */
+   Manrope, extra-bold, set tight (2026-12-16; was Source Serif 4). A heavy
+   friendly sans is the register the owner asked for. Clamped so the hero
+   never overflows a 320px viewport. `.serif` is a legacy class name: it now
+   means "the display face".                                                  */
 .display-xl {
-  font-family: var(--font-display-face), Georgia, "Times New Roman", serif;
-  font-size: clamp(2.3rem, 5.2vw, 4rem);
-  line-height: 1.06;
-  letter-spacing: -0.022em;
-  font-weight: 600;
+  font-family: var(--font-display-face), var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  font-weight: 800;
 }
 .display-lg {
-  font-family: var(--font-display-face), Georgia, "Times New Roman", serif;
-  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
-  line-height: 1.15;
-  letter-spacing: -0.015em;
-  font-weight: 600;
+  font-family: var(--font-display-face), var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 800;
 }
 .display-md {
-  font-family: var(--font-display-face), Georgia, "Times New Roman", serif;
-  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-family: var(--font-display-face), var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(1.3rem, 2.1vw, 1.7rem);
   line-height: 1.2;
-  letter-spacing: -0.01em;
-  font-weight: 600;
+  letter-spacing: -0.025em;
+  font-weight: 800;
 }
 .eyebrow {
   font-family: var(--font-inter), system-ui, sans-serif;
   font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 .lede { font-size: clamp(1.06rem, 1.6vw, 1.25rem); line-height: 1.6; }
@@ -150,14 +149,14 @@ footer :focus-visible {
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
   min-height: 52px; padding: 0 1.6rem; border-radius: 6px;
-  font-weight: 600; font-size: 1rem; letter-spacing: .01em;
+  font-weight: 700; font-size: 1rem; letter-spacing: .01em;
   text-decoration: none; cursor: pointer; border: 2px solid transparent;
   transition: background-color .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease;
 }
 .btn:active { transform: translateY(1px); }
 .btn-primary {
   background: var(--bpg-primary); color: #fff;
-  box-shadow: 0 10px 24px -12px rgba(14, 34, 56, 0.6);
+  box-shadow: 0 10px 24px -12px rgba(14, 79, 47, 0.6);
 }
 .btn-primary:hover { background: var(--bpg-primary-dark); }
 /* The action on a navy band. */
@@ -165,10 +164,10 @@ footer :focus-visible {
 .btn-brass:hover { background: var(--bpg-brass-dark); }
 .btn-primary:disabled { opacity: .7; cursor: default; transform: none; }
 .btn-secondary {
-  background: #fff; color: var(--bpg-ink);
-  border-color: var(--bpg-ink);
+  background: #fff; color: var(--bpg-accent-ink);
+  border-color: var(--bpg-primary);
 }
-.btn-secondary:hover { background: var(--bpg-ink); color: #fff; }
+.btn-secondary:hover { background: var(--bpg-primary); color: #fff; }
 /* Secondary on a navy band. */
 .btn-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.45); }
 .btn-ghost:hover { border-color: #fff; background: rgba(255, 255, 255, 0.08); }
@@ -179,7 +178,7 @@ footer :focus-visible {
   background: #fff; color: var(--bpg-text); font-size: 1rem;
 }
 .field::placeholder { color: var(--bpg-muted); }
-.field:focus { border-color: var(--bpg-ink); outline: 3px solid rgba(227, 180, 75, 0.55); outline-offset: 1px; }
+.field:focus { border-color: var(--bpg-primary); outline: 3px solid rgba(123, 208, 160, 0.6); outline-offset: 1px; }
 /* Selects share .field; a drawn chevron replaces the platform arrow. */
 select.field {
   appearance: none; padding-right: 2.5rem; cursor: pointer;
@@ -199,7 +198,8 @@ textarea.field { resize: vertical; line-height: 1.5; }
 .pill-choice:has(input:focus-visible) { outline: 3px solid var(--bpg-accent); outline-offset: 2px; }
 
 .wrap { width: 100%; max-width: var(--bpg-maxw); margin-inline: auto; padding-inline: 1.25rem; }
-.rule-accent { height: 2px; width: 48px; background: var(--bpg-brass); border: 0; border-radius: 2px; }
+.rule-accent { height: 3px; width: 48px; background: var(--bpg-accent); border: 0; border-radius: 2px; }
+.glow-close .rule-accent, .on-navy .rule-accent { background: var(--bpg-brass); }
 .rule-accent.centered { margin-inline: auto; }
 
 /* ── Cards ────────────────────────────────────────────────────────────────
@@ -234,7 +234,7 @@ textarea.field { resize: vertical; line-height: 1.5; }
     padding: .45rem .9rem; border-radius: 999px;
     background: var(--bpg-surface); border: 1px solid var(--bpg-border);
     font-size: .875rem; font-weight: 500; color: var(--bpg-ink);
-    box-shadow: 0 1px 2px rgba(30, 42, 54, .04);
+    box-shadow: 0 1px 2px rgba(11, 44, 28, .04);
   }
   .pill svg { height: 1rem; width: 1rem; flex: none; }
 
@@ -253,14 +253,14 @@ textarea.field { resize: vertical; line-height: 1.5; }
 /* Page-header wash: warm paper fading to white. Quiet on purpose. */
 .glow {
   background:
-    radial-gradient(60% 80% at 100% 0%, rgba(227, 180, 75, 0.10), transparent 70%),
+    radial-gradient(60% 80% at 100% 0%, rgba(123, 208, 160, 0.16), transparent 70%),
     linear-gradient(180deg, var(--bpg-sand) 0%, #FFFFFF 100%);
 }
 
 /* Homepage hero: the same paper, with a little more light behind the form. */
 .glow-hero {
   background:
-    radial-gradient(45% 60% at 82% 30%, rgba(227, 180, 75, 0.16), transparent 70%),
+    radial-gradient(45% 60% at 82% 30%, rgba(123, 208, 160, 0.18), transparent 70%),
     linear-gradient(180deg, var(--bpg-sand) 0%, #FFFFFF 100%);
 }
 
@@ -268,7 +268,7 @@ textarea.field { resize: vertical; line-height: 1.5; }
    brass button on it. */
 .glow-close {
   background:
-    radial-gradient(50% 70% at 85% 0%, rgba(227, 180, 75, 0.14), transparent 70%),
+    radial-gradient(50% 70% at 85% 0%, rgba(123, 208, 160, 0.16), transparent 70%),
     var(--bpg-navy);
 }
 
@@ -290,30 +290,30 @@ textarea.field { resize: vertical; line-height: 1.5; }
 .rule-list > * { border-top: 1px solid var(--bpg-border); }
 .rule-list > *:last-child { border-bottom: 1px solid var(--bpg-border); }
 .on-navy .rule-list > *, .on-navy .rule-list > *:last-child { border-color: rgba(255, 255, 255, 0.14); }
-.serif { font-family: var(--font-display-face), Georgia, serif; }
+.serif { font-family: var(--font-display-face), var(--font-inter), system-ui, sans-serif; letter-spacing: -0.015em; }
+/* Sub-headings set in the display face carry more weight than the 600 the
+   serif needed. Unlayered, so it beats a font-semibold utility on purpose. */
+h3.serif, dt.serif { font-weight: 700; }
 .section { padding-block: clamp(3.5rem, 7vw, 6rem); }
 
-/* Section head as a drafting-sheet title block (2026-11-13): an ink rule across
-   the full measure, a numbered label in the left margin, the heading and lede
-   in the reading column. Numbers come from a CSS counter, so reordering the
-   sections renumbers them. `.section-body` aligns content to the same column. */
-main { counter-reset: sec; }
-.section-head { border-top: 1px solid var(--bpg-ink); padding-top: 1.1rem; }
-.section-head > .eyebrow::before {
-  counter-increment: sec; content: counter(sec, decimal-leading-zero);
-  font-family: var(--font-display-face), Georgia, serif; font-size: 0.95rem;
-  letter-spacing: 0; margin-right: 0.7rem; color: var(--bpg-ink);
-}
-.no-count .section-head > .eyebrow::before { content: none; }
-.on-navy .section-head { border-top-color: rgba(255, 255, 255, 0.4); }
-.on-navy .section-head > .eyebrow::before { color: #fff; }
-@media (min-width: 1024px) {
-  .section-head { display: grid; grid-template-columns: 13rem minmax(0, 46rem); column-gap: 2rem; padding-top: 1.4rem; }
-  .section-head > * { grid-column: 2; }
-  .section-head > .eyebrow { grid-column: 1; grid-row: 1 / span 4; }
-  .section-head > .eyebrow::before { display: block; font-size: 1.5rem; line-height: 1; margin: 0 0 0.6rem; }
-  .section-head > h2 { margin-top: 0; }
-  .section-body { margin-left: 15rem; }
+/* Section head (2026-12-16): green eyebrow, heavy heading, lede, stacked and
+   left-aligned. It was a numbered drafting-sheet title block with a left
+   margin column; `.section-body` used to indent content to match and is now a
+   no-op kept so the homepage components need no edit. */
+.section-head { max-width: 50rem; }
+.section-head > .eyebrow { color: var(--bpg-warm); }
+.on-navy .section-head > .eyebrow { color: var(--bpg-brass); }
+
+/* Photographs: a soft corner and the same shadow as the panels. */
+.photo { border-radius: var(--bpg-radius); overflow: hidden; background: var(--bpg-tint); }
+
+/* Homepage hero photo: at xl+ the right-hand image fades into the white copy
+   column over a long ramp, so there is no seam between headline and picture. */
+@media (min-width: 1280px) {
+  .hero-photo-mask {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 12%, #000 36%);
+            mask-image: linear-gradient(to right, transparent 0%, transparent 12%, #000 36%);
+  }
 }
 
 /* Range input, drawn. */

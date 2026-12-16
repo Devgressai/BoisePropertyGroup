@@ -50,7 +50,7 @@ const COLS = [
 export default function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="border-t border-white/10 bg-[var(--bpg-navy)] pb-10 text-[var(--bpg-on-navy-muted)]">
+    <footer className="border-t border-white/10 bg-[var(--bpg-navy-deep)] pb-10 text-[var(--bpg-on-navy-muted)]">
       <div className="wrap pt-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_repeat(4,1fr)]">
           <div>

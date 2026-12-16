@@ -81,7 +81,7 @@ describe("palette contrast (computed from globals.css)", () => {
   });
 
   it("text on the navy bands reads (>= 4.5:1), including the brass column headings", () => {
-    for (const bg of ["navy", "navy-soft"]) {
+    for (const bg of ["navy", "navy-soft", "navy-deep"]) {
       expect(ratio(t("on-navy"), t(bg)), `on-navy on ${bg}`).toBeGreaterThanOrEqual(4.5);
       expect(ratio(t("on-navy-muted"), t(bg)), `on-navy-muted on ${bg}`).toBeGreaterThanOrEqual(4.5);
       expect(ratio(t("brass"), t(bg)), `brass on ${bg}`).toBeGreaterThanOrEqual(4.5);

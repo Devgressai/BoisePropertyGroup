@@ -43,7 +43,7 @@ export default function WhatWeBuyPage() {
                   {c.href && (
                     <>
                       {" "}
-                      <Link href={c.href} className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">{c.cta}</Link>.
+                      <Link href={c.href} className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">{c.cta}</Link>.
                     </>
                   )}
                 </dd>

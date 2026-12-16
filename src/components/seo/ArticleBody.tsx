@@ -39,7 +39,7 @@ export default function ArticleBody({
             <h2 id={anchor(s.heading)} className="display-md scroll-mt-28 text-[var(--bpg-ink)]">
               {s.heading}
             </h2>
-            <div className="mt-5 space-y-5 text-[1.05rem] leading-[1.75] text-[#26384A]">
+            <div className="mt-5 space-y-5 text-[1.05rem] leading-[1.75] text-[#28372F]">
               {s.body.map((p, j) => (
                 <p key={`${j}-${p.slice(0, 40)}`}><Inline text={p} /></p>
               ))}

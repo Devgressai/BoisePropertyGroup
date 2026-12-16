@@ -46,7 +46,7 @@ export default function Home() {
         <Situations />
         <LocalKnowledge />
         <Explore />
-        <FinalCTA anchor={false} />
+        <FinalCTA anchor={false} photo />
       </main>
       <Footer />
       <MobileCTA />

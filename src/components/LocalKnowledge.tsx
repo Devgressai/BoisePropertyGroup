@@ -48,7 +48,7 @@ const FACTS: { fact: string; detail: string; cite: string; href: string; label: 
 
 export default function LocalKnowledge() {
   return (
-    <section className="section bg-white" aria-labelledby="local">
+    <section className="section bg-[var(--bpg-sand)]" aria-labelledby="local">
       <div className="wrap">
         <div className="section-head">
           <p className="eyebrow text-[var(--bpg-warm)]">Local knowledge, with sources</p>
@@ -67,7 +67,7 @@ export default function LocalKnowledge() {
               <h3 className="serif text-[1.3rem] font-semibold leading-snug text-[var(--bpg-ink)]">{f.fact}</h3>
               <p className="mt-2.5 leading-relaxed text-[var(--bpg-muted)]">{f.detail}</p>
               <p className="eyebrow mt-4 text-[var(--bpg-warm)]">{f.cite}</p>
-              <Link href={f.href} className="mt-3 inline-block text-[0.95rem] font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+              <Link href={f.href} className="mt-3 inline-block text-[0.95rem] font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
                 {f.label}
               </Link>
             </article>

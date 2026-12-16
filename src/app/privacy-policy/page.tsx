@@ -166,7 +166,7 @@ export default function PrivacyPolicy() {
               className="grid gap-x-12 gap-y-3 border-t border-[var(--bpg-border)] py-9 first:border-t-0 first:pt-0 md:grid-cols-[14rem_minmax(0,44rem)]"
             >
               <h2 className="serif text-[1.3rem] font-semibold leading-snug text-[var(--bpg-ink)]">{s.h}</h2>
-              <div className="policy space-y-4 text-[1rem] leading-[1.75] text-[#26384A]">{s.body}</div>
+              <div className="policy space-y-4 text-[1rem] leading-[1.75] text-[#28372F]">{s.body}</div>
             </section>
           ))}
         </div>

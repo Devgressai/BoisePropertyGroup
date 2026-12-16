@@ -10,7 +10,7 @@ import FinalCTA from "@/components/FinalCTA";
 import Link from "next/link";
 import { OFFER_RATES } from "@/lib/offer-math";
 
-const LINK = "underline decoration-[var(--bpg-brass)] underline-offset-4";
+const LINK = "underline decoration-[var(--bpg-accent)] underline-offset-4";
 
 const TITLE = "How Selling Your House for Cash Works in Boise, Idaho";
 const DESCRIPTION =
@@ -97,7 +97,7 @@ export default function HowItWorks() {
                 <span className="serif text-[2.2rem] leading-none text-[var(--bpg-accent)]" aria-hidden="true">{s.n}</span>
                 <div className="max-w-[46rem]">
                   <h2 className="display-md text-[var(--bpg-ink)]">{s.t}</h2>
-                  <div className="mt-4 space-y-4 text-[1.05rem] leading-[1.75] text-[#26384A]">
+                  <div className="mt-4 space-y-4 text-[1.05rem] leading-[1.75] text-[#28372F]">
                     {s.d.map((p, i) => <p key={i}>{p}</p>)}
                   </div>
                 </div>

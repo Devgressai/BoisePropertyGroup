@@ -339,9 +339,9 @@ export default function OfferForm({
         Property address, or parcel number and city
       </label>
       {bar ? (
-        <div className="flex flex-col gap-2 rounded-xl border border-[var(--bpg-border)] bg-white p-2 shadow-[var(--bpg-shadow-form)] focus-within:border-[var(--bpg-ink)] focus-within:ring-[3px] focus-within:ring-[rgba(227,180,75,0.55)] sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-2 rounded-xl border border-[var(--bpg-border)] bg-white p-2 shadow-[var(--bpg-shadow-form)] focus-within:border-[var(--bpg-primary)] focus-within:ring-[3px] focus-within:ring-[rgba(123,208,160,0.6)] sm:flex-row sm:items-center">
           <div className="flex flex-1 items-center gap-3 pl-3">
-            <IconPin className="h-5 w-5 flex-none text-[var(--bpg-ink)]" />
+            <IconPin className="h-5 w-5 flex-none text-[var(--bpg-primary)]" />
             <AddressInput
               id={`${uid}-address`}
               className="min-h-[48px] w-full bg-transparent text-[1.02rem] text-[var(--bpg-ink)] outline-none placeholder:text-[var(--bpg-muted)]"

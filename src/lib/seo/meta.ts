@@ -6,12 +6,12 @@ export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 160;
 const SUFFIX = ` | ${site.name}`;
 
-/** Brand share card, 1200×630. Typographic: the name, the headline and the example worksheet. No photograph. */
+/** Brand share card, 1200×630: the headline, the name and the homepage hero photograph (illustrative, see Hero.tsx). */
 export const OG_IMAGE = {
   url: "/og.jpg",
   width: 1200,
   height: 630,
-  alt: "Boise Property Group, a direct property buyer in Ada County, Idaho, with an example offer worksheet",
+  alt: "Boise Property Group: we buy houses for cash in Boise and Ada County, Idaho",
 };
 
 /**

@@ -87,7 +87,7 @@ export default function CommercialHub() {
                 href={`/commercial/${p.slug}`}
                 className="group block border-t border-[var(--bpg-border)] py-7 no-underline"
               >
-                <h3 className="serif text-[1.35rem] font-semibold text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-brass)] group-hover:underline-offset-4">{p.eyebrow}</h3>
+                <h3 className="serif text-[1.35rem] font-semibold text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-accent)] group-hover:underline-offset-4">{p.eyebrow}</h3>
                 <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--bpg-ink)]">
                   {lineFor(p.slug)?.line ?? p.description}
                 </p>
@@ -112,7 +112,7 @@ export default function CommercialHub() {
                     href={`/commercial/${p.slug}`}
                     className="group block border-t border-[var(--bpg-border)] py-7 no-underline"
                   >
-                    <h3 className="serif text-[1.35rem] font-semibold text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-brass)] group-hover:underline-offset-4">
+                    <h3 className="serif text-[1.35rem] font-semibold text-[var(--bpg-ink)] group-hover:underline group-hover:decoration-[var(--bpg-accent)] group-hover:underline-offset-4">
                       {p.h1}
                     </h3>
                     <p className="mt-2 max-w-[46rem] text-[0.95rem] leading-relaxed text-[var(--bpg-ink)]">

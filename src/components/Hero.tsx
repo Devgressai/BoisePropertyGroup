@@ -1,15 +1,20 @@
+import Image from "next/image";
 import Link from "next/link";
 import OfferForm from "./OfferForm";
-import OfferSheet from "./OfferSheet";
+import { IconCalendar, IconHouse, IconShield, IconWallet } from "./Icons";
 import { site, hasPhone } from "@/data/site";
 
 /**
- * Hero (2026-11-13, redesign): typography and the worksheet, no photograph.
+ * Hero (2026-12-16, green reskin): the copy on white, a photograph beside it.
  *
- * The site holds no authentic photography. The four images it carried were
- * generated, and one was captioned as the Boise foothills, so they were
- * removed (docs/design/REDESIGN-2026-11.md). The picture here is the product:
- * a sample offer worksheet, labelled as an example, beside the address field.
+ * ⚠️ THE PHOTOGRAPH IS ILLUSTRATIVE. It was generated
+ * (scripts/design/generate-home-images.mjs) at the owner's request for a
+ * happier page with people in it, which reverses the 2026-11-13 rule that the
+ * site carries no generated pictures. The people do not exist and the house is
+ * not one we bought. So it carries no caption, no names and no place, and the
+ * alt text only says what is in the frame. Never caption it as sellers, as
+ * staff, as a purchase or as a Boise street. A real photograph from the owner
+ * replaces it the day one exists.
  *
  * ⚠️ THE FACT STRIP IS OWNER-CONFIRMED FACTS, NOT MARKETING.
  * Own capital, closing through a local title company, the seller choosing the
@@ -19,31 +24,42 @@ import { site, hasPhone } from "@/data/site";
  * this business has no publishable record.
  */
 const FACTS = [
-  { q: "Whose money is it?", t: "Our own capital", d: "No lender to wait on" },
-  { q: "Who holds it?", t: "A local title company", d: "Neutral escrow, not us" },
-  { q: "Who sets the date?", t: "You do", d: "Three weeks is realistic, or take three months" },
-  { q: "What condition?", t: "Any", d: "Sold as it stands" },
+  { q: "Whose money is it?", t: "Our own capital", d: "No lender to wait on", Icon: IconWallet },
+  { q: "Who holds it?", t: "A local title company", d: "Neutral escrow, not us", Icon: IconShield },
+  { q: "Who sets the date?", t: "You do", d: "Three weeks is realistic, or take three months", Icon: IconCalendar },
+  { q: "What condition?", t: "Any", d: "Sold as it stands", Icon: IconHouse },
 ];
+
+const PHOTO = "/images/home/hero-couple.webp";
+const PHOTO_ALT = "A smiling couple standing on the front lawn of a single-story house on a sunny day";
 
 export default function Hero() {
   return (
-    <section className="bg-[var(--bpg-sand)]">
-      <div className="wrap grid gap-x-16 gap-y-12 pb-14 pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)] lg:items-center lg:pb-24 lg:pt-24">
-        <div className="max-w-[40rem]">
+    <section className="relative isolate overflow-hidden bg-white">
+      {/* Wide screens: the photograph fills the right of the band and fades into
+          the white copy column. Decorative here; the stacked layout below
+          carries the alt text once. */}
+      <div aria-hidden="true" className="hero-photo-mask absolute inset-y-0 right-0 -z-10 hidden w-[66%] xl:block">
+        <Image src={PHOTO} alt="" fill priority sizes="(min-width: 1280px) 66vw, 1px" className="object-cover object-[72%_42%]" />
+      </div>
+
+      <div className="wrap pt-10 sm:pt-14 xl:pt-20">
+        <div className="max-w-[40rem] xl:max-w-[37rem]">
           <p className="eyebrow text-[var(--bpg-warm)]">Direct property buyer &middot; Boise, Idaho</p>
           <h1 className="display-xl mt-5 text-[var(--bpg-ink)] [text-wrap:balance]">
-            We buy houses for cash in Boise and Ada County.
+            We buy houses for cash in{" "}
+            <span className="text-[var(--bpg-primary)]">Boise and Ada County.</span>
           </h1>
-          <p className="lede mt-6 max-w-[36rem] text-[var(--bpg-muted)]">
+          <p className="lede mt-6 text-[var(--bpg-muted)]">
             Houses, land, small rentals, multifamily and commercial property, bought as-is with our
             own capital. The method behind our offers is published, so you can check the arithmetic.
           </p>
 
-          <div id="offer" data-offer-form className="mt-8 max-w-[36rem] scroll-mt-28">
+          <div id="offer" data-offer-form className="mt-8 scroll-mt-28">
             <OfferForm bar />
           </div>
 
-          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-[var(--bpg-ink)]">
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-[var(--bpg-accent-ink)]">
             {hasPhone && (
               <a href={site.phoneHref} className="no-underline hover:underline">
                 Or call {site.phone}
@@ -55,29 +71,29 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* The worksheet, set on a ruled ground like a sheet on a desk. */}
-        <div className="relative lg:justify-self-end">
-          <div aria-hidden="true" className="absolute -inset-x-5 -inset-y-6 hidden border border-[var(--bpg-border)] lg:block" />
-          <OfferSheet className="relative w-full lg:w-[25rem]" />
+        {/* Below xl the photograph sits under the copy. */}
+        <div className="photo relative mt-10 aspect-[4/3] shadow-[var(--bpg-shadow)] sm:aspect-[16/9] xl:hidden">
+          <Image src={PHOTO} alt={PHOTO_ALT} fill sizes="(min-width: 1280px) 1px, 100vw" className="object-cover object-[76%_40%]" />
         </div>
-      </div>
 
-      <div className="border-y border-[var(--bpg-ink)] bg-white">
-        <dl className="wrap grid grid-cols-2 lg:grid-cols-4">
-          {FACTS.map((f, i) => (
-            <div
-              key={f.t}
-              className={`py-5 pr-4 lg:py-6 ${i % 2 ? "pl-5 border-l border-[var(--bpg-border)]" : ""} ${i > 1 ? "max-lg:border-t max-lg:border-[var(--bpg-border)]" : ""} ${i === 2 ? "lg:border-l lg:border-[var(--bpg-border)] lg:pl-5" : ""}`}
-            >
-              <dt>
-                <span className="eyebrow block !text-[0.68rem] text-[var(--bpg-warm)]">{f.q}</span>
-                <span className="serif mt-1.5 block text-[1.2rem] font-semibold leading-snug text-[var(--bpg-ink)]">{f.t}</span>
-              </dt>
-              <dd className="mt-1 text-[0.86rem] leading-snug text-[var(--bpg-muted)]">{f.d}</dd>
+        <dl className="relative mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-[var(--bpg-radius)] border border-[var(--bpg-border)] bg-[var(--bpg-border)] shadow-[var(--bpg-shadow-lift)] lg:grid-cols-4 xl:mt-14">
+          {FACTS.map((f) => (
+            <div key={f.t} className="flex items-start gap-3.5 bg-white px-4 py-5 sm:px-6 sm:py-6">
+              <span className="chip hidden bg-[var(--bpg-tint)] text-[var(--bpg-primary)] sm:inline-flex">
+                <f.Icon />
+              </span>
+              <div>
+                <dt>
+                  <span className="eyebrow block !text-[0.66rem] text-[var(--bpg-warm)]">{f.q}</span>
+                  <span className="serif mt-1 block text-[1.15rem] font-extrabold leading-snug text-[var(--bpg-ink)]">{f.t}</span>
+                </dt>
+                <dd className="mt-0.5 text-[0.86rem] leading-snug text-[var(--bpg-muted)]">{f.d}</dd>
+              </div>
             </div>
           ))}
         </dl>
       </div>
+      <div className="h-10 xl:h-14" />
     </section>
   );
 }

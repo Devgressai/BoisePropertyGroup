@@ -57,7 +57,7 @@ export default function Situations() {
         </ul>
         <p className="section-body mt-8 text-[0.95rem] text-[var(--bpg-muted)]">
           Something else, or nothing you want to explain yet?{" "}
-          <Link href="/what-we-buy" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/what-we-buy" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             See everything we buy
           </Link>
           .

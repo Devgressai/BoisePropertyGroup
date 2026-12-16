@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 /**
@@ -16,39 +17,52 @@ const STEPS = [
 
 export default function HowItWorks() {
   return (
-    <section className="section bg-white" aria-labelledby="how-it-works">
-      <div className="wrap">
-        <div className="section-head">
-          <p className="eyebrow text-[var(--bpg-warm)]">The process</p>
-          <h2 id="how-it-works" className="display-lg mt-4 text-[var(--bpg-ink)]">
-            Four steps, from the address to the money.
-          </h2>
+    <section className="section bg-[var(--bpg-sand)]" aria-labelledby="how-it-works">
+      <div className="wrap grid gap-10 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
+        {/* Illustrative photograph (generated, 2026-12-16; see Hero.tsx). No caption. */}
+        <div className="photo relative aspect-[4/3] shadow-[var(--bpg-shadow-lift)] lg:aspect-[5/6]">
+          <Image
+            src="/images/home/people-kitchen.webp"
+            alt="Two people at a kitchen table looking over paperwork together and smiling"
+            fill
+            sizes="(min-width: 1024px) 42vw, 100vw"
+            className="object-cover object-[58%_center]"
+          />
         </div>
 
-        <ol className="mt-10 grid gap-x-8 lg:grid-cols-4">
-          {STEPS.map((s, i) => (
-            <li
-              key={s.t}
-              className="grid grid-cols-[2.75rem_1fr] gap-x-4 border-t border-[var(--bpg-border)] py-6 lg:block lg:border-t-2 lg:border-[var(--bpg-ink)] lg:pb-0 lg:pt-5"
-            >
-              <span aria-hidden="true" className="serif text-[1.5rem] leading-none text-[var(--bpg-accent)] lg:text-[2.4rem]">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <div className="lg:mt-5">
-                <h3 className="serif text-[1.25rem] font-semibold leading-snug text-[var(--bpg-ink)]">{s.t}</h3>
-                <p className="mt-1.5 leading-relaxed text-[var(--bpg-muted)] lg:text-[0.95rem]">{s.d}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <div>
+          <div className="section-head">
+            <p className="eyebrow text-[var(--bpg-warm)]">The process</p>
+            <h2 id="how-it-works" className="display-lg mt-4 text-[var(--bpg-ink)]">
+              Four steps, from the address to the money.
+            </h2>
+          </div>
 
-        <div className="mt-8 flex flex-wrap lg:mt-12 items-center gap-x-6 gap-y-3">
-          <a href="#offer" className="btn btn-primary">
-            Start with the address <span aria-hidden="true">→</span>
-          </a>
-          <Link href="/how-it-works" className="text-sm font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
-            The full process, step by step
-          </Link>
+          <ol className="mt-8">
+            {STEPS.map((s, i) => (
+              <li key={s.t} className="grid grid-cols-[2.75rem_1fr] gap-x-4 border-t border-[var(--bpg-border)] py-5 last:border-b">
+                <span
+                  aria-hidden="true"
+                  className="serif flex h-10 w-10 items-center justify-center rounded-full bg-[var(--bpg-primary)] text-[1.05rem] font-extrabold leading-none text-white"
+                >
+                  {i + 1}
+                </span>
+                <div>
+                  <h3 className="serif text-[1.2rem] font-semibold leading-snug text-[var(--bpg-ink)]">{s.t}</h3>
+                  <p className="mt-1.5 leading-relaxed text-[var(--bpg-muted)]">{s.d}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a href="#offer" className="btn btn-primary">
+              Start with the address <span aria-hidden="true">→</span>
+            </a>
+            <Link href="/how-it-works" className="text-sm font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
+              The full process, step by step
+            </Link>
+          </div>
         </div>
       </div>
     </section>

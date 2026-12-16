@@ -69,7 +69,7 @@ export default function Questions() {
         </dl>
         <p className="section-body mt-6 text-[0.95rem] text-[var(--bpg-muted)]">
           Checking us out first is sensible.{" "}
-          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-brass)] underline-offset-4">
+          <Link href="/how-to-check-a-cash-buyer-in-idaho" className="font-semibold text-[var(--bpg-ink)] underline decoration-[var(--bpg-accent)] underline-offset-4">
             How to check any cash buyer in Idaho
           </Link>
           .

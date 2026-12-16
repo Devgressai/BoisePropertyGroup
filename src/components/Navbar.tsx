@@ -23,7 +23,7 @@ export default function Navbar({ offerHref = "#offer" }: { offerHref?: string } 
         <Link href="/" className="flex items-center gap-2.5 no-underline">
           <span
             aria-hidden="true"
-            className="flex h-8 w-8 items-center justify-center rounded-[7px] bg-[var(--bpg-navy)] font-[family-name:var(--font-display)] text-[1.05rem] font-semibold leading-none text-[var(--bpg-brass)]"
+            className="flex h-8 w-8 items-center justify-center rounded-[7px] bg-[var(--bpg-primary)] font-[family-name:var(--font-display)] text-[1.05rem] font-extrabold leading-none text-white"
           >
             B
           </span>
@@ -32,12 +32,12 @@ export default function Navbar({ offerHref = "#offer" }: { offerHref?: string } 
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-7 lg:flex">
+        <ul className="hidden items-center gap-5 lg:flex xl:gap-7">
           {NAV.map((l) => (
             <li key={l.href}>
               <Link
                 href={l.href}
-                className="text-sm font-medium text-[var(--bpg-muted)] no-underline transition-colors hover:text-[var(--bpg-accent-ink)]"
+                className="whitespace-nowrap text-sm font-medium text-[var(--bpg-muted)] no-underline transition-colors hover:text-[var(--bpg-accent-ink)]"
               >
                 {l.label}
               </Link>
@@ -49,7 +49,7 @@ export default function Navbar({ offerHref = "#offer" }: { offerHref?: string } 
           {hasPhone && (
             <a
               href={site.phoneHref}
-              className="hidden text-sm font-semibold text-[var(--bpg-ink)] no-underline md:block"
+              className="hidden whitespace-nowrap text-sm font-semibold text-[var(--bpg-ink)] no-underline md:block lg:hidden xl:block"
             >
               {site.phone}
             </a>

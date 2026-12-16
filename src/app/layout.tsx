@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
 import { SITE_ROBOTS_DEFAULT } from "@/lib/seo/defaults";
@@ -12,9 +12,9 @@ const inter = Inter({
   variable: "--font-inter",
   display: "swap",
 });
-const display = Source_Serif_4({
+const display = Manrope({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["500", "600", "700", "800"],
   variable: "--font-display-face",
   display: "swap",
 });
