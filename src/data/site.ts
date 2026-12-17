@@ -10,8 +10,12 @@
  */
 export const site = {
   name: "Boise Property Group",
-  /** Legal entity. BLOCKED — owner has not supplied it. */
-  legalEntity: "",
+  /**
+   * Legal entity, owner-supplied 2026-12-17: "for now just DBA Boise Property
+   * Group Trust". Boise Property Group is the trade name. No Secretary of State
+   * filing number was given, so none is shown or claimed.
+   */
+  legalEntity: "Boise Property Group Trust",
   domain: "boisepropertygroup.com",
   url: "https://boisepropertygroup.com",
 

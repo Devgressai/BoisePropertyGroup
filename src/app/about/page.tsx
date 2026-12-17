@@ -96,8 +96,11 @@ export default function About() {
                   record.
                 </p>
                 <p className="leading-relaxed">
-                  {hasLegalEntity ? site.legalEntity : "Boise Property Group"} buys in Ada County
-                  and, selectively, wider across the Treasure Valley, and is buying now.
+                  {hasLegalEntity
+                    ? `${site.name} is a trade name of ${site.legalEntity}. We buy`
+                    : `${site.name} buys`}{" "}
+                  in Ada County and, selectively, wider across the Treasure Valley, and we are
+                  buying now.
                 </p>
               </div>
             </section>
@@ -119,6 +122,9 @@ export default function About() {
                 <p className="leading-relaxed">
                   Checking a buyer before you sign anything is sensible, and Idaho gives you the
                   tools: see <a href="/how-to-check-a-cash-buyer-in-idaho">how to check a cash buyer in Idaho</a>.
+                </p>
+                <p className="leading-relaxed">
+                  Ask and we will send you a proof-of-funds letter before you sign anything.
                 </p>
               </div>
             </section>

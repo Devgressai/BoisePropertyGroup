@@ -1553,7 +1553,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     "eyebrow": "Before you sign",
     "description": "Check any Idaho cash home buyer before you sign: business records, proof of funds, title company escrow, Real Estate Commission guidance and foreclosure rights.",
     "published": "2026-11-12",
-    "updated": "2026-12-11",
+    "updated": "2026-12-17",
     "guides": ["how-a-property-sale-closes-in-idaho", "foreclosure-rescue-scams-in-idaho"],
     "intro": [
       "Before you sign, look up the buyer's entity on the Idaho Secretary of State's free business search, confirm that the title or escrow company closing the sale holds an Idaho Department of Insurance or Department of Finance license, ask for proof of funds in the buyer's own name, and ask in writing whether the buyer is purchasing for its own account. Idaho's real estate license law, the Real Estate Commission's guidance and the Consumer Foreclosure Protection Act tell you what those answers mean.",
@@ -1702,7 +1702,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         "heading": "Run these checks on us too",
         "body": [
-          "Every check on this page applies to us as much as to any other buyer. Ask us for the legal name that will go on the purchase agreement, the title company and proof of funds, then look each one up as this page describes; we buy with our own capital and close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
+          "Every check on this page applies to us as much as to any other buyer. Boise Property Group is a trade name of Boise Property Group Trust, and we will send a proof-of-funds letter on request. Ask us which title company will close your sale, then look each one up as this page describes; we buy with our own capital and close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
           "A cash buyer is not always the right buyer. If you want the widest pool of buyers competing on price, listing with a licensed Idaho agent is built for that. If the house is in foreclosure, or you already hold a contract you are unsure about, the notice the Act requires points to HUD's approved housing counselors, and an Idaho attorney can read the contract before you sign with anyone."
         ],
         "claims": [
