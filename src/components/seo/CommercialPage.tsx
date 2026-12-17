@@ -66,7 +66,7 @@ export default function CommercialPage({
           </section>
         )}
 
-        <FinalCTA />
+        <FinalCTA context="commercial" />
       </main>
       <Footer />
       <MobileCTA />

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import OfferForm from "./OfferForm";
 import { site, hasPhone } from "@/data/site";
+import type { LeadContext } from "@/lib/lead";
 
 /**
  * The closing band is deep green: the one dark surface on the page besides
@@ -13,7 +14,16 @@ import { site, hasPhone } from "@/data/site";
  * illustrative (generated, 2026-12-16; see Hero.tsx): no caption, no names,
  * and never described as people who sold to us.
  */
-export default function FinalCTA({ anchor = true, photo = false }: { anchor?: boolean; photo?: boolean }) {
+export default function FinalCTA({
+  anchor = true,
+  photo = false,
+  context = "residential",
+}: {
+  anchor?: boolean;
+  photo?: boolean;
+  /** Commercial pages pass "commercial" so the lead is routed and worded as one. */
+  context?: LeadContext;
+}) {
   const body = (
     <>
       <hr className={`rule-accent ${photo ? "" : "centered"}`} />
@@ -23,7 +33,7 @@ export default function FinalCTA({ anchor = true, photo = false }: { anchor?: bo
         behind it. No obligation. If listing would net you more, we will say so.
       </p>
       <div data-offer-form className={`mt-9 max-w-[36rem] text-left ${photo ? "" : "mx-auto"}`}>
-        <OfferForm bar dark />
+        <OfferForm bar dark context={context} />
       </div>
       {hasPhone && (
         <p className="mt-8 text-[1.05rem] text-[var(--bpg-on-navy-muted)]">
