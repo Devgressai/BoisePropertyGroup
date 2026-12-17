@@ -31,7 +31,13 @@ export async function POST(req: Request) {
   // CSRF: reject cross-origin form posts.
   const origin = req.headers.get("origin");
   const host = req.headers.get("host");
-  if (origin && host && !origin.includes(host)) {
+  let originHost = "";
+  try {
+    originHost = origin ? new URL(origin).host : "";
+  } catch {
+    originHost = "";
+  }
+  if (origin && host && originHost !== host) {
     return NextResponse.json({ error: "Bad origin" }, { status: 403 });
   }
 
