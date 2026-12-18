@@ -200,11 +200,10 @@ export const guideContent: Record<string, GuideContent> = {
         body: [
           "Where an Idaho home loan is secured by a deed of trust, it can be foreclosed by a trustee's sale without a court, and Idaho Code 45-1506 requires notice of the trustee's sale \"at least one hundred twenty (120) days before the day fixed by the trustee for the trustee's sale.\" The mailing, service, posting and newspaper steps that sit inside that period are laid out in order in the [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline).",
           "That 120 days is a statutory minimum within a longer process, not \"the foreclosure timeline\". It begins from the date fixed for the sale and works backwards. An owner who still holds title can sell before that date, and [selling your house before a foreclosure sale](/sell-house-before-foreclosure-idaho) covers how a direct sale fits inside the notice period. A sale by an owner who still holds title generally still needs the disclosure form, because Idaho's foreclosure-related exemptions cover transfers into or out of the foreclosure process, such as a deed in lieu or a trustee's sale; the form is covered in [Idaho's seller disclosure rules](/guides/idaho-seller-disclosure-when-selling-as-is).",
-          "Idaho's homestead exemption from creditors is a separate statute from the property tax homeowner's exemption. It is capped at $175,000 under Idaho Code 55-1003, though Ada County's website calls both a \"Homestead Exemption\". How the creditor exemption behaves when a foreclosure meets a bankruptcy is in [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho).",
           "One detail matters in [Star, which sits in two counties](/sell-my-house-fast-star-id), and anywhere else straddling a county line: notice must be published in each county where the property sits.",
         ],
         table: {"caption": "Mortgage foreclosure and property-tax delinquency in Idaho: the two clocks", "columns": ["Step", "Idaho Code", "Period"], "rows": [["Notice of trustee's sale", "45-1506", "At least 120 days before the sale date"], ["Newspaper publication", "45-1506", "Once a week for 4 successive weeks, the last at least 30 days before the sale"], ["Tax deed to the county", "63-1005", "Delinquency not redeemed within 3 years"], ["Redemption after the tax deed", "63-1007", "Up to 14 months, ending sooner if the county contracts to sell or transfers by county deed"]], "note": "Statutory minimums and limits, not a timeline for any one property."},
-        claims: ["id-trustee-sale-120-day-notice", "id-trustee-sale-publication", "id-tax-deed-three-year-delinquency", "id-tax-deed-redemption-fourteen-months", "id-disclosure-exempt-foreclosure", "id-homestead-creditor-175k"],
+        claims: ["id-trustee-sale-120-day-notice", "id-trustee-sale-publication", "id-tax-deed-three-year-delinquency", "id-tax-deed-redemption-fourteen-months", "id-disclosure-exempt-foreclosure"],
       },
       {
         heading: "How long can Idaho property taxes go unpaid before a tax deed?",
@@ -564,11 +563,13 @@ export const guideContent: Record<string, GuideContent> = {
           "Idaho Code 32-912 gives each spouse the right to manage and control community property, and lets either one bind it by contract, with one exception that matters for a house. The statute says \"neither the husband nor wife may sell, convey or encumber the community real estate unless the other joins in executing the sale agreement, deed or other instrument of conveyance by which the real estate is sold, conveyed or encumbered\".",
           "Two details in that sentence are easy to miss. It names the sale agreement, not only the deed, so the requirement reaches the purchase contract as well as the closing documents. And it covers encumbering the real estate, not only selling it.",
           "The same section has one stated alternative to both signatures: a spouse \"may by express power of attorney give to the other the complete power to sell, convey or encumber community property, either real or personal.\" The word the statute uses is express. Whether a particular power of attorney is sufficient for a particular closing is a question for your attorney and the title company handling the sale.",
+          "A separate 2025 statute, Idaho Code 55-1007, requires the other spouse's consent before a married person's homestead is sold or mortgaged, and [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors) covers how that consent is shown.",
           "The statute does not say what happens to a contract one spouse signs alone, and this page does not either. If that has already happened, it is a question for counsel. When you are both ready to sign, [selling the house in a Boise or Ada County divorce](/sell-house-divorce-idaho) covers who signs the listing and the offer, timing the closing against the decree, and how the money is split at closing."
         ],
         "claims": [
           "dv-both-spouses-join-community-real-estate",
-          "dv-power-of-attorney-exception"
+          "dv-power-of-attorney-exception",
+          "hs-spouse-consent-to-convey"
         ]
       },
       {
@@ -625,12 +626,12 @@ export const guideContent: Record<string, GuideContent> = {
           "That is not a rule that every asset is split down the middle. The statute says substantially equal in value, considering debts, and it lists factors that \"may bear upon whether a division shall be equal, or the manner of division,\" including the duration of the marriage, any antenuptial agreement, each spouse's needs and earning capability, and retirement benefits. The list is expressly not exhaustive.",
           "For the home itself, 32-712 gives the court several options. A homestead selected from community property \"may be assigned to either party, either absolutely, provided such assignment is considered in distribution of the community property, or for a limited period, subject in the latter case to the future disposition of the court; or it may be divided or be sold and the proceeds divided.\" A homestead selected from one spouse's separate property \"must be assigned to the former owner of such property, subject to the power of the court to assign it for a limited period to the other spouse.\"",
           "So a sale is one of several outcomes the statute names. Which one a court chooses in a particular case is something this page, or any page, cannot predict.",
-          "If the decree leaves the two of you owning the house together, [selling a house with a co-owner in Idaho](/guides/selling-a-house-with-a-co-owner-in-idaho) covers how co-owners sell and what a partition action does when they cannot agree. Whether a spouse's share of the sale money is protected from creditors turns on a separate homestead statute with a $175,000 cap, explained in [Idaho foreclosure vs property tax delinquency](/guides/idaho-foreclosure-vs-property-tax-delinquency)."
+          "If the decree leaves the two of you owning the house together, [selling a house with a co-owner in Idaho](/guides/selling-a-house-with-a-co-owner-in-idaho) covers how co-owners sell and what a partition action does when they cannot agree. Whether a spouse's share of the sale money is protected from creditors is a question for Idaho's creditor homestead law, which since 2025 lets each spouse claim that exemption separately; [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors) sets it out."
         ],
         "claims": [
           "dv-decree-substantially-equal-division",
           "dv-decree-homestead-assign-or-sell",
-          "id-homestead-creditor-175k"
+          "hs-each-spouse-may-claim"
         ]
       },
       {
@@ -707,12 +708,12 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "How a court judgment becomes a lien on an Idaho house",
         "body": [
           "A money judgment and a lien on your house are not the same thing in Idaho. Under Idaho Code 10-1110, a transcript or abstract of a judgment may be recorded with the recorder of any county, and from the time of that recording, and not before, the judgment becomes a lien on the debtor's real property in that county. The lien reaches real property not exempt from execution that the debtor owns at the time, and property acquired afterwards until the lien expires.",
-          "Two things follow from that wording. The lien is county by county: recording in one county does not create a lien on property in another. And the lien attaches only to property not exempt from execution. Idaho's homestead exemption from creditors is a separate statute, capped at $175,000 under Idaho Code 55-1003. How that exemption and a recorded judgment interact in a voluntary sale is not something this statute answers, and it is exactly the kind of question to put to an attorney.",
+          "Two things follow from that wording. The lien is county by county: recording in one county does not create a lien on property in another. And the lien attaches only to property not exempt from execution. For a home the debtor lives in, Idaho's creditor homestead statutes add their own rule on what a recorded judgment can reach, set out in [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors). How the two rules fit together in a voluntary sale is a question to put to an attorney.",
           "In Ada County, the Recorder's Office maintains the documents related to property ownership, and recorded documents are open to public inspection. A recorded abstract of judgment is part of that record."
         ],
         "claims": [
           "ln-judgment-lien-arises-on-recording",
-          "id-homestead-creditor-175k",
+          "hs-judgment-lien-on-excess-value",
           "ada-recorder-maintains-ownership-documents"
         ]
       },
@@ -860,6 +861,200 @@ export const guideContent: Record<string, GuideContent> = {
     ]
   },
 
+  "idaho-homestead-exemption-from-creditors": {
+    "intro": [
+      "Idaho's homestead exemption from creditors protects the home you live in from attachment and forced sale for most of your debts, up to $175,000 under Idaho Code 55-1003. It starts automatically once you occupy the house as your principal residence. It gives no protection against a mortgage or deed of trust the owners signed, and a judgment recorded against you becomes a lien only on the home's value above the exemption. It is a different law from the property-tax exemption that is also called a homestead exemption.",
+      "This page sets out what Idaho Code 55-1001 to 55-1011 say, including two changes the Legislature made in 2025 for married owners. It quotes and summarizes the statutes and does not apply them to anyone's situation. If a creditor, a recorded judgment or a bankruptcy is part of your sale, have an Idaho attorney read your facts before you sign anything."
+    ],
+    "sections": [
+      {
+        "heading": "Two Idaho laws called the homestead exemption, side by side",
+        "body": [
+          "Idaho uses the word homestead in two unrelated parts of its code. The creditor exemption in title 55 decides how much of your home a creditor can force to a sale. The homeowner's exemption in Idaho Code 63-602G takes part of a home's assessed value off the property tax roll, the lesser of $125,000 or 50% of that value. The first guards equity against debt collection, and the second lowers a tax bill.",
+          "They start in different ways and cover different land, as the table shows. Everything about the tax exemption, including what a sale does to it, is on [property taxes when you sell in Idaho](/guides/idaho-property-taxes-when-you-sell), and this page does not repeat it."
+        ],
+        "table": {
+          "caption": "Idaho's two homestead exemptions compared",
+          "columns": [
+            "",
+            "Creditor homestead",
+            "Property-tax homeowner's exemption"
+          ],
+          "rows": [
+            [
+              "Idaho Code",
+              "55-1001 to 55-1011",
+              "63-602G"
+            ],
+            [
+              "What it does",
+              "Exempts the homestead from attachment and forced sale for the owner's debts, with the exceptions in 55-1005",
+              "Exempts part of the home's market value for assessment purposes from property tax"
+            ],
+            [
+              "Amount",
+              "Not more than $175,000 (55-1003)",
+              "The lesser of $125,000 or 50% of that value"
+            ],
+            [
+              "How it starts",
+              "Automatically when the owner occupies the home as a principal residence; by a recorded declaration for land not yet occupied",
+              "An application to the Ada County Assessor, filed by the last county business day in December"
+            ],
+            [
+              "Land it can cover",
+              "Regardless of area",
+              "The dwelling and no more than one acre"
+            ]
+          ],
+          "note": "A summary of the statutes, not advice. The tax column is explained on the property-tax guide."
+        },
+        "claims": [
+          "id-homestead-creditor-175k",
+          "bk-homestead-exempt-from-forced-sale",
+          "pt-homestead-exemption-cap-in-force-2026",
+          "id-homestead-one-acre-limit",
+          "ada-homeowners-exemption-deadline",
+          "hs-automatic-on-occupancy",
+          "hs-chapter-10-sections"
+        ]
+      },
+      {
+        "heading": "What chapter 10 counts as your homestead",
+        "body": [
+          "Idaho Code 55-1001 defines the homestead as the house or mobile home the owner lives in or intends to live in, with its appurtenant buildings and the land it sits on and is surrounded by. Unimproved land also counts if it is owned with the intention of placing a house or mobile home on it and living there. Whatever is included must be \"actually intended or used as a principal home for the owner.\"",
+          "Manufactured housing is named in the definition. A mobile home may be exempted whether or not it is permanently affixed to the land, and whether or not it sits on a lot its owner owns. How those homes are titled and sold is covered in [selling a manufactured home in Idaho](/guides/selling-a-manufactured-home-in-idaho).",
+          "The section also widens who counts as an owner. The word includes a purchaser under a deed of trust, mortgage or contract, and a person who takes the property under a life estate, so the protection is not limited to someone who holds the house free and clear. One more definition matters further down this page: \"net value\" means market value less all liens and encumbrances."
+        ],
+        "claims": [
+          "hs-homestead-definition-principal-home",
+          "hs-mobile-home-included",
+          "hs-owner-includes-contract-buyer-life-estate",
+          "hs-net-value-definition"
+        ]
+      },
+      {
+        "heading": "Automatic once you move in, recorded if you have not yet",
+        "body": [
+          "Under Idaho Code 55-1004, property that fits the definition is a homestead and is automatically protected from the time the owner occupies it as a principal residence. For a house you already live in, nothing has to be filed.",
+          "A filing matters when the home is not yet lived in. An owner who selects as a homestead land that is not yet occupied, improved or not, must sign a declaration of homestead and record it with the recorder of the county where the land lies. The declaration says the owner lives there or intends to and claims it as a homestead, gives a legal description, and estimates the premises' actual cash value. Protection for that land runs from the time the declaration is filed for record.",
+          "If that owner also owns another parcel where they live now or claim a homestead, the statute requires a second document: a declaration of abandonment of homestead for the other property, recorded in its own county. It states that the other premises are no longer the owner's homestead, describes them, and gives the date of abandonment. Both declarations must be acknowledged in the same manner as a grant of real property. Anything recorded in Ada County becomes part of the Recorder's Office's public record, which anyone may inspect."
+        ],
+        "claims": [
+          "hs-automatic-on-occupancy",
+          "hs-declaration-of-homestead",
+          "hs-declaration-of-abandonment",
+          "ada-recorder-maintains-ownership-documents"
+        ]
+      },
+      {
+        "heading": "Six months away and the law presumes you have left",
+        "body": [
+          "Idaho Code 55-1006 presumes a homestead abandoned if the owner vacates the property for a continuous period of at least six months. The same section gives an owner a way to answer that presumption before it arises.",
+          "An owner who will be away for more than six months, does not intend to abandon the homestead and has no other principal residence may record a declaration of nonabandonment of homestead in the county where the property is. It is acknowledged like a deed. It must state that the owner claims the property as a homestead, intends to occupy it in the future and claims no other homestead. It must also say where the owner will live while away, roughly how long the absence will last and the reason for it, and give the legal description.",
+          "The statute asks for a reason but does not list acceptable ones. It does close the door to an owner who already has another principal residence. If the house has sat empty while you decide what to do with it, [selling a vacant house in Idaho](/sell-vacant-house-idaho) covers the sale itself, and [selling an Idaho house from out of state](/guides/selling-an-idaho-house-from-out-of-state) covers signing from a distance. The property-tax exemption applies its own occupancy test, which that out-of-state guide explains."
+        ],
+        "claims": [
+          "hs-abandonment-presumed-six-months",
+          "hs-nonabandonment-declaration"
+        ]
+      },
+      {
+        "heading": "What the creditor exemption blocks",
+        "body": [
+          "Under Idaho Code 55-1008, a creditor of the owner cannot attach the homestead or have it sold on execution, up to the amount in 55-1003, except in the cases 55-1005 lists. Idaho Code 55-1010 puts the same idea the other way round: the homestead \"shall not be held liable for the debts of the owner, except as provided in this title or in section 56-218, Idaho Code.\"",
+          "Section 56-218 is Idaho's recovery of medical assistance. It lets the state recover Medicaid paid for a person who was 55 or older when receiving it from that person's estate, but not until both the person and any spouse have died, and not while there is a surviving child under 21 or one who is blind or permanently and totally disabled. The [inherited-house guide](/guides/selling-an-inherited-house-in-idaho) covers that claim from the heirs' side.",
+          "A homestead created under the chapter is presumed valid for all the property claimed exempt until its validity is contested in a court of general jurisdiction in the county where it is. In a bankruptcy case, Idaho limits a debtor to the exemptions its own laws specify, and [bankruptcy and foreclosure in Idaho](/guides/bankruptcy-and-foreclosure-in-idaho) explains how that plays out when a trustee's sale is pending."
+        ],
+        "claims": [
+          "bk-homestead-exempt-from-forced-sale",
+          "hs-not-liable-except-title-55-or-56-218",
+          "ig-medicaid-recovery-age-55-after-both-deaths",
+          "hs-homestead-presumed-valid",
+          "bk-idaho-exemptions-state-law-only"
+        ]
+      },
+      {
+        "heading": "Four kinds of judgment the homestead was never meant to stop",
+        "body": [
+          "Idaho Code 55-1005 lists the judgments the homestead can be sold to satisfy, and this short list is where most owners misread the law. The first is a judgment obtained before the homestead was in effect that is a lien on the premises, or one from a case in which the property was attached before the homestead took effect. The second is a judgment on a debt secured by a mechanic's, laborer's or vendor's lien on the premises.",
+          "The last two concern loans. A loan the owners agreed to, whether a mortgage, a deed of trust or another consensual lien, falls outside the exemption in two cases: where it was signed and acknowledged by both spouses or by an unmarried claimant, and where it was signed and recorded before the homestead took effect.",
+          "The pattern is that a lien the owners agreed to, or one that was already in place, comes ahead of the exemption. The section is written in terms of judgments and execution. How the creditor exemption bears on a deed of trust foreclosed without a court is a question for an attorney, and the steps of that kind of sale are on the [Idaho foreclosure timeline](/guides/idaho-foreclosure-timeline)."
+        ],
+        "claims": [
+          "hs-judgments-before-homestead-or-prior-attachment",
+          "bk-homestead-subject-to-deeds-of-trust"
+        ]
+      },
+      {
+        "heading": "A recorded judgment reaches only the value above the exemption",
+        "body": [
+          "Idaho Code 55-1009 says a judgment against a homestead owner becomes a lien on the value of the homestead property in excess of the homestead exemption, from the time the judgment creditor records it with the recorder of the county where the property is located. Idaho's general judgment-lien statute, 10-1110, also starts the lien at recording. How long such a lien lasts and how it is renewed are set out in [liens and judgments when you sell in Idaho](/guides/liens-and-judgments-when-selling-in-idaho).",
+          "Section 55-1009 speaks of the value in excess of the exemption. It does not say, in a way an owner can apply alone, how market value, the mortgage balance and other liens are counted before the exemption is set against what remains. Because the answer changes the figure, we do not work a dollar example on this page. Put the question to an attorney with your payoff statement and a recent value in hand.",
+          "If a recorded lien has to be cleared for a sale to close, it is settled from the price at closing. That is where [our offer worksheet](/how-we-calculate-an-offer#how-taxes-utility-balances-and-liens-come-off-the-seller-s-side) places liens, outside the formula itself."
+        ],
+        "claims": [
+          "hs-judgment-lien-on-excess-value",
+          "ln-judgment-lien-arises-on-recording",
+          "hs-net-value-definition",
+          "oc-closing-disclosure-seller-side-items"
+        ]
+      },
+      {
+        "heading": "Sale money keeps the protection for a year if it buys the next home",
+        "body": [
+          "Idaho Code 55-1008 carries the exemption past a sale in one situation. \"The proceeds of the voluntary sale of the homestead in good faith for the purpose of acquiring a new homestead\" are exempt, up to the 55-1003 amount, for one year from receipt, and so is the new homestead bought with them.",
+          "Each condition does work. The sale has to be voluntary and in good faith, the purpose has to be buying a new homestead, the amount is capped, and the clock runs one year from the day the money is received. The text does not extend the protection to proceeds meant for something other than the next homestead.",
+          "Insurance is the other case the section names. Proceeds from insurance covering destruction of homestead property, held for use in restoring or replacing it, are exempt on the same terms. Who the insurer pays when there is a mortgage is covered in [selling a fire-damaged house in Ada County](/guides/selling-a-fire-damaged-house-in-ada-county)."
+        ],
+        "claims": [
+          "bk-homestead-exempt-from-forced-sale",
+          "id-homestead-creditor-175k"
+        ]
+      },
+      {
+        "heading": "Each spouse may claim a homestead exemption of their own",
+        "body": [
+          "Idaho Code 55-1002 says a married owner's homestead may be the spouses' community or jointly owned property, or the separate property of either spouse; an unmarried owner's homestead may be any of his or her property. A 2025 amendment added a sentence: \"Each spouse may separately claim a homestead exemption in the amount specified in section 55-1003, Idaho Code.\"",
+          "The section does not say how two separate claims apply to one house when only one spouse owes the debt, or when both do. Treat any single household figure with caution, including one you read elsewhere, and ask an attorney before relying on a number for a married couple."
+        ],
+        "claims": [
+          "hs-each-spouse-may-claim",
+          "id-homestead-creditor-175k"
+        ]
+      },
+      {
+        "heading": "Since 2025, a married owner's homestead needs the other spouse's consent to sell",
+        "body": [
+          "Idaho Code 55-1007, added in 2025, reads: \"The homestead of a married person shall not be conveyed or encumbered by a spouse without the consent of the other spouse.\" Consent is shown in one of two ways. Either each spouse signs and acknowledges the deed or other instrument, or one spouse deeds the homestead to the other as the grantee's sole and separate property. Either spouse may give the other a power of attorney to convey or encumber the homestead on the principal's behalf.",
+          "Idaho already had a two-signature rule for community real estate in Idaho Code 32-912, and a separate rule in 32-906(2) for deeds between spouses. Both are explained in [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho). Section 55-1007 is worded differently. It speaks of the homestead of a married person and does not mention community property, so a homestead that is one spouse's separate property may also call for the other's consent. How the statutes fit together for a particular house is for your attorney and the title company to settle well before a closing date."
+        ],
+        "claims": [
+          "hs-spouse-consent-to-convey",
+          "dv-both-spouses-join-community-real-estate",
+          "dv-interspouse-deed-presumed-separate"
+        ]
+      },
+      {
+        "heading": "Retirement accounts sit in the same chapter under a different rule",
+        "body": [
+          "The chapter's last section, Idaho Code 55-1011, is not about houses. It exempts money and interests in retirement or profit-sharing plans qualified under listed Internal Revenue Code sections, among them 401(a), 403(b), 408 and 408A, from the claims of judgment creditors arising out of a negligent or otherwise wrongful act. The section says that exemption is in addition to the chapter's homestead protection.",
+          "There is a stated limit. Such a plan is not exempt from the claims of an alternate payee under a qualified domestic relations order, a term the section takes from section 414(p) of the Internal Revenue Code. If a divorce is part of your sale, raise this rule with your attorney alongside the homestead questions above."
+        ],
+        "claims": [
+          "hs-retirement-plans-exempt-additional"
+        ]
+      },
+      {
+        "heading": "Equity, a recorded judgment and your timing: when listing nets more and when a direct sale fits",
+        "body": [
+          "If the house is ready for the market and no deadline is pressing, listing it is usually the way to the highest price, and [the cases where listing wins](/cash-offer-vs-listing-idaho#when-listing-wins) are set out on our comparison page. Nothing in chapter 10 depends on who the buyer is or whether the house was listed, so the exemption is not a reason to choose one route over the other.",
+          "A direct sale fits a narrower set of cases: a house that needs more work than you want to take on, a fixed closing date that matters more to you than the last dollar, or a judgment or a divorce where everyone who must sign wants one date agreed in advance. The exemption questions on this page still come first, and a closing can be scheduled around your attorney's advice.",
+          "Whoever you sell to, check them the same way. [How to check a cash buyer in Idaho](/how-to-check-a-cash-buyer-in-idaho) lists the public records to look at, and the checks apply to us as much as to anyone."
+        ]
+      }
+    ]
+  },
   "selling-a-house-in-probate-in-idaho": {
     "intro": [
       "In Idaho, a house in an open estate is sold by the personal representative, and nobody holds that power until a magistrate or district judge has appointed them and letters have been issued. Once appointed, the Idaho Code gives the personal representative an owner's power over estate title, exercisable without a court order unless the will or an order in a formal proceeding restricts it. The creditor-claim period, which runs four months from the first published notice to creditors, controls when the estate can be closed; the statute does not write it as a condition of the sale.",
@@ -1541,7 +1736,7 @@ export const guideContent: Record<string, GuideContent> = {
       {
         "heading": "The homeowner's exemption belongs to the owner who lives there, not to the house",
         "body": [
-          "Idaho Code 63-602G exempts from property tax the lesser of the first $125,000 of a homestead's market value for assessment purposes, or 50% of that value. For tax purposes a homestead is the owner-occupied primary dwelling plus no more than one acre of the land around it. The Ada County Assessor gives the same 50%-up-to-$125,000 figure. This is the property-tax exemption. It is not the separate creditor-protection homestead in Idaho Code 55-1003, even though Ada County's website calls both a \"Homestead Exemption\".",
+          "Idaho Code 63-602G exempts from property tax the lesser of the first $125,000 of a homestead's market value for assessment purposes, or 50% of that value. For tax purposes a homestead is the owner-occupied primary dwelling plus no more than one acre of the land around it. The Ada County Assessor gives the same 50%-up-to-$125,000 figure. This is the property-tax exemption; the creditor homestead in Idaho Code 55-1003 is a different law, covered in [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors).",
           "House Bill 843 (2026 chapter 236) amended 63-602G. It declared an emergency and took effect \"retroactively to January 1, 2026\", so the text quoted here is the law in force for the 2026 tax year.",
           "The exemption does not pass to a buyer. Under 63-602G an owner applies only once as long as they still occupy the same homestead. The Ada County Assessor says that once approved the exemption is permanent as long as one owns and occupies the property, and that \"if the property is sold, the new owner must file an application\". To get it for a given tax year, a buyer has to own and occupy the home and file by the close of business on the last county business day in December. The Treasurer notes that the tax bill shows whether a parcel has the exemption, and so does the Assessor's website."
         ],
@@ -2873,21 +3068,18 @@ export const guideContent: Record<string, GuideContent> = {
         ]
       },
       {
-        "heading": "Idaho's homestead exemption protects equity from some creditors, and it does not reach the deed of trust",
+        "heading": "In a bankruptcy case, Idaho debtors use Idaho's exemptions",
         "body": [
           "The U.S. Courts say the Bankruptcy Code lets an individual debtor protect some property because it is exempt under federal bankruptcy law or under the laws of the debtor's home state, and that many states have adopted their own exemption law in place of the federal exemptions. Idaho is one of them. Idaho Code 11-609 says that in any federal bankruptcy proceeding an individual debtor \"may exempt from property of the estate only such property as is specified under the laws of this state.\"",
-          "Idaho Code 55-1008 makes the homestead exempt from attachment and from execution or forced sale for the debts of the owner, up to the amount in section 55-1003, which is capped at $175,000. This creditor-protection homestead is a different statute from the property tax homeowner's exemption in Idaho Code 63-602G.",
-          "The exemption has stated exceptions. Under Idaho Code 55-1005, the homestead is subject to execution or forced sale in satisfaction of judgments on debts secured by mortgages, deeds of trust or other consensual liens on the premises, where the lien was executed and acknowledged by the husband and wife or by an unmarried claimant, or was recorded before the homestead became effective. A trustee's sale forecloses a deed of trust, one of the liens the section names. The section speaks of judgments and does not mention a trustee's sale by name.",
+          "One of those state exemptions is the creditor homestead, which protects up to $175,000 under Idaho Code 55-1003, and since 2025 each spouse may claim it separately. It gives no protection against judgments on a mortgage or deed of trust the owners signed. What it covers, when it starts and the full list of exceptions are on [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors).",
           "The U.S. Courts' description of when a chapter 7 trustee sells property compares what the property is worth with the liens on it plus any exemption the debtor holds. We do not work that comparison through here, because which exemptions apply to a given debtor depends on the Bankruptcy Code and the facts. The U.S. Courts' own advice is: \"The debtor should consult an attorney to determine the exemptions available in the state where the debtor lives.\""
         ],
         "claims": [
           "bk-uscourts-exemptions-ask-an-attorney",
           "bk-idaho-exemptions-state-law-only",
-          "bk-homestead-exempt-from-forced-sale",
           "id-homestead-creditor-175k",
-          "id-homeowners-tax-exemption-125k",
+          "hs-each-spouse-may-claim",
           "bk-homestead-subject-to-deeds-of-trust",
-          "ft-foreclosure-conditions",
           "bk-uscourts-chapter-7-trustee-sells-when"
         ]
       },
@@ -4152,12 +4344,13 @@ export const guideContent: Record<string, GuideContent> = {
         "heading": "Does every co-owner have to sign to sell the whole house?",
         "body": [
           "Each owner's interest passes by that owner's own signature or an authorized agent's. Idaho Code 55-601 says a conveyance of an estate in real property may be made by an instrument in writing subscribed by the party disposing of it, or by an agent authorized in writing. A buyer of the whole house therefore needs every owner's interest conveyed.",
-          "Spouses face a stricter rule for community real estate. Idaho Code 32-912 says neither spouse may sell, convey or encumber it unless the other joins in the sale agreement and the deed. Our guide to [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho) covers that rule and the court orders that can surround it.",
+          "Spouses face a stricter rule for community real estate. Idaho Code 32-912 says neither spouse may sell, convey or encumber it unless the other joins in the sale agreement and the deed. If the house is a married owner's homestead, Idaho Code 55-1007, added in 2025, also requires the other spouse's consent, which [Idaho's homestead exemption from creditors](/guides/idaho-homestead-exemption-from-creditors) explains. Our guide to [selling a house during a divorce in Idaho](/guides/selling-a-house-during-a-divorce-in-idaho) covers that rule and the court orders that can surround it.",
           "Several sellers also means several tax forms. The IRS instructions for Form 1099-S require a separate form for each of multiple transferors, and require the filer, at or before closing, to ask the transferors how the gross proceeds are allocated among them. The request and the answer do not have to be in writing. If no allocation comes back, or the co-owners give conflicting ones, each owner's form reports the total unallocated gross proceeds. Agreeing the split before closing avoids that."
         ],
         "claims": [
           "cl-deed-writing-subscribed-grantee-address",
           "dv-both-spouses-join-community-real-estate",
+          "hs-spouse-consent-to-convey",
           "co-1099s-multiple-transferors-allocation"
         ]
       },

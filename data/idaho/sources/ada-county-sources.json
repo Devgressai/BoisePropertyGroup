@@ -2,7 +2,7 @@
   "generatedAt": "2026-09-09",
   "generator": "scripts/research/build-ada-geography.mjs",
   "provenance": "Derived exclusively from cached Census primary sources in data/idaho/raw/",
-  "totalSources": 432,
+  "totalSources": 711,
   "sources": [
     {
       "id": "census-place-county-2020",
@@ -8960,7 +8960,8 @@
       "authorityNotes": "Official statute text. Added 1989 ch. 371; no later amendment in the history note. No future-dated amendment displayed. Lists the debts the creditor-protection homestead does NOT shield, including deeds of trust.",
       "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
       "claimsSupported": [
-        "bk-homestead-subject-to-deeds-of-trust"
+        "bk-homestead-subject-to-deeds-of-trust",
+        "hs-judgments-before-homestead-or-prior-attachment"
       ],
       "entitiesSupported": [
         "state:id"
@@ -8986,7 +8987,8 @@
       "authorityNotes": "Official statute text. Added 1989 ch. 371; no later amendment in the history note. No future-dated amendment displayed. The operative exemption; the dollar amount is in 55-1003.",
       "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
       "claimsSupported": [
-        "bk-homestead-exempt-from-forced-sale"
+        "bk-homestead-exempt-from-forced-sale",
+        "hs-homestead-presumed-valid"
       ],
       "entitiesSupported": [
         "state:id"
@@ -18771,6 +18773,246 @@
       "claimsSupported": [
         "aud-hud-hap-assignment-needs-pha-consent",
         "aud-hud-hap-new-owner-agrees-in-writing"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1001",
+      "title": "Idaho Code § 55-1001 — Definitions",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1001/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2000",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1001, added 1989, ch. 371, sec. 2, p. 934; am. 2000, ch. 226, sec. 1, p. 622.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-homestead-definition-principal-home",
+        "hs-mobile-home-included",
+        "hs-net-value-definition",
+        "hs-owner-includes-contract-buyer-life-estate"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1002",
+      "title": "Idaho Code § 55-1002 — From what property selected",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1002/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2025",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1002, added 1989, ch. 371, sec. 2, p. 934; am. 2025, ch. 235, sec. 1, p. 1069.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-each-spouse-may-claim"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1004",
+      "title": "Idaho Code § 55-1004 — Automatic homestead exemption — Conditions — Declaration of homestead — Declaration of abandonment",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1004/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1989",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1004, added 1989, ch. 371, sec. 2, p. 934.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-automatic-on-occupancy",
+        "hs-declaration-of-homestead",
+        "hs-declaration-of-abandonment"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1006",
+      "title": "Idaho Code § 55-1006 — Presumption of abandonment — Declaration of nonabandonment",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1006/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1989",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1006, added 1989, ch. 371, sec. 2, p. 935.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-abandonment-presumed-six-months",
+        "hs-nonabandonment-declaration"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1007",
+      "title": "Idaho Code § 55-1007 — Conveyance or encumbrance by a married couple",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1007/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2025",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1007, added 2025, ch. 216, sec. 2, p. 1024.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-spouse-consent-to-convey"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1009",
+      "title": "Idaho Code § 55-1009 — Judgment against homestead owner — Lien on excess value of homestead property",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1009/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1989",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1009, added 1989, ch. 371, sec. 2, p. 936.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-judgment-lien-on-excess-value"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1010",
+      "title": "Idaho Code § 55-1010 — Liability for debts of owner",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1010/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "2004",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [55-1010, added 2004, ch. 131, sec. 2, p. 450.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-not-liable-except-title-55-or-56-218"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-1011",
+      "title": "Idaho Code § 55-1011 — Exemption of pension money and retirement or profit-sharing benefits from legal processes",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1011/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": "1999",
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. [(55-1011) 1988, ch. 358, sec. 1, p. 1061; 55-1201A am. and redesignated 55-1011, 1989, ch. 371, sec. 3, p. 937; am. 1999, ch. 337, sec. 1, p. 915.]",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-retirement-plans-exempt-additional"
+      ],
+      "entitiesSupported": [
+        "state:id"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "idcode-55-ch10",
+      "title": "Idaho Code Title 55, Chapter 10 — Homesteads (chapter index)",
+      "publisher": "Idaho State Legislature",
+      "organizationType": "state-government",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/",
+      "sourceTier": 1,
+      "jurisdiction": "Idaho",
+      "topic": [
+        "homestead",
+        "creditors"
+      ],
+      "publicationDate": null,
+      "updatedDate": null,
+      "accessedDate": "2026-12-18",
+      "freshnessClass": "STATUTORY",
+      "authorityNotes": "Official statute text, fetched 2026-12-18. Chapter index.",
+      "stalenessRisk": "LOW — statute; changes only by legislative act. The site updates each July 1.",
+      "claimsSupported": [
+        "hs-chapter-10-sections"
       ],
       "entitiesSupported": [
         "state:id"

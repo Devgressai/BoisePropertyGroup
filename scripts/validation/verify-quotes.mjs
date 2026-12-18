@@ -33,7 +33,7 @@ const claims = REGISTRIES.flatMap((r) =>
 
 function toText(html) {
   return html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&")
+    .replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;|&#xa0;/gi, " ").replace(/&amp;/g, "&")
     .replace(/&#0?39;|&#8217;|&rsquo;|&apos;/g, "'").replace(/&quot;|&ldquo;|&rdquo;/g, '"')
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#8212;|&mdash;/g, "—")
     .replace(/\s+/g, " ");

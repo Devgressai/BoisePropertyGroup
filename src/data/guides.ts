@@ -75,7 +75,7 @@ export const guides: Guide[] = [
       "Unpaid Idaho property taxes can lead to a county tax deed after three years; a trustee's sale needs only 120 days' notice. Here is which clock you are on.",
     cluster: "distress",
     published: "2026-09-10",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-house-delinquent-property-taxes-idaho", "sell-house-before-foreclosure-idaho"],
     handoff:
       "If you are behind on taxes or payments and would rather sell than wait on either clock, a direct sale is one option while you still hold title.",
@@ -140,7 +140,7 @@ export const guides: Guide[] = [
       "Short answer: if the house is community property, Idaho Code 32-912 requires both spouses to sign. How temporary orders, injunctions and the decree fit in.",
     cluster: "divorce",
     published: "2026-11-12",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-house-divorce-idaho"],
     handoff:
       "If you both want the house sold and are both ready to sign, a direct sale lets the two of you set one closing date together.",
@@ -153,9 +153,23 @@ export const guides: Guide[] = [
       "What Idaho Code and the IRS say about judgment, mechanic's, HOA, child-support, property-tax and federal tax liens on a house, and how each one ends.",
     cluster: "liens",
     published: "2026-11-12",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-house-with-liens-idaho", "sell-house-delinquent-property-taxes-idaho"],
     handoff: "If a lien or judgment is recorded against the house, a direct sale pays it from the price at closing, the same way any sale would.",
+  },
+
+  {
+    slug: "idaho-homestead-exemption-from-creditors",
+    title: "Idaho Homestead Exemption From Creditors, Explained",
+    h1: "Idaho's homestead exemption from creditors, and why it is not the property-tax exemption",
+    description:
+      "Idaho Code 55-1001 to 55-1011: what the $175,000 creditor homestead protects, how it starts and ends, and the 2025 rules for married owners.",
+    cluster: "liens",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    sell: ["sell-house-with-liens-idaho", "sell-house-divorce-idaho"],
+    handoff:
+      "If a creditor has recorded a judgment against the home you live in, a direct sale lets you set the closing date while you take advice on the exemption.",
   },
   {
     slug: "selling-a-house-in-probate-in-idaho",
@@ -227,7 +241,7 @@ export const guides: Guide[] = [
       "The January 1 lien, the December and June due dates, why the homeowner's exemption does not pass to a buyer, and what a sale does to tax relief and deferrals.",
     cluster: "property-tax",
     published: "2026-11-12",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-house-delinquent-property-taxes-idaho"],
     handoff: "If a tax deferral or an unpaid installment has to be settled when you sell, a direct sale lets you set the closing date around it.",
   },
@@ -342,7 +356,7 @@ export const guides: Guide[] = [
       "What federal law and the U.S. Courts say a bankruptcy filing does to a pending Idaho trustee's sale: the automatic stay, chapter 7, chapter 13, selling.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-house-before-foreclosure-idaho"],
     handoff:
       "If you have not filed and have decided to sell, a sale before the trustee's sale date is one option; once a case is open, any sale runs through the case.",
@@ -469,7 +483,7 @@ export const guides: Guide[] = [
       "When Idaho co-owners disagree about selling: tenancy in common, who can file for partition under Idaho Code 6-501, court-ordered sales, costs and proceeds.",
     cluster: "estate",
     published: "2026-12-10",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     sell: ["sell-inherited-house-idaho", "sell-house-divorce-idaho"],
     handoff:
       "When every co-owner is ready to sign, a direct sale through a local title company is one option to compare with listing the house.",

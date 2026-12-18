@@ -70,6 +70,7 @@ export const SITUATION_FROM_PATH: Record<string, string> = {
   "/sell-house-before-foreclosure-idaho": "behind",
   "/guides/idaho-foreclosure-vs-property-tax-delinquency": "behind",
   "/guides/liens-and-judgments-when-selling-in-idaho": "behind",
+  "/guides/idaho-homestead-exemption-from-creditors": "behind",
   "/sell-house-with-liens-idaho": "behind",
   "/sell-house-delinquent-property-taxes-idaho": "behind",
   "/guides/idaho-property-taxes-when-you-sell": "behind",

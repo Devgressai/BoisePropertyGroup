@@ -30951,6 +30951,453 @@ export const claims: Claim[] = [
     "temporalStatus": "CURRENT",
     "jurisdiction": "United States (federal)",
     "amendmentHistory": null
+  },
+  {
+    "id": "hs-homestead-definition-principal-home",
+    "claim": "Under Idaho Code 55-1001(2), for the creditor homestead chapter a homestead is the dwelling house or mobile home in which the owner resides or intends to reside, with appurtenant buildings and the land on which it sits and by which it is surrounded, or unimproved land owned with the intention of placing a house or mobile home on it and residing there; property included must be actually intended or used as the owner's principal home.",
+    "quote": "\"Homestead\" means and consists of the dwelling house or the mobile home in which the owner resides or intends to reside, with appurtenant buildings, and the land on which the same are situated and by which the same are surrounded, or improved; or unimproved land owned with the intention of placing a house or mobile home thereon and residing thereon. ... Property included in the homestead must be actually intended or used as a principal home for the owner.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "creditors"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1001 — Definitions",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1001/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1001, added 1989, ch. 371, sec. 2, p. 934; am. 2000, ch. 226, sec. 1, p. 622.]"
+  },
+  {
+    "id": "hs-mobile-home-included",
+    "claim": "Under Idaho Code 55-1001, 'dwelling house' and 'mobile home' include manufactured housing, and a mobile home may be exempted as a homestead whether or not it is permanently affixed to the land and whether or not it sits on a lot owned by the mobile home owner.",
+    "quote": "\"Dwelling house\" and \"mobile home\" include manufactured housing. ... A mobile home may be exempted under this chapter whether or not it is permanently affixed to the underlying land and whether or not the mobile home is placed upon a lot owned by the mobile home owner.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "manufactured-homes"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1001 — Definitions",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1001/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1001, added 1989, ch. 371, sec. 2, p. 934; am. 2000, ch. 226, sec. 1, p. 622.]"
+  },
+  {
+    "id": "hs-net-value-definition",
+    "claim": "Idaho Code 55-1001(3) defines 'net value', for the homestead chapter, as market value less all liens and encumbrances.",
+    "quote": "\"Net value\" means market value less all liens and encumbrances.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "equity"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1001 — Definitions",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1001/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1001, added 1989, ch. 371, sec. 2, p. 934; am. 2000, ch. 226, sec. 1, p. 622.]"
+  },
+  {
+    "id": "hs-owner-includes-contract-buyer-life-estate",
+    "claim": "Under Idaho Code 55-1001(4), 'owner' for the homestead chapter includes a purchaser under a deed of trust, mortgage or contract, and a person who takes the property under a life estate.",
+    "quote": "\"Owner\" includes, but is not limited to, a purchaser under a deed of trust, mortgage, or contract, or a person who takes the subject property under a life estate.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1001 — Definitions",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1001/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1001, added 1989, ch. 371, sec. 2, p. 934; am. 2000, ch. 226, sec. 1, p. 622.]"
+  },
+  {
+    "id": "hs-each-spouse-may-claim",
+    "claim": "Under Idaho Code 55-1002, as amended in 2025 (ch. 235), a married owner's homestead may be community or jointly owned property or either spouse's separate property, and each spouse may separately claim a homestead exemption in the amount specified in 55-1003; an unmarried owner's homestead may be any of his or her property.",
+    "quote": "If the owner is married, the homestead may consist of the community or jointly owned property of the spouses or the separate property of either spouse. Each spouse may separately claim a homestead exemption in the amount specified in section 55-1003, Idaho Code. When the owner is not married, the homestead may consist of any of his or her property.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "divorce",
+      "married-owners"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1002 — From what property selected",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1002/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1002, added 1989, ch. 371, sec. 2, p. 934; am. 2025, ch. 235, sec. 1, p. 1069.]"
+  },
+  {
+    "id": "hs-automatic-on-occupancy",
+    "claim": "Under Idaho Code 55-1004(1), property meeting the 55-1001 definition is a homestead automatically protected by the 55-1003 exemption from the time the owner occupies it as a principal residence; land not yet occupied as a homestead is protected from the time the required declarations are filed for record.",
+    "quote": "Property described in section 55-1001, Idaho Code, constitutes a homestead and is automatically protected by the exemption described in section 55-1003, Idaho Code, from and after the time the property is occupied as a principal residence by the owner or, if the homestead is unimproved or improved land that is not yet occupied as a homestead, from and after the declaration or declarations required in this section are filed for record",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "creditors"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1004 — Automatic homestead exemption — Conditions — Declaration of homestead — Declaration of abandonment",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1004/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1004, added 1989, ch. 371, sec. 2, p. 934.]"
+  },
+  {
+    "id": "hs-declaration-of-homestead",
+    "claim": "Under Idaho Code 55-1004(2), (3) and (5), an owner who selects as a homestead land not yet occupied as one must execute a declaration of homestead and record it with the recorder of the county where the land is; it must state that the person resides or intends to reside there and claims it as a homestead, give a legal description and estimate the premises' actual cash value, and be acknowledged like a grant of real property.",
+    "quote": "An owner who selects a homestead from unimproved or improved land that is not yet occupied as a homestead must execute a declaration of homestead and file the same for record in the office of the recorder of the county in which the land is located. ... A statement that the person making it is residing on the premises or intends to reside thereon and claims the premises as a homestead; ... A legal description of the premises; and ... An estimate of the premises actual cash value. ... The declaration of homestead and declaration of abandonment of homestead must be acknowledged in the same manner as a grant of real property is acknowledged.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "recording"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1004 — Automatic homestead exemption — Conditions — Declaration of homestead — Declaration of abandonment",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1004/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1004, added 1989, ch. 371, sec. 2, p. 934.]"
+  },
+  {
+    "id": "hs-declaration-of-abandonment",
+    "claim": "Under Idaho Code 55-1004(2) and (4), an owner recording a declaration of homestead who also owns another parcel where the owner resides or claims a homestead must also record a declaration of abandonment of homestead on that other property, stating that it no longer constitutes the owner's homestead, with a legal description and the date of abandonment.",
+    "quote": "However, if the owner also owns another parcel of property on which the owner presently resides or in which the owner claims a homestead, the owner must also execute a declaration of abandonment of homestead on that other property and file the same for record with the recorder of the county in which the land is located. ... A statement that a premises occupied as a residence or claimed as a homestead no longer constitutes the owner’s homestead; ... A statement of the date of abandonment.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "recording"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1004 — Automatic homestead exemption — Conditions — Declaration of homestead — Declaration of abandonment",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1004/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1004, added 1989, ch. 371, sec. 2, p. 934.]"
+  },
+  {
+    "id": "hs-judgments-before-homestead-or-prior-attachment",
+    "claim": "Under Idaho Code 55-1005(1), the homestead is subject to execution or forced sale to satisfy judgments obtained before the homestead was in effect that are liens on the premises, or in an action in which an attachment was levied on the premises before the homestead became effective.",
+    "quote": "The homestead is subject to execution or forced sale in satisfaction of judgments obtained: ... Before the homestead was in effect, and which constitute liens upon the premises; or in an action in which an attachment was levied upon the premises before the homestead became effective.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "creditors",
+      "judgments"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1005 — To what judgments subject",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1005/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1005, added 1989, ch. 371, sec. 2, p. 935.]"
+  },
+  {
+    "id": "hs-abandonment-presumed-six-months",
+    "claim": "Under Idaho Code 55-1006, a homestead is presumed abandoned if the owner vacates the property for a continuous period of at least six months.",
+    "quote": "A homestead is presumed abandoned if the owner vacates the property for a continuous period of at least six (6) months.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "vacancy"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1006 — Presumption of abandonment — Declaration of nonabandonment",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1006/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1006, added 1989, ch. 371, sec. 2, p. 935.]"
+  },
+  {
+    "id": "hs-nonabandonment-declaration",
+    "claim": "Under Idaho Code 55-1006, an owner who will be absent more than six months, does not intend to abandon the homestead and has no other principal residence may execute, acknowledge and record a declaration of nonabandonment in the county where the property is; it must state the homestead claim, the intent to occupy in future and that no other homestead is claimed, where the owner will reside while absent, the estimated duration and reason for the absence, and a legal description.",
+    "quote": "However, if an owner is going to be absent from the homestead for more than six (6) months but does not intend to abandon the homestead, and has no other principal residence, the owner may execute and acknowledge, in the same manner as a grant of real property is acknowledged, a declaration of nonabandonment of homestead and file the declaration for record in the office of the recorder of the county in which the property is situated. ... A statement that the owner claims the property as a homestead, that the owner intends to occupy the property in the future, and that the owner claims no other property as a homestead; ... A statement of where the owner will be residing while absent from the homestead property, the estimated duration of the owner’s absence, and the reason for the absence; and",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "vacancy",
+      "recording"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1006 — Presumption of abandonment — Declaration of nonabandonment",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1006/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1006, added 1989, ch. 371, sec. 2, p. 935.]"
+  },
+  {
+    "id": "hs-spouse-consent-to-convey",
+    "claim": "Idaho Code 55-1007, added in 2025 (ch. 216), provides that a married person's homestead shall not be conveyed or encumbered by a spouse without the other spouse's consent, shown either by each spouse executing and acknowledging the instrument or by a deed from one spouse to the other establishing the homestead as the grantee's sole and separate property; either spouse may give the other a power of attorney to convey or encumber it.",
+    "quote": "The homestead of a married person shall not be conveyed or encumbered by a spouse without the consent of the other spouse. Either spouse may execute a power of attorney authorizing the other spouse to convey or encumber the homestead on behalf of the principal. Consent shall be evidenced by: ... Each spouse executing and acknowledging the instrument by which the homestead is conveyed or encumbered; or ... A deed from one spouse to the other spouse establishing the homestead property as the sole and separate property of the grantee spouse.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "divorce",
+      "married-owners",
+      "signatures"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1007 — Conveyance or encumbrance by a married couple",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1007/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1007, added 2025, ch. 216, sec. 2, p. 1024.]"
+  },
+  {
+    "id": "hs-homestead-presumed-valid",
+    "claim": "Under Idaho Code 55-1008(2), every homestead created under the chapter is presumed valid to the extent of all the property claimed exempt until its validity is contested in a court of general jurisdiction in the county where the homestead is situated.",
+    "quote": "Every homestead created under this chapter is presumed to be valid to the extent of all the property claimed exempt, until the validity thereof is contested in a court of general jurisdiction in the county in which the homestead is situated.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "creditors"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1008 — Homestead exempt from execution — When presumed valid",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1008/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1008, added 1989, ch. 371, sec. 2, p. 936.]"
+  },
+  {
+    "id": "hs-judgment-lien-on-excess-value",
+    "claim": "Under Idaho Code 55-1009, a judgment against a homestead owner becomes a lien on the value of the homestead property in excess of the homestead exemption from the time the judgment creditor records the judgment with the recorder of the county where the property is located.",
+    "quote": "A judgment against the owner of a homestead shall become a lien on the value of the homestead property in excess of the homestead exemption from the time the judgment creditor records the judgment with the recorder of the county where the property is located.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "judgments",
+      "liens"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1009 — Judgment against homestead owner — Lien on excess value of homestead property",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1009/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1009, added 1989, ch. 371, sec. 2, p. 936.]"
+  },
+  {
+    "id": "hs-not-liable-except-title-55-or-56-218",
+    "claim": "Under Idaho Code 55-1010, the homestead is not liable for the owner's debts except as provided in title 55 or in section 56-218 (recovery of certain medical assistance).",
+    "quote": "The homestead shall not be held liable for the debts of the owner, except as provided in this title or in section 56-218, Idaho Code.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead",
+      "creditors",
+      "medicaid-recovery"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1010 — Liability for debts of owner",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1010/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[55-1010, added 2004, ch. 131, sec. 2, p. 450.]"
+  },
+  {
+    "id": "hs-retirement-plans-exempt-additional",
+    "claim": "Under Idaho Code 55-1011, money and interests in retirement or profit-sharing plans qualified under IRC sections 401(a), 403(a), 403(b), 408, 408A or 409 are exempt from claims of judgment creditors arising out of a negligent or otherwise wrongful act, in addition to the chapter's other exemptions, but are not exempt from an alternate payee's claims under a qualified domestic relations order (terms as defined in IRC 414(p)).",
+    "quote": "a retirement or profit-sharing plan that is qualified under sections 401(a), 403(a), 403(b), 408, 408A or 409 of the internal revenue code, as amended, is exempt from all claims of judgment creditors of the beneficiary or participant arising out of a negligent or otherwise wrongful act or omission of the beneficiary or participant resulting in monetary damages to the judgment creditor. The exemption provided by this subsection shall be in addition to that provided in this chapter. ... Any plan or arrangement described in subsection (1) of this section is not exempt from the claims of an alternate payee under a qualified domestic relations order.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "creditors",
+      "retirement"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code § 55-1011 — Exemption of pension money and retirement or profit-sharing benefits from legal processes",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/sect55-1011/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": "[(55-1011) 1988, ch. 358, sec. 1, p. 1061; 55-1201A am. and redesignated 55-1011, 1989, ch. 371, sec. 3, p. 937; am. 1999, ch. 337, sec. 1, p. 915.]"
+  },
+  {
+    "id": "hs-chapter-10-sections",
+    "claim": "Title 55, chapter 10 of the Idaho Code (Homesteads) consists of sections 55-1001 through 55-1011.",
+    "quote": "55-1001 DEFINITIONS. 55-1002 FROM WHAT PROPERTY SELECTED. 55-1003 HOMESTEAD EXEMPTION LIMITED. ... 55-1011 EXEMPTION OF PENSION MONEY AND RETIREMENT OR PROFIT-SHARING BENEFITS FROM LEGAL PROCESSES.",
+    "entities": [
+      "state:id"
+    ],
+    "topics": [
+      "homestead"
+    ],
+    "confidence": "HIGH",
+    "verifiedOn": "2026-12-18",
+    "sources": [
+      {
+        "title": "Idaho Code Title 55, Chapter 10 — Homesteads (chapter index)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch10/",
+        "publisher": "Idaho State Legislature",
+        "tier": 1
+      }
+    ],
+    "verificationFlag": null,
+    "temporalStatus": "CURRENT",
+    "jurisdiction": "Idaho",
+    "amendmentHistory": null
   }
 ];
 
