@@ -11,9 +11,9 @@ import { parseDetails, labelOf, SITUATIONS, TIMELINES, CONTACT_PREFS, ROLES, CON
  */
 const WINDOW_MS = 60 * 60 * 1000;
 /**
- * Two counters per IP and hour. NEW enquiries are what abuse looks like, so
- * they get the tight cap; address corrections and step-2 details from the same
- * seller only count toward a loose overall cap. Mobile carrier IPs are shared,
+ * Two counters per IP and hour. Step-1 posts (addresses, including
+ * corrections) are what abuse looks like, so they get the tight cap; step-2
+ * details only count toward a loose overall cap. Mobile carrier IPs are shared,
  * so the old single cap of 5 posts could lock out a real seller entering two
  * properties and fixing one.
  */
@@ -70,8 +70,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Invalid body" }, { status: 400 });
   }
 
-  const isNewEnquiry = body.step !== 2 && !(typeof body.leadId === "string" && body.leadId.trim() !== "");
-  if (isNewEnquiry && overLimit(newHits, ip, MAX_NEW_PER_WINDOW)) {
+  // Every step-1 post (new address or a correction) counts toward the tight cap.
+  // A client-supplied leadId cannot be trusted to mean "correction": a bot could
+  // send any value to skip the cap (QA 2026-12-18). Step 2 counts only overall.
+  if (body.step !== 2 && overLimit(newHits, ip, MAX_NEW_PER_WINDOW)) {
     return NextResponse.json({ error: "Too many requests" }, { status: 429 });
   }
 
