@@ -31,13 +31,13 @@ export interface Criterion {
  * entitlement problems are not on the confirmed list.
  */
 export const criteria: Criterion[] = [
-  { label: "Geography", value: "Ada County first, including unincorporated county. Selectively wider across the Treasure Valley." },
+  { label: "Geography", value: "Ada County first, including unincorporated county. Selectively wider across the Treasure Valley.", href: "/locations", cta: "The cities and the county, one page each" },
   { label: "Houses", value: "Single-family, duplex, triplex and fourplex. Any condition, occupied or vacant.", href: "/sell-house-as-is-idaho", cta: "Selling a house as-is" },
   { label: "Manufactured homes", value: "On their own land, sold as they stand.", href: "/sell-manufactured-home-idaho", cta: "Selling a manufactured home" },
-  { label: "Multifamily", value: "Five units and up, priced on rent roll and NOI rather than comparable sales. Stabilised, partly vacant, or mid-turnaround. Fourplexes and below we handle as houses.", href: "/commercial", cta: "The commercial side" },
-  { label: "Commercial", value: "Office and industrial: single tenant, multi tenant, or empty. Flex, warehouse, shop and yard." },
+  { label: "Multifamily", value: "Five units and up, priced on rent roll and NOI rather than comparable sales. Stabilised, partly vacant, or mid-turnaround. Fourplexes and below we handle as houses.", href: "/commercial/multifamily", cta: "Selling a building of five units or more" },
+  { label: "Commercial", value: "Office and industrial: single tenant, multi tenant, or empty. Flex, warehouse, shop and yard.", href: "/commercial", cta: "The commercial side" },
   { label: "Land", value: "Infill lots, acreage, rural parcels, and ground with access, easement or floodplain questions.", href: "/sell-land-idaho", cta: "Selling land" },
-  { label: "Condition", value: "Deferred maintenance is not a disqualifier, and neither is a tenant or other occupant in place." },
-  { label: "Timeline", value: "Set by the seller. We can work to a fast close or wait months if that is what the situation needs." },
-  { label: "Funding", value: "Our own capital, with the purchase closing through a local title company." },
+  { label: "Condition", value: "Deferred maintenance is not a disqualifier, and neither is a tenant or other occupant in place.", href: "/sell-rental-property-idaho", cta: "Selling with a tenant in place" },
+  { label: "Timeline", value: "Set by the seller. We can work to a fast close or wait months if that is what the situation needs.", href: "/how-it-works", cta: "How a sale with us runs" },
+  { label: "Funding", value: "Our own capital, with the purchase closing through a local title company.", href: "/how-to-check-a-cash-buyer-in-idaho", cta: "How to check any cash buyer, us included" },
 ];

@@ -97,7 +97,7 @@ export function registry(): PageEntry[] {
     { path: "/", label: "Home", kind: "home", stage: "bofu", parent: null, updated: "2026-12-11" },
     { path: "/how-it-works", label: "How it works", kind: "process", stage: "mofu", parent: "/", updated: "2026-12-11" },
     { path: "/about", label: "About", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-11" },
-    { path: "/what-we-buy", label: "What we buy", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-11" },
+    { path: "/what-we-buy", label: "What we buy", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-17" },
     { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-08" },
     { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-11" },
     { path: "/locations", label: "Areas we buy in", kind: "hub", stage: "bofu", parent: "/", updated: "2026-12-11" },

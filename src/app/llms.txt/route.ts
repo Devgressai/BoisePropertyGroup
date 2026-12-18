@@ -1,4 +1,6 @@
-import { site } from "@/data/site";
+import { site, hasLegalEntity } from "@/data/site";
+import { OFFER_RATES, CONDITION_TIERS } from "@/lib/offer-math";
+import { CASES as WHEN_NOT_TO_SELL } from "@/components/WhenNotToSell";
 import { county } from "@/data/geography";
 import { contentFor } from "@/data/place-content";
 import { publishedPlaces, publishedGuides, publishedCommercial, publishedTopics } from "@/lib/seo/registry";
@@ -32,6 +34,20 @@ export function GET() {
   L();
   L(
     "> Boise Property Group is a direct cash buyer of houses, land and commercial property in Ada County, Idaho, buying with its own capital in any condition. It also publishes sourced guides to selling property in Ada County and the Treasure Valley. Every factual statement on this site is traced to a published primary source — Idaho Code, county and city ordinances, and government agency publications — and carries the date it was checked.",
+  );
+  L();
+
+  // Business facts, generated from the same modules the pages use.
+  const pct = (n: number) => `${+(n * 100).toFixed(2)}%`;
+  L("## The business");
+  L();
+  if (hasLegalEntity) L(`- **Legal name:** ${site.name} is a trade name of ${site.legalEntity}.`);
+  L("- **Buyer type:** a direct buyer with its own capital. The purchase closes through a local title company.");
+  L(
+    `- **How an offer is calculated** ([method](${site.url}/how-we-calculate-an-offer)): value after repairs, minus the repair cost (${CONDITION_TIERS.map((t) => `${pct(t.repairRate)} for ${t.label.toLowerCase()}`).join(", ")} of that value, as a starting estimate), minus holding and resale costs (${pct(OFFER_RATES.monthlyCarry)} of value per month held, plus ${pct(OFFER_RATES.resale)} to sell again), minus a ${pct(OFFER_RATES.margin)} margin the business runs on. The site shows these as an illustration, not a quote or an appraisal.`,
+  );
+  L(
+    `- **When not to sell to us** ([on the home page](${site.url}/#when-not-to-sell)): ${WHEN_NOT_TO_SELL.map((c) => c.t.replace(/\.$/, "").toLowerCase()).join("; ")}. In those cases listing usually nets more, and the site says so.`,
   );
   L();
 

@@ -246,13 +246,13 @@ export const guides: Guide[] = [
   },
   {
     slug: "idaho-foreclosure-timeline",
-    title: "Idaho Foreclosure Timeline: 120-Day Notice to Sale",
+    title: "Idaho Foreclosure Timeline: Earliest Sale 8+ Months Out",
     h1: "The Idaho foreclosure timeline, from the first missed payment to the trustee's deed",
     description:
       "Each step of an Idaho deed of trust foreclosure, who must act, and the minimum days between steps, quoted from Idaho Code and federal rules.",
     cluster: "distress",
     published: "2026-11-13",
-    updated: "2026-12-11",
+    updated: "2026-12-17",
     sell: ["sell-house-before-foreclosure-idaho"],
     handoff:
       "If the date in your notice of sale still leaves room for a closing, a sale before it is one option.",

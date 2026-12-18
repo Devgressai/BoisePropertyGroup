@@ -7,7 +7,7 @@ import Link from "next/link";
  * not write it. The figures live in the calculator above (OfferMath) and on
  * /cash-offer-vs-listing-idaho; this section is the three cases in words.
  */
-const CASES = [
+export const CASES = [
   {
     t: "The house is in good shape and you have time",
     d: "A tidy, financeable house with a few months of runway will almost always net more on the open market, even after commission.",
@@ -24,7 +24,7 @@ const CASES = [
 
 export default function WhenNotToSell() {
   return (
-    <section className="section bg-white" aria-labelledby="wrong-move">
+    <section id="when-not-to-sell" className="section bg-white scroll-mt-24" aria-labelledby="wrong-move">
       <div className="wrap">
         <div className="section-head">
           <p className="eyebrow text-[var(--bpg-warm)]">When not to sell to us</p>

@@ -43,6 +43,14 @@ export async function generateMetadata({
   });
 }
 
+/** Six guides from other clusters, starting at an offset set by this guide's position. */
+function otherGuides(slug: string, cluster: string) {
+  const pool = guides.filter((o) => o.slug !== slug && o.cluster !== cluster && guideContentFor(o.slug));
+  if (pool.length <= 6) return pool;
+  const start = (Math.max(0, guides.findIndex((o) => o.slug === slug)) * 6) % pool.length;
+  return Array.from({ length: 6 }, (_, i) => pool[(start + i) % pool.length]);
+}
+
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const g = guideBySlug(slug);
@@ -165,12 +173,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <LinkList
               heading="Other guides"
               cols={1}
-              // Capped: listing every guide on every guide spread link weight
-              // thinly and pulled it away from the sell pages (12-08 audit).
-              items={guides
-                .filter((o) => o.slug !== g.slug && o.cluster !== g.cluster && guideContentFor(o.slug))
-                .slice(0, 6)
-                .map((o) => ({ href: `/guides/${o.slug}`, label: o.h1 }))}
+              // Capped at six: listing every guide on every guide spread link
+              // weight thinly and pulled it away from the sell pages (12-08
+              // audit). The six ROTATE by this guide's position, so every guide
+              // gets these links in turn instead of the first six in the list
+              // getting all of them (strategy review 2026-12-17).
+              items={otherGuides(g.slug, g.cluster).map((o) => ({ href: `/guides/${o.slug}`, label: o.h1 }))}
             />
             <LinkList
               heading="Where this applies in Ada County"
