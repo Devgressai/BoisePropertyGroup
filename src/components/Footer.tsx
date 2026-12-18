@@ -63,10 +63,15 @@ export default function Footer() {
             {/* NAP renders only when real. Never a plausible placeholder. */}
             {hasPhone && <p className="mt-4 text-sm"><a href={site.phoneHref} className="text-white no-underline">{site.phone}</a></p>}
             {hasEmail && <p className="mt-1 text-sm"><a href={`mailto:${site.email}`} className="text-white no-underline">{site.email}</a></p>}
-            {hasAddress && (
+            {hasAddress ? (
               <address className="mt-3 text-sm not-italic leading-relaxed">
                 {site.address.street}<br />
                 {site.address.city}, {site.address.state} {site.address.zip}
+              </address>
+            ) : (
+              <address className="mt-3 text-sm not-italic leading-relaxed">
+                {site.footerAddress.street}<br />
+                {site.footerAddress.city}, {site.footerAddress.state} {site.footerAddress.zip}
               </address>
             )}
           </div>

@@ -24,6 +24,12 @@ export const site = {
   phoneHref: "tel:+12087794247",
   email: "",
   address: { street: "", city: "", state: "ID", zip: "" },
+  /**
+   * Owner-supplied 2026-12-18. Shown in the FOOTER ONLY, on the owner's
+   * instruction: not on /contact and not in schema (site.address stays empty)
+   * until the Google Business Profile is set up.
+   */
+  footerAddress: { street: "9201 W State St, Suite 110", city: "Boise", state: "ID", zip: "83714" },
 
   market: {
     county: "Ada County",
