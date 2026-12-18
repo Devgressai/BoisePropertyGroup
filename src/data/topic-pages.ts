@@ -849,7 +849,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     description:
       "We buy houses in a Boise or Ada County divorce, in any condition, with one closing date both spouses set at a local title company. Both must sign.",
     published: "2026-11-12",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     guides: ["selling-a-house-during-a-divorce-in-idaho", "selling-a-house-with-a-co-owner-in-idaho"],
     intro: [
       "When both spouses agree to sell, we buy the house directly, in any condition, with a closing date you both set, through a local title company. If the house is community real estate, Idaho requires both spouses to join in the sale agreement and the deed, so a sale only works when you are both ready to sign.",
@@ -860,10 +860,10 @@ export const TOPIC_PAGES: TopicPage[] = [
         body: [
           "Both spouses sign the purchase contract and the deed when the house is community real estate. Idaho Code 32-912 names the sale agreement as well as the deed, so the rule applies from the offer onward. The [guide to who must sign in an Idaho divorce](/guides/selling-a-house-during-a-divorce-in-idaho) sets out the statute and its one alternative, an express power of attorney from one spouse to the other.",
           "A listing is a different document. Idaho Code 54-2050 requires every seller representation agreement to be in writing, with definite beginning and expiration dates, and to state the fees or commissions. Section 32-912 does not mention listing agreements. Whether one spouse can list the house alone is therefore a question for your attorney before either of you signs one. What a listing costs is covered in [seller closing costs in Idaho](/guides/seller-closing-costs-in-idaho).",
-          "Whether the house is community or separate property decides whether the two-signature rule applies at all. If that is disputed, settle it with your attorneys before a closing date is set. We can make an offer while you do, but nobody can close until the people who must sign are ready to.",
+          "Whether the house is community or separate property decides whether the two-signature rule applies at all. If the house is a married owner's homestead, Idaho Code 55-1007, added in 2025, also requires the other spouse's consent to sell it. If either point is disputed, settle it with your attorneys before a closing date is set. We can make an offer while you do, but nobody can close until the people who must sign are ready to.",
           "Orders in the case come before any contract. Once a case is filed, either spouse can ask the court for temporary orders about the property, and an injunction in a family case can bind people other than the two of you once they have notice of it. If a motion or order names the house, the title company should have a copy before anyone signs. In a contested case, a signed purchase agreement also becomes one of the documents each of you must disclose to the other.",
         ],
-        claims: ["dv-both-spouses-join-community-real-estate", "dv-power-of-attorney-exception", "dc-listing-agreement-in-writing", "dc-listing-agreement-fees-element", "dv-separate-property-defined", "dv-community-property-default", "dv-irflp-temporary-order-divide-property", "ds-irflp-506-persons-bound", "dv-irflp-401-disclose-deeds"],
+        claims: ["dv-both-spouses-join-community-real-estate", "dv-power-of-attorney-exception", "hs-spouse-consent-to-convey", "dc-listing-agreement-in-writing", "dc-listing-agreement-fees-element", "dv-separate-property-defined", "dv-community-property-default", "dv-irflp-temporary-order-divide-property", "ds-irflp-506-persons-bound", "dv-irflp-401-disclose-deeds"],
       },
       {
         heading: "Where an Ada County divorce runs",
@@ -1553,7 +1553,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     "eyebrow": "Before you sign",
     "description": "Check any Idaho cash home buyer before you sign: business records, proof of funds, title company escrow, Real Estate Commission guidance and foreclosure rights.",
     "published": "2026-11-12",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "guides": ["how-a-property-sale-closes-in-idaho", "foreclosure-rescue-scams-in-idaho"],
     "intro": [
       "Before you sign, look up the buyer's entity on the Idaho Secretary of State's free business search, confirm that the title or escrow company closing the sale holds an Idaho Department of Insurance or Department of Finance license, ask for proof of funds in the buyer's own name, and ask in writing whether the buyer is purchasing for its own account. Idaho's real estate license law, the Real Estate Commission's guidance and the Consumer Foreclosure Protection Act tell you what those answers mean.",
@@ -1702,7 +1702,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         "heading": "Run these checks on us too",
         "body": [
-          "Every check on this page applies to us as much as to any other buyer. Boise Property Group is a trade name of Boise Property Group Trust, and we will send a proof-of-funds letter on request. Ask us which title company will close your sale, then look each one up as this page describes; we buy with our own capital and close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
+          "Every check on this page applies to us as much as to any other buyer. Boise Property Group is a trade name of Boise Property Group Trust, a private holding and investment trust. Because it is a private trust, it is not registered with the Idaho Secretary of State and will not appear in the business search, so ask us for the name that will go on the purchase agreement and the deed, and confirm it with the title company. No one at Boise Property Group holds an Idaho real estate license, and we do not act as agents for anyone: we buy with our own capital, as the buyer. We will send a proof-of-funds letter on request, and we close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
           "A cash buyer is not always the right buyer. If you want the widest pool of buyers competing on price, listing with a licensed Idaho agent is built for that. If the house is in foreclosure, or you already hold a contract you are unsure about, the notice the Act requires points to HUD's approved housing counselors, and an Idaho attorney can read the contract before you sign with anyone."
         ],
         "claims": [
