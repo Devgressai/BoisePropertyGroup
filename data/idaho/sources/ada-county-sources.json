@@ -2074,12 +2074,13 @@
       ],
       "publicationDate": "2025-03-05",
       "updatedDate": null,
-      "accessedDate": "2026-09-12",
+      "accessedDate": "2026-12-18",
       "freshnessClass": "ANNUAL",
       "authorityNotes": "TIER 2 — the city's published water and sewer fee schedule, stated as effective March 5, 2025. Captured through Chrome over the DevTools protocol because meridiancity.org returns HTTP 403 to automated fetches; the cached artifact records fetchedVia chrome-cdp.",
       "stalenessRisk": "HIGH — rates are reset by the city; re-check the effective date before relying on the figures.",
       "claimsSupported": [
-        "meridian-water-sewer-rates-march-2025"
+        "meridian-water-sewer-rates-march-2025",
+        "meridian-water-sewer-rates-october-2026"
       ],
       "status": "VERIFIED"
     },

@@ -232,10 +232,10 @@ export const placeContent: Record<string, PlaceContent> = {
       {
         heading: "What water and sewer cost",
         body: [
-          "Under the city's fee schedule effective March 5, 2025, water carries a base fee of $5.94 and a usage charge of $2.06 per 1,000 gallons, and sewer carries a base fee of $9.35 and a usage charge of $5.99 per 1,000 gallons. Turning water on costs $32.00.",
-          "Sewer usage costs nearly three times what water usage does per 1,000 gallons, which is worth knowing when a vacant or rental property's bills look out of line. Rates are reset by the city, so treat these as the March 2025 figures rather than a quote.",
+          "After a 4.2 percent increase that took effect on October 1, 2026, the city's fee schedule lists a water base fee of $7.05 and a usage charge of $2.25 per 1,000 gallons, and a sewer base fee of $10.02 and a usage charge of $6.23 per 1,000 gallons. Turning water on costs $32.00.",
+          "Sewer usage costs nearly three times what water usage does per 1,000 gallons, which is worth knowing when a vacant or rental property's bills look out of line. Rates are reset by the city, so treat these as the October 2026 figures rather than a quote.",
         ],
-        claims: ["meridian-water-sewer-rates-march-2025"],
+        claims: ["meridian-water-sewer-rates-october-2026"],
       },
       {
         heading: "Irrigation water is a separate system, run by districts",

@@ -50,7 +50,7 @@ const PLACE_CONTENT_UPDATED = "2026-09-12";
 const PLACE_UPDATED: Record<string, string> = {
   "sell-my-house-fast-kuna-id": "2026-12-11",
   "sell-my-house-fast-boise-id": "2026-12-11",
-  "sell-my-house-fast-meridian-id": "2026-12-11",
+  "sell-my-house-fast-meridian-id": "2026-12-18",
   "sell-my-house-fast-eagle-id": "2026-12-11",
   "sell-my-house-fast-garden-city-id": "2026-12-11",
   "sell-my-house-fast-star-id": "2026-12-11",

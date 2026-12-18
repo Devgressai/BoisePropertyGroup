@@ -2613,12 +2613,36 @@
       ],
       "confidence": "HIGH",
       "jurisdiction": "Meridian, Idaho",
+      "temporalStatus": "HISTORICAL",
+      "futureDatedAmendment": null,
+      "approvedForPublication": false,
+      "verifiedOn": "2026-09-12",
+      "freshnessClass": "VOLATILE",
+      "notes": "SUPERSEDED 2026-12-18 by meridian-water-sewer-rates-october-2026: the city page no longer shows the March 2025 schedule. ⚠️ Rates change; always state the effective date alongside the figures. The page does not state the base-fee billing period beyond 'monthly bills', and no annual total is computed or claimed."
+    },
+    {
+      "id": "meridian-water-sewer-rates-october-2026",
+      "claim": "The City of Meridian's rates page says City Council approved a 4.2% increase in water and sewer base and usage rates in August 2026, effective October 1, 2026, and its fee schedule lists a water base fee of $7.05, a water usage charge of $2.25 per 1,000 gallons, a sewer base fee of $10.02, a sewer usage charge of $6.23 per 1,000 gallons and a water turn-on charge of $32.00.",
+      "quotedLanguage": "In August of 2026, City Council approved a 4.2% increase in water and sewer rates. It applies to your water and sewer base rates and usage rates. ... Both go into effect on October 1, 2026. ... Water Base Fee $7.05 Water Usage Charge (per 1,000 gallons) $2.25 Sewer Base Fee $10.02 Sewer Usage Charge (per 1,000 gallons) $6.23 Water Turn-On Charge $32.00",
+      "entity": [
+        "city:meridian"
+      ],
+      "topic": [
+        "utilities",
+        "water",
+        "sewer"
+      ],
+      "sourceIds": [
+        "meridian-utility-rates"
+      ],
+      "confidence": "HIGH",
+      "jurisdiction": "Meridian, Idaho",
       "temporalStatus": "CURRENT",
       "futureDatedAmendment": null,
       "approvedForPublication": true,
-      "verifiedOn": "2026-09-12",
+      "verifiedOn": "2026-12-18",
       "freshnessClass": "VOLATILE",
-      "notes": "⚠️ Rates change; always state the effective date alongside the figures. The page does not state the base-fee billing period beyond 'monthly bills', and no annual total is computed or claimed."
+      "notes": "⚠️ Rates change; state the effective date with the figures. The table itself carries no effective-date header; the date comes from the increase notice above it. Supersedes meridian-water-sewer-rates-march-2025."
     },
     {
       "id": "meridian-private-sewer-lateral-owner-responsibility",

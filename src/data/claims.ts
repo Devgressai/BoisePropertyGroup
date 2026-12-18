@@ -3054,9 +3054,9 @@ export const claims: Claim[] = [
     "amendmentHistory": null
   },
   {
-    "id": "meridian-water-sewer-rates-march-2025",
-    "claim": "The City of Meridian's water and sewer fee schedule effective March 5, 2025 sets a water base fee of $5.94, a water usage charge of $2.06 per 1,000 gallons, a sewer base fee of $9.35, a sewer usage charge of $5.99 per 1,000 gallons and a water turn-on charge of $32.00.",
-    "quote": "Effective March 5, 2025 Water and Sewer Fee Schedule ... Water Base Fee $5.94 ... Water Usage Charge (per 1,000 gallons) $2.06 ... Sewer Base Fee $9.35 ... Sewer Usage Charge (per 1,000 gallons) $5.99 ... Water Turn-On Charge $32.00",
+    "id": "meridian-water-sewer-rates-october-2026",
+    "claim": "The City of Meridian's rates page says City Council approved a 4.2% increase in water and sewer base and usage rates in August 2026, effective October 1, 2026, and its fee schedule lists a water base fee of $7.05, a water usage charge of $2.25 per 1,000 gallons, a sewer base fee of $10.02, a sewer usage charge of $6.23 per 1,000 gallons and a water turn-on charge of $32.00.",
+    "quote": "In August of 2026, City Council approved a 4.2% increase in water and sewer rates. It applies to your water and sewer base rates and usage rates. ... Both go into effect on October 1, 2026. ... Water Base Fee $7.05 Water Usage Charge (per 1,000 gallons) $2.25 Sewer Base Fee $10.02 Sewer Usage Charge (per 1,000 gallons) $6.23 Water Turn-On Charge $32.00",
     "entities": [
       "city:meridian"
     ],
@@ -3066,7 +3066,7 @@ export const claims: Claim[] = [
       "sewer"
     ],
     "confidence": "HIGH",
-    "verifiedOn": "2026-09-12",
+    "verifiedOn": "2026-12-18",
     "sources": [
       {
         "title": "Rates — Water and Sewer Fee Schedule",

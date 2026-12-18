@@ -1,10 +1,10 @@
 {
   "url": "https://meridiancity.org/finance/utility-billing/rates/",
-  "fetchedAt": "2026-09-12T18:02:24.115Z",
+  "fetchedAt": "2026-12-18T17:56:38.000Z",
   "status": 200,
   "finalUrl": "https://meridiancity.org/finance/utility-billing/rates/",
   "contentType": "text/html; charset=utf-8",
-  "bytes": 43461,
+  "bytes": 52286,
   "fetchedVia": "chrome-cdp",
-  "note": "fetch-source.mjs returns HTTP 403 for this host (bot challenge). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response."
+  "note": "fetch-source.mjs returns HTTP 403 for this host (bot challenge). Captured as rendered DOM via local Chrome over CDP with a non-HeadlessChrome user agent. Content is the live page, not a fetcher response. Re-captured 2026-12-18 after the October 1, 2026 rate change."
 }
