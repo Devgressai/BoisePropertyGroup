@@ -26,9 +26,9 @@ export default function WhatWeBuyPage() {
             <p className="eyebrow text-[var(--bpg-warm)]">Criteria</p>
             <h1 className="display-xl mt-4 max-w-[16ch] text-[var(--bpg-ink)]">What we buy</h1>
             <p className="lede mt-6 max-w-[44rem] text-[var(--bpg-muted)]">
-              Houses in any condition, small rentals, manufactured homes on their own land, land,
-              multifamily of five units and up, office and industrial, in Ada County. If yours does
-              not fit, we will tell you.
+              Houses in any condition, small rentals, manufactured homes on their own land or a rented
+              lot, land of any size, multifamily of five units and up, office, industrial and yards, in
+              Ada and Canyon counties. If yours does not fit, we will tell you.
             </p>
           </div>
         </header>

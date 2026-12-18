@@ -1556,8 +1556,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     "updated": "2026-12-18",
     "guides": ["how-a-property-sale-closes-in-idaho", "foreclosure-rescue-scams-in-idaho"],
     "intro": [
-      "Before you sign, look up the buyer's entity on the Idaho Secretary of State's free business search, confirm that the title or escrow company closing the sale holds an Idaho Department of Insurance or Department of Finance license, ask for proof of funds in the buyer's own name, and ask in writing whether the buyer is purchasing for its own account. Idaho's real estate license law, the Real Estate Commission's guidance and the Consumer Foreclosure Protection Act tell you what those answers mean.",
-      "This page describes what those statutes, agency guidelines and consumer pages say. It is not legal advice and it is not applied to your situation. If you are deciding whether to sign a specific contract, an Idaho attorney should read it first."
+      "Before you sign, look up the buyer's entity on the Idaho Secretary of State's free business search, confirm that the title or escrow company closing the sale holds an Idaho Department of Insurance or Department of Finance license, ask for proof of funds in the buyer's own name, and ask in writing whether the buyer is purchasing for its own account. Idaho's real estate license law, the Real Estate Commission's guidance and the Consumer Foreclosure Protection Act tell you what those answers mean."
     ],
     "sections": [
       {
@@ -1702,7 +1701,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         "heading": "Run these checks on us too",
         "body": [
-          "Every check on this page applies to us as much as to any other buyer. Boise Property Group is a trade name of Boise Property Group Trust, a private holding and investment trust. Because it is a private trust, it is not registered with the Idaho Secretary of State and will not appear in the business search, so ask us for the name that will go on the purchase agreement and the deed, and confirm it with the title company. No one at Boise Property Group holds an Idaho real estate license, and we do not act as agents for anyone: we buy with our own capital, as the buyer. We will send a proof-of-funds letter on request, and we close through a local title company you can call yourself. [How it works](/how-it-works) sets out the steps.",
+          "Every check on this page applies to us as much as to any other buyer. Boise Property Group is a trade name of Boise Property Group Trust, a private holding and investment trust. Because it is a private trust, it is not registered with the Idaho Secretary of State and will not appear in the business search, so ask us for the name that will go on the purchase agreement and the deed, and confirm it with the title company. No one at Boise Property Group holds an Idaho real estate license, and we do not act as agents for anyone: we buy with our own capital, as the buyer. Before you sign, we name the title company that will close the sale, and our earnest money of 1 to 3 percent of the price goes to that company, so you can confirm the deposit with it directly. We will send a proof-of-funds letter on request. [How it works](/how-it-works) sets out the steps.",
           "A cash buyer is not always the right buyer. If you want the widest pool of buyers competing on price, listing with a licensed Idaho agent is built for that. If the house is in foreclosure, or you already hold a contract you are unsure about, the notice the Act requires points to HUD's approved housing counselors, and an Idaho attorney can read the contract before you sign with anyone."
         ],
         "claims": [

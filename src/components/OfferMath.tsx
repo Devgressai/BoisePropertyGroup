@@ -34,8 +34,8 @@ const pctOf = (r: number) => `${+(r * 100).toFixed(2)}%`;
  * a house or small rental. It is not an estimate of the visitor's property and
  * not an offer, and the page says so beside the total. It does not apply to
  * land or income property, and says that too. The "sell to us" column shows
- * no line for the seller's closing costs because none has been confirmed by
- * the owner.
+ * the seller's closing costs as zero: the owner confirmed (2026-12-18) that we
+ * pay all closing costs on a direct sale.
  * The ± band is a rounding band on an illustration, never a confidence range.
  */
 function Line({ label, value, minus = false, strong = false }: { label: string; value: number; minus?: boolean; strong?: boolean }) {
@@ -104,7 +104,7 @@ export default function OfferMath({ compact = false, heading = "How an offer is 
       t: "Sell to us",
       sub: "As it stands · your closing date",
       net: cash.offer,
-      rows: [["Our offer", cash.offer, false], ["Repairs you pay", 0, true], ["Listing commission", 0, true]] as const,
+      rows: [["Our offer", cash.offer, false], ["Repairs you pay", 0, true], ["Listing commission", 0, true], ["Your closing costs", 0, true]] as const,
     },
     {
       t: "List it as it stands",
@@ -289,7 +289,8 @@ export default function OfferMath({ compact = false, heading = "How an offer is 
             minus {pctOf(OFFER_RATES.rangeBand)}, to avoid false precision; they are not a forecast. Listing figures assume a{" "}
             {pctOf(OFFER_RATES.commission)} commission and {pctOf(OFFER_RATES.sellerClosing)} seller closing costs. Both are assumptions for the example,
             and your own listing agreement states the commission you actually agree. The first column
-            shows no listing commission because no listing agent is involved.
+            shows no listing commission because no listing agent is involved, and no closing costs
+            because we pay them.
           </p>
           )}
         </div>

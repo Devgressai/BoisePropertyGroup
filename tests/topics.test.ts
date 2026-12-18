@@ -13,12 +13,15 @@ import { IMPLIES_HISTORY, APPRAISAL_PROMISE } from "../scripts/validation/prose-
 /**
  * Business promises the owner has NOT confirmed (2026-09-13). The only
  * business facts allowed: own capital · local title company · seller sets the
- * date · any condition · three-week close realistic. Assert meaning, with
+ * date · any condition · three-week close realistic. Added 2026-12-18 (owner):
+ * we pay all closing costs · never ask a seller for money before closing ·
+ * earnest money 1-3% held by the title company · title company named before
+ * the seller signs · reply within 24 hours. "We never assign" stays banned:
+ * the owner may close through a sister company. Assert meaning, with
  * alternatives, so better prose still passes.
  */
 const UNCONFIRMED_PROMISE = [
   /\bno (?:hidden )?fees\b/i,
-  /\bwe(?:'ll| will)? (?:pay|cover) (?:all |the |your )?closing costs\b/i,
   /(?<!not |cannot |can't |never )\bstop (?:your |the |a )?foreclosure\b/i,
   /\bwe (?:do not|don't|never) assign\b/i,
   /\bcash in (?:as little as )?\d+ days\b/i,

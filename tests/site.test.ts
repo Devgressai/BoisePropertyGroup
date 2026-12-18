@@ -91,13 +91,20 @@ import { TOPIC_PAGES } from "../src/data/topic-pages";
 describe("lead form step 2 (lib/lead.ts)", () => {
   const base = { name: "Pat Seller", address: "123 Main St, Boise", leadId: "ab12cd34", consentContact: true };
 
-  it("requires address, name and phone; email is optional", () => {
+  it("requires address, name, and a phone number or an email (owner 2026-12-18)", () => {
     const ok = { ...base, phone: "208 555 0134" };
     expect(parseDetails(ok)).toMatchObject({ ok: true });
     expect(parseDetails({ ...ok, address: "" })).toMatchObject({ ok: false, error: /address/ });
     expect(parseDetails({ ...ok, name: "" })).toMatchObject({ ok: false, error: /name/ });
-    expect(parseDetails({ ...base, email: "pat@example.com" })).toMatchObject({ ok: false, error: /phone number/ });
+    expect(parseDetails({ ...base, email: "pat@example.com" })).toMatchObject({ ok: true });
+    expect(parseDetails({ ...base })).toMatchObject({ ok: false, error: /phone number or an email/ });
     expect(parseDetails({ ...ok, email: "pat@example.com" })).toMatchObject({ ok: true });
+  });
+
+  it("accepts an international number written with + and the country code", () => {
+    expect(parseDetails({ ...base, phone: "+44 20 7946 0958" })).toMatchObject({ ok: true, lead: { phone: "+442079460958" } });
+    expect(parseDetails({ ...base, phone: "+1 208 555 0134" })).toMatchObject({ ok: true, lead: { phone: "(208) 555-0134" } });
+    expect(parseDetails({ ...base, phone: "+44 12" })).toMatchObject({ ok: false });
   });
 
   it("treats call/text consent as optional and records only a real tick", () => {

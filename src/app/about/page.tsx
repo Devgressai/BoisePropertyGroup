@@ -99,8 +99,8 @@ export default function About() {
                   {hasLegalEntity
                     ? `${site.name} is a trade name of ${site.legalEntity}. We buy`
                     : `${site.name} buys`}{" "}
-                  in Ada County and, selectively, wider across the Treasure Valley, and we are
-                  buying now.
+                  in Ada County, Canyon County and across the Treasure Valley, and we are buying
+                  now.
                 </p>
               </div>
             </section>

@@ -30,6 +30,18 @@ export const QA: { q: string; a: React.ReactNode; text?: string }[] = [
     a: "You pick the closing date. Three weeks is realistic, and if you need three months for a move or a probate hearing, the date is still yours.",
   },
   {
+    q: "Who pays the closing costs?",
+    a: "We do. We pay all the closing costs, and we never ask a seller for money before closing.",
+  },
+  {
+    q: "How soon will I hear back?",
+    a: "Within 24 hours of your request.",
+  },
+  {
+    q: "I already have an agent. Can I still ask?",
+    a: "Yes. Whether you work with an agent is your call, and we will deal with you either way.",
+  },
+  {
     q: "What does it commit me to?",
     a: "Nothing. Asking for a number carries no obligation, and neither does hearing it. Take it to family or an agent and compare.",
   },

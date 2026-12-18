@@ -207,7 +207,7 @@ export const MULTIFAMILY: CommercialPageContent = {
   description:
     "Selling a building of five units or more in Boise or Ada County? Where multifamily begins, why it is priced on income, and where apartments are allowed.",
   intro: [
-    "Five units and up, priced on rent roll and net operating income rather than on comparable sales. Fourplexes and below we buy as well, and those we handle on [the residential side](/sell-rental-property-idaho), because that is where the financing and the appraisal method still sit.",
+    "We buy apartment buildings of five units and up in Boise and across Ada County, full, partly empty or halfway through a turnaround, and we pay with our own capital. Above four units the price comes from the rent roll and net operating income, not from comparable sales. Fourplexes and smaller are a [residential sale](/sell-rental-property-idaho), because lender financing and the appraisal method still sit on that side of the line.",
     "This page is about what changes when a building crosses that line, about a definition that is much less settled than it sounds, and about which districts in Boise and Eagle allow apartments at all.",
   ],
   sections: [
@@ -230,12 +230,19 @@ export const MULTIFAMILY: CommercialPageContent = {
       ],
     },
     {
-      heading: "What that means in practice",
+      heading: "What to send, and in what order",
       body: [
-        "Because value follows income, the documents that describe income are the ones that matter. We ask for a rent roll and a trailing twelve months of operating statements, and for anything that changes what those numbers will look like next year: leases expiring, concessions, units held off the market, capital work that has been deferred.",
+        "You do not need a rent roll to start. The address and a phone number are enough for a first conversation about the building. A firm number is a different matter, because value follows income and the number is built from the documents that describe it. For that we need the rent roll, a trailing twelve months of operating statements, and anything that will change those figures next year: leases that end together, concessions, units held off the market, capital work that has waited. None of it has to be tidy.",
         "The figure those documents produce is net operating income. In Freddie Mac's own definition, it is the income from a property's operations available for repayment of debt and return on equity to the owner, after deducting economic vacancy and all expenses, excluding debt service. That last exclusion is the part owners most often get wrong: NOI is a property-level number and is indifferent to how the building is financed. Two identical buildings with different loans have the same NOI.",
         "A capitalization rate is then the percentage rate expressing the relationship between a property's value and the net operating income it produces. What rate applies to a particular building on a particular day is a market question, and we will not put a number on it here. An undated figure would be worth less than nothing to you.",
         "Partly vacant, mid-turnaround, or in the middle of a repositioning is a normal condition for a building to be in, and it is a condition we can price. What we cannot do is price a building we cannot see the income of.",
+      ],
+    },
+    {
+      heading: "Who sees the rent roll",
+      body: [
+        "A rent roll names each tenant and what each one pays, and a trailing twelve months shows what the building costs to run. It is fair to ask where those papers go before you send them.",
+        "They stay with us. We do not pass enquiries or the documents behind them to other buyers or to marketing companies, and we have no marketing partners to pass them to. Because we buy with our own capital, there is no lender of ours waiting to read them either. If you want a confidentiality agreement signed before the documents move, say so and we will sign one first. If you have questions about how they will be handled, ask them on the first call, before anything is sent.",
       ],
     },
     {
@@ -267,7 +274,7 @@ export const MULTIFAMILY: CommercialPageContent = {
       heading: "Selling an apartment building directly, or taking it to market",
       body: [
         "A direct sale fits a building with vacancies, a turnaround under way or deferred capital work, or an owner who wants a set date without a marketing period. A stabilised building with clean books, full occupancy and time on the owner's side sits in another position. A commercial broker can put it in front of many investors at once, and competition between them is likely to produce a better price than one direct offer.",
-        "We buy buildings of five units and up in Boise and across Ada County with our own capital, closing through a local title company on the date you choose. The number is (208) 779-4247.",
+        "We buy buildings of five units and up, with no upper limit on size, in Boise, across Ada County and in Canyon County, with our own capital, closing through a local title company on the date you choose. Three weeks is realistic once the documents are in hand, and we pay the closing costs. If you would rather stay on as the tenant of a building you sell, or take part of the price over time, a sale-leaseback or seller financing is open for discussion. The number is (208) 779-4247.",
       ],
     },
   ],

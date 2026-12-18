@@ -58,6 +58,10 @@ const PLACE_UPDATED: Record<string, string> = {
 };
 const placeUpdated = (slug: string) => PLACE_UPDATED[slug] ?? PLACE_CONTENT_UPDATED;
 const COMMERCIAL_CONTENT_UPDATED = "2026-12-11";
+/** Commercial pages whose substance changed after COMMERCIAL_CONTENT_UPDATED. Set to the day the change ships. */
+const COMMERCIAL_UPDATED: Record<string, string> = {
+  multifamily: "2026-12-18",
+};
 
 /** Place pages that have earned an index — the SAME gate the route uses. */
 export function publishedPlaces() {
@@ -94,15 +98,15 @@ const commercialStage = (kind: "asset" | "explainer"): Stage => (kind === "expla
 
 export function registry(): PageEntry[] {
   const out: PageEntry[] = [
-    { path: "/", label: "Home", kind: "home", stage: "bofu", parent: null, updated: "2026-12-11" },
-    { path: "/how-it-works", label: "How it works", kind: "process", stage: "mofu", parent: "/", updated: "2026-12-11" },
-    { path: "/about", label: "About", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-11" },
-    { path: "/what-we-buy", label: "What we buy", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-17" },
-    { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-08" },
-    { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-11" },
+    { path: "/", label: "Home", kind: "home", stage: "bofu", parent: null, updated: "2026-12-18" },
+    { path: "/how-it-works", label: "How it works", kind: "process", stage: "mofu", parent: "/", updated: "2026-12-18" },
+    { path: "/about", label: "About", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-18" },
+    { path: "/what-we-buy", label: "What we buy", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-18" },
+    { path: "/contact", label: "Contact", kind: "conversion", stage: "bofu", parent: "/", updated: "2026-12-18" },
+    { path: "/privacy-policy", label: "Privacy policy", kind: "trust", stage: "mofu", parent: "/", updated: "2026-12-18" },
     { path: "/locations", label: "Areas we buy in", kind: "hub", stage: "bofu", parent: "/", updated: "2026-12-11" },
     { path: "/guides", label: "Guides", kind: "hub", stage: "tofu", parent: "/", updated: "2026-12-11" },
-    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-12-11" },
+    { path: "/commercial", label: "Commercial", kind: "hub", stage: "mofu", parent: "/", updated: "2026-12-18" },
   ];
 
   if (contentFor(county.slug)) {
@@ -112,7 +116,7 @@ export function registry(): PageEntry[] {
     out.push({ path: `/${p.slug}`, label: p.name, kind: "place", stage: "bofu", parent: "/locations", updated: placeUpdated(p.slug) });
   }
   for (const c of publishedCommercial()) {
-    out.push({ path: `/commercial/${c.slug}`, label: c.eyebrow, kind: "commercial", stage: commercialStage(c.kind), parent: "/commercial", updated: COMMERCIAL_CONTENT_UPDATED });
+    out.push({ path: `/commercial/${c.slug}`, label: c.eyebrow, kind: "commercial", stage: commercialStage(c.kind), parent: "/commercial", updated: COMMERCIAL_UPDATED[c.slug] ?? COMMERCIAL_CONTENT_UPDATED });
   }
   for (const t of publishedTopics()) {
     out.push({

@@ -23,7 +23,7 @@ const STEPS: { n: string; t: string; d: React.ReactNode[] }[] = [
     n: "01",
     t: "You give us the address",
     d: [
-      "You send the address, then a name and a phone number. Before we ask anything more, we pull the parcel record, the assessed value and its history, comparable sales, and what the property is: zoning, lot, structure, and whether it sits in a mapped floodplain or an overlay.",
+      "You send the address, then a name and a phone number, and we reply within 24 hours. Before we ask anything more, we pull the parcel record, the assessed value and its history, comparable sales, and what the property is: zoning, lot, structure, and whether it sits in a mapped floodplain or an overlay.",
       <>
         The parcel record, assessed value, zoning and floodplain maps are public. Sale prices are
         not, because an Idaho deed does not have to state the price. That is why{" "}
@@ -64,7 +64,8 @@ const STEPS: { n: string; t: string; d: React.ReactNode[] }[] = [
     n: "04",
     t: "You choose the date, and we close",
     d: [
-      "If you accept, we sign a purchase agreement and open escrow with a local title company. We fund the purchase with our own capital, so there is no buyer's mortgage to approve.",
+      "If you accept, we sign a purchase agreement and open escrow with a local title company. We tell you which title company before you sign, and we deposit earnest money of 1 to 3 percent of the price with it. We fund the purchase with our own capital, so there is no buyer's mortgage to approve.",
+      "We pay all the closing costs, and we never ask you for money before closing.",
       "Timing is yours: a fast close where speed is the point, or months where it is not. A three-week close is realistic when you want one. We buy in any condition, so there is no repair list to work through before closing day.",
       <>
         The title company runs the closing itself. The steps it takes are in{" "}

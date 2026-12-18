@@ -8,7 +8,7 @@ import { CONSENT_CONTACT } from "@/lib/lead";
 const TITLE = "Privacy Policy";
 const DESCRIPTION =
   "What Boise Property Group collects when you ask for an offer, how we use it, who it goes to, and how calls and texts work.";
-const UPDATED = "December 17, 2026";
+const UPDATED = "December 18, 2026";
 
 export const metadata: Metadata = pageMetadata({ path: "/privacy-policy", title: TITLE, description: DESCRIPTION });
 
@@ -47,7 +47,7 @@ export default function PrivacyPolicy() {
           <p>What you type into the offer form, and how you reached it:</p>
           <ul>
             <li>The property address. It is sent to us as soon as you submit it, before the second step.</li>
-            <li>Your name and phone number, and your email address if you give one.</li>
+            <li>Your name, and a phone number, an email address or both.</li>
             <li>The answers you choose: how you prefer to be contacted, your situation, your timeline, your relationship to the property, and any notes.</li>
             <li>Whether you ticked the consent box, its exact wording, and the time you sent the form.</li>
             <li>

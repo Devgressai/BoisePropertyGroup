@@ -15,9 +15,9 @@ const DESCRIPTION =
 export const metadata: Metadata = pageMetadata({ path: "/contact", title: TITLE, description: DESCRIPTION });
 
 const NEXT = [
-  { t: "You send the address", d: "It comes to us when you press the button. Then your name and a phone number, so we can reach you with the number." },
-  { t: "We do the arithmetic", d: "We look at the parcel record and the property and work out a number." },
-  { t: "You decide, and you set the date", d: "No obligation. If you accept, the sale closes through a local title company on the date you choose. A three-week close is realistic." },
+  { t: "You send the address", d: "It comes to us when you press the button. Then your name and a phone number or email, so we can reach you with the number." },
+  { t: "We do the arithmetic", d: "We look at the parcel record and the property and work out a number, and we reply within 24 hours." },
+  { t: "You decide, and you set the date", d: "No obligation. If you accept, the sale closes through a local title company on the date you choose. A three-week close is realistic, and we pay the closing costs." },
 ];
 
 export default function Contact() {

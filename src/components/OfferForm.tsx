@@ -65,8 +65,8 @@ function readEntry(): { firstPage: string; refHost: string } {
  * how a house is valued and is precisely what the commercial pages explain
  * does NOT happen above four units.
  *
- * Copy rule: only owner-confirmed business facts. No response-time promise —
- * none has been confirmed.
+ * Copy rule: only owner-confirmed business facts. Reply within 24 hours is
+ * owner-confirmed (2026-12-18).
  *
  * WHAT THE VISITOR IS TOLD (redesign, 2026-11-13). Step 1 sends the address to
  * us, and the line under the field says so before the button is pressed; the
@@ -196,8 +196,8 @@ export default function OfferForm({
       document.getElementById(`${uid}-${field}`)?.focus();
     };
     if (!d.name.trim()) return fail("name", "Please add your name.");
-    if (!d.phone.trim()) return fail("phone", "Please add a phone number.");
-    if (!normalizePhone(d.phone)) return fail("phone", "That phone number doesn't look complete. Use ten digits.");
+    if (!d.phone.trim() && !d.email.trim()) return fail("phone", "Please add a phone number or an email address.");
+    if (d.phone.trim() && !normalizePhone(d.phone)) return fail("phone", "That phone number doesn't look complete. Use ten digits, or + and the country code.");
     if (d.email && !EMAIL_RE.test(d.email.trim())) return fail("email", "That email address doesn't look right.");
     setBadField("");
     setBusy(true);
@@ -232,8 +232,8 @@ export default function OfferForm({
         <p className="text-[1.05rem] font-semibold text-[var(--bpg-ink)]">Thanks{first ? `, ${first}` : ""}. Your request reached us.</p>
         <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--bpg-muted)]">
           {context === "commercial"
-            ? "We’ll pull the parcel record and the zoning district, then come back to you " + how + " with what we’d pay. If it produces income, we’ll ask for a rent roll and a trailing twelve months."
-            : "We’ll look at the parcel record and comparable sales, then come back to you " + how + " with a number. This is a request, not an offer yet, and there is no obligation either way."}
+            ? "We’ll pull the parcel record and the zoning district, then come back to you " + how + " within 24 hours. If it produces income, we’ll ask for a rent roll and a trailing twelve months."
+            : "We’ll look at the parcel record and comparable sales, then come back to you " + how + " within 24 hours. This is a request, not an offer yet, and there is no obligation either way."}
         </p>
         <p className="mt-3 text-sm text-[var(--bpg-muted)]">
           {address}{hasPhone && <> · Questions in the meantime: <a href={site.phoneHref} className="font-semibold text-[var(--bpg-ink)]">{site.phone}</a></>}
@@ -262,7 +262,7 @@ export default function OfferForm({
             Change
           </button>
         </p>
-        <p className="mt-1 text-xs text-[var(--bpg-muted)]">Step 2 of 2. Name and phone are required; the call and text box and everything else are optional.</p>
+        <p className="mt-1 text-xs text-[var(--bpg-muted)]">Step 2 of 2. Your name, and a phone number or email, are required; the call and text box and everything else are optional.</p>
 
         <div className="mt-5 grid gap-4">
           <div>
@@ -271,12 +271,14 @@ export default function OfferForm({
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor={`${uid}-phone`} className={lab}>Phone</label>
-              <input id={`${uid}-phone`} className="field" type="tel" inputMode="tel" autoComplete="tel" value={d.phone} onChange={set("phone")} required aria-required="true" aria-invalid={badField === "phone" || undefined} aria-describedby={badField === "phone" ? `${uid}-err` : undefined} />
+              <label htmlFor={`${uid}-phone`} className={lab}>
+                Phone <span className="font-normal text-[var(--bpg-muted)]">(or email)</span>
+              </label>
+              <input id={`${uid}-phone`} className="field" type="tel" inputMode="tel" autoComplete="tel" placeholder="Outside the US? Start with +" value={d.phone} onChange={set("phone")} aria-invalid={badField === "phone" || undefined} aria-describedby={badField === "phone" ? `${uid}-err` : undefined} />
             </div>
             <div>
               <label htmlFor={`${uid}-email`} className={lab}>
-                Email <span className="font-normal text-[var(--bpg-muted)]">(optional)</span>
+                Email <span className="font-normal text-[var(--bpg-muted)]">(or phone)</span>
               </label>
               <input id={`${uid}-email`} className="field" type="email" inputMode="email" autoComplete="email" value={d.email} onChange={set("email")} aria-invalid={badField === "email" || undefined} aria-describedby={badField === "email" ? `${uid}-err` : undefined} />
             </div>
@@ -437,8 +439,8 @@ export default function OfferForm({
       <p className={`mt-3 text-sm leading-relaxed ${dark ? "text-[var(--bpg-on-navy-muted)]" : "text-[var(--bpg-muted)]"}`}>
         {note ??
           (context === "commercial"
-            ? "This sends the address to us. Next we ask for a name and phone number. No obligation."
-            : "This sends the address to us. Next we ask for a name and phone number. No obligation.")}
+            ? "This sends the address to us. Next we ask for a name and a phone number or email. No obligation."
+            : "This sends the address to us. Next we ask for a name and a phone number or email. No obligation.")}
       </p>
     </form>
   );

@@ -102,9 +102,14 @@ export const CONSENT_CONTACT =
   "I agree that Boise Property Group may contact me about this property by phone call or text message at the number I gave, including by automated means. Consent is not a condition of any offer. Message and data rates may apply. You can opt out at any time by replying STOP, by telling us on a call, or by any other reasonable means.";
 
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-/** US numbers: 10 digits, optionally a leading 1. */
+/**
+ * US numbers: 10 digits, optionally a leading 1, formatted (208) 555-0100.
+ * International (owner 2026-12-18, for heirs abroad): a leading "+" and 8 to 15
+ * digits, kept as +<digits>.
+ */
 export function normalizePhone(v: string): string {
   const d = v.replace(/\D/g, "");
+  if (v.trim().startsWith("+") && !v.trim().startsWith("+1")) return d.length >= 8 && d.length <= 15 ? `+${d}` : "";
   const ten = d.length === 11 && d.startsWith("1") ? d.slice(1) : d;
   return ten.length === 10 ? `(${ten.slice(0, 3)}) ${ten.slice(3, 6)}-${ten.slice(6)}` : "";
 }
@@ -133,11 +138,11 @@ export function parseDetails(body: Record<string, unknown>): { ok: true; lead: L
   const phone = rawPhone ? normalizePhone(rawPhone) : "";
   const email = clip(body.email, 200).toLowerCase();
   const address = clip(body.address, 300);
-  // Required: address, name, phone. Email is optional.
+  // Required: address, name, and a phone number OR an email (owner 2026-12-18).
   if (address.length < 4) return { ok: false, error: "Please enter the property address." };
   if (!name) return { ok: false, error: "Please add your name." };
-  if (!rawPhone) return { ok: false, error: "Please add a phone number." };
-  if (!phone) return { ok: false, error: "That phone number doesn't look complete." };
+  if (!rawPhone && !email) return { ok: false, error: "Please add a phone number or an email address." };
+  if (rawPhone && !phone) return { ok: false, error: "That phone number doesn't look complete." };
   if (email && !EMAIL_RE.test(email)) return { ok: false, error: "That email address doesn't look right." };
   return {
     ok: true,

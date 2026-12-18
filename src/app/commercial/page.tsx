@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MobileCTA from "@/components/MobileCTA";
 import FinalCTA from "@/components/FinalCTA";
+import OfferForm from "@/components/OfferForm";
 import EvidenceAppendix from "@/components/seo/EvidenceAppendix";
 import { COMMERCIAL_PAGES } from "@/data/commercial-content";
 import { commercialClaim } from "@/data/commercial-claims";
@@ -65,6 +66,10 @@ export default function CommercialHub() {
                 We buy industrial, multifamily from five units up, office, retail, mixed-use and
                 commercial land in Boise and across Ada County.
               </p>
+            </div>
+            {/* The hub had no form above the fold, only the closing one. */}
+            <div data-offer-form className="mt-9 max-w-[34rem]">
+              <OfferForm bar context="commercial" />
             </div>
           </div>
         </header>
