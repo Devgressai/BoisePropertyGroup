@@ -20,6 +20,37 @@ import { site, hasPhone } from "@/data/site";
 const TIMEOUT_MS = 20_000;
 const FALLBACK = hasPhone ? ` You can also call ${site.phone}.` : "";
 const SEND_FAILED = `That did not send. Nothing was lost: please try again.${FALLBACK}`;
+/** Shown on a 429. Retrying would only add to the count, so it points to the phone instead. */
+const RATE_LIMITED = hasPhone
+  ? `We've had several requests from this connection in the last hour. Please call ${site.phone} and we'll take it from there.`
+  : "We've had several requests from this connection in the last hour. Please try again later.";
+/** Session key holding the first page of the visit and the linking site's host. */
+const ENTRY_KEY = "bpg-entry";
+
+/**
+ * Where this visit started, for the lead email. Read once from sessionStorage
+ * (set on the first page that renders a form); never a cookie, never sent
+ * unless the form is submitted. Disclosed on /privacy-policy.
+ */
+function readEntry(): { firstPage: string; refHost: string } {
+  const none = { firstPage: "", refHost: "" };
+  try {
+    const saved = window.sessionStorage.getItem(ENTRY_KEY);
+    if (saved) return { ...none, ...(JSON.parse(saved) as object) };
+    let refHost = "";
+    try {
+      const h = document.referrer ? new URL(document.referrer).host : "";
+      refHost = h && h !== window.location.host ? h : "";
+    } catch {
+      refHost = "";
+    }
+    const entry = { firstPage: window.location.pathname, refHost };
+    window.sessionStorage.setItem(ENTRY_KEY, JSON.stringify(entry));
+    return entry;
+  } catch {
+    return none;
+  }
+}
 
 /**
  * Two steps, deliberately.
@@ -76,6 +107,7 @@ export default function OfferForm({
   /** The address as last accepted by the server, to tell a correction from a plain Back. */
   const [sentAddress, setSentAddress] = useState("");
   const [page, setPage] = useState("");
+  const [entry, setEntry] = useState({ firstPage: "", refHost: "" });
   const [d, setD] = useState({
     name: "",
     phone: "",
@@ -83,7 +115,7 @@ export default function OfferForm({
     contactPref: "call",
     situation: "",
     timeline: "",
-    role: "owner",
+    role: "",
     notes: "",
   });
   const [consentContact, setConsentContact] = useState(false);
@@ -94,6 +126,7 @@ export default function OfferForm({
   useEffect(() => {
     const path = window.location.pathname;
     setPage(path);
+    setEntry(readEntry());
     const pre = SITUATION_FROM_PATH[path];
     if (pre && SITUATIONS[context].some((s) => s.value === pre)) setD((x) => ({ ...x, situation: pre }));
   }, [context]);
@@ -113,12 +146,13 @@ export default function OfferForm({
       const res = await fetch("/api/offer", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...payload, context, page, website: trapRef.current?.value ?? "" }),
+        body: JSON.stringify({ ...payload, context, page, ...entry, website: trapRef.current?.value ?? "" }),
         signal: ctrl.signal,
       });
       const json = (await res.json().catch(() => ({}))) as { leadId?: string; error?: string };
       // Only messages a person can act on are shown; a 5xx gets the generic line.
-      return { ok: res.ok, leadId: json.leadId, error: res.status === 400 ? json.error : undefined };
+      const error = res.status === 400 ? json.error : res.status === 429 ? RATE_LIMITED : undefined;
+      return { ok: res.ok, leadId: json.leadId, error };
     } finally {
       clearTimeout(timer);
     }
@@ -137,7 +171,10 @@ export default function OfferForm({
     setError("");
     try {
       const r = await post({ step: 1, address, leadId });
-      if (!r.ok) throw new Error();
+      if (!r.ok) {
+        setError(r.error === RATE_LIMITED ? RATE_LIMITED : SEND_FAILED);
+        return;
+      }
       setLeadId(r.leadId ?? "");
       setSentAddress(address.trim());
       setStep(2);
@@ -288,6 +325,7 @@ export default function OfferForm({
           <div>
             <label htmlFor={`${uid}-role`} className={lab}>You are the…</label>
             <select id={`${uid}-role`} className="field" value={d.role} onChange={set("role")}>
+              <option value="">Choose one (optional)</option>
               {ROLES.map((o) => (
                 <option key={o.value} value={o.value}>{o.label}</option>
               ))}
@@ -329,6 +367,12 @@ export default function OfferForm({
           {busy ? "Sending…" : "Send my request"}
         </button>
         <p className="mt-3 text-xs leading-relaxed text-[var(--bpg-muted)]">No obligation. Asking for a number does not commit you to anything.</p>
+        {hasPhone && (
+          <p className="mt-2 text-sm text-[var(--bpg-muted)]">
+            Rather talk it through?{" "}
+            <a href={site.phoneHref} className="font-semibold text-[var(--bpg-ink)]">Call {site.phone}</a>
+          </p>
+        )}
       </form>
     );
   }

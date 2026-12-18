@@ -8,7 +8,7 @@ import { CONSENT_CONTACT } from "@/lib/lead";
 const TITLE = "Privacy Policy";
 const DESCRIPTION =
   "What Boise Property Group collects when you ask for an offer, how we use it, who it goes to, and how calls and texts work.";
-const UPDATED = "December 11, 2026";
+const UPDATED = "December 17, 2026";
 
 export const metadata: Metadata = pageMetadata({ path: "/privacy-policy", title: TITLE, description: DESCRIPTION });
 
@@ -44,12 +44,18 @@ export default function PrivacyPolicy() {
       h: "What we collect",
       body: (
         <>
-          <p>Only what you type into the offer form:</p>
+          <p>What you type into the offer form, and how you reached it:</p>
           <ul>
             <li>The property address. It is sent to us as soon as you submit it, before the second step.</li>
             <li>Your name and phone number, and your email address if you give one.</li>
             <li>The answers you choose: how you prefer to be contacted, your situation, your timeline, your relationship to the property, and any notes.</li>
             <li>Whether you ticked the consent box, its exact wording, and the time you sent the form.</li>
+            <li>
+              The page you sent the form from, the first page you opened on this site during that visit,
+              and the name of the website that linked you here, if any (for example google.com, never the
+              full link). Your browser holds the first page and the linking site for that visit only, in
+              session storage rather than a cookie, and they reach us only if you submit the form.
+            </li>
           </ul>
           <p>
             To stop the form being abused, our server briefly looks at the internet address your request

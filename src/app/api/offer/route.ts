@@ -10,15 +10,32 @@ import { parseDetails, labelOf, SITUATIONS, TIMELINES, CONTACT_PREFS, ROLES, CON
  * Bath two weeks of silently lost leads each.
  */
 const WINDOW_MS = 60 * 60 * 1000;
-const MAX_PER_WINDOW = 5;
-const hits = new Map<string, number[]>();
+/**
+ * Two counters per IP and hour. NEW enquiries are what abuse looks like, so
+ * they get the tight cap; address corrections and step-2 details from the same
+ * seller only count toward a loose overall cap. Mobile carrier IPs are shared,
+ * so the old single cap of 5 posts could lock out a real seller entering two
+ * properties and fixing one.
+ */
+const MAX_NEW_PER_WINDOW = 10;
+const MAX_ANY_PER_WINDOW = 40;
+const newHits = new Map<string, number[]>();
+const anyHits = new Map<string, number[]>();
 
-function rateLimited(ip: string): boolean {
+function overLimit(map: Map<string, number[]>, ip: string, max: number): boolean {
   const now = Date.now();
-  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+  const recent = (map.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
   recent.push(now);
-  hits.set(ip, recent);
-  return recent.length > MAX_PER_WINDOW;
+  map.set(ip, recent);
+  return recent.length > max;
+}
+
+/** A host name only (e.g. "www.google.com"), or "". Never a full URL. */
+function cleanHost(v: unknown): string {
+  return typeof v === "string" ? v.slice(0, 100).toLowerCase().replace(/[^a-z0-9.\-:]/g, "") : "";
+}
+function cleanPath(v: unknown): string {
+  return typeof v === "string" ? v.slice(0, 200).replace(/[^\w\-/.]/g, "") : "";
 }
 
 function escapeHtml(s: string): string {
@@ -42,7 +59,7 @@ export async function POST(req: Request) {
   }
 
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
-  if (rateLimited(ip)) {
+  if (overLimit(anyHits, ip, MAX_ANY_PER_WINDOW)) {
     return NextResponse.json({ error: "Too many requests" }, { status: 429 });
   }
 
@@ -51,6 +68,11 @@ export async function POST(req: Request) {
     body = await req.json();
   } catch {
     return NextResponse.json({ error: "Invalid body" }, { status: 400 });
+  }
+
+  const isNewEnquiry = body.step !== 2 && !(typeof body.leadId === "string" && body.leadId.trim() !== "");
+  if (isNewEnquiry && overLimit(newHits, ip, MAX_NEW_PER_WINDOW)) {
+    return NextResponse.json({ error: "Too many requests" }, { status: 429 });
   }
 
   // Honeypot: real people leave this empty.
@@ -64,7 +86,10 @@ export async function POST(req: Request) {
   // rather than leaving it to be guessed from the address.
   const context = body.context === "commercial" ? "commercial" : "residential";
   const address = typeof body.address === "string" ? body.address.trim().slice(0, 300) : "";
-  const page = typeof body.page === "string" ? body.page.slice(0, 200).replace(/[^\w\-/.]/g, "") : "";
+  const page = cleanPath(body.page);
+  // Where the visit started (sessionStorage in the browser; disclosed on /privacy-policy).
+  const firstPage = cleanPath(body.firstPage);
+  const refHost = cleanHost(body.refHost);
 
   let subject: string;
   let html: string;
@@ -81,11 +106,13 @@ export async function POST(req: Request) {
     leadId = prior || crypto.randomUUID().replace(/-/g, "").slice(0, 8);
     // Branded: this inbox receives mail for several businesses.
     subject = prior
-      ? `[Boise Property Group] Address corrected — ${address}`
-      : `[Boise Property Group] New ${context} enquiry — ${address}`;
+      ? `[Boise Property Group] #${leadId} Address corrected — ${address}`
+      : `[Boise Property Group] #${leadId} New ${context} enquiry — ${address}`;
     html =
       `<p><strong>Address:</strong> ${escapeHtml(address)}</p>` +
       `<p><strong>Came from:</strong> the ${context} side of the site${page ? ` — <code>${escapeHtml(page)}</code>` : ""}</p>` +
+      `<p><strong>Visit started on:</strong> ${firstPage ? `<code>${escapeHtml(firstPage)}</code>` : "—"}` +
+      ` · <strong>Linked from:</strong> ${refHost ? escapeHtml(refHost) : "no linking site (typed, bookmarked or not passed)"}</p>` +
       `<p><strong>Lead id:</strong> ${leadId} — ${prior ? "the seller went back and changed the address on this enquiry." : "address only so far. This is not a completed enquiry: contact details follow in a second email if the seller completes step 2."}</p>` +
       (context === "commercial"
         ? "<p>Ask for a rent roll and a trailing twelve months before quoting anything.</p>"
@@ -96,7 +123,7 @@ export async function POST(req: Request) {
     const l = parsed.lead;
     leadId = l.leadId || "—";
     replyTo = l.email || undefined;
-    subject = `[Boise Property Group] Details — ${l.name} — ${l.address || "address in earlier email"}`;
+    subject = `[Boise Property Group] #${leadId} Details — ${l.name} — ${l.address || "address in earlier email"}`;
     const row = (k: string, v: string) =>
       `<tr><td style="padding:4px 12px 4px 0;color:#4F5E6B">${k}</td><td style="padding:4px 0"><strong>${escapeHtml(v || "—")}</strong></td></tr>`;
     html =
@@ -111,6 +138,8 @@ export async function POST(req: Request) {
       row("Relationship", labelOf(ROLES, l.role)) +
       row("Side of site", l.context) +
       row("Page", l.page) +
+      row("Visit started on", firstPage) +
+      row("Linked from", refHost) +
       row("Lead id", leadId) +
       `</table>` +
       (l.notes ? `<p style="font-family:sans-serif;font-size:15px"><strong>Notes:</strong><br>${escapeHtml(l.notes).replace(/\n/g, "<br>")}</p>` : "") +
